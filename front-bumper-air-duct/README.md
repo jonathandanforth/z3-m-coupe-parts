@@ -8,13 +8,13 @@ M ducts behind the front bumper that feed the coolers and brakes.
 
 | Number | Version |
 |---|---|
-| 51712491033 | front left |
-| 51712491034 | air duct, probably front right |
-| 51712492499 | left |
-| 51712492500 | right |
-| 51712268641 | left |
-| 51712268642 | right |
-| 51712496714 | front bottom |
+| 51712491033 | front duct tray (01) |
+| 51712491034 | wide lower tray (02) |
+| 51712492499 | side duct (03) |
+| 51712492500 | side duct (04) |
+| 51712268641 | small funnel duct (07) |
+| 51712268642 | small funnel duct (08) |
+| 51712496714 | low front inlet (15) |
 
 - **Used per car:** 1 each
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/air_ducts.html)
@@ -46,7 +46,7 @@ Order from: worked out from the parts diagram, not from a BMW procedure. Confirm
 
 ## Watch for
 
-Seven separate pieces. Give each its own model when work starts.
+Seven separate pieces, from two small funnels to a tray as wide as the bumper. The number in brackets is the position in the BMW drawing. Give each its own model when work starts.
 
 ## Models
 

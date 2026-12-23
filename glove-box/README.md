@@ -8,7 +8,7 @@ Glove box body.
 
 | Number | Version |
 |---|---|
-| 51458399610 | black |
+| 51458399610 | one version |
 | 51458399612 | beige |
 
 - **Used per car:** 1

@@ -1,6 +1,6 @@
-# Pillar trim cover
+# Seat belt guide cover
 
-Small cover in the pillar trim diagram.
+Slotted cover in the upper B-pillar trim, at the belt height adjuster.
 
 **Status:** not started. No model, not measured.
 
@@ -21,21 +21,26 @@ No published sizes were found. To measure:
 - [ ] Size of the hole or recess it fits
 - [ ] Leg or tab length, thickness and catch depth
 - [ ] Thickness of the material it grips
-- [ ] Which pillar trim it belongs to
+- [ ] Slot size and edge radius
+- [ ] Clip positions
 
 Label every size `measured`, `scanned`, `catalog` or `estimated`.
 
 ## Installation
 
-1. Fits last, after the pillar trim it sits in.
+1. Install the [B-pillar trim, upper](../b-pillar-trim-upper/) first. This cover goes on after it and comes off first.
 
-Order from: worked out from the parts diagram, not from a BMW procedure. Confirm at the car.
+Order from: BMW repair instruction 51 43 150 ([M Coupe repair instructions](https://workshop-manuals.com/bmw/3_series_e36/m_coupe_s52_coupe/2_repair_instructions/51__body_equipment_(coupe)/)). Confirm at the car.
 
 ## Printing
 
 - **Suitability:** good candidate (judgment, before measuring)
 - **Material:** ASA. PETG for test fits only, no PLA.
 - **Printer:** 256 mm bed. Split the part if it is longer.
+
+## Watch for
+
+**Seat belt part.** The belt runs next to this cover. No sharp or layered edges, and nothing may stop the belt from moving freely.
 
 ## Models
 

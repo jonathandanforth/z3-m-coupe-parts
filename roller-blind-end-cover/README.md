@@ -10,9 +10,11 @@ End cover of the roller blind cassette.
 |---|---|
 | 51478400135 | left |
 | 51478400136 | right |
+| 51478401703 | left, beige 2 |
+| 51478401704 | right, beige 2 |
 
 - **Used per car:** 1 per side
-- **Number from:** [regular 1999 Z3 coupe parts diagram, not yet confirmed for the M Coupe](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3-coupe_e36/vehicle_trim/roller_screen.html)
+- **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/roller_screen_load_area_roller_net.html)
 
 ## Dimensions
 

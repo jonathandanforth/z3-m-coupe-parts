@@ -12,7 +12,7 @@ Hook at the headliner that holds the luggage net or blind.
 | 51448400408 | right, black |
 
 - **Used per car:** 1 per side
-- **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/headlining_handle.html)
+- **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/roller_screen_load_area_roller_net.html)
 
 ## Dimensions
 

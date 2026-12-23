@@ -9,6 +9,7 @@ Cap in the wiper linkage diagram.
 | Number | Version |
 |---|---|
 | 61618353217 | one version |
+| 52108119867 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_electrical_system/single_wiper_parts.html)

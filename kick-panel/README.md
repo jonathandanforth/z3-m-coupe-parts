@@ -10,9 +10,11 @@ Side trim of the footwell, ahead of the door.
 |---|---|
 | 51438399853 | left |
 | 51438399854 | right |
+| 51438399855 | left, beige |
+| 51438399856 | right, beige |
 
 - **Used per car:** 1 per side
-- **Number from:** [regular 1999 Z3 coupe parts diagram, not yet confirmed for the M Coupe](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3-coupe_e36/vehicle_trim/leg_room.html)
+- **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/trim_panel_leg_room.html)
 
 ## Dimensions
 

@@ -8,10 +8,20 @@ Storage box between and behind the seats.
 
 | Number | Version |
 |---|---|
-| 51468400131 | black |
-| 51468401711 | beige |
-| 51468401474 | black, with Harman Kardon |
-| 51468401480 | beige, with Harman Kardon |
+| 51468400131 | without Harman Kardon |
+| 51468401474 | with Harman Kardon |
+| 51468400908 | dark gray |
+| 51468400909 | evergreen |
+| 51468400916 | Imola red |
+| 51468400941 | Kyalami |
+| 51468400952 | Estoril blue |
+| 51468401475 | dark gray, with Harman Kardon |
+| 51468401476 | evergreen, with Harman Kardon |
+| 51468401477 | Imola red, with Harman Kardon |
+| 51468401478 | Kyalami, with Harman Kardon |
+| 51468401479 | Estoril blue, with Harman Kardon |
+| 51468401480 | beige 2, with Harman Kardon |
+| 51468401711 | beige 2 |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/stowage_box.html)
@@ -40,10 +50,6 @@ Order from: BMW repair instruction 51 16 240, 51 46 041 ([M Coupe repair instruc
 - **Suitability:** possible, likely needs splitting or surface work (judgment, before measuring)
 - **Material:** ASA. PETG for test fits only, no PLA.
 - **Printer:** 256 mm bed. Split the part if it is longer.
-
-## Watch for
-
-Also made in five other interior colors, each with and without Harman Kardon.
 
 ## Models
 

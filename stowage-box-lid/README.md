@@ -8,8 +8,13 @@ Cover for the rear storage box.
 
 | Number | Version |
 |---|---|
-| 51468400412 | black |
-| 51468400413 | beige |
+| 51468400412 | one version |
+| 51468400413 | beige 2 |
+| 51468411900 | dark gray |
+| 51468411901 | evergreen |
+| 51468411902 | Imola red |
+| 51468411903 | Kyalami |
+| 51468411904 | Estoril blue |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/stowage_box.html)

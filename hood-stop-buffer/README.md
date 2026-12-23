@@ -1,0 +1,50 @@
+# Hood and tailgate stop buffers
+
+Soft stops that the hood and tailgate close against. Four different shapes.
+
+**Status:** not started. No model, not measured.
+
+## BMW part numbers
+
+| Number | Version |
+|---|---|
+| 51248254063 | one version |
+| 51718407377 | one version |
+| 51451948136 | from 04/1997 |
+| 51238123298 | one version |
+
+- **Used per car:** 1 or 2 of each
+- **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/bodywork/engine_mood_mounting_parts.html)
+
+## Dimensions
+
+No published sizes were found. To measure:
+
+- [ ] Head diameter and thickness
+- [ ] Groove depth and width
+- [ ] Sheet-metal thickness
+
+Label every size `measured`, `scanned`, `catalog` or `estimated`.
+
+## Installation
+
+1. Screw or press in, then adjust until the panel sits level.
+
+Order from: worked out from the parts diagram, not from a BMW procedure. Confirm at the car.
+
+## Printing
+
+- **Suitability:** good candidate (judgment, before measuring)
+- **Material:** TPU, about 95A. PETG for test fits only, no PLA.
+- **Printer:** 256 mm bed. Split the part if it is longer.
+
+## Watch for
+
+They also stop rattles. If they are too tall, the hood may not latch, so check the latch every time.
+
+## Models
+
+| Version | Model | CAD | Print file |
+|---|---|---|---|
+| OEM copy | not started | `cad/` | `print/` |
+| Alternative | none yet | | |

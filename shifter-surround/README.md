@@ -10,6 +10,11 @@ Lower console trim around the shifter, listed by BMW as "cover storage compartme
 |---|---|
 | 51162491396 | black |
 | 51168411423 | beige |
+| 51162491397 | gray |
+| 51162491398 | Kyalami |
+| 51162491399 | Imola red |
+| 51162491400 | Estoril blue |
+| 51162491401 | evergreen |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/storing_partition_cover.html)

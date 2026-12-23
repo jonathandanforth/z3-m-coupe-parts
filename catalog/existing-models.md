@@ -14,6 +14,7 @@ Models other people have published that match, or may match, a part in this cata
 | [Side air vent](../side-vent/) | [2001 BMW Z3 Passenger Side Vent](https://www.printables.com/model/227125-2001-bmw-z3-passenger-side-vent) | Printables | Free | Likely | None shown on the page |
 | [Glove box catch](../glove-box-catch/) | [BMW Z3 Glovebox Strike Plate](https://www.stlfinder.com/model/bmw-z3-glovebox-stirke-plate/5905996?q=bmw+z3) | Printables, through STLFinder | Free | Likely | Not checked |
 | [Glove box catch](../glove-box-catch/) | [Glove Box Latch components for BMW vehicles](https://www.thingiverse.com/thing:798715) | Thingiverse | Free | Unclear | Not checked |
+| [Light switch knob and cover](../light-switch-knob/) | [Headlight switch marker light cover](https://www.thingiverse.com/thing:7098629) | Thingiverse | Free | Unclear | Not checked |
 | [Cup holder](../cup-holder/) | [BMW Z3 center console with two cup holders](https://makerworld.com/en/models/1129209-bmw-z3-cub-holder-center-console) | MakerWorld | Free | Alternative | CC BY-NC-SA 4.0 |
 | [Cup holder](../cup-holder/) | [BMW E36 Z3 Cup Holder](https://makerworld.com/en/models/2388879-bmw-e36-z3-cup-holder) | MakerWorld | Free | Alternative | No sharing of files or prints, or of changed versions |
 | [Cup holder](../cup-holder/) | [BMW Z3 cup holder](https://www.thingiverse.com/thing:4948918) | Thingiverse | Free | Alternative | Not checked |
@@ -21,8 +22,10 @@ Models other people have published that match, or may match, a part in this cata
 | [Shifter surround](../shifter-surround/) | [BMW Z3 - M Style Centre Console Lower Trim Piece](https://www.crealitycloud.com/model-detail/bmw-z3m-style-centre-console-lower-trim-piece) | Creality Cloud | Free | Likely | Not checked |
 | [Shifter surround](../shifter-surround/) | [BMW z3 m center console shift trim LHD](https://cults3d.com/en/3d-model/various/bmw-z3-m-center-console-shift-trim-lhd) | Cults | Paid | Likely | Not checked |
 | [Console switch blank, large](../console-cover/) | [Center Console Switch Blank Trim Cover 51.16-2 492 136](https://www.thingiverse.com/thing:2481694) | Thingiverse | Free | Same BMW number | Not checked |
+| [Center gauge and radio panel](../center-gauge-panel/) | [M center console gauge trim, left-hand drive](https://cults3d.com/en/3d-model/various/bmw-z3-m-center-console-gauge-trim-lhd) | Cults | Paid | Likely | Not checked |
 | [Side fender grille](../fender-grille/) | [BMW Z3 M HOOD VENT GRILLE (body and arrow)](https://cults3d.com/en/3d-model/art/bmw-z3-m-hood-vent-grille-body-and-arrow) | Cults | Not checked | Likely | Not checked |
 | [Spoiler sliding piece](../spoiler-sliding-piece/) | [BMW Z3 Coupe Spoiler Sliding Piece 51718407091](https://www.thingiverse.com/thing:5210384) | Thingiverse | Free | Same BMW number | Not checked |
+| [Fuel door and glove box buffer](../fuel-door-buffer/) | [BMW Z3 fuel door bumper](https://www.stlfinder.com/model/bmw-z3-fuel-door-bumper/628273?q=bmw+z3) | Thingiverse, through STLFinder | Not checked | Likely | Not checked |
 | [Fuse box cover](../fuse-box-cover/) | [BMW E36 Relay Fuse Box Cover Lid](https://cults3d.com/en/3d-model/gadget/bmw-e36-tapa-fusibles-fuse-box-cover-lid) | Cults | Not checked | Unclear | Not checked |
 | [Battery positive terminal cover](../battery-terminal-cover/) | [BMW E36 Z3 remote battery terminal cover](https://www.printables.com/model/679615-bmw-e36-z3-remote-battery-terminal-cover) | Printables | Free | Unclear | Not checked |
 | [Wiper axle cover](../wiper-axle-cover/) | [BMW E36 windshield wiper arm nut cover cap](https://cults3d.com/en/3d-model/various/bmw-e36-318-323-325-328-m3-windshield-wiper-arm-nut-cover-cap) | Cults | Not checked | Unclear | Not checked |
@@ -37,12 +40,9 @@ Models other people have published that match, or may match, a part in this cata
 |---|---|---|
 | [Window switch support bracket](https://www.thingiverse.com/thing:6998874) | Thingiverse | Titled for the roadster, E36/7. |
 | [Passenger door pull handle](https://www.thingiverse.com/thing:4651723) | Thingiverse | Titled for E36 and Z3. Pulled hard every time the door shuts. |
-| [Headlight switch marker light cover](https://www.thingiverse.com/thing:7098629) | Thingiverse | Small dash part. |
 | [Console repair](https://www.thingiverse.com/thing:4845639) | Thingiverse | What it repairs was not readable. |
 | [Gas cap tether](https://www.printables.com/model/454289-bmw-gas-cap-tether) | Printables | Fuel contact, so the material matters. |
-| [Fuel door bumper](https://www.stlfinder.com/model/bmw-z3-fuel-door-bumper/628273?q=bmw+z3) | Thingiverse, through STLFinder | Probably TPU. |
 | [Double-DIN radio vent assembly](https://www.crealitycloud.com/model-detail/bmw-z3-double-din-radio-vent-assembly) | Creality Cloud | An upgrade, not an OEM copy. |
-| [M center console gauge trim](https://cults3d.com/en/3d-model/various/bmw-z3-m-center-console-gauge-trim-lhd) | Cults, paid | M part, left-hand drive. |
 
 ## Do not use
 
