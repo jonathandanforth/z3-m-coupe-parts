@@ -1,0 +1,20 @@
+partdown 2
+part "Resonator arm" {
+  material "ASA" (density: 0.00107 g/mm3)
+  color "#5a5d62"
+  made by print(walls: 4, infill: 30)
+  or made by print(process: "SLS"), material "PA12"
+  // It works as a sealed side tube, so its inside length sets the pitch that it cancels
+  param length: length = 106 in 70..130 "Length outside the collar"
+  param wall: length = 2.6 in 2..4 "Wall thickness"
+  sketch plan on xy { outline = rect(60, 39, corner: 12) }
+  tube = extrude(plan, length)
+  soft_tip = chamfer(edges(tube.end), 4)
+  sketch plug_plan on xy { outline = rect(54.3, 33.3, corner: 9.1) }
+  // Plugs into the collar on the back half and is glued there
+  plug = extrude(plug_plan, 12, down: true)
+  sketch room_plan on plug.end { room = rect(49.8, 28.8, corner: 7) }
+  room = cut(room_plan, depth: length + 12 - wall)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(tube.end, at: [0, 0])
+}

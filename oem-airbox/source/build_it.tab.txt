@@ -1,0 +1,331 @@
+{
+ "title": "Build it",
+ "about": "Print, glue and bolt the box together",
+ "show": "build",
+ "format": "3.0",
+ "buy": [
+  {
+   "name": "ASA filament",
+   "note": "About {(dirty.grams + clean.grams + inlet_tube.grams + outlet_tube.grams + socket.grams + arm.grams + leg.grams + cover.grams) as mass}, plus supports and waste"
+  },
+  {
+   "name": "Two-part epoxy for plastics",
+   "note": "Rated for at least 100 \u00b0C. It joins the seam, both inner tubes and the arm"
+  },
+  {
+   "name": "High-temperature RTV silicone",
+   "note": "A thin bead seals the sensor socket"
+  },
+  {
+   "name": "Masking tape",
+   "note": "Holds the seam while the glue sets"
+  }
+ ],
+ "tools": [
+  "3D printer with a closed chamber",
+  "Soldering iron with M3, M4 and M6 insert tips",
+  "2 mm and 2.5 mm hex keys",
+  "Sandpaper, 120 grit",
+  "Calipers",
+  "Vacuum or compressed air"
+ ],
+ "before": [
+  {
+   "title": "Measure what the scan missed",
+   "note": "On the original box, measure the filter slot ({2 * dirty.half as length} \u00d7 {dirty.front + dirty.back - 2 * dirty.wall as length} inside here), the rubber mount and its thread, the seal in the sensor socket, and the two spring clips. Change the sizes here to match before you print."
+  },
+  {
+   "title": "Try the small parts first",
+   "note": "Print the sensor socket and the leg. Check that the socket slides over the air sensor with its rubber ring in, that the clips catch, and that the leg's cup drops over the car's rubber dome."
+  },
+  {
+   "title": "Check the filter",
+   "note": "This fits a {dirty.filter_w as length} \u00d7 {dirty.filter_h as length} \u00d7 {dirty.filter_t as length} panel filter. Measure yours."
+  }
+ ],
+ "making": [
+  {
+   "parts": [
+    "dirty_half.part",
+    "clean_half.part",
+    "inlet_tube.part",
+    "outlet_tube.part",
+    "sensor_socket.part",
+    "arm.part",
+    "leg.part",
+    "cover.part"
+   ],
+   "inputs": [
+    "method = print"
+   ],
+   "steps": [
+    {
+     "title": "Print the eight parts in ASA",
+     "by": "print",
+     "note": "The two halves print seam side down and nearly fill a {256 mm as length} bed, so turn off the brim there. They need supports inside. Keep the chamber closed and vent the fumes outdoors. PLA and PETG can soften under the hood. Remove every support and loose string."
+    }
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "title": "Melt in the front half's inserts",
+   "note": "Two M4 in the cover lands, four M4 in the pad underneath, and one M6 in the boss.",
+   "moves": [
+    {
+     "on": "dirty",
+     "up": "+z"
+    },
+    {
+     "add": "cover_inserts_a",
+     "on": "dirty",
+     "from": "+z",
+     "by": "press"
+    },
+    {
+     "add": "leg_inserts",
+     "on": "dirty",
+     "from": "-z",
+     "by": "press"
+    },
+    {
+     "add": "mount_insert",
+     "on": "dirty",
+     "from": [
+      0,
+      -0.7071,
+      0.7071
+     ],
+     "by": "press"
+    }
+   ]
+  },
+  {
+   "title": "Glue in the inlet tube",
+   "note": "Work through the filter opening. Its round end plugs into the back of the inlet mouth, with the slanted end facing the filter. Run a fillet of epoxy around the joint.",
+   "moves": [
+    {
+     "add": "inlet_tube",
+     "on": "dirty",
+     "from": [
+      0.2,
+      1,
+      0
+     ],
+     "slide": [
+      4.13,
+      1.22,
+      1.63
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Melt in the back half's inserts",
+   "note": "Two M4 in the cover lands and four M3 around the outlet.",
+   "moves": [
+    {
+     "add": "cover_inserts_b",
+     "on": "clean",
+     "from": "+z",
+     "by": "press"
+    },
+    {
+     "add": "socket_inserts",
+     "on": "clean",
+     "from": "+x",
+     "by": "press"
+    }
+   ]
+  },
+  {
+   "title": "Put the trumpet inside",
+   "note": "Work from the open side of the back half. Tip it up into the hump until its sleeve lines up with the round hole, and hold it there with tape. Brush epoxy inside the sleeve.",
+   "moves": [
+    {
+     "add": "outlet_tube",
+     "on": "clean",
+     "from": "-y",
+     "slide": [
+      -68,
+      0,
+      -36
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bolt on the sensor socket",
+   "note": "Run a thin bead of silicone around the flange, and slide its pipe through the round hole into the trumpet's sleeve. Snug the {socket_screws.length as length} screws, not tight. Wipe away anything that squeezes inside, and leave the tape on until the epoxy sets.",
+   "moves": [
+    {
+     "add": "socket",
+     "on": "clean",
+     "from": "+x"
+    },
+    {
+     "add": "socket_screws",
+     "on": "socket",
+     "from": "+x",
+     "by": "screw"
+    }
+   ]
+  },
+  {
+   "title": "Glue on the resonator arm",
+   "note": "Roughen both faces, coat the plug and push it into the collar until it seats. Fill the joint all round: unfiltered air must not get in here.",
+   "moves": [
+    {
+     "add": "arm",
+     "on": "clean",
+     "from": [
+      0,
+      0.8872,
+      -0.4613
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vacuum out both halves",
+   "note": "Look hard at the back half. Anything loose behind the filter goes into the engine.",
+   "show": [
+    "dirty",
+    "clean"
+   ]
+  },
+  {
+   "title": "Glue the halves together",
+   "note": "Test the tongue in its groove dry first. Fill the groove with epoxy, close the seam and tape it tight. Slide the filter in and out before the glue sets, to be sure the slot is straight. Leave it overnight.",
+   "moves": [
+    {
+     "add": "clean",
+     "on": "dirty",
+     "from": "+y"
+    }
+   ]
+  },
+  {
+   "title": "Bolt on the leg",
+   "note": "Use the {leg_screws.length as length} screws, with the short end of the hex key.",
+   "moves": [
+    {
+     "add": "leg",
+     "on": "dirty",
+     "from": "-z"
+    },
+    {
+     "add": [
+      "leg_screws[2]",
+      "leg_screws[3]"
+     ],
+     "on": "leg",
+     "from": "-z",
+     "by": "screw"
+    },
+    {
+     "add": [
+      "leg_screws[0]",
+      "leg_screws[1]"
+     ],
+     "on": "leg",
+     "from": "-y",
+     "slide": [
+      0,
+      0,
+      -14
+     ],
+     "by": "screw"
+    }
+   ]
+  },
+  {
+   "title": "Screw in the rubber mount",
+   "note": "Use the original if it comes off the old box in one piece.",
+   "moves": [
+    {
+     "add": "rubber_mount",
+     "on": "dirty",
+     "from": [
+      0,
+      -0.7071,
+      0.7071
+     ],
+     "by": "screw"
+    }
+   ]
+  },
+  {
+   "title": "Fit the ring and spring clips",
+   "note": "Press the rubber ring into its groove. Hook in the two clips from the original box.",
+   "moves": [
+    {
+     "add": "seal_ring",
+     "on": "socket",
+     "from": "+x"
+    },
+    {
+     "add": "clips",
+     "on": "socket",
+     "from": "+x"
+    }
+   ]
+  },
+  {
+   "title": "Slide in the filter",
+   "note": "It should drag a little all the way down. If it drops in freely, the seal ribs aren't touching: raise the squeeze and reprint.",
+   "moves": [
+    {
+     "add": "filter",
+     "on": "dirty",
+     "from": "+z"
+    }
+   ]
+  },
+  {
+   "title": "Screw the cover down",
+   "moves": [
+    {
+     "add": "cover",
+     "on": "dirty",
+     "from": "+z"
+    },
+    {
+     "add": [
+      "cover_screws_a",
+      "cover_screws_b"
+     ],
+     "on": "cover",
+     "from": "+z",
+     "by": "screw"
+    }
+   ]
+  },
+  {
+   "title": "Set it in the car",
+   "note": "Engine off and cold. Drop the cup over the rubber dome, lower the stud into the side tab's slot, and tighten its nut. Then plug the box onto the air sensor and close both clips. Nothing should touch or lean on the sensor.",
+   "moves": [
+    {
+     "add": "maf",
+     "on": "socket",
+     "from": "+x"
+    }
+   ]
+  },
+  {
+   "title": "Start it and check for leaks",
+   "note": "A rough idle or a warning light suggests an air leak. After the first drive, look for rubbing, cracks at the seam and softened plastic.",
+   "show": [
+    "socket",
+    "maf"
+   ]
+  }
+ ],
+ "flexible": [
+  "seal_ring",
+  "clips",
+  "filter",
+  "rubber_mount",
+  "maf"
+ ]
+}

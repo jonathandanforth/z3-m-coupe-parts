@@ -5,7 +5,7 @@
 | Part | Revision | Status |
 |---|---|---|
 | [Console lid](console-lid/) | 0.4.0 | Fit checked with a printed test frame. This revision has not been printed yet. |
-| [Original airbox](oem-airbox/) | - | In progress. Being modeled from a scan of a real one. |
+| [Original airbox](oem-airbox/) | 0.1.0 | In progress. Modeled from a scan, with some parts guessed. Nothing printed yet. |
 
 ## Layout
 

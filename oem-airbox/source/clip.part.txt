@@ -1,0 +1,11 @@
+partdown 2
+part "Spring clip" {
+  material "Spring steel" (density: 0.00785 g/mm3)
+  color "#c3c8ce"
+  bought
+  designation "Reuse the two from the original box"
+  // rough: a stand-in for the clip in the photos
+  sketch side_view on xz { strip = stroke([[0, 0], [19, 0], [24, 2.6], [38, 2.6], [42, -2.5], [38, -4]], width: 0.9) }
+  strip = extrude(side_view, 10, both: true)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

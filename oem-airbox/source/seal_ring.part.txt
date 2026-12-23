@@ -1,0 +1,11 @@
+partdown 2
+part "Sensor seal ring" {
+  material "NBR rubber" (density: 0.0013 g/mm3)
+  color "#5b5148"
+  bought
+  designation "O-ring AS568-235, 78.97 x 3.53 mm"
+  // Drawn squeezed, as it sits on the sensor
+  sketch section on xz { ring = rect(4.4, 2.8, center: [0, 79.76 / 2 + 1.4], corner: 1.3) }
+  ring = revolve(section, axis: x)
+  frame seat = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

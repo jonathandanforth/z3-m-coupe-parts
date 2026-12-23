@@ -1,0 +1,1 @@
+{"views": [{"name": "Air path", "look": "top", "section": {"axis": "z", "at": 0.5}}, {"name": "Exploded", "explode": 0.6}, {"name": "Through filter", "look": "right", "section": {"axis": "x", "at": 0.52}}]}

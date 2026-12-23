@@ -1,0 +1,77 @@
+partdown 2
+part "Back half (clean side)" {
+  use d = part("dirty_half.part")
+  material "ASA" (density: 0.00107 g/mm3)
+  color "#5a5d62"
+  made by print(walls: 4, infill: 30)
+  or made by print(process: "SLS"), material "PA12"
+  let wall = d.wall
+  let back = d.back
+  let split_y = d.split_y
+  let xm = d.xm
+  let half = d.half
+  let x0 = d.x0
+  let x1 = d.x1
+  let top = d.top
+  let z0 = d.z0
+  let floor_z = d.floor_z
+  // Middle of the outlet, level with the air sensor
+  let out_y = 86
+  let out_z = 34
+  let arm_dir = [0, 0.8872, -0.4613]
+  let on_arm = formula(s, is: [5.3, 186 + 0.8872 * s, -11.7 - 0.4613 * s])
+  // rough: the scan never saw the underside, so its lower corner follows the visible right side
+  sketch side_view on yz(-66) { outline = polygon([[21, -98], [21, 47], [126, 41], [158, 34], [176, 23], [164, -5], [122, -80], [110, -98]], corner: [0, 0, 40, 20, 6, 20, 20, 9]) }
+  chamber = extrude(side_view, 157)
+  sketch end_view on xz(-21) { outline = polygon([[-64.5, 70], [90, 70], [89, 0], [72.5, -110], [-56, -110], [-64.5, 0]], corner: [0, 0, 20, 0, 0, 20]) }
+  sides = cut(end_view, outside: true)
+  soft_sides = fillet(edges(sides.walls, chamber.sides, near: [90, 90, 43.4]), 7)
+  // Hump over the outlet pipe, as on the original
+  hump = tube(along: [[119, out_y, out_z], [72, out_y, out_z], [-25, out_y + 1, out_z - 51.6]], d: 97, bend: 60)
+  // Short collar that the resonator arm is glued into
+  frame collar_end = place(origin: on_arm(0), z: arm_dir, x: [1, 0, 0])
+  sketch collar_plan on collar_end { outline = rect(60, 39, corner: 12) }
+  collar = extrude(collar_plan, 34, down: true)
+  hollow = shell(open: chamber.side(edge[0]) + collar.start, wall: wall)
+  // Channel that the panel filter slides down into
+  sketch channel_plan on xz(-split_y) { outline = rect(x1 - x0, top - z0, center: [xm, (top + z0) / 2]) }
+  channel = extrude(channel_plan, back - split_y, down: true)
+  sketch ridge_plan on xz(-split_y) { outline = rect(x1 - x0 + 2 * d.ridge, top - z0, center: [xm, (top + z0) / 2]) + rect(x1 - x0 + 2 * d.ridge, 8, center: [xm, z0 - 1], corner: 1.5) }
+  // Rib along the seam, like the weld rib on the original
+  ridge_rib = extrude(ridge_plan, 8, down: true)
+  sketch inner_plan on xz(-split_y + 1) { room = rect(2 * half, 220, center: [xm, floor_z + 110]) }
+  room = cut(inner_plan, depth: back - wall - split_y + 1)
+  sketch window_plan on xz(wall - back + 0.5) { window = polygon([[-61.5, 44], [87, 44], [86, 0], [69.5, -95], [-53, -95], [-61.5, 0]], corner: 4) }
+  // Air leaves the filter here
+  window = cut(window_plan, depth: wall + 1)
+  sketch rib_plan on xz(wall - back - 0.5) {
+    outer = rect(2 * half - 6, top - floor_z - 7, center: [xm, (top + floor_z) / 2 - 1])
+    ring = outer - offset(outer, -3)
+  }
+  // Seal rib presses on the filter's rubber edge all round
+  seal_rib = extrude(rib_plan, d.rib_h + 0.5)
+  rib_lead = chamfer(edges(seal_rib.end, seal_rib.side(outer.top)), 2)
+  let ear = formula(a, is: [out_y + 51.5 * cos(a), out_z + 51.5 * sin(a)])
+  let ear_points = [ear(40 deg), ear(105 deg), ear(215 deg), ear(285 deg)]
+  // Thick end that the sensor socket bolts to. The screw holes are blind, so no screw reaches the clean air
+  sketch collar2_plan on yz(108) {
+    ring = circle(r: 47.5, center: [out_y, out_z])
+    ears = repeat(circle(d: 9.6), at: ear_points)
+  }
+  end_ring = extrude(collar2_plan, 11)
+  frame outlet_face = place(origin: [119, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  outlet_hole = cut(along: [[100, out_y, out_z], [125, out_y, out_z]], d: 81.4)
+  socket_holes = hole(outlet_face, at: ear_points, d: 4, depth: 7)
+  // Lands for the cover's two back screws
+  sketch land_plan on xy(top) { lands = repeat(circle(d: 11), at: [[-55, 28], [98, 28]]) }
+  lands = extrude(land_plan, 18, down: true)
+  cover_holes = hole(lands.start, at: [[-55, 28], [98, 28]], d: 5.6, depth: 8)
+  sketch tongue_plan on xz(-split_y) { tongue = stroke([[x0 + 0.1, top - 6.4], [x0 + 0.1, z0 - 1.2], [x1 - 0.1, z0 - 1.2], [x1 - 0.1, top - 6.4]], width: 1.6) }
+  // Tongue that lines up the two halves and holds the glue
+  tongue = extrude(tongue_plan, 2.6)
+  frame car = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame cover_seats = axis(cover_holes, at: lands.start)
+  frame socket_seats = axis(socket_holes, at: end_ring.end.near([119, 126, 67]))
+  frame arm_seat = place(origin: on_arm(0), z: arm_dir, x: [1, 0, 0])
+  frame print_bed = place(origin: [0, split_y, 0], z: [0, -1, 0])
+}

@@ -1,0 +1,13 @@
+partdown 2
+part "Heat-set insert" {
+  material "360 brass"
+  color "#c9a24a"
+  bought
+  designation "M{size} heat-set insert, {length} mm long, for a {hole_d} mm hole"
+  param size: length = 4 in 3..6 "Thread size"
+  param length: length = 6 in 4..13 "Length"
+  param hole_d: length = 5.6 in 4..8 "Hole"
+  sketch plan on xy { outline = circle(d: hole_d) - circle(d: size + 0.02) }
+  sleeve = extrude(plan, length, down: true)
+  frame top = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

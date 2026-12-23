@@ -1,0 +1,27 @@
+partdown 2
+part "Inlet tube (inside)" {
+  use d = part("dirty_half.part")
+  material "ASA" (density: 0.00107 g/mm3)
+  color "#74787e"
+  made by print(walls: 3, infill: 30)
+  or made by print(process: "SLS"), material "PA12"
+  param wall: length = 2.2 in 1.6..3 "Wall thickness"
+  let across = [0.2829, -0.9592, 0]
+  let od = d.neck_d + 2 * wall
+  frame root = place(origin: [-97.6 + 0.8973 * 24.2, -96.5 + 0.2650 * 24.2, -44.9 + 0.3533 * 24.2], z: [-0.8973, -0.2650, -0.3533], x: across)
+  sketch root_plan on root { ring = circle(d: od) }
+  // Round end plugs into the back of the inlet mouth
+  root_end = extrude(root_plan, 13, down: true)
+  frame turn = place(origin: [-97.6 + 0.8973 * 34.2, -96.5 + 0.2650 * 34.2, -44.9 + 0.3533 * 34.2], z: [-0.8973, -0.2650, -0.3533], x: across)
+  sketch near on turn { ring = circle(d: od - 0.2) }
+  // rough: how the tube flattens is read from photos, not measured
+  sketch middle on yz(-15) { outline = rect(48, 96, center: [-78, -11], corner: 23) }
+  sketch far on yz(56) { outline = rect(31, 96, center: [-67.5, -9], corner: 14) }
+  body = loft([near, middle, far])
+  hollow = shell(open: root_end.start + body.end, wall: wall)
+  // Slanted end faces the filter, as on the original
+  sketch slant_plan on xy(60) { slant = polygon([[10, -45], [62, -45], [62, -100], [54, -100]]) }
+  slant = cut(slant_plan, depth: 170)
+  frame car = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(root_end.start, at: [0, 0])
+}

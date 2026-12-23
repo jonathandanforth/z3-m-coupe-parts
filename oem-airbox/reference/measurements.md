@@ -20,11 +20,19 @@
 | Stock box volume | about 7 L | ±1 L; holes in the scan were closed first |
 | Stock resonator arm | about 115 mm long, sealed end | scan |
 
-## Still to measure
+## Still to scan or measure
 
-- Stock panel filter: length, width and thickness, and the slot it slides into
-- Inlet tube: depth, and width and height of its open end
-- MAF socket: inside diameter and depth, and the seal ring
-- MAF outlet flare: widest and narrowest inside diameter
-- Mounting post: rubber diameter and length, stud thread
-- Wall thickness
+Most useful first:
+
+1. Filter cover and how it latches
+2. Filter, and the slot's width, thickness and depth
+3. Inside the MAF socket: bore, depth, seal thickness and groove
+4. Clip pads and slots, plus one clip
+5. Inlet mouth, up close
+6. Rubber mount: diameter, length and thread, and the slot in the car's side tab
+7. The cup at the bottom of the leg
+8. Inlet tube's open end, and the outlet trumpet's widest diameter and bend
+9. Wall thickness at any open edge
+10. The bay again, with both mounts and the inlet funnel in one scan
+
+The underside and inside of the box also need a scan.

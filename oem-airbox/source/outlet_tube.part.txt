@@ -1,0 +1,31 @@
+partdown 2
+part "Outlet trumpet (inside)" {
+  use b = part("clean_half.part")
+  material "ASA" (density: 0.00107 g/mm3)
+  color "#74787e"
+  made by print(walls: 3, infill: 30)
+  or made by print(process: "SLS"), material "PA12"
+  param bend: angle = 28 in 15..35 "Bend, read from photos"
+  // why: any wider and the trumpet touches the hump over it. The original flares more
+  param flare: length = 3 in 1..3 "How far the trumpet flares"
+  let y = b.out_y
+  let z = b.out_z
+  let r = 42.3
+  let ri = 40
+  let dir = [-cos(bend), 0, -sin(bend)]
+  let bell = formula(s, is: [72 + dir[0] * s, y, z + dir[2] * s])
+  // why: kept apart from the socket's pipe, since one long bent pipe couldn't be put in
+  pipe = tube(along: [[93, y, z], [72, y, z], bell(50)], d: 2 * r, bend: 50)
+  frame bell_axis = place(origin: bell(49.9), z: [0, 1, 0], x: dir)
+  sketch flare_plan on bell_axis { section = path([-9, 0], line([-9, r]), arc([-1.4, r + flare], through: [-4, r + flare * 0.4]), line([0, r + flare]), line([0, 0])) }
+  // Rounded mouth settles the air before the sensor, as on the original
+  flare_body = revolve(flare_plan, axis: x)
+  bore = cut(along: [[100, y, z], [72, y, z], bell(60)], d: 2 * ri, bend: 50)
+  sketch mouth_plan on bell_axis { section = path([0.5, 0], line([-4, 0]), line([-4, ri]), arc([0, ri + 4], center: [-4, ri + 4], way: ccw), line([0.5, ri + 4])) }
+  soft_mouth = cut(mouth_plan, axis: x)
+  sketch sleeve_plan on yz(93) { seat = circle(d: 81.2, center: [y, z]) }
+  // Slips over the socket's pipe
+  sleeve = cut(sleeve_plan, depth: 7.5)
+  frame car = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame print_bed = place(pipe.start, at: [y, z])
+}

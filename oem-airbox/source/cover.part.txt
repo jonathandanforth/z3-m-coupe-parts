@@ -1,0 +1,32 @@
+partdown 2
+part "Filter cover" {
+  use d = part("dirty_half.part")
+  material "ASA" (density: 0.00107 g/mm3)
+  color "#5a5d62"
+  made by print(walls: 4, infill: 30)
+  or made by print(process: "SLS"), material "PA12"
+  // rough: the original cover isn't in any photo or scan, so this one is a new design
+  param thick: length = 4 in 3..6 "Thickness"
+  let top = d.top
+  let points = [[-90, -56.5], [92, -56.5], [-55, 28], [98, 28]]
+  sketch plan on xy(top) {
+    outline = round(rect(d.x1 - d.x0 + 3, d.front + d.back + 3, center: [d.xm, (d.back - d.front) / 2], corner: 5) + repeat(circle(d: 14), at: points), 4)
+  }
+  plate = extrude(plan, thick)
+  soft_rim = chamfer(edges(plate.end), 1.2)
+  sketch lip_plan on xy(top) {
+    outer = rect(2 * d.half - 0.8, d.front + d.back - 2 * d.wall - 0.8, center: [d.xm, (d.back - d.front) / 2], corner: 1)
+    lip = outer - offset(outer, -2)
+  }
+  // Lip drops into the channel and keeps the filter from rising
+  lip = extrude(lip_plan, 2, down: true)
+  sketch grip_plan on xy(top + thick) { ribs = repeat(slot(from: [-105, 0], to: [92, 0], width: 3), at: [[0, -34], [0, -13.6], [0, 6.8]]) }
+  // Ribs keep the cover flat and quiet
+  ribs = extrude(grip_plan, 3)
+  holes_a = hole(plate.end, at: [points[0], points[1]], d: 4.5)
+  holes_b = hole(plate.end, at: [points[2], points[3]], d: 4.5)
+  frame car = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame screws_a = axis(holes_a, at: plate.end)
+  frame screws_b = axis(holes_b, at: plate.end)
+  frame print_bed = place(plate.end, at: [0, 0])
+}

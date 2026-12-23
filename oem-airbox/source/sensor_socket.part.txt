@@ -1,0 +1,50 @@
+partdown 2
+part "Air sensor socket" {
+  use b = part("clean_half.part")
+  material "ASA" (density: 0.00107 g/mm3)
+  color "#5a5d62"
+  made by print(walls: 4, infill: 30)
+  or made by print(process: "SLS"), material "PA12"
+  // Air sensor's open end, measured with calipers at 79.76 mm
+  param sensor_d: length = 79.76 in 78..84 "Air sensor diameter"
+  let y = b.out_y
+  let z = b.out_z
+  let clip_turn = 153 deg
+  let clip_at = formula(r, is: [y + r * cos(clip_turn), z + r * sin(clip_turn)])
+  sketch flange_plan on yz(119) {
+    disc = circle(r: 48.5, center: [y, z])
+    ears = repeat(circle(d: 9.6), at: b.ear_points)
+  }
+  flange = extrude(flange_plan, 4.5)
+  sketch body_plan on yz(119) { disc = circle(r: 47.6, center: [y, z]) }
+  body = extrude(body_plan, 28)
+  // rough: clip seats are placed from the scan, and their slots are read from photos
+  sketch pad_plan on yz(121) { pads = move(turn(rect(107, 20, corner: 2), clip_turn), by: [y, z]) }
+  pads = extrude(pad_plan, 16)
+  sketch pipe_plan on yz(85.7) { pipe = circle(d: 80.8, center: [y, z]) }
+  // Pipe reaches through the back half to the trumpet inside
+  pipe = extrude(pipe_plan, 38)
+  bore = cut(along: [[80, y, z], [160, y, z]], d: 76.4)
+  frame mouth = place(origin: [147, y, z], z: [1, 0, 0], x: [0, 1, 0])
+  sketch sensor_plan on mouth { seat = circle(d: sensor_d + 0.7) }
+  sensor_seat = cut(sensor_plan, depth: 19.5)
+  // Groove for a 3.5 mm rubber ring that seals on the sensor
+  sketch groove_plan on xz(-y) { section = rect(4.7, 6, center: [140.3, z + sensor_d / 2 + 2.8 - 3]) }
+  groove = cut(groove_plan, axis: x, at: z)
+  sketch taper_far on yz(85.6) { rim = circle(d: 78, center: [y, z]) }
+  sketch taper_near on yz(93) { rim = circle(d: 76.4, center: [y, z]) }
+  // Eases the air from the trumpet into the pipe
+  taper = cut(loft: [taper_far, taper_near])
+  lead_in = chamfer(edges(body.end, sensor_seat.walls), 1.6)
+  sketch slot_plan on yz(121) { slots = repeat(turn(rect(2.8, 12), clip_turn), at: [clip_at(50.4), clip_at(-50.4)]) }
+  // The original spring clips hook through these slots
+  slots = cut(slot_plan)
+  screw_holes = hole(flange.end, at: b.ear_points, d: 3.4)
+  frame car = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame screw_seats = axis(screw_holes, at: flange.end)
+  frame sensor_rim = place(origin: [129, y, z], z: [1, 0, 0], x: [0, 1, 0])
+  frame ring_seat = place(origin: [140.3, y, z], z: [1, 0, 0], x: [0, 1, 0])
+  frame clip_a = place(origin: [121, clip_at(50.4)[0], clip_at(50.4)[1]], z: [0, cos(clip_turn), sin(clip_turn)], x: [1, 0, 0])
+  frame clip_b = place(origin: [121, clip_at(-50.4)[0], clip_at(-50.4)[1]], z: [0, -cos(clip_turn), -sin(clip_turn)], x: [1, 0, 0])
+  frame print_bed = place(body.end, at: [y, z])
+}

@@ -1,0 +1,98 @@
+partdown 2
+part "Front half (dirty side)" {
+  material "ASA" (density: 0.00107 g/mm3)
+  color "#5a5d62"
+  made by print(walls: 4, infill: 30)
+  or made by print(process: "SLS"), material "PA12"
+  param wall: length = 2.6 in 2..4 "Wall thickness"
+  param filter_w: length = 243 in 238..246 "Filter width"
+  param filter_h: length = 178 in 172..184 "Filter depth"
+  param filter_t: length = 58 in 50..62 "Filter thickness"
+  param squeeze: length = 1 in 0..3 "Squeeze on the filter's rubber edge"
+  param split_y: length = 2 in -2..6 "Where the halves meet"
+  // Sizes of the filter channel, from the scan
+  let front = 50.5
+  let back = 23.2
+  let xm = -6.2
+  let half = filter_w / 2 + 0.5
+  let x0 = xm - half - wall
+  let x1 = xm + half + wall
+  let top = 64
+  let floor_z = top - 2 - filter_h - 0.5
+  let z0 = floor_z - wall
+  let ridge = 2.4
+  // rough: inlet mouth and its direction, fitted to the scan to about 1 mm
+  let port = [-97.6, -96.5, -44.9]
+  let out = [-0.8973, -0.2650, -0.3533]
+  let at_port = formula(s, is: [port[0] + out[0] * s, port[1] + out[1] * s, port[2] + out[2] * s])
+  let shape = formula(a, b, c, d, e, f, g, h, is: path([-48.2, -115], line([-48.2, 62]), line([a, 61]), spline([[b, 50.5], [c, 29], [d, e], [f, -46], [g, -92], [(g + h) / 2 - 4, -107], [h, -115]])))
+  // The chamber in front of the filter follows five slices of the scan
+  sketch s1 on yz(-106) { outline = shape(-66, -90, -113, -133, -18, -133, -100, -62) }
+  sketch s2 on yz(-50) { outline = shape(-68, -91, -114, -128, -10, -127, -99, -62) }
+  sketch s3 on yz(5) { outline = shape(-68, -91, -112, -114, 5, -100, -93, -64) }
+  sketch s4 on yz(58) { outline = shape(-68, -90, -100, -96, 5, -89, -87, -66) }
+  sketch s5 on yz(104) { outline = shape(-62, -76, -86, -83, 3, -82, -80, -62) }
+  chamber = loft([s1, s2, s3, s4, s5])
+  soft_left = fillet(edges(chamber.start, chamber.sides, near: [-106, -130, -20]), 8)
+  soft_right = fillet(edges(chamber.end, chamber.sides, near: [104, -83, 0]), 8)
+  // Pocket that the inlet mouth sits in. Its floor faces the car's funnel
+  let across = [0.2829, -0.9592, 0]
+  frame pocket_top = place(origin: at_port(90), z: out, x: across)
+  sketch pocket_plan on pocket_top { opening = circle(r: 57) + rect(114, 140, center: [0, -70]) }
+  pocket = cut(pocket_plan, depth: 110)
+  hollow = shell(open: chamber.side(seg[0]), wall: wall)
+  // Round mouth that the car's short funnel reaches into: 89 mm outside, 80 mm at its narrow end
+  param mouth_d: length = 89 in 82..92 "Inlet mouth, inside"
+  param neck_d: length = 80 in 70..82 "Inlet neck, inside"
+  frame mouth_face = place(origin: at_port(0), z: out, x: across)
+  sketch mouth_plan on mouth_face { ring = circle(d: mouth_d + 4.4) }
+  mouth = extrude(mouth_plan, 28, down: true)
+  // Channel that the panel filter slides down into
+  sketch channel_plan on xz(-split_y) { outline = rect(x1 - x0, top - z0, center: [xm, (top + z0) / 2]) }
+  channel = extrude(channel_plan, front + split_y)
+  sketch ridge_plan on xz(-split_y) { outline = rect(x1 - x0 + 2 * ridge, top - z0, center: [xm, (top + z0) / 2]) + rect(x1 - x0 + 2 * ridge, 8, center: [xm, z0 - 1], corner: 1.5) }
+  // Rib along the seam, like the weld rib on the original
+  ridge_rib = extrude(ridge_plan, 8)
+  sketch inner_plan on xz(front - wall) { room = rect(2 * half, 220, center: [xm, floor_z + 110]) }
+  room = cut(inner_plan, depth: front - wall + split_y + 1)
+  sketch window_plan on xz(front + 1.5) { window = polygon([[-102.5, 47], [100.5, 47], [100.5, -104], [-53, -104], [-80, -44], [-88, -29], [-88, -14], [-101.5, 6]], corner: 5) }
+  // Air passes from the chamber to the filter here
+  window = cut(window_plan, depth: wall + 3)
+  // Bore of the mouth narrows inward. The inner tube plugs in behind it
+  frame neck_face = place(origin: at_port(-24), z: out, x: across)
+  frame socket_face = place(origin: at_port(-23.99), z: out, x: across)
+  sketch bore_far on mouth_face { rim = circle(d: mouth_d) }
+  sketch bore_near on neck_face { rim = circle(d: neck_d) }
+  bore = cut(loft: [bore_far, bore_near])
+  sketch socket_plan on socket_face { socket = circle(d: neck_d + 5.4) }
+  socket = cut(socket_plan, depth: 20)
+  // Seal rib presses on the filter's rubber edge all round
+  let rib_h = (front + back - 2 * wall - filter_t + squeeze) / 2
+  sketch rib_plan on xz(front - wall + 0.5) {
+    outer = rect(2 * half - 6, top - floor_z - 7, center: [xm, (top + floor_z) / 2 - 1])
+    ring = outer - offset(outer, -3)
+  }
+  seal_rib = extrude(rib_plan, rib_h + 0.5, down: true)
+  rib_lead = chamfer(edges(seal_rib.end, seal_rib.side(outer.top)), 2)
+  // Lands for the cover's two front screws
+  sketch land_plan on xy(top) { lands = repeat(circle(d: 11), at: [[-90, -56.5], [92, -56.5]]) }
+  lands = extrude(land_plan, 18, down: true)
+  cover_holes = hole(lands.start, at: [[-90, -56.5], [92, -56.5]], d: 5.6, depth: 8)
+  // Boss for the rubber mount that hooks onto the car's side tab
+  let post_dir = [0, -0.7071, 0.7071]
+  let on_post = formula(h, is: [66.8, -92.6 - 0.7071 * h, 73.8 + 0.7071 * h])
+  post = tube(along: [on_post(-29), on_post(-3)], d: 26)
+  frame post_seat = place(origin: on_post(-3), z: post_dir, x: [1, 0, 0])
+  post_hole = hole(post_seat, at: [0, 0], d: 8, depth: 11)
+  // Pad that the leg bolts to
+  sketch pad_plan on yz(39) { pad = polygon([[-82, -102], [-82, z0 - 7], [-27, z0 - 7], [-27, z0 + 1], [-49, z0 + 1], [-55, -113], [-70, -107]]) }
+  pad = extrude(pad_plan, 44, both: true)
+  leg_holes = hole(pad.side(pad.edge[1]), at: [[23.5, 74], [54.5, 74], [23.5, 33], [54.5, 33]], d: 5.6, depth: 7.5)
+  // Groove that the back half's tongue is glued into
+  sketch groove_plan on xz(-split_y) { groove = stroke([[x0 + 0.1, top - 6], [x0 + 0.1, z0 - 1.2], [x1 - 0.1, z0 - 1.2], [x1 - 0.1, top - 6]], width: 2) }
+  groove = cut(groove_plan, depth: 6, both: true)
+  frame car = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame cover_seats = axis(cover_holes, at: lands.start)
+  frame leg_seats = axis(leg_holes, at: pad.side(pad.edge[1]))
+  frame print_bed = place(origin: [0, split_y, 0], z: [0, 1, 0])
+}

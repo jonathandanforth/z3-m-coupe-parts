@@ -1,0 +1,18 @@
+partdown 2
+part "Panel air filter" {
+  use d = part("dirty_half.part")
+  material "Paper and rubber" (density: 0.0002 g/mm3)
+  color "#c9702e"
+  bought
+  designation "Mann C 25 114 or the same BMW filter"
+  // Catalog size 243 x 178 x 58 mm
+  sketch plan on xz(d.front - d.wall - d.rib_h) {
+    outline = rect(d.filter_w, d.filter_h, center: [d.xm, d.floor_z + d.filter_h / 2], corner: 2)
+  }
+  frame_block = extrude(plan, d.filter_t - d.squeeze, down: true)
+  sketch pleat_plan on xz(d.front - d.wall - d.rib_h) { folds = repeat(rect(2.2, d.filter_h - 34), at: plot(i, from: 0, to: 1, count: 40, at: [d.xm - 104 + 208 * i, d.floor_z + d.filter_h / 2])) }
+  folds = cut(pleat_plan, depth: 24)
+  sketch pleat_plan2 on xz(d.front - d.wall - d.rib_h - d.filter_t + d.squeeze) { folds2 = repeat(rect(2.2, d.filter_h - 34), at: plot(i, from: 0, to: 1, count: 39, at: [d.xm - 101.3 + 202.6 * i, d.floor_z + d.filter_h / 2])) }
+  folds2 = cut(pleat_plan2, depth: 24, from: -24)
+  frame car = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}
