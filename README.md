@@ -28,4 +28,4 @@ These are hobby designs. Check fit and strength yourself before relying on one.
 
 ## License
 
-See [LICENSE](LICENSE).
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Use, change and share these for non-commercial purposes, with credit to [jonathandanforth](https://github.com/jonathandanforth). Full terms are in [LICENSE](LICENSE).
