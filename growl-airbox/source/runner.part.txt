@@ -9,15 +9,16 @@ part "Tuning runner" {
   param length: length = 30 in 12..60 "Runner length"
   param wall: length = 3.5 in 2.5..5 "Wall thickness"
   let r = tub.port_d / 2
-  sketch flange_plan on xy { outline = circle(d: 132) - circle(r: r) }
+  let y0 = tub.front - tub.wall
+  sketch flange_plan on xz(y0) { outline = (circle(r: 61, center: [tub.port_x, tub.port_z]) & polygon([[-60, 60], [83, 60], [90.5, 135], [90.5, 240], [-60, 240]])) - circle(r: r, center: [tub.port_x, tub.port_z]) }
   // Flange inside the box that holds the inserts
-  flange_ring = extrude(flange_plan, 10)
-  sketch tube_plan on xy { outline = circle(r: r + wall) - circle(r: r) }
+  flange_ring = extrude(flange_plan, 10, down: true)
+  sketch tube_plan on xz(y0) { outline = circle(r: r + wall, center: [tub.port_x, tub.port_z]) - circle(r: r, center: [tub.port_x, tub.port_z]) }
   // Length added inside the box
-  pipe = extrude(tube_plan, length)
-  soft_end = fillet(edges(pipe.end), 1.5)
-  inserts = hole(flange_ring.start, at: ring(center: [0, 0], d: 118, count: 6, start: 30 deg), d: 6.4, depth: 7.5)
-  frame base = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
-  frame insert_tops = axis(inserts, at: flange_ring.start)
-  frame print_bed = place(origin: [0, 0, 0], z: [0, 0, -1])
+  pipe = extrude(tube_plan, length, down: true)
+  soft_end = fillet(edges(pipe.back), 1.5)
+  inserts = hole(flange_ring.front, at: tub.bolt_points, d: 6.4, depth: 7.5)
+  frame car = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame insert_tops = axis(inserts, at: flange_ring.front)
+  frame print_bed = place(origin: [tub.port_x, -y0, tub.port_z], z: [0, -1, 0])
 }

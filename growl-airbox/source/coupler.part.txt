@@ -3,14 +3,10 @@ part "Silicone coupler" {
   material "Silicone" (density: 0.00115 g/mm3)
   color "#5f6368"
   bought
-  designation "3 in bore straight silicone coupler, 60 mm long"
-  sketch plan on xy { outline = circle(d: 85.2) - circle(d: 76.21) }
-  sleeve = extrude(plan, 60)
-  // Room for the bead it is stretched over
-  sketch bead_room on xz { ring_gap = polygon([[37, 31], [39.6, 31], [39.6, 37], [37, 37]]) }
-  bead_gap = cut(bead_room, axis: y)
-  frame hose_mid = place(origin: [0, 0, 32], z: [0, 0, 1], x: [1, 0, 0])
-  frame maf_mid = place(origin: [0, 0, 28], z: [0, 0, 1], x: [1, 0, 0])
-  frame clamp_a = place(origin: [0, 0, 44], z: [0, 0, 1], x: [1, 0, 0])
+  designation "3.25 in bore straight silicone coupler, trimmed to 64 mm (confirm the bore first)"
+  sketch plan on xy { outline = circle(d: 91.8) - circle(d: 82.52) }
+  sleeve = extrude(plan, 64)
+  frame hose_mid = place(origin: [0, 0, 46], z: [0, 0, 1], x: [1, 0, 0])
+  frame clamp_a = place(origin: [0, 0, 50], z: [0, 0, 1], x: [1, 0, 0])
   frame clamp_b = place(origin: [0, 0, 6], z: [0, 0, 1], x: [1, 0, 0])
 }

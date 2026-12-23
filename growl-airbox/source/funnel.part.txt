@@ -1,0 +1,11 @@
+partdown 2
+part "Short funnel on the car (stand-in)" {
+  material "Plastic" (density: 0.001 g/mm3)
+  color "#3f4247"
+  bought
+  designation "Already on your car"
+  // rough: tip position and size from photos; the rest of the duct is not drawn
+  sketch plan on xy { outline = circle(d: 79) - circle(d: 74) }
+  tip_tube = extrude(plan, 32)
+  frame tip = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

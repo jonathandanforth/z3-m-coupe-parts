@@ -1,0 +1,12 @@
+partdown 2
+part "Rubber dome on the car (stand-in)" {
+  material "Rubber and steel" (density: 0.0012 g/mm3)
+  color "#d8b83a"
+  bought
+  designation "Already on your car"
+  // rough: positions from his photos, good to about 8 mm
+  sketch dome_half on xz { half = path([0, -16], line([17, -16]), line([17, -12]), arc([0, -0.3], through: [11, -3.3])) }
+  dome_at_origin = revolve(dome_half, axis: y)
+  frame dome_seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  color dome_at_origin "#2f3133"
+}

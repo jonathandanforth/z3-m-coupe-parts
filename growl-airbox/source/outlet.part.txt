@@ -3,29 +3,39 @@ part "Outlet adapter" {
   material "ASA" (density: 0.00107 g/mm3)
   color "#5a5d62"
   made by print(walls: 4, infill: 30)
-  or made by turn then drill, material "6061-T6"
-  // rough: 3.0 inch is the listed size of the stock US sensor, not measured on this car
-  param pipe_d: length = 76.2 in 70..90 "Outlet pipe diameter"
-  param bore: length = 70 in 60..84 "Bore"
-  param stub: length = 28 in 20..40 "Coupler length"
-  param neck: length = 32 in 26..40 "Filter neck length"
-  let r = pipe_d / 2
-  let seat_z = stub + 54 - r + 8
-  // One piece, so no unfiltered air can slip in at a joint
-  sketch profile on xz {
-    half = polygon([[bore / 2, 0], [r, 0], [r, stub], [54, stub + 54 - r], [54, seat_z], [r, seat_z], [r, seat_z + neck], [bore / 2, seat_z + neck]])
-  }
-  body = revolve(profile, axis: y)
-  // Raised beads stop the hoses sliding off
-  sketch bead on xz { outer_bead = polygon([[r - 1, 2], [r, 2], [r + 1.2, 3.5], [r, 5], [r - 1, 5]]) }
-  hose_bead = revolve(bead, axis: y)
-  // Flows smoothly out of the filter
-  soft_mouth = fillet(edges(near: [bore / 2, 0, seat_z + neck]), 2.5)
-  inserts = hole(body.top.near([47, 0, seat_z]), at: ring(center: [0, 0], d: 94, count: 4, start: 45 deg), d: 6.4, depth: 8)
-  frame seat = place(origin: [0, 0, seat_z], z: [0, 0, 1], x: [1, 0, 0])
-  frame insert_tops = axis(inserts, at: body.top.near([47, 0, seat_z]))
-  frame screw_seats = spin(place(origin: [47 / sqrt(2), 47 / sqrt(2), seat_z + 4], z: [0, 0, 1], x: [1, 0, 0]), count: 4, about: z)
-  frame filter_seat = place(origin: [0, 0, seat_z + 8], z: [0, 0, 1], x: [1, 0, 0])
-  frame hose_end = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
-  frame print_bed = place(origin: [0, 0, 0], z: [0, 0, -1])
+  use tub = part("tub.part")
+  // rough: about 82 mm by his tape photo, to be checked with calipers
+  param pipe_d: length = 82.5 in 74..90 "Outlet pipe diameter"
+  param neck_d: length = 76.2 in 70..84 "Filter neck diameter"
+  param bore: length = 69 in 60..78 "Bore"
+  param gap: length = 14 in 4..26 "Gap to the air sensor"
+  let inner_y = tub.back - tub.wall
+  // Sensor rim, and the way its axis points
+  let sx = -75
+  let sy = 142
+  let sz = 228
+  let at_sensor = formula(t, is: [sx - 0.084 * t, sy - 0.9946 * t, sz + 0.06 * t])
+  let bend_t = 54.3
+  let b = at_sensor(bend_t)
+  let dir = [0.4317, -0.8851, -0.1736]
+  let on_neck = formula(s, is: [b[0] + dir[0] * s, b[1] + dir[1] * s, b[2] + dir[2] * s])
+  // Pipe through the wall for the hose
+  pipe = tube(along: [at_sensor(gap), at_sensor(48)], d: pipe_d)
+  // Angled neck keeps the cone filter clear of the walls and lid
+  neck = tube(along: [at_sensor(gap + 2), b, on_neck(50)], d: neck_d, bend: 55)
+  sketch plate_plan on xz(-inner_y) { plate = rect(103, 96, center: [-72, 225], corner: 7) }
+  // Plate that clamps to the inside of the back wall
+  plate = extrude(plate_plan, 10)
+  // Rounded to sit in the corner of the box
+  plate_corner = fillet(edges(plate.back, plate.left), 8.6)
+  // One smooth bore, so no unfiltered air can slip in at a joint
+  passage = cut(along: [at_sensor(gap - 5), b, on_neck(56)], d: bore, bend: 55)
+  inserts = hole(plate.back, at: [[112, 264], [31, 262], [112, 188], [31, 188]], d: 6.4, depth: 8)
+  frame car = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame insert_tops = axis(inserts, at: plate.back)
+  frame screw_seats = axis(inserts, at: plate.back)
+  frame filter_seat = place(origin: on_neck(22), z: dir)
+  frame hose_end = place(origin: at_sensor(gap), z: [-0.084, -0.9946, 0.06])
+  frame sensor_rim = place(origin: at_sensor(0), z: [0.084, 0.9946, -0.06], x: [1, -0.0845, 0])
+  frame print_bed = place(origin: at_sensor(gap), z: [0.084, 0.9946, -0.06])
 }

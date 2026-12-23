@@ -3,10 +3,11 @@ part "Hose clamp" {
   material "304 stainless"
   color "#b9bec4"
   bought
-  designation "Worm-drive hose clamp, 78 to 98 mm"
+  designation "Worm-drive hose clamp to fit {hose_d} mm"
+  param hose_d: length = 92 in 80..100 "Hose diameter"
   sketch plan on xy {
-    band = circle(d: 87) - circle(d: 85.3)
-    screw_box = rect(16, 9, center: [0, 47.4], corner: 1)
+    band = circle(d: hose_d + 1.8) - circle(d: hose_d + 0.1)
+    screw_box = rect(16, 9, center: [0, hose_d / 2 + 4.8], corner: 1)
     outline = band + screw_box
   }
   strap = extrude(plan, 11)

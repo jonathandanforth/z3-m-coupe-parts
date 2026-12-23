@@ -5,8 +5,11 @@ part "Lid seal cord" {
   bought
   designation "3 mm silicone cord, about 800 mm"
   use tub = part("tub.part")
+  let w = tub.right + tub.left
+  let d = tub.back + tub.front
+  let mid = [(tub.right - tub.left) / 2, (tub.back - tub.front) / 2]
   // Drawn squeezed, as it sits under the lid
-  sketch plan on xy { outline = rect(tub.width + 4.07, tub.depth + 4.07, corner: 30.035) - rect(tub.width - 2.07, tub.depth - 2.07, corner: 26.965) }
+  sketch plan on xy(tub.height - 2.3) { outline = rect(w + 4.07, d + 4.07, center: mid, corner: 14.035) - rect(w - 2.07, d - 2.07, center: mid, corner: 10.965) }
   cord = extrude(plan, 2.3)
-  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame car = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

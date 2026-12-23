@@ -1,0 +1,21 @@
+partdown 2
+part "M6 mount bolt with rubber washers" {
+  material "304 stainless"
+  color "#c3c8ce"
+  bought
+  designation "M6 x 20 hex bolt, 2 rubber washers 6 x 24 x 3.5, 1 steel washer 6 x 24"
+  // Origin sits on the bracket boss, and the car's tab is held between the two rubber washers
+  sketch shank_plan on xy(-7) { shank = circle(d: 6) }
+  shank = extrude(shank_plan, 20)
+  sketch pad_plan on xy { pad = circle(d: 24) }
+  rubber_a = extrude(pad_plan, 4)
+  sketch pad_b_plan on xy(5.5) { pad = circle(d: 24) }
+  rubber_b = extrude(pad_b_plan, 3.5)
+  sketch steel_plan on xy(9) { washer = circle(d: 24) }
+  steel_washer = extrude(steel_plan, 1.5)
+  sketch head_plan on xy(10.4) { head = ngon(6, across: 10) }
+  head = extrude(head_plan, 4)
+  color rubber_a "#2f3133"
+  color rubber_b "#2f3133"
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

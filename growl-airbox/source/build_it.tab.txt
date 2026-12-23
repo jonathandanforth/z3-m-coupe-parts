@@ -1,21 +1,20 @@
 {
  "title": "Build it",
- "about": "Print, seal and bolt it together",
+ "about": "Print, seal and bolt it to the car",
  "show": "build",
  "format": "2.118",
  "buy": [
   {
    "name": "ASA filament",
-   "note": "The parts use about {(tub.grams + lid.grams + horn.grams + runner.grams + outlet.grams) as mass}, plus supports and waste"
+   "note": "The parts use about {(tub.grams + lid.grams + horn.grams + runner.grams + outlet.grams + leg.grams + bracket.grams) as mass}, plus supports and waste"
   },
   {
-   "name": "M6 bolts, washers and rubber mounts",
-   "note": "One set for each of the four feet",
-   "count": 4
+   "name": "High-temperature RTV silicone",
+   "note": "A thin bead seals the outlet plate to the box"
   },
   {
-   "name": "Bracket stock",
-   "note": "Thin aluminum strip, if the feet miss your car's mounts"
+   "name": "Foam tape",
+   "note": "Optional, to close the ring around the funnel. It should make the intake quieter"
   }
  ],
  "tools": [
@@ -25,16 +24,20 @@
   "Flat screwdriver",
   "Tape measure and calipers",
   "Vacuum or compressed air",
-  "Sockets for the M6 bolts"
+  "10 mm socket for the mount bolt"
  ],
  "before": [
   {
-   "title": "Measure the engine bay first",
-   "note": "The box size is a guess. With the engine cold and the stock airbox out, check for {(tub.width + 30 mm) as length} wide, {(tub.depth + 30 mm) as length} long and {(tub.height + lid.rise) as length} tall, plus {horn.length as length} in front for the horn. Allow at least {10 mm as length} of clearance all around, and check that the hood closes. Change the sizes here before printing."
+   "title": "Check four sizes on the car",
+   "note": "This design comes from your scan and photos, which are good to about {8 mm as length}. With calipers, measure the outside of the air sensor's open end (drawn {outlet.pipe_d as length}), the outside of the funnel tip (drawn {79 mm as length}), the rubber dome (drawn {leg.dome_d as length}) and the hole in the side tab. Change the sizes here to match before you print."
   },
   {
-   "title": "Measure your air sensor",
-   "note": "The design assumes a tube {outlet.pipe_d as length} across. Measure the end that faces the airbox. If it has a flange or a different size, change the outlet pipe diameter and buy a coupler to match."
+   "title": "Check that the hood clears",
+   "note": "The lid stands about {17 mm as length} higher than the top of the stock box. With the stock box back in, stand a {40 mm as length} ball of soft clay on top of it, close the hood gently, and measure how thick the clay is now. It needs to be at least {30 mm as length}. If it's less, lower the rim height here."
+  },
+  {
+   "title": "Print the leg and bracket first",
+   "note": "They are quick. Hold them on the car with the stock box out and check that the cup drops over the dome and the bracket's insert lines up with the tab."
   }
  ],
  "making": [
@@ -44,12 +47,14 @@
     "lid.part",
     "horn.part",
     "runner.part",
-    "outlet.part"
+    "outlet.part",
+    "leg.part",
+    "bracket.part"
    ],
    "steps": [
     {
-     "title": "Print the five parts in ASA",
-     "note": "The print file sets 4 walls, 30% infill and which side goes down. The lid prints upside down, and only the tub's two round openings need supports. Use a brim. Keep the chamber closed and vent the fumes outdoors. PLA and PETG can soften under the hood. Remove every support and loose string, above all inside the outlet.",
+     "title": "Print the seven parts in ASA",
+     "note": "The print file sets the walls, infill and which side goes down. The tub nearly fills a {256 mm as length} bed, so turn off the brim there if it doesn't fit. The tub's openings and the outlet's plate need supports. Keep the chamber closed and vent the fumes outdoors. PLA and PETG can soften under the hood. Remove every support and loose string, above all inside the outlet.",
      "by": "print"
     }
    ]
@@ -57,8 +62,8 @@
  ],
  "steps": [
   {
-   "title": "Melt inserts into the tub rim",
-   "note": "Heat each one and press it in slowly until it sits flush. Do all eight.",
+   "title": "Melt inserts into the tub",
+   "note": "Heat each one and press it in slowly until it sits flush. Ten go in the rim, four in the floor and two in the side. Let them cool.",
    "moves": [
     {
      "on": "tub",
@@ -69,12 +74,24 @@
      "on": "tub",
      "from": "+z",
      "by": "press"
+    },
+    {
+     "add": "leg_inserts",
+     "on": "tub",
+     "from": "-z",
+     "by": "press"
+    },
+    {
+     "add": "bracket_inserts",
+     "on": "tub",
+     "from": "+x",
+     "by": "press"
     }
    ]
   },
   {
    "title": "Melt inserts into the runner",
-   "note": "Six go in the flat face of the flange.",
+   "note": "Five go in the flat face of the flange.",
    "moves": [
     {
      "add": "horn_inserts",
@@ -85,20 +102,54 @@
    ]
   },
   {
-   "title": "Melt inserts into the outlet",
-   "note": "Four go in the flange, on the side with the filter neck. Let everything cool.",
+   "title": "Melt inserts into the outlet and bracket",
+   "note": "Four go in the outlet's plate, on the side with the hose end. The M6 one goes in the bracket's round boss.",
    "moves": [
     {
      "add": "outlet_inserts",
      "on": "outlet",
-     "from": "-y",
+     "from": "+y",
+     "by": "press"
+    },
+    {
+     "add": "mount_insert",
+     "on": "bracket",
+     "from": "+x",
      "by": "press"
     }
    ]
   },
   {
+   "title": "Fit the outlet from inside",
+   "note": "Run a thin bead of silicone around the opening. Lower the outlet in, aim its pipe straight at the opening and push it through, then swing it a few degrees so the plate seats flat in the corner.",
+   "moves": [
+    {
+     "add": "outlet",
+     "on": "tub",
+     "from": "+z",
+     "slide": [
+      0,
+      -46,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Screw the outlet down",
+   "note": "Use the {outlet_screws.length as length} screws from outside. Snug, not tight: ASA can crack. Skip threadlocker for the same reason.",
+   "moves": [
+    {
+     "add": "outlet_screws",
+     "on": "outlet",
+     "from": "+y",
+     "by": "screw"
+    }
+   ]
+  },
+  {
    "title": "Hold the runner inside the tub",
-   "note": "Its flange sits flat against the front wall, with the tube pointing into the box. Line up the six holes.",
+   "note": "Its flange sits flat against the front wall, with the tube pointing into the box. Line up the five holes.",
    "moves": [
     {
      "add": "runner",
@@ -106,15 +157,15 @@
      "from": "+z",
      "slide": [
       0,
-      12,
-      0
+      16,
+      6
      ]
     }
    ]
   },
   {
-   "title": "Bolt on the horn",
-   "note": "Use the {horn_screws.length as length} screws. Slip each one in from the side, behind the flared lip, and turn it with the short arm of the key. Snug them in a star pattern without crushing the plastic. Skip threadlocker, which can crack ASA.",
+   "title": "Bolt on the inlet horn",
+   "note": "Use the {horn_screws.length as length} screws, and work around in a star pattern. The bottom one goes in from below, with the short arm of the key.",
    "moves": [
     {
      "add": "horn",
@@ -122,113 +173,23 @@
      "from": "-y"
     },
     {
-     "add": "horn_screws[0]",
+     "add": [
+      "horn_screws[0]",
+      "horn_screws[1]",
+      "horn_screws[2]",
+      "horn_screws[3]"
+     ],
      "on": "horn",
-     "from": [
-      1,
-      0,
-      0.5
-     ],
-     "slide": [
-      0,
-      -20,
-      0
-     ],
-     "by": "screw"
-    },
-    {
-     "add": "horn_screws[1]",
-     "on": "horn",
-     "from": [
-      1,
-      0,
-      0
-     ],
-     "slide": [
-      0,
-      -20,
-      0
-     ],
-     "by": "screw"
-    },
-    {
-     "add": "horn_screws[2]",
-     "on": "horn",
-     "from": [
-      -1,
-      0,
-      0.5
-     ],
-     "slide": [
-      0,
-      -20,
-      0
-     ],
-     "by": "screw"
-    },
-    {
-     "add": "horn_screws[3]",
-     "on": "horn",
-     "from": [
-      -1,
-      0,
-      -0.5
-     ],
-     "slide": [
-      0,
-      -20,
-      0
-     ],
+     "from": "-y",
      "by": "screw"
     },
     {
      "add": "horn_screws[4]",
      "on": "horn",
-     "from": [
-      0,
-      0,
-      -1
-     ],
+     "from": "-z",
      "slide": [
       0,
-      -20,
-      0
-     ],
-     "by": "screw"
-    },
-    {
-     "add": "horn_screws[5]",
-     "on": "horn",
-     "from": [
-      1,
-      0,
-      -0.5
-     ],
-     "slide": [
-      0,
-      -20,
-      0
-     ],
-     "by": "screw"
-    }
-   ]
-  },
-  {
-   "title": "Bolt on the outlet",
-   "note": "Push its neck in through the rear wall. Drive the four {outlet_screws.length as length} screws from inside the box with the short arm of the key.",
-   "moves": [
-    {
-     "add": "outlet",
-     "on": "tub",
-     "from": "+y"
-    },
-    {
-     "add": "outlet_screws",
-     "on": "outlet",
-     "from": "+z",
-     "slide": [
-      0,
-      -45,
+      -19,
       0
      ],
      "by": "screw"
@@ -250,16 +211,20 @@
     {
      "add": "filter_clamp",
      "on": "filter",
-     "from": "+y"
+     "from": [
+      -0.4317,
+      0.8851,
+      0.1736
+     ]
     },
     {
      "add": "filter",
      "on": "outlet",
      "from": "+z",
      "slide": [
-      0,
-      -30,
-      0
+      14,
+      -29,
+      -6
      ]
     }
    ]
@@ -278,7 +243,7 @@
   },
   {
    "title": "Screw the lid down",
-   "note": "Put the S52 lettering at the horn end. Tighten the eight {lid_screws.length as length} screws a little at a time, working across the lid. It should sit flat all around.",
+   "note": "Put the S52 lettering at the horn end. Tighten the ten {lid_screws.length as length} screws a little at a time, working across the lid.",
    "moves": [
     {
      "add": "lid",
@@ -294,8 +259,95 @@
    ]
   },
   {
-   "title": "Fit the coupler and its clamps",
-   "note": "Slide it past the raised bead on the outlet. Leave both clamps loose.",
+   "title": "Bolt on the leg and bracket",
+   "note": "Leave these screws loose enough to slide. The leg takes the {leg_screws.length as length} screws and the bracket the {bracket_screws.length as length} ones.",
+   "moves": [
+    {
+     "add": "leg",
+     "on": "tub",
+     "from": "-z"
+    },
+    {
+     "add": [
+      "leg_screws[0]",
+      "leg_screws[2]"
+     ],
+     "on": "leg",
+     "from": "-y",
+     "slide": [
+      0,
+      0,
+      -19
+     ],
+     "by": "screw"
+    },
+    {
+     "add": [
+      "leg_screws[1]",
+      "leg_screws[3]"
+     ],
+     "on": "leg",
+     "from": "+y",
+     "slide": [
+      0,
+      0,
+      -19
+     ],
+     "by": "screw"
+    },
+    {
+     "add": "bracket",
+     "on": "tub",
+     "from": "+x"
+    },
+    {
+     "add": "bracket_screws",
+     "on": "bracket",
+     "from": "+x",
+     "by": "screw"
+    }
+   ]
+  },
+  {
+   "title": "Set the box in the car",
+   "note": "Engine off and cold. Drop the cup over the rubber dome, with the horn around the end of the car's short funnel. The funnel should sit inside the horn without touching.",
+   "moves": [
+    {
+     "add": "dome",
+     "on": "leg",
+     "from": "-z"
+    },
+    {
+     "add": "funnel",
+     "on": "horn",
+     "from": [
+      0.17,
+      -0.91,
+      -0.38
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bolt it to the side tab",
+   "note": "One rubber washer goes on each side of the tab, then the steel washer and the bolt. Now tighten the leg and bracket screws.",
+   "moves": [
+    {
+     "add": "tab",
+     "on": "bracket",
+     "from": "+x"
+    },
+    {
+     "add": "mount_bolt",
+     "on": "bracket",
+     "from": "+x",
+     "by": "screw"
+    }
+   ]
+  },
+  {
+   "title": "Join it to your air sensor",
+   "note": "Slide the coupler and both clamps onto the outlet, then onto the sensor. Don't touch the element inside. The sensor's arrow points at the engine. Tighten both clamps.",
    "moves": [
     {
      "add": "hose_clamps",
@@ -306,13 +358,7 @@
      "add": "coupler",
      "on": "outlet",
      "from": "+y"
-    }
-   ]
-  },
-  {
-   "title": "Fit your air sensor",
-   "note": "Engine off and cold. Push the sensor into the coupler with its flow arrow pointing at the engine. Don't touch the element inside. Tighten both clamps.",
-   "moves": [
+    },
     {
      "add": "maf",
      "on": "coupler",
@@ -321,28 +367,38 @@
    ]
   },
   {
-   "title": "Mount the box in the car",
-   "note": "Bolt the four slotted feet down on rubber mounts, not straight to metal. The car's mounting points aren't in this design, so you may need to make brackets. Keep the box clear of the fan, belts, hoses and hot parts, and the horn away from road spray.",
+   "title": "Check the clearances",
+   "note": "Look for a finger's width to the alternator, belts, hoses and wheel arch, and rock the box by hand. It should not lean on the sensor. Lower the hood slowly the first time.",
    "show": [
-    "tub"
+    "tub",
+    "lid"
    ]
   },
   {
-   "title": "Reconnect and check for leaks",
-   "note": "Plug in the sensor and refit the intake boot. Start the car and let it idle. A rough idle or a warning light suggests an air leak after the sensor. After the first drive, recheck every screw and clamp, and look for rubbing or softened plastic.",
+   "title": "Start it and check for leaks",
+   "note": "Plug in the sensor and let the car idle. A rough idle or a warning light suggests an air leak after the sensor. After the first drive, recheck every screw and clamp, and look for rubbing or softened plastic.",
    "show": [
     "maf"
    ]
   },
   {
    "title": "Tune the growl by ear",
-   "note": "Print a runner in another length and swap it in. A shorter one moves the note up the rev range, and a longer one moves it down. Keep the end at least {20 mm as length} from the filter.",
+   "note": "Print a runner in another length and swap it in. A shorter one moves the note up the rev range, and a longer one moves it down.",
    "show": [
     "runner"
    ]
   }
  ],
  "flexible": [
-  "coupler"
+  "outlet",
+  "coupler",
+  "tab",
+  "dome",
+  "funnel",
+  "seal",
+  "mount_bolt",
+  "hose_clamps",
+  "filter_clamp",
+  "filter"
  ]
 }
