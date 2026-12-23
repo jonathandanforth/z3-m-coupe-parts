@@ -1,0 +1,74 @@
+{
+ "title": "Elbow on the lid",
+ "format": "2.127",
+ "target": 2,
+ "maxDeflection_mm": 4,
+ "body": "lid",
+ "dependsOn": [
+  "rod",
+  "console"
+ ],
+ "partMaterial": "ASA",
+ "partMade": {
+  "formedBy": "",
+  "others": "d1mlmn12166136261:0wlaq,155qd vhsg4 yxns1 0.0446 8090 0 -1.4 34.5 9.5,ddj9l 624w9 an40t 0.0733 995000 0 -0.2 0 -9.6",
+  "touchedWhenRun": [1,1,1,0,1,1],
+  "ranOn": "d1mlmn12166136261z 517158974 1418808409 [0,0,1] 3725034240 54"
+ },
+ "partBox": [
+  [-113.9,-42.2,-7],
+  [112.5,41.94,28.97]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "seconds": 0,
+ "clamps": [
+  {
+   "name": "Front edges",
+   "faces": [
+    "feet flat [0,0,-1] from [-113.9,-42.2,0] to [-14,24.1,0] 0t7z-m3x4-9-36ql-@rkz7"
+   ],
+   "rests": true
+  },
+  {
+   "name": "Rear edges",
+   "faces": [
+    "feet flat [0,0,-1] from [9.2,-42.2,0] to [112.5,24.1,0] 0t7z-s0yb-8-j1ny-@rkz7"
+   ],
+   "rests": true
+  },
+  {
+   "name": "Latch tongue",
+   "faces": [
+    "latch_bar flat [0,0,-1] from [-5.55,-37.15,-7] to [-0.05,-36.5,-7] 0t7z-lpm3-100-@98ze"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Elbow",
+   "faces": [
+    "top_face curved [-0.03,0,1] from [-108.1,-36.32,21.29] to [105.93,36.32,28.97] 0t7z-lpm3-100"
+   ],
+   "spot": [-0.79,0,28.85],
+   "newtons": [0,0,-200],
+   "supports": false
+  },
+  {
+   "name": "Rod, front",
+   "faces": [
+    "front_hinge concave [1,0,0] from [-95.5,32.8,9.5] to [-93.1,36.2,11.21] 0t7z-lpm3-157-@bpu4"
+   ],
+   "newtons": [0,0,45],
+   "supports": true
+  },
+  {
+   "name": "Rod, rear",
+   "faces": [
+    "rear_hinge concave [1,0,0] from [90.2,32.8,9.5] to [92.6,36.2,11.21] 0t7z-lpm3-157-@8h0v"
+   ],
+   "newtons": [0,0,45],
+   "supports": true
+  }
+ ]
+}

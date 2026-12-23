@@ -1,0 +1,6 @@
+*.mesh.txt
+*.stress.txt
+*.gcode
+*.gcode.3mf
+.DS_Store
+Thumbs.db

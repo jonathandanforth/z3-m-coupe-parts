@@ -1,0 +1,21 @@
+partdown 2
+part "Original rubber ring" {
+  use lid = part("lid.part")
+  material "EPDM" (density: 0.00115 g/mm3)
+  color "#2f3134"
+  bought
+  designation "Reuse the original"
+  // rough: drawn stretched into place around the rod and peg.
+  param wire: length = 1.9 in 1.4..3 "Ring thickness"
+  let far = sqrt(lid.peg_in * lid.peg_in + lid.peg_up * lid.peg_up)
+  let a = lid.sleeve_d / 2
+  let b = lid.stem_d / 2
+  let tilt = 180 deg - atan2(lid.peg_up, lid.peg_in)
+  sketch loop_plan on xy(-wire / 2) {
+    inner = turn(slot(from: [0, 0], to: [far, 0], width: lid.sleeve_d + 0.1, end_width: lid.stem_d + 0.1), tilt)
+    outline = offset(inner, wire) - inner
+  }
+  loop = extrude(loop_plan, wire)
+  soft = fillet(edges(loop.start + loop.end), wire * 0.4)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

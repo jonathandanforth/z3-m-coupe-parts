@@ -1,0 +1,15 @@
+partdown 2
+part "Original rod" {
+  use lid = part("frame.part")
+  material "1018 steel"
+  color "#8d9196"
+  bought
+  designation "Reuse the original"
+  // rough: the length is read from the phone scan and photos.
+  param sleeve_l: length = 174 in 150..182 "Sleeve length"
+  sketch pin_plan on yz(lid.post_front - 6) { outline = circle(d: lid.pin_d) }
+  pin = extrude(pin_plan, lid.post_rear - lid.post_front + 12)
+  sketch sleeve_plan on yz((lid.post_rear + lid.post_front - sleeve_l) / 2) { outline = circle(d: lid.sleeve_d) }
+  sleeve = extrude(sleeve_plan, sleeve_l)
+  frame axis_mid = place(origin: [0, 0, 0], z: [-1, 0, 0], x: [0, 1, 0])
+}

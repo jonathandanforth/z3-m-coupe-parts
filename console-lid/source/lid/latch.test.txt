@@ -1,0 +1,44 @@
+{
+ "title": "Pressing the latch",
+ "format": "2.127",
+ "target": 2,
+ "body": "lid",
+ "dependsOn": [],
+ "partMaterial": "ASA",
+ "partMade": {
+  "formedBy": "",
+  "others": "d1mlmn12166136261:0wlaq,155qd,ddj9l",
+  "ranOn": "d1mlmn12166136261z 517158974 1418808409 [0,0,1] 2502383611 25"
+ },
+ "partBox": [
+  [-113.9,-42.2,-7],
+  [112.5,41.94,28.97]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "seconds": 0,
+ "clamps": [
+  {
+   "name": "Lid edge, front",
+   "faces": [
+    "feet flat [0,0,-1] from [-113.9,-42.2,0] to [-14,24.1,0] 0t7z-m3x4-9-36ql-@rkz7"
+   ]
+  },
+  {
+   "name": "Lid edge, rear",
+   "faces": [
+    "feet flat [0,0,-1] from [9.2,-42.2,0] to [112.5,24.1,0] 0t7z-s0yb-8-j1ny-@rkz7"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Finger",
+   "faces": [
+    "body flat [0,-1,0.04] from [-105.9,-42.2,0] to [106.5,-41.23,22.3] 0t7z-lpm3-92-@zhq0"
+   ],
+   "spot": [-2.8,-41.85,7.99],
+   "newtons": [0,20,0]
+  }
+ ]
+}

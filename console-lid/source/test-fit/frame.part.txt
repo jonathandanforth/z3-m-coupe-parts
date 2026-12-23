@@ -1,0 +1,163 @@
+partdown 2
+part "Test frame" {
+  material "PLA"
+  color "#e2803c"
+  // why: tiny supports are needed only under the two peg heads.
+  made by print(walls: 3, infill: 15, supports: true)
+  or made by print(walls: 3, infill: 15, supports: true), material "PETG"
+
+  // rough: length and width come from a phone scan of the console rim, not calipers.
+  param length: length = 229 in 205..240 "Overall length"
+  param width: length = 84.4 in 78..90 "Overall width"
+  param wall: length = 2.4 in 2..3.5 "Wall thickness"
+  // rough: rod place and size are read from the scan and photos.
+  param rod_in: length = 7.7 in 6..10 "Rod center in from the hinge face"
+  param rod_up: length = 9.5 in 7..13 "Rod center above the lid's edge"
+  // why: the user measured the rod at 3.11 and its loose sleeve at 6.32.
+  param pin_d: length = 3.11 in 2..5 "Rod diameter"
+  param sleeve_d: length = 6.32 in 4..9 "Rod sleeve diameter"
+  param saddle_gap: length = 0.3 in 0.1..0.8 "Extra width in the saddles"
+  param side_play: length = 1.2 in 0.6..2.5 "Gap from the hinge ribs to the posts"
+  param post_front: length = -96.7 in -105..-90 "Front post, inner face"
+  param post_rear: length = 93.8 in 88..100 "Rear post, inner face"
+  param post_clear: length = 10.4 in 9.5..12 "Clear radius around the posts"
+  // why: the user measured the peg head, stem and gap.
+  param peg_d: length = 7 in 5..9 "Peg head diameter"
+  param stem_d: length = 3.7 in 3..5 "Peg stem diameter"
+  param stem_l: length = 3 in 2..5 "Peg stem length"
+  param peg_in: length = 7 in 5..10 "Peg toward the latch from the rod"
+  param peg_up: length = 5.6 in 3..8 "Peg above the rod"
+  // why: the user measured the latch, 2 thick and 3 over the tooth.
+  param latch_t: length = 2 in 1.6..3 "Latch bar thickness"
+  param tooth: length = 1 in 0.5..1.5 "Latch tooth"
+  param latch_w: length = 8 in 6..12 "Latch width"
+  param latch_x: length = -2.8 in -10..5 "Latch position along the lid"
+  param latch_in: length = 3.7 in 3..6 "Latch bar in from the lid's edge"
+  param latch_hang: length = 7 in 5..9 "Latch reach below the edge"
+  param tooth_down: length = 3.2 in 1.5..6 "Tooth's catch below the edge"
+
+  // why: a stiff wall could not be pressed far enough by hand to free the tooth.
+  param tab_w: length = 20 in 17..30 "Width of the springy grip"
+  // why: a little thinner than the lid's 2.2, because PLA is stiffer than ASA and the press should feel the same.
+  param tab_t: length = 1.9 in 1.4..2.8 "Thickness of the springy grip"
+  param tab_h: length = 21 in 14..22 "Height of the springy grip"
+  param top_z: length = 24 in 22..28 "Height of the frame"
+  param plate: length = 3 in 2..4 "Frame thickness"
+  param strip: length = 9 in 6..14 "Frame width"
+
+  let rod_y = width / 2 - rod_in
+  let front_out = post_front + side_play
+  let rear_out = post_rear - side_play
+  let front_in = front_out + 5
+  let rear_in = rear_out - 5
+  let under = top_z - plate
+  let low = rod_up - 3.5
+
+  // The lid's own outline and lean, cut off flat at the top so that it prints upside down
+  sketch footprint on xy { outline = rect(length, width, corner: 4.6) }
+  body = extrude(footprint, top_z, draft: 2.5 deg)
+  hollow = shell(open: body.bottom + body.top, wall: wall)
+
+  // A flat ring holds every test spot at its true distance. The bar and the pads stop it twisting
+  sketch ring_plan on xy(under) {
+    outside = rect(length - 3.5, width - 3.5, corner: 4)
+    inside = rect(length - 2 * strip, width - 2 * strip, corner: 4)
+    bar = rect(12, width - 6, center: [latch_x, 0])
+    front_pad = rect(front_in + 9 + length / 2 - 4, 30, center: [(front_in + 9 - length / 2 + 4) / 2, width / 2 - 18])
+    rear_pad = rect(length / 2 - 4 - rear_in + 9, 30, center: [(length / 2 - 4 + rear_in - 9) / 2, width / 2 - 18])
+    outline = outside - inside + bar + front_pad + rear_pad
+  }
+  flat_ring = extrude(ring_plan, plate)
+
+  // Windows in the walls. Only the spots that touch the console are left standing
+  sketch side_windows on xz(width / 2 + 1) { rooms = rect(77, under + 2, center: [-58.5, under / 2 - 1]) + rect(84, under + 2, center: [56, under / 2 - 1]) }
+  side_windows_cut = cut(side_windows, depth: 8)
+  sketch end_windows on yz(length / 2 + 1) { room = rect(38, under + 2, center: [-3, under / 2 - 1]) }
+  end_windows_cut = cut(end_windows, depth: length + 2)
+  sketch hinge_window on xz(-width / 2 + 8) { room = rect(rear_in - front_in - 20, under + 2, center: [(rear_in + front_in) / 2, under / 2 - 1]) }
+  hinge_window_cut = cut(hinge_window, depth: 12)
+
+  // The hinge wall stops short, as on the lid, so that it can swing down past the console
+  sketch swing_plan on xy(low) { outline = rect(post_rear - post_front, 14, center: [(post_front + post_rear) / 2, width / 2]) }
+  swing_room = cut(swing_plan, depth: 20)
+
+  // Rounded notches in the hinge corners, which swing around the two posts
+  let notch = formula(is: circle(r: post_clear, center: [rod_y, rod_up]) + rect(30, 30, center: [rod_y - post_clear + 15, rod_up - 15]) + rect(20, post_clear + 5, center: [rod_y + 10, rod_up - 5 + (post_clear * 0.72 + 5) / 2 - (post_clear + 5) / 2 + 2.5]))
+  sketch front_notch_plan on yz(post_front + side_play) { outline = notch() }
+  front_notch = cut(front_notch_plan, depth: 40)
+  sketch rear_notch_plan on yz(post_rear - side_play + 40) { outline = notch() }
+  rear_notch = cut(rear_notch_plan, depth: 40)
+
+  // The two hinge ribs, as on the lid. The outer step sits on the bare rod, the inner one makes room for the sleeve
+  let rib_shape = formula(slot_d, is: polygon([[rod_y - 22, top_z - 1], [rod_y - 11, low], [width / 2 - 2.6, low], [width / 2 - 2.6, top_z - 1]], corner: [0, 3, 0, 0]) - circle(d: slot_d, center: [rod_y, rod_up]) - rect(slot_d, 20, center: [rod_y, rod_up - 10]))
+  sketch front_pin_plan on yz(front_out) { outline = rib_shape(pin_d + saddle_gap) }
+  front_hinge = extrude(front_pin_plan, 2.4)
+  sketch front_sleeve_plan on yz(front_out + 2.3) { outline = rib_shape(sleeve_d + 0.5) }
+  front_step = extrude(front_sleeve_plan, 2.7)
+  sketch rear_pin_plan on yz(rear_out) { outline = rib_shape(pin_d + saddle_gap) }
+  rear_hinge = extrude(rear_pin_plan, 2.4, down: true)
+  sketch rear_sleeve_plan on yz(rear_out - 2.3) { outline = rib_shape(sleeve_d + 0.5) }
+  rear_step = extrude(rear_sleeve_plan, 2.7, down: true)
+
+  // Room for the rubber rings beside the hinge wall
+  sketch ring_room_plan on xy(rod_up + 8) { rooms = repeat(rect(3.4, 4, center: [0, width / 2 - 4.2]), at: [[front_in + 1.7, 0], [rear_in - 1.7, 0]]) }
+  ring_room = cut(ring_room_plan, depth: 20)
+
+  // Mushroom pegs that the old rubber rings hook over
+  let peg = [rod_y - peg_in, rod_up + peg_up]
+  sketch front_stem_plan on yz(front_in - 0.5) { outline = circle(d: stem_d, center: peg) }
+  front_stem = extrude(front_stem_plan, stem_l + 0.7)
+  sketch front_head_plan on yz(front_in + stem_l) { outline = circle(d: peg_d, center: peg) }
+  front_head = extrude(front_head_plan, 2.4)
+  front_dome = fillet(edges(front_head.end), 1.4)
+  sketch rear_stem_plan on yz(rear_in + 0.5) { outline = circle(d: stem_d, center: peg) }
+  rear_stem = extrude(rear_stem_plan, stem_l + 0.7, down: true)
+  sketch rear_head_plan on yz(rear_in - stem_l) { outline = circle(d: peg_d, center: peg) }
+  rear_head = extrude(rear_head_plan, 2.4, down: true)
+  rear_dome = fillet(edges(rear_head.end), 1.4)
+
+  // A springy tab in the side wall, thinned from inside and freed by two hairline slits
+  let bar_y = -width / 2 + latch_in
+  let tab_lean = tan(2.5 deg)
+  sketch thin_plan on yz(latch_x + tab_w / 2 + 0.5) { outline = polygon([[-width / 2 + tab_t, -1], [-width / 2 + tab_t + (tab_h - 1) * tab_lean, tab_h - 1], [-width / 2 + 4.6, tab_h - 1], [-width / 2 + 4.6, -1]], corner: [0, 1, 0, 0]) }
+  thin_tab = cut(thin_plan, depth: tab_w + 1)
+  sketch slit_plan on xz(width / 2 + 1) {
+    slits = repeat(slot(from: [0, -8], to: [0, tab_h - 0.5], width: 1) + polygon([[-2, -8], [2, -8], [2, 0], [0.5, 2], [-0.5, 2], [-2, 0]]), at: [[latch_x - tab_w / 2, 0], [latch_x + tab_w / 2, 0]])
+  }
+  slits = cut(slit_plan, depth: 5.6)
+
+  // The latch bar, which hangs from the foot of the tab
+  sketch latch_plan on xy(0) { outline = rect(latch_w, latch_in + latch_t - 1, center: [latch_x, bar_y + latch_t - (latch_in + latch_t - 1) / 2]) }
+  latch_block = extrude(latch_plan, 5)
+  sketch bar_plan on xz(-bar_y) { outline = polygon([[latch_x - latch_w / 2, 5], [latch_x - latch_w / 2, 0], [latch_x - latch_w / 2 + 0.8, -latch_hang], [latch_x + latch_w / 2 - 0.8, -latch_hang], [latch_x + latch_w / 2, 0], [latch_x + latch_w / 2, 5]], corner: 0.5) }
+  latch_bar = extrude(bar_plan, latch_t, down: true)
+
+  // The tooth that catches under the slot's edge
+  let tooth_z = -tooth_down - 0.9
+  let tip_y = bar_y + latch_t - 0.65
+  let lead_y = formula(z, is: bar_y - tooth + (tip_y - bar_y + tooth) * (tooth_z - z) / (tooth_z + latch_hang))
+  sketch tooth_plan on yz(latch_x - 2.5) { outline = polygon([[bar_y + 0.5, -tooth_down + 0.3], [bar_y, -tooth_down], [bar_y - tooth, -tooth_down - 0.4], [bar_y - tooth, tooth_z], [bar_y + 0.5, tooth_z - 1.9]]) }
+  latch_tooth = extrude(tooth_plan, 5)
+
+  // why: the lid swings, so the tongue arrives leaning outward. This long slope guides it into the slot.
+  sketch lead_plan on yz(latch_x + 6) { outline = polygon([[-50, tooth_z], [lead_y(tooth_z), tooth_z], [lead_y(-latch_hang - 1), -latch_hang - 1], [-50, -latch_hang - 1]]) }
+  lead_in = cut(lead_plan, depth: 12)
+
+  // A sloped foot, so that the latch block prints upside down without supports
+  sketch gusset_plan on yz(latch_x - latch_w / 2) { outline = polygon([[-width / 2 + 1.2, 4.5], [bar_y + latch_t, 4.5], [bar_y + latch_t, 5], [-width / 2 + 2.4, 9], [-width / 2 + 1.2, 9]]) }
+  gusset = extrude(gusset_plan, latch_w)
+
+  // Grip lines mark where to press
+  sketch grip_plan on body.side(bottom) { lines = repeat(rect(15, 0.7), at: row(from: [latch_x, 4], to: [latch_x, 13], count: 7)) }
+  grip = cut(grip_plan, depth: 0.4)
+
+  // Which end faces the dash. It reads from above once the frame is in place
+  sketch label_plan on xy(top_z) { words = move(turn(text("DASH", height: 5, font: bold, at: [0, 0], align: center), 90 deg), by: [-length / 2 + 8, -4]) }
+  label = cut(label_plan, depth: 0.6)
+
+  frame hinge = place(origin: [0, rod_y, rod_up], z: [-1, 0, 0], x: [0, 1, 0])
+  frame front_peg = place(origin: [front_in + stem_l / 2, rod_y, rod_up], z: [1, 0, 0], x: [0, 1, 0])
+  frame rear_peg = place(origin: [rear_in - stem_l / 2, rod_y, rod_up], z: [1, 0, 0], x: [0, 1, 0])
+  // why: upside down, everything that is being tested stands up from one flat plate.
+  frame print_bed = place(flat_ring.top, at: [0, 0])
+}

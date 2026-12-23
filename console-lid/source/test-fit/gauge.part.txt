@@ -1,0 +1,38 @@
+partdown 2
+part "Check card" {
+  use lid = part("frame.part")
+  material "PLA"
+  color "#e2803c"
+  made by print(walls: 3, infill: 100, supports: false)
+  or made by print(walls: 3, infill: 100, supports: false), material "PETG"
+  param thick: length = 2.4 in 2..3 "Card thickness"
+  param peg_l: length = 9 in 6..14 "Peg length"
+  let steps = [16, 14, 12, 10]
+
+  sketch plan on xy {
+    card = rect(56, 24, corner: 3)
+    w16 = rect(12, 16, center: [-29, 0])
+    w14 = rect(17, 14, center: [-31.5, 0])
+    w12 = rect(22, 12, center: [-34, 0])
+    w10 = rect(27, 10, center: [-36.5, 0])
+    // The hook: its catch is 14 out from the card, and the tip leads it into the slot
+    finger = polygon([[27, -2.5], [44.5, -2.5], [44.5, 1.5], [42, 4], [42, 2.5], [27, 2.5]])
+    outline = card + w16 + w14 + w12 + w10 + finger
+  }
+  card = extrude(plan, thick)
+
+  // Two pegs the size of the bare rod and of its sleeve, to lay in the old lid's notches
+  sketch peg_plan on card.top { pegs = repeat(circle(d: lid.pin_d), at: [[-7, 7.5]]) + circle(d: lid.sleeve_d, center: [14, 7.5]) }
+  pegs = extrude(peg_plan, peg_l)
+
+  // Engraved names, step widths, and lines at 2, 3, 4 and 5 from the hook's catch
+  sketch marks_plan on card.top {
+    pin_word = text("ROD", height: 4, font: bold, at: [-7, -1], align: center)
+    tube_word = text("TUBE", height: 4, font: bold, at: [14, -1], align: center)
+    slot_word = text("SLOT 10 12 14 16", height: 3.2, font: bold, at: [0, -9], align: center)
+    ticks = repeat(rect(0.5, 5.2), at: [[40, 0], [39, 0], [38, 0], [37, 0]])
+  }
+  marks = cut(marks_plan, depth: 0.6)
+  frame seat = place(card.bottom, at: [0, 0])
+  frame print_bed = place(card.bottom, at: [0, 0])
+}

@@ -1,0 +1,14 @@
+partdown 2
+assembly "Z3 lid test fit" {
+  use console = part("console.part")
+  use rod = part("rod.part")
+  use frame_piece = part("frame.part")
+  use rings = part("ring.part", copies: 2)
+  use card = part("gauge.part")
+  joint rod_held = fixed(console.rod_seat, rod.axis_mid, same_way: true)
+  joint open_lid = revolute(rod.axis_mid, frame_piece.hinge, limit: 0..80 deg, at: 0 deg, same_way: true)
+  joint front_ring = fixed(frame_piece.front_peg, rings[0].seat, same_way: true)
+  joint rear_ring = fixed(frame_piece.rear_peg, rings[1].seat, same_way: true)
+  joint card_place = fixed(world, card.seat, same_way: true, offset_a: place(origin: [0, -85, -3], z: [0, 0, -1], x: [1, 0, 0]))
+  pose opened = [open_lid: 78 deg]
+}
