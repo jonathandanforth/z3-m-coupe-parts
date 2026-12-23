@@ -5,41 +5,61 @@ part "Airbox lid" {
   made by print(walls: 4, infill: 30)
   or made by layup, material "Carbon fiber" (density: 0.00155 g/mm3)
   use tub = part("tub.part")
-  param thick: length = 4 in 3..6 "Top thickness"
-  param rise: length = 11 in 10..20 "Lid height"
+  // why: the top stays under the tallest things the closed hood already clears, by about 6 mm. The hood itself was not scanned
+  param peak: length = 288 in 280..289 "Top height above the dome"
+  param wall: length = 4 in 3..5 "Wall thickness"
+  param flange: length = 8 in 6..10 "Flange thickness"
   let g = 7
+  let h = tub.height
   let cx = (tub.right - tub.left) / 2
   let cy = (tub.back - tub.front) / 2
   let w = tub.right + tub.left
   let d = tub.back + tub.front
 
-  sketch plan on xy(tub.height) {
+  sketch plan on xy(h) { outline = rect(w, d, center: [cx, cy], corner: 12) }
+  // The upper half of the box, which carries the outlet like the stock one
+  body = extrude(plan, 150)
+  // The top falls away toward the headlight and the fender, like the hood above it
+  let sky = formula(m, is: polygon([[-200, m], [40, m], [200, m - 40], [200, 400], [-200, 400]]))
+  sketch sky_front on xz(110) { outline = sky(peak - 29) }
+  sketch sky_kink on xz(60) { outline = sky(peak - 12.6) }
+  sketch sky_back on xz(-60) { outline = sky(peak + 12.6) }
+  top_slope = cut(loft: [sky_kink, sky_back])
+  nose_slope = cut(loft: [sky_front, sky_kink])
+  soft_top = fillet(edges(top_slope, body.left) + edges(top_slope, body.back), 5)
+  hollow = shell(open: body.bottom, wall: wall)
+  // Flange that presses on the seal
+  sketch flange_plan on xy(h) {
     ears = repeat(circle(d: 15), at: tub.lid_points)
-    outline = round(rect(w + 2 * g, d + 2 * g, center: [cx, cy], corner: 12 + g) + ears, 3)
+    outline = rect(w + 2 * g, d + 2 * g, center: [cx, cy], corner: 12 + g) + ears - rect(w - 2 * wall + 2, d - 2 * wall + 2, center: [cx, cy], corner: 9)
   }
-  // One solid slab with a bevelled edge
-  slab = extrude(plan, rise)
-  slope = chamfer(edges(slab.top, slab.sides), 3)
-  // Room for the bracket on the car
-  sketch tab_room_plan on slab.top { room = rect(20, 56, center: [tub.right + 14.8, 67]) }
-  tab_room = cut(tab_room_plan)
-  // Hollow underneath gives the filter headroom
-  sketch hollow_plan on slab.bottom { outline = rect(w - 2 * tub.wall, d - 2 * tub.wall, center: [cx, -cy], corner: 8) - rect(28, 20, center: [-tub.left + 14, 6], corner: 0) }
-  hollow = cut(hollow_plan, depth: rise - thick)
-  // Ribs inside stop the flat top drumming
-  sketch rib_plan on xy(tub.height + rise - thick - 5) { bars = repeat(rect(4, d - 6, center: [0, cy]), at: row(from: [-88, 0], to: [72, 0], count: 5)) }
-  ribs = extrude(rib_plan, 6)
+  rim = extrude(flange_plan, flange)
+  // Thick pad where the side bracket bolts on
+  sketch side_pad_plan on yz(tub.right - 12) { pad = rect(50, 18, center: [11, 227], corner: 4) }
+  side_pad = extrude(side_pad_plan, 11)
+  // Pads behind the outlet's screws
+  sketch outlet_pad_plan on xz(-tub.back + 10) { pads = repeat(circle(d: 14), at: [[-88, 206], [11, 206], [-88, 278], [11, 278]]) }
+  outlet_pads = extrude(outlet_pad_plan, 9, down: true)
   // Shallow grooves give the top its ribbed look
-  sketch groove_plan on slab.top { grooves = repeat(slot(from: [0, -14], to: [0, 86], width: 9), at: row(from: [-96, 0], to: [72, 0], count: 8)) }
-  grooves = cut(groove_plan, depth: 1)
-  sketch label on slab.top { words = text("S52", height: 15, font: bold, at: [cx, -40], align: center) }
-  lettering = cut(label, depth: 1)
-  // Flat seats for the screw heads
-  sketch head_plan on xy(tub.height + rise) { heads = repeat(circle(d: 11), at: tub.lid_points) }
-  head_pockets = cut(head_plan, depth: rise - 6)
-  let under = plot(t, from: 0, to: 9, count: 10, at: [tub.lid_points[t][0], -tub.lid_points[t][1]])
-  lid_screws = hole(slab.bottom, at: under, d: 5.5)
+  frame crown = place(origin: [-33, 0, peak + 1], z: [0, -0.2055, 0.9787], x: [1, 0, 0])
+  sketch groove_plan on crown { grooves = repeat(slot(from: [0, -44], to: [0, 30], width: 8), at: row(from: [-54, 0], to: [58, 0], count: 8)) }
+  grooves = cut(groove_plan, depth: 2)
+  // Opening for the outlet, with its screw holes
+  sketch outlet_plan on xz(-tub.back + 7) {
+    opening = circle(d: 88, center: [-38.4, 247]) + circle(d: 95, center: [-38.4, 240])
+  }
+  outlet_hole = cut(outlet_plan, depth: 16)
+  outlet_inserts = hole(body.back, at: [[88, 206], [-11, 206], [88, 278], [-11, 278]], d: 6.4, depth: 8)
+  frame outlet_insert_tops = axis(outlet_inserts, at: body.back)
+  let under = plot(t, from: 0, to: 8, count: 9, at: [tub.lid_points[t][0], -tub.lid_points[t][1]])
+  lid_screws = hole(rim.bottom, at: under, d: 5.5, depth: flange)
+  frame side_a = place(origin: [tub.right, -6, 227], z: [1, 0, 0], x: [0, 1, 0])
+  frame side_b = place(origin: [tub.right, 28, 227], z: [1, 0, 0], x: [0, 1, 0])
+  sketch side_dots_a on side_a { dot = circle(d: 6.4) }
+  side_insert_a = cut(side_dots_a, depth: 8)
+  sketch side_dots_b on side_b { dot = circle(d: 6.4) }
+  side_insert_b = cut(side_dots_b, depth: 8)
   frame car = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
-  frame screw_seats = axis(lid_screws, at: head_pockets.floor)
-  frame print_bed = place(slab.top, at: [0, 0])
+  frame screw_seats = axis(lid_screws, at: rim.top)
+  frame print_bed = place(origin: [0, 0, h], z: [0, 0, -1])
 }

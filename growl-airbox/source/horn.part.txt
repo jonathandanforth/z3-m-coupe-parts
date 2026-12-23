@@ -5,25 +5,28 @@ part "Inlet horn" {
   made by print(walls: 4, infill: 30)
   or made by print(process: "SLS"), material "PA12"
   use tub = part("tub.part")
-  // rough: the car's funnel tip sits here to within about 8 mm
-  param mouth_x: length = 84 in 74..90 "Mouth position across"
-  param mouth_z: length = 135 in 125..146 "Mouth height"
-  param mouth_y: length = 95 in 88..104 "Mouth reach forward"
-  param mouth_d: length = 96 in 88..98 "Mouth bore"
-  param wall: length = 3.5 in 2.5..5 "Wall thickness"
+  // The car's short funnel sits in this mouth. Its place and tilt come from the bay scan
+  param mouth_x: length = 86 in 78..90 "Mouth position across"
+  param mouth_y: length = 130 in 124..134 "Mouth reach forward"
+  param mouth_z: length = 88.5 in 87..99 "Mouth height"
+  param mouth_d: length = 100 in 88..102 "Mouth bore"
+  param wall: length = 3 in 2.5..5 "Wall thickness"
   let r = tub.port_d / 2
   let f = tub.front
-  sketch flange_plan on xz(f) { outline = (circle(r: 61, center: [tub.port_x, tub.port_z]) & rect(200, 200, center: [1.5, tub.port_z])) - circle(r: r - 1, center: [tub.port_x, tub.port_z]) }
+  // why: tilted halfway toward the funnel, which keeps the duct smooth in so short a space
+  let out = [0.048, -0.955, -0.293]
+  sketch flange_plan on xz(f) { outline = ((circle(r: 59, center: [tub.port_x, tub.port_z]) + circle(r: 9, center: tub.bolt_points[4])) & polygon([[-60, 50], [120, 50], [120, tub.height - 16], [-60, tub.height - 16]])) - circle(r: r - 1, center: [tub.port_x, tub.port_z]) }
   // Flange that clamps to the front wall
   flange_ring = extrude(flange_plan, 6)
   // Leans over to meet the short funnel that stays on the car
   sketch outer_near on xz(f + 1) { outline = circle(r: r + wall, center: [tub.port_x, tub.port_z]) }
-  sketch outer_far on xz(mouth_y) { outline = circle(r: mouth_d / 2 + wall, center: [mouth_x, mouth_z]) }
+  frame mouth = place(origin: [mouth_x, -mouth_y, mouth_z], z: out, x: [1, 0, 0.1638])
+  sketch outer_far on mouth { outline = circle(r: mouth_d / 2 + wall) }
   duct = loft([outer_near, outer_far])
-  sketch inner_near on xz(f - 1) { outline = circle(r: r, center: [tub.port_x - (mouth_x - tub.port_x) / (mouth_y - f), tub.port_z + (tub.port_z - mouth_z) / (mouth_y - f)]) }
-  sketch inner_far on xz(mouth_y + 1) { outline = circle(r: mouth_d / 2, center: [mouth_x + (mouth_x - tub.port_x) / (mouth_y - f), mouth_z - (tub.port_z - mouth_z) / (mouth_y - f)]) }
+  sketch inner_near on xz(f - 0.5) { outline = circle(r: r, center: [tub.port_x, tub.port_z]) }
+  frame mouth_out = place(origin: [mouth_x + 0.6 * out[0], -mouth_y + 0.6 * out[1], mouth_z + 0.6 * out[2]], z: out, x: [1, 0, 0.1638])
+  sketch inner_far on mouth_out { outline = circle(r: mouth_d / 2) }
   bore = cut(loft: [inner_near, inner_far])
-  soft_lip = fillet(edges(duct.front), 1.2)
   bolt_holes = hole(flange_ring.front, at: tub.bolt_points, d: 5.5)
   frame car = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
   frame bolts = axis(bolt_holes, at: flange_ring.front)

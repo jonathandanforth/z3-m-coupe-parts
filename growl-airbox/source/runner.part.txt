@@ -5,12 +5,13 @@ part "Tuning runner" {
   made by print(walls: 4, infill: 30)
   or made by print(process: "SLS"), material "PA12"
   use tub = part("tub.part")
-  // Swap this part for a shorter or longer one to move the growl
-  param length: length = 30 in 12..60 "Runner length"
+  // Swap this part for a shorter one to raise the growl
+  // why: the wheel arch leaves no room for more than 32 mm
+  param length: length = 30 in 12..32 "Runner length"
   param wall: length = 3.5 in 2.5..5 "Wall thickness"
   let r = tub.port_d / 2
   let y0 = tub.front - tub.wall
-  sketch flange_plan on xz(y0) { outline = (circle(r: 61, center: [tub.port_x, tub.port_z]) & polygon([[-60, 60], [83, 60], [90.5, 135], [90.5, 240], [-60, 240]])) - circle(r: r, center: [tub.port_x, tub.port_z]) }
+  sketch flange_plan on xz(y0) { outline = ((circle(r: 59, center: [tub.port_x, tub.port_z]) + circle(r: 8, center: tub.bolt_points[4])) & polygon([[-60, 52], [66, 52], [90, 70], [102, 85], [102, 177], [-60, 177]])) - circle(r: r, center: [tub.port_x, tub.port_z]) }
   // Flange inside the box that holds the inserts
   flange_ring = extrude(flange_plan, 10, down: true)
   sketch tube_plan on xz(y0) { outline = circle(r: r + wall, center: [tub.port_x, tub.port_z]) - circle(r: r, center: [tub.port_x, tub.port_z]) }

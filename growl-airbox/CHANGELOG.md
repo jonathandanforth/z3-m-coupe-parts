@@ -1,5 +1,11 @@
 # Growl airbox changelog
 
+## 0.3.0 (2026-12-22)
+- Refitted to a scan of the empty bay
+- Lid lowered. The 0.2.0 lid stood 40-70 mm above most of the stock box and could have hit the hood.
+- Box splits at mid height, like the stock one
+- Dome mount moved about 19 mm; bracket now faces the leaning side tab
+
 ## 0.2.0 (2026-12-22)
 - Refitted to the car from a scan of the stock box and six bay photos, good to about 8 mm
 - Leans to follow the wheel arch, with a cutaway over the alternator

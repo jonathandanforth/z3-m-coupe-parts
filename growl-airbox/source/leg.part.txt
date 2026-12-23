@@ -5,31 +5,28 @@ part "Dome leg" {
   made by print(walls: 5, infill: 40)
   or made by print(process: "SLS"), material "PA12"
   use tub = part("tub.part")
-  // rough: dome size and position come from photos, good to about 8 mm; the slots take up the difference
-  param dome_x: length = 68 in 60..72 "Dome position across"
-  param dome_y: length = 32 in 24..40 "Dome position back"
-  param dome_d: length = 34 in 26..40 "Rubber dome diameter"
+  // rough: the scan puts the dome at about 29 mm wide where the cup grips. Check it with calipers
+  param dome_d: length = 30 in 26..36 "Rubber dome diameter"
   let top = tub.bottom
-  sketch cup_plan on xy(-8) { outline = circle(d: dome_d + 9, center: [dome_x, dome_y]) }
+  sketch cup_plan on xy(-9) { outline = circle(d: dome_d + 6.4) }
   // Cup that sits over the rubber dome, like the stock one
   cup = extrude(cup_plan, 17)
-  sketch low on xy(6) { outline = circle(d: dome_d + 7, center: [dome_x, dome_y]) }
-  sketch high on xy(top - 8) { outline = rect(30, 20, center: [56, 32], corner: 6) }
-  // Leg leans in under the box
+  sketch low on xy(6) { outline = circle(d: dome_d + 6) }
+  sketch high on xy(top - 8) { outline = rect(26, 26, center: [-2, 0], corner: 6) }
   leg = loft([low, high])
   sketch foot_plan on xy(top - 9) {
-    slots = repeat(slot(from: [-5, 0], to: [5, 0], width: 6.2), at: [[34, 14], [34, 50], [60, 14], [60, 50]])
-    outline = rect(54, 58, center: [49, 32], corner: 6) - slots
+    slots = repeat(slot(from: [-4, 0], to: [4, 0], width: 6.2), at: [[-15, -18], [-15, 18], [11, -18], [11, 18]])
+    outline = rect(50, 52, center: [-2, 0], corner: 6) - slots
   }
   foot = extrude(foot_plan, 9)
   // Socket for the dome
-  sketch socket_plan on xy(0) { socket = circle(d: dome_d + 1, center: [dome_x, dome_y]) }
+  sketch socket_plan on xy(1) { socket = circle(d: dome_d + 1) }
   socket = cut(socket_plan, depth: 20)
   frame car = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
-  frame dome_top = place(origin: [dome_x, dome_y, 0], z: [0, 0, 1], x: [1, 0, 0])
-  frame seat_a = place(origin: [34, 14, top - 9], z: [0, 0, -1])
-  frame seat_b = place(origin: [34, 50, top - 9], z: [0, 0, -1])
-  frame seat_c = place(origin: [60, 14, top - 9], z: [0, 0, -1])
-  frame seat_d = place(origin: [60, 50, top - 9], z: [0, 0, -1])
-  frame print_bed = place(foot.top, at: [49, 32])
+  frame dome_top = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame seat_a = place(origin: [-15, -18, top - 9], z: [0, 0, -1])
+  frame seat_b = place(origin: [-15, 18, top - 9], z: [0, 0, -1])
+  frame seat_c = place(origin: [11, -18, top - 9], z: [0, 0, -1])
+  frame seat_d = place(origin: [11, 18, top - 9], z: [0, 0, -1])
+  frame print_bed = place(foot.top, at: [-2, 0])
 }

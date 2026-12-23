@@ -3,24 +3,32 @@ part "Side bracket" {
   material "ASA" (density: 0.00107 g/mm3)
   color "#5a5d62"
   made by print(walls: 5, infill: 40)
-  or made by laser then bend, material "304 stainless"
+  or made by print(process: "SLS"), material "PA12"
   use tub = part("tub.part")
-  // rough: the car's tab hole is here to within about 8 mm; slots and the big tab hole take up the difference
-  param hole_y: length = 67 in 58..76 "Tab hole position back"
-  param hole_z: length = 263 in 254..270 "Tab hole height"
+  // Middle of the slot in the car's side tab, and the way that tab leans, from the bay scan
+  let n = [0.9529, 0.0360, 0.3012]
+  let tab_at = [151.1, 35.5, 205.2]
+  let tip = [tab_at[0] - 4.75 * n[0], tab_at[1] - 4.75 * n[1], tab_at[2] - 4.75 * n[2]]
+  let inside = [tip[0] - 14 * n[0], tip[1] - 14 * n[1], tip[2] - 14 * n[2]]
   sketch plan on yz(tub.right) {
-    slots = repeat(slot(from: [-6, 0], to: [6, 0], width: 5.6), at: [[50, 232], [84, 232]])
-    outline = polygon([[38, 221], [96, 221], [96, 242], [hole_y + 13, hole_z + 12], [hole_y - 13, hole_z + 12], [38, 242]], corner: 5) - slots
+    slots = repeat(slot(from: [-5, 0], to: [5, 0], width: 5.6), at: [[-6, 227], [28, 227]])
+    outline = rect(56, 50, center: [11, 213], corner: 6) - slots
   }
   plate = extrude(plan, 5)
-  // Thick boss holds the M6 insert
-  sketch boss_plan on yz(tub.right) { boss = circle(d: 22, center: [hole_y, hole_z]) }
-  boss = extrude(boss_plan, 9)
-  insert_hole = hole(boss.right, at: [hole_y, hole_z], d: 8, depth: 8)
+  // Arm reaches out to the tab and turns to face it squarely
+  sketch arm_root on yz(tub.right + 4) { outline = rect(38, 26, center: [18, 203], corner: 6) }
+  frame boss_start = place(origin: inside, z: n, x: [-0.0378, 0.9993, 0])
+  sketch arm_end on boss_start { outline = circle(d: 22) }
+  arm = loft([arm_root, arm_end])
+  sketch boss_plan on boss_start { boss = circle(d: 22) }
+  // Boss holds the M6 insert
+  boss = extrude(boss_plan, 14)
+  frame insert_top = place(origin: tip, z: n, x: [-0.0378, 0.9993, 0])
+  sketch insert_plan on insert_top { dot = circle(d: 8) }
+  insert_hole = cut(insert_plan, depth: 12)
   frame car = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
-  frame seat_a = place(origin: [tub.right + 5, 50, 232], z: [1, 0, 0])
-  frame seat_b = place(origin: [tub.right + 5, 84, 232], z: [1, 0, 0])
-  frame insert_top = place(origin: [tub.right + 9, hole_y, hole_z], z: [1, 0, 0], x: [0, 1, 0])
-  frame tab_seat = place(origin: [tub.right + 13, hole_y, hole_z], z: [1, 0, 0], x: [0, 1, 0])
-  frame print_bed = place(origin: [tub.right, hole_y, 240], z: [-1, 0, 0])
+  frame seat_a = place(origin: [tub.right + 5, -6, 227], z: [1, 0, 0])
+  frame seat_b = place(origin: [tub.right + 5, 28, 227], z: [1, 0, 0])
+  frame tab_seat = place(origin: [tip[0] + 4 * n[0], tip[1] + 4 * n[1], tip[2] + 4 * n[2]], z: n, x: [-0.0378, 0.9993, 0])
+  frame print_bed = place(origin: [tub.right, 11, 213], z: [-1, 0, 0])
 }

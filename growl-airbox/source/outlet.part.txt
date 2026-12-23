@@ -4,38 +4,35 @@ part "Outlet adapter" {
   color "#5a5d62"
   made by print(walls: 4, infill: 30)
   use tub = part("tub.part")
-  // rough: about 82 mm by his tape photo, to be checked with calipers
+  // Measured at 82.6 mm in the bay scan, to be checked with calipers
   param pipe_d: length = 82.5 in 74..90 "Outlet pipe diameter"
   param neck_d: length = 76.2 in 70..84 "Filter neck diameter"
   param bore: length = 69 in 60..78 "Bore"
-  param gap: length = 14 in 4..26 "Gap to the air sensor"
-  let inner_y = tub.back - tub.wall
-  // Sensor rim, and the way its axis points
-  let sx = -75
-  let sy = 142
-  let sz = 228
-  let at_sensor = formula(t, is: [sx - 0.084 * t, sy - 0.9946 * t, sz + 0.06 * t])
-  let bend_t = 54.3
+  param gap: length = 6 in 4..12 "Gap to the air sensor"
+  // Sensor rim from the scan. Its axis runs straight along the car
+  let sx = -38.4
+  let sy = 83
+  let sz = 247.3
+  let at_sensor = formula(t, is: [sx, sy - t, sz])
+  let bend_t = 42
   let b = at_sensor(bend_t)
-  let dir = [0.4317, -0.8851, -0.1736]
-  let on_neck = formula(s, is: [b[0] + dir[0] * s, b[1] + dir[1] * s, b[2] + dir[2] * s])
+  // why: the filter tips down 33 degrees, about the least that keeps it under the lid
+  let dir = [0, -0.83867, -0.54464]
+  let on_neck = formula(s, is: [b[0], b[1] + dir[1] * s, b[2] + dir[2] * s])
   // Pipe through the wall for the hose
-  pipe = tube(along: [at_sensor(gap), at_sensor(48)], d: pipe_d)
-  // Angled neck keeps the cone filter clear of the walls and lid
-  neck = tube(along: [at_sensor(gap + 2), b, on_neck(50)], d: neck_d, bend: 55)
-  sketch plate_plan on xz(-inner_y) { plate = rect(103, 96, center: [-72, 225], corner: 7) }
-  // Plate that clamps to the inside of the back wall
-  plate = extrude(plate_plan, 10)
-  // Rounded to sit in the corner of the box
-  plate_corner = fillet(edges(plate.back, plate.left), 8.6)
+  pipe = tube(along: [at_sensor(gap), at_sensor(38)], d: pipe_d)
+  // Angled neck keeps the cone filter clear of the lid
+  neck = tube(along: [at_sensor(gap + 2), b, on_neck(47)], d: neck_d, bend: 55)
+  sketch plate_plan on xz(-tub.back) { plate = rect(119, 102, center: [-38.5, 240.5], corner: 7) }
+  // Plate that clamps to the outside of the lid's back wall
+  plate = extrude(plate_plan, 8, down: true)
   // One smooth bore, so no unfiltered air can slip in at a joint
-  passage = cut(along: [at_sensor(gap - 5), b, on_neck(56)], d: bore, bend: 55)
-  inserts = hole(plate.back, at: [[112, 264], [31, 262], [112, 188], [31, 188]], d: 6.4, depth: 8)
+  passage = cut(along: [at_sensor(gap - 5), b, on_neck(53)], d: bore, bend: 55)
+  screws = hole(plate.back, at: [[88, 206], [-11, 206], [88, 278], [-11, 278]], d: 5.5)
   frame car = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
-  frame insert_tops = axis(inserts, at: plate.back)
-  frame screw_seats = axis(inserts, at: plate.back)
-  frame filter_seat = place(origin: on_neck(22), z: dir)
-  frame hose_end = place(origin: at_sensor(gap), z: [-0.084, -0.9946, 0.06])
-  frame sensor_rim = place(origin: at_sensor(0), z: [0.084, 0.9946, -0.06], x: [1, -0.0845, 0])
-  frame print_bed = place(origin: at_sensor(gap), z: [0.084, 0.9946, -0.06])
+  frame screw_seats = axis(screws, at: plate.back)
+  frame filter_seat = place(origin: on_neck(21), z: dir)
+  frame hose_end = place(origin: at_sensor(gap), z: [0, -1, 0])
+  frame sensor_rim = place(origin: at_sensor(0), z: [0, 1, 0], x: [1, 0, 0])
+  frame print_bed = place(origin: at_sensor(gap), z: [0, 1, 0])
 }

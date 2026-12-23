@@ -5,38 +5,44 @@ part "Airbox tub" {
   made by print(walls: 4, infill: 30)
   or made by layup, material "Carbon fiber" (density: 0.00155 g/mm3)
 
-  // Origin: top of the rubber dome on the frame rail. X is toward the fender, Y is rearward.
-  // rough: positions come from a phone scan of the stock box laid over his photos, good to about 8 mm
-  param left: length = 128 in 124..132 "Reach toward the engine"
-  param right: length = 103 in 98..106 "Reach toward the fender"
-  param front: length = 54 in 48..64 "Reach toward the headlight"
-  param back: length = 104 in 98..108 "Reach toward the strut tower"
-  param bottom: length = 76 in 66..90 "Floor height above the dome"
-  param height: length = 286 in 284..292 "Rim height above the dome"
+  // Origin: top of the rubber dome on the frame rail. X is toward the fender, Y is rearward, Z is straight up in the car.
+  // why: every outer face is set from a phone scan of the empty bay, to stay about 10 mm off the car
+  param left: length = 106 in 100..110 "Reach toward the engine"
+  param right: length = 116 in 112..120 "Reach toward the fender"
+  param front: length = 98 in 92..100 "Reach toward the headlight"
+  param back: length = 47 in 44..50 "Reach toward the strut tower"
+  param bottom: length = 44 in 42..52 "Floor height above the dome"
+  param height: length = 178 in 174..184 "Rim height above the dome"
   param wall: length = 4 in 3..6 "Wall thickness"
-  param port_x: length = 47 in 46..54 "Inlet position across"
-  param port_z: length = 152 in 140..165 "Inlet height"
-  param port_d: length = 80 in 70..84 "Inlet bore"
+  param port_x: length = 57 in 50..60 "Inlet position across"
+  param port_z: length = 118 in 112..122 "Inlet height"
+  param port_d: length = 80 in 70..82 "Inlet bore"
   let c = 12
   let cx = (right - left) / 2
   let cy = (back - front) / 2
   let w = right + left
   let d = back + front
-  let lid_points = [[-left - 1.4, -front - 1.4], [right + 1.4, -front - 1.4], [-left - 1.4, back + 1.4], [right + 1.4, back + 1.4], [-60, -front - 7.2], [12, -front - 7.2], [-22, back + 7.2], [40, back + 7.2], [right + 7.2, 8], [-left + 12, -6]]
-  let bolt_points = plot(t, from: 0, to: 4, count: 5, at: [port_x + 54 * cos(68 deg + t * 51 deg), port_z + 54 * sin(68 deg + t * 51 deg)])
+  let lid_points = [[-left - 1.4, -front - 1.4], [right + 1.4, -front - 1.4], [-left - 1.4, back + 1.4], [right + 1.4, back + 1.4], [-40, -front - 7.2], [40, -front - 7.2], [24, back + 7.2], [right + 7.2, -28], [-left - 7.2, -28]]
+  let bolt_points = [[port_x + 36.8, port_z + 36.8], [port_x - 36.8, port_z + 36.8], [port_x - 51.2, port_z - 9], [port_x - 38.6, port_z - 34.8], [port_x - 24, port_z - 58]]
 
   sketch plan on xy(bottom) { outline = rect(w, d, center: [cx, cy], corner: c) }
-  // The main body of the box
+  // The lower half of the box
   body = extrude(plan, height - bottom)
-  // The fender side leans in to follow the wheel arch
-  let arch = formula(y, is: polygon([[60.5 - 0.15 * y + 15, 60], [60.5 - 0.15 * y + 75, 300], [260, 300], [260, 60]]))
-  sketch arch_front on xz(80) { outline = arch(-80) }
-  sketch arch_back on xz(-130) { outline = arch(130) }
-  arch_cut = cut(loft: [arch_front, arch_back])
+  // The fender side follows the wheel arch, in four stretches from front to back
+  let arch = formula(a, b, e, g, is: polygon([[a, 38], [a, 44], [b, 80], [e, 125], [g, 164], [g + 40, 210], [300, 210], [300, 38]]))
+  sketch arch_a on xz(99) { outline = arch(88, 128, 175, 215) }
+  sketch arch_b on xz(58) { outline = arch(52, 82, 135, 175) }
+  sketch arch_c on xz(28) { outline = arch(43, 65, 107, 145) }
+  sketch arch_d on xz(-5) { outline = arch(42, 58, 83, 113) }
+  arch_front = cut(loft: [arch_a, arch_b])
+  arch_middle = cut(loft: [arch_b, arch_c])
+  arch_rear = cut(loft: [arch_c, arch_d])
+  sketch arch_tail on xz(-5) { outline = arch(42, 58, 83, 113) }
+  arch_back = cut(arch_tail, depth: 60)
   // The engine side is cut away to stay clear of the alternator
-  sketch alternator_side on xz(80) { corner_cut = polygon([[-left - 20, bottom - 10], [-58, bottom - 10], [-left - 20, bottom + 80]]) }
+  sketch alternator_side on xz { corner_cut = polygon([[-62, 30], [-62, 44], [-left - 1, 103.3], [-left - 60, 103.3], [-left - 60, 30]]) }
   alternator_cut = cut(alternator_side)
-  // Hollowed and open at the top, so the filter lifts out
+  // Hollowed and open at the top
   hollow = shell(open: body.top, wall: wall)
 
   // A narrow collar holds the lid seal, with an ear for each lid screw
@@ -47,62 +53,41 @@ part "Airbox tub" {
   collar = loft([collar_low, collar_high])
   sketch rim_plan on xy(height - 10) {
     ears = repeat(circle(d: 15), at: lid_points)
-    inside_ear = rect(14, 15, center: [-left + 6, -6])
-    outline = ring_at(7) - inner_edge() + ears + inside_ear
+    outline = ring_at(7) - inner_edge() + ears
   }
   rim_flange = extrude(rim_plan, 10)
 
-  // Shallow ribs stiffen the two long visible walls so they reflect sound instead of buzzing
-  sketch rib_plan on xy(bottom + 74) {
-    front_bars = repeat(rect(9, 6, center: [0, -front], corner: 0), at: row(from: [-98, 0], to: [-26, 0], count: 5))
-    side_bars = repeat(rect(6, 9, center: [-left, 0]), at: row(from: [0, -20], to: [0, 76], count: 5))
+  // Shallow ribs stiffen the visible walls so they reflect sound instead of buzzing
+  sketch rib_plan on xy(bottom + 70) {
+    front_bars = repeat(rect(8, 6, center: [0, -front], corner: 0), at: row(from: [-88, 0], to: [-20, 0], count: 5))
+    side_bars = repeat(rect(6, 8, center: [-left, 0]), at: row(from: [0, -76], to: [0, 24], count: 6))
     outline = front_bars + side_bars
   }
-  ribs = extrude(rib_plan, height - bottom - 82)
+  ribs = extrude(rib_plan, height - bottom - 78)
 
   // Ribs on the floor keep it from drumming
-  sketch floor_rib_plan on xy(bottom + wall - 1) { bars = repeat(rect(4, d - 50, center: [0, cy]), at: [[-48, 0], [-20, 0], [8, 0]]) }
+  sketch floor_rib_plan on xy(bottom + wall - 1) { bars = repeat(rect(4, d - 40, center: [0, cy]), at: [[-46, 0], [-24, 0], [22, 0]]) }
   floor_ribs = extrude(floor_rib_plan, 9)
   // Thick pad where the leg bolts on
-  sketch leg_pad_plan on xy(bottom + 1) { pad = rect(42, 54, center: [47, 32], corner: 4) }
+  sketch leg_pad_plan on xy(bottom + 1) { pad = rect(42, 54, center: [-2, 0], corner: 4) }
   leg_pad = extrude(leg_pad_plan, 10)
-  // Thick pad where the side bracket bolts on
-  sketch side_pad_plan on yz(right - 12) { pad = rect(50, 18, center: [67, 232], corner: 4) }
-  side_pad = extrude(side_pad_plan, 11)
 
-  // Openings for the inlet and the outlet
+  // Opening for the inlet
   sketch inlet_plan on xz(front) { opening = circle(d: port_d, center: [port_x, port_z]) }
   inlet_hole = cut(inlet_plan, depth: 10)
-  sketch outlet_plan on xz(-back + 12) { opening = circle(d: 86, center: [-78.4, 230.4]) }
-  outlet_hole = cut(outlet_plan, depth: 24)
-  // Screw holes that clamp the inlet and the outlet
+  // Screw holes that clamp the inlet
   sketch inlet_screw_plan on xz(front) { dots = repeat(circle(d: 5.5), at: bolt_points) }
   inlet_screws = cut(inlet_screw_plan, depth: 10)
-  sketch outlet_screw_plan on xz(-back + 12) { dots = repeat(circle(d: 5.5), at: [[-112, 264], [-31, 262], [-112, 188], [-31, 188]]) }
-  outlet_screws = cut(outlet_screw_plan, depth: 24)
 
-  // Room for the bracket on the car beside the rim
-  sketch tab_room_plan on xy(height + 1) { room = rect(20, 56, center: [right + 14.8, 67]) }
-  tab_room = cut(tab_room_plan, depth: 30)
-  sketch bracket_room_plan on xy(height - 10) { room = rect(20, 62, center: [right + 10, 67]) }
-  bracket_room = cut(bracket_room_plan, depth: 20)
-  // Room for the hose where it passes under the rim
-  hose_room = cut(along: [[-77.9, 107.7, 230.1], [-75, 142, 228]], d: 97)
   // Groove for a 3 mm silicone cord seal
   // why: 3.4 x 2.3 holds the cord at about a quarter squeezed with room to spread, so the lid closes flat
   sketch seal_plan on xy(height) { outline = ring_at(2.2) - ring_at(-1.2) }
   seal_groove = cut(seal_plan, depth: 2.3)
   // Pockets for heat-set inserts
   lid_inserts = hole(rim_flange.top, at: lid_points, d: 6.4, depth: 8)
-  leg_inserts = hole(body.bottom, at: [[34, -14], [34, -50], [60, -14], [60, -50]], d: 6.4, depth: 8)
-  frame side_a = place(origin: [right, 50, 232], z: [1, 0, 0], x: [0, 1, 0])
-  frame side_b = place(origin: [right, 84, 232], z: [1, 0, 0], x: [0, 1, 0])
-  sketch side_dots_a on side_a { dot = circle(d: 6.4) }
-  side_insert_a = cut(side_dots_a, depth: 8)
-  sketch side_dots_b on side_b { dot = circle(d: 6.4) }
-  side_insert_b = cut(side_dots_b, depth: 8)
-  // Lets water out of the low front corner
-  drain = hole(body.bottom, at: [30, 38], d: 5)
+  leg_inserts = hole(body.bottom, at: [[-15, 18], [-15, -18], [11, 18], [11, -18]], d: 6.4, depth: 8)
+  // Lets water out of the floor
+  drain = hole(body.bottom, at: [6, 74], d: 5)
 
   frame car = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
   frame insert_tops = axis(lid_inserts, at: rim_flange.top)

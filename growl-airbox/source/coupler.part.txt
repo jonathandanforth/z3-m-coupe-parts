@@ -3,10 +3,10 @@ part "Silicone coupler" {
   material "Silicone" (density: 0.00115 g/mm3)
   color "#5f6368"
   bought
-  designation "3.25 in bore straight silicone coupler, trimmed to 64 mm (confirm the bore first)"
+  designation "3.25 in bore straight silicone coupler, trimmed to 58 mm (confirm the bore first)"
   sketch plan on xy { outline = circle(d: 91.8) - circle(d: 82.52) }
-  sleeve = extrude(plan, 64)
-  frame hose_mid = place(origin: [0, 0, 46], z: [0, 0, 1], x: [1, 0, 0])
-  frame clamp_a = place(origin: [0, 0, 50], z: [0, 0, 1], x: [1, 0, 0])
+  sleeve = extrude(plan, 58)
+  frame hose_mid = place(origin: [0, 0, 38], z: [0, 0, 1], x: [1, 0, 0])
+  frame clamp_a = place(origin: [0, 0, 44.5], z: [0, 0, 1], x: [1, 0, 0])
   frame clamp_b = place(origin: [0, 0, 6], z: [0, 0, 1], x: [1, 0, 0])
 }
