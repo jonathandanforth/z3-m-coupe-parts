@@ -10,8 +10,9 @@ Replacement for the side-hinged lid over the center console storage box, behind 
 - **Orientation:** standing on its latch side, as the 3MF loads
 - **Material:** ASA. PETG works for a trial but may soften in a hot car. Don't use PLA.
 - **Settings:** 9 walls, 40% infill. The strength estimate depends on both.
-- **Supports and brim:** on
-- **Size:** 226.4 x 84.4 x 29 mm, about 145 g before supports
+- **Layers:** 0.2 mm
+- **Supports and brim:** on. Supports are only needed under the latch tongue, the two pegs and a few small spots.
+- **Size:** 226.4 x 84.4 x 29 mm, about 137 g before supports
 
 Print the test frame and check card first (`print/test-frame.3mf`, `print/check-card.3mf`) to confirm the fit on your console.
 
@@ -30,7 +31,7 @@ Print the test frame and check card first (`print/test-frame.3mf`, `print/check-
 
 Computer estimates only, in ASA. Nothing has been load tested.
 
-- 20 kg elbow on the middle: about 2.4x margin, rough. A print with weak layer bonding could crack near 15 kg.
-- Latch press: about 2.7x margin at 20 N.
+- 20 kg elbow on the middle: about 2.15x margin, rough. A print with weak layer bonding could crack near 13 kg.
+- Latch press: about 3.0x margin at 20 N.
 
 It is a lid, not an armrest. Don't push yourself up on it.

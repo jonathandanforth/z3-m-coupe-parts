@@ -4,7 +4,7 @@
 
 | Part | Revision | Status |
 |---|---|---|
-| [Console lid](console-lid/) | 0.4.0 | Fit checked with a printed test frame. This revision has not been printed yet. |
+| [Console lid](console-lid/) | 0.5.0 | Fit checked with a printed test frame. This revision has not been printed yet. |
 
 ## Layout
 

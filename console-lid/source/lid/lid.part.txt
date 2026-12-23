@@ -15,7 +15,7 @@ part "Console lid" {
   param top_r: length = 5.6 in 2..6.5 "Rounding along the top edge"
   param corner_rear: length = 6 in 3..10 "Rear corner radius"
   param corner_dash: length = 8 in 3..10 "Dash corner radius"
-  param wall: length = 3.4 in 2..3.5 "Wall thickness"
+  param wall: length = 2.4 in 2..3.5 "Wall thickness"
   // rough: rod place and size are read from the scan and photos.
   param rod_in: length = 7.7 in 6..10 "Rod center in from the hinge face"
   param rod_up: length = 9.5 in 7..13 "Rod center above the lid's edge"
@@ -47,7 +47,10 @@ part "Console lid" {
   param tab_t: length = 2.2 in 1.4..2.8 "Thickness of the springy grip"
   param tab_h: length = 21 in 14..22 "Height of the springy grip"
   param rib_t: length = 5 in 2.4..8 "Rib thickness"
+  param mid_t: length = 6.5 in 2.4..8 "Thickness of the ribs beside the latch"
   param rib_h: length = 16 in 4..16 "Rib depth"
+
+  param strut_t: length = 2.4 in 2..5 "Brace thickness"
 
   let rod_y = width / 2 - rod_in
   let crease = -37
@@ -85,20 +88,45 @@ part "Console lid" {
   let low = rod_up - 3.5
   let rib_shape = formula(x, slot_d, is: polygon([[-far, under(x, far) - rib_h + 3], [-10, under(x, 0) - rib_h], [rod_y - 18, under(x, 0) - rib_h - 1], [rod_y - 9, low], [rod_y + 12, low], [rod_y + 12, 60], [-far, 60]], corner: [0, 20, 12, 3, 0, 0, 0]) & path([-far, 0], line([far, 0]), line([far, end_z(x)]), arc([-far, end_z(x)], through: [0, under(x, 0)])) - circle(d: slot_d, center: [rod_y, rod_up]) - rect(slot_d, 20, center: [rod_y, rod_up - 10]))
 
+  // The hinge wall is a roof while the lid prints on its latch side. This bevel lets its loose edge build up without supports
+  sketch bevel_plan on yz(post_front) { outline = polygon([[37.5, 13.68], [41.1, 7.44], [41.1, 0], [37.5, 0]]) }
+  bevel = cut(bevel_plan, both: true, depth: 400)
+
   // why: the user asked for a grid in place of separate ribs. Beside plain ribs and diagonal braces it held the most for its weight.
   let deep = formula(x, is: hgt(x) - 1.4 - rib_h)
   let across_rib = formula(x, is: [[-40, deep(x)], [40, deep(x)]])
 
   // Five ribs across the lid. They also carry the hinge wall while it prints
   grid_a = rib(across_rib(-53.5), on: yz(-53.5), thickness: rib_t, toward: [0, 1])
-  grid_b = rib(across_rib(-17.5), on: yz(-17.5), thickness: rib_t, toward: [0, 1])
-  grid_c = rib(across_rib(12.9), on: yz(12.9), thickness: rib_t, toward: [0, 1])
+  grid_b = rib(across_rib(-17.5), on: yz(-17.5), thickness: mid_t, toward: [0, 1])
+  grid_c = rib(across_rib(12.1), on: yz(12.1), thickness: mid_t, toward: [0, 1])
   grid_d = rib(across_rib(50.5), on: yz(50.5), thickness: rib_t, toward: [0, 1])
   // The middle one, right under an elbow, slopes away to leave the springy grip room to bend
   grid_mid = rib([[-37.6, hgt(latch_x) - 4], [-15, deep(latch_x)], [40, deep(latch_x)]], on: yz(latch_x), thickness: rib_t, toward: [0, 1])
 
+  // A thicker corner above the springy grip, which takes the bending when it is pressed
+  grip_root = rib([[-41, tab_h - 0.8], [-37.9, tab_h - 0.8], [-37.4, hgt(latch_x) - 6.6], [-35.4, hgt(latch_x) - 4.9], [-18, hgt(latch_x) - 3.9]], on: yz(latch_x), thickness: 27, toward: [0, 1])
+
   // The long rib down the middle, which ties the others together and shares an elbow's load among them
   grid_spine = rib(plot(x, from: -92, to: 89, count: 9, at: [x, deep(x)]), on: xz(0), thickness: rib_t, toward: [0, 1])
+
+  // why: the first grid needed a forest of printed supports under its long rib and the hinge wall. These 45 degree braces grow from the cross ribs and hold both up instead.
+  brace_1 = rib([[0, deep(-53.5) + 0.7], [19.799, deep(-67.5) + 0.7]], on: place(origin: [-53.5, 25.5, 0], z: [0.70711, 0.70711, 0], x: [-0.70711, 0.70711, 0]), thickness: strut_t, toward: [0, 1])
+  brace_2 = rib([[0, deep(-53.5) + 0.7], [38.042, deep(-80.4) + 0.7]], on: place(origin: [-53.5, 12.6, 0], z: [0.70711, 0.70711, 0], x: [-0.70711, 0.70711, 0]), thickness: strut_t, toward: [0, 1])
+  brace_3 = rib([[0, deep(-53.5) + 0.7], [18.243, deep(-40.6) + 0.7]], on: place(origin: [-53.5, 26.6, 0], z: [0.70711, -0.70711, 0], x: [0.70711, 0.70711, 0]), thickness: strut_t, toward: [0, 1])
+  brace_4 = rib([[0, deep(-17.5) + 0.7], [18.243, deep(-30.4) + 0.7]], on: place(origin: [-17.5, 26.6, 0], z: [0.70711, 0.70711, 0], x: [-0.70711, 0.70711, 0]), thickness: strut_t, toward: [0, 1])
+  brace_5 = rib([[0, deep(12.1) + 0.7], [19.233, deep(25.7) + 0.7]], on: place(origin: [12.1, 25.9, 0], z: [0.70711, -0.70711, 0], x: [0.70711, 0.70711, 0]), thickness: strut_t, toward: [0, 1])
+  brace_6 = rib([[0, deep(50.5) + 0.7], [19.233, deep(36.9) + 0.7]], on: place(origin: [50.5, 25.9, 0], z: [0.70711, 0.70711, 0], x: [-0.70711, 0.70711, 0]), thickness: strut_t, toward: [0, 1])
+  brace_7 = rib([[0, deep(50.5) + 0.7], [19.799, deep(64.5) + 0.7]], on: place(origin: [50.5, 25.5, 0], z: [0.70711, -0.70711, 0], x: [0.70711, 0.70711, 0]), thickness: strut_t, toward: [0, 1])
+  brace_8 = rib([[0, deep(50.5) + 0.7], [38.042, deep(77.4) + 0.7]], on: place(origin: [50.5, 12.6, 0], z: [0.70711, -0.70711, 0], x: [0.70711, 0.70711, 0]), thickness: strut_t, toward: [0, 1])
+  brace_9 = rib([[0, deep(-53.5) + 0.7], [19.799, deep(-67.5) + 0.7]], on: place(origin: [-53.5, -15.5, 0], z: [0.70711, 0.70711, 0], x: [-0.70711, 0.70711, 0]), thickness: strut_t, toward: [0, 1])
+  brace_10 = rib([[0, deep(-53.5) + 0.7], [38.042, deep(-80.4) + 0.7]], on: place(origin: [-53.5, -28.4, 0], z: [0.70711, 0.70711, 0], x: [-0.70711, 0.70711, 0]), thickness: strut_t, toward: [0, 1])
+  brace_11 = rib([[0, deep(-53.5) + 0.7], [18.243, deep(-40.6) + 0.7]], on: place(origin: [-53.5, -14.4, 0], z: [0.70711, -0.70711, 0], x: [0.70711, 0.70711, 0]), thickness: strut_t, toward: [0, 1])
+  brace_12 = rib([[0, deep(-17.5) + 0.7], [18.243, deep(-30.4) + 0.7]], on: place(origin: [-17.5, -14.4, 0], z: [0.70711, 0.70711, 0], x: [-0.70711, 0.70711, 0]), thickness: strut_t, toward: [0, 1])
+  brace_13 = rib([[0, deep(12.1) + 0.7], [19.233, deep(25.7) + 0.7]], on: place(origin: [12.1, -15.1, 0], z: [0.70711, -0.70711, 0], x: [0.70711, 0.70711, 0]), thickness: strut_t, toward: [0, 1])
+  brace_14 = rib([[0, deep(50.5) + 0.7], [19.233, deep(36.9) + 0.7]], on: place(origin: [50.5, -15.1, 0], z: [0.70711, 0.70711, 0], x: [-0.70711, 0.70711, 0]), thickness: strut_t, toward: [0, 1])
+  brace_15 = rib([[0, deep(50.5) + 0.7], [19.799, deep(64.5) + 0.7]], on: place(origin: [50.5, -15.5, 0], z: [0.70711, -0.70711, 0], x: [0.70711, 0.70711, 0]), thickness: strut_t, toward: [0, 1])
+  brace_16 = rib([[0, deep(50.5) + 0.7], [38.042, deep(77.4) + 0.7]], on: place(origin: [50.5, -28.4, 0], z: [0.70711, -0.70711, 0], x: [0.70711, 0.70711, 0]), thickness: strut_t, toward: [0, 1])
 
   // Room for the rod and its sleeve under the ribs
   sketch rod_room_plan on yz(post_rear - side_play - 5) { outline = circle(d: sleeve_d + 1.8, center: [rod_y, rod_up]) }
@@ -117,6 +145,10 @@ part "Console lid" {
   rear_step = extrude(rear_sleeve_plan, 2.7, down: true)
   let front_in = front_out + 5
   let rear_in = rear_out - 5
+
+  // The same for the rear corner, behind the post
+  sketch corner_plan on yz(post_rear - side_play) { outline = polygon([[31.6, 26.5], [39.5, 18.8], [39.5, 26.5]]) }
+  corner_fill = extrude(corner_plan, 17.5)
 
   // Room for the rubber rings beside the hinge wall
   sketch ring_room_plan on xy(rod_up + 8) { rooms = repeat(rect(3.4, 4, center: [0, width / 2 - 4.2]), at: [[front_in + 1.7, 0], [rear_in - 1.7, 0]]) }

@@ -1,5 +1,13 @@
 # Console lid changelog
 
+## 0.5.0 (2026-12-23)
+- Reshaped the inside to print with far fewer supports: 45-degree braces now carry the long rib and hinge wall. Estimated area needing support fell from about 3,280 to 170 mm²
+- Outer walls 3.4 to 2.4 mm; the two ribs beside the latch 5 to 6.5 mm; thicker corner above the latch grip
+- Filament 145 to 137 g before supports
+- Estimated margin for a 20 kg elbow went from 2.41x to 2.15x
+- Outside, hinge and latch unchanged
+- Not yet printed
+
 ## 0.4.0 (2026-12-23)
 - Replaced the separate 7 mm ribs with a 5 mm grid: five cross ribs and one long rib
 - Raised print walls from 6 to 9

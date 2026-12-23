@@ -11,9 +11,9 @@
  "partMaterial": "ASA",
  "partMade": {
   "formedBy": "",
-  "others": "d1mlmn12166136261:0wlaq,155qd vhsg4 yxns1 0.0446 8090 0 -1.4 34.5 9.5,ddj9l 624w9 an40t 0.0733 995000 0 -0.2 0 -9.6",
+  "others": "d9az51w2166136261:0wlaq,155qd vhsg4 yxns1 0.0446 8090 0 -1.4 34.5 9.5,ddj9l 624w9 an40t 0.0733 995000 0 -0.2 0 -9.6",
   "touchedWhenRun": [1,1,1,0,1,1],
-  "ranOn": "d1mlmn12166136261z 517158974 1418808409 [0,0,1] 3725034240 54"
+  "ranOn": "d9az51w2166136261z 1628505375 1418808409 [0,0,1] 543323608 67"
  },
  "partBox": [
   [-113.9,-42.2,-7],
@@ -26,14 +26,14 @@
   {
    "name": "Front edges",
    "faces": [
-    "feet flat [0,0,-1] from [-113.9,-42.2,0] to [-14,24.1,0] 0t7z-m3x4-9-36ql-@rkz7"
+    "feet flat [0,0,-1] from [-113.9,-42.2,0] to [-14,24.1,0] 0t7z-m3x4-6-36ql-@rkz7"
    ],
    "rests": true
   },
   {
    "name": "Rear edges",
    "faces": [
-    "feet flat [0,0,-1] from [9.2,-42.2,0] to [112.5,24.1,0] 0t7z-s0yb-8-j1ny-@rkz7"
+    "feet flat [0,0,-1] from [9.2,-42.2,0] to [112.5,24.1,0] 0t7z-s0yb-6-j1ny-@rkz7"
    ],
    "rests": true
   },
