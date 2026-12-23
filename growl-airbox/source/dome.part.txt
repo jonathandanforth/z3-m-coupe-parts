@@ -4,8 +4,8 @@ part "Rubber dome on the car (stand-in)" {
   color "#2f3133"
   bought
   designation "Already on your car"
-  // Drawn from the bay scan
-  sketch dome_half on xz { half = path([0, -26], line([16.5, -26]), line([14, -11]), arc([0, 0], through: [10, -2.4])) }
+  // Height and lip measured with calipers, the curve taken from the caliper photo
+  sketch dome_half on xz { half = path([0, -27.1], line([15.8, -27.1]), line([15.8, -22.8]), line([14.95, -22.8]), line([14, -11]), arc([0, 0], through: [10, -4.05])) }
   dome_at_origin = revolve(dome_half, axis: y)
   frame dome_seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
 }

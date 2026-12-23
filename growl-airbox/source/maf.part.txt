@@ -4,13 +4,13 @@ part "Stock air sensor (stand-in)" {
   color "#8f959c"
   bought
   designation "Your existing MAF sensor"
-  // rough: a stand-in for the car's own sensor, sized from photos
-  sketch lip_plan on xy { outline = circle(d: 82.5) }
-  lip_tube = extrude(lip_plan, 34)
-  sketch flange_plan on xy(32) { outline = circle(d: 96) + rect(26, 112, corner: 4) }
+  // rough: a stand-in for the car's own sensor, its open end measured with calipers
+  sketch lip_plan on xy { outline = circle(d: 79.8) }
+  lip_tube = extrude(lip_plan, 20)
+  sketch flange_plan on xy(18.5) { outline = circle(d: 96) + rect(26, 112, corner: 4) }
   flange_ring = extrude(flange_plan, 7)
-  sketch body_plan on xy(38) { outline = circle(d: 86) + rect(56, 44, center: [0, -34], corner: 5) }
-  housing = extrude(body_plan, 62)
+  sketch body_plan on xy(25) { outline = circle(d: 86) + rect(56, 44, center: [0, -34], corner: 5) }
+  housing = extrude(body_plan, 75)
   sketch bore_plan on xy { bore = circle(d: 75) }
   clear_bore = cut(bore_plan)
   frame rim = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])

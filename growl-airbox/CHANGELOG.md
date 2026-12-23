@@ -1,5 +1,12 @@
 # Growl airbox changelog
 
+## 0.4.0 (2026-12-22)
+- MAF joint now 79.8 mm, from calipers (was 82.5)
+- Coupler trimmed to 42 mm, since the longer one ran into the sensor's flange
+- Dome cup resized and made 6 mm deeper
+- Rounded the outlet's mouth inside the filter
+- Not yet printed
+
 ## 0.3.0 (2026-12-22)
 - Refitted to a scan of the empty bay
 - Lid lowered. The 0.2.0 lid stood 40-70 mm above most of the stock box and could have hit the hood.

@@ -5,12 +5,13 @@ part "Dome leg" {
   made by print(walls: 5, infill: 40)
   or made by print(process: "SLS"), material "PA12"
   use tub = part("tub.part")
-  // rough: the scan puts the dome at about 29 mm wide where the cup grips. Check it with calipers
-  param dome_d: length = 30 in 26..36 "Rubber dome diameter"
+  // From the caliper photo: the lip is 31.6 mm, and the dome just above it about 29.9 mm
+  param dome_d: length = 29.9 in 26..36 "Rubber dome width above its lip"
   let top = tub.bottom
-  sketch cup_plan on xy(-9) { outline = circle(d: dome_d + 6.4) }
+  sketch cup_plan on xy(-15) { outline = circle(d: dome_d + 6.4) }
   // Cup that sits over the rubber dome, like the stock one
-  cup = extrude(cup_plan, 17)
+  // why: it reaches down to the straight part of the dome, which keeps the box from rocking
+  cup = extrude(cup_plan, 23)
   sketch low on xy(6) { outline = circle(d: dome_d + 6) }
   sketch high on xy(top - 8) { outline = rect(26, 26, center: [-2, 0], corner: 6) }
   leg = loft([low, high])
@@ -20,8 +21,10 @@ part "Dome leg" {
   }
   foot = extrude(foot_plan, 9)
   // Socket for the dome
-  sketch socket_plan on xy(1) { socket = circle(d: dome_d + 1) }
+  sketch socket_plan on xy(0) { socket = circle(d: dome_d + 0.8) }
   socket = cut(socket_plan, depth: 20)
+  // Guides the cup over the rubber
+  lead_in = chamfer(edges(cup.start, socket.wall), 1.2)
   frame car = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
   frame dome_top = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
   frame seat_a = place(origin: [-15, -18, top - 9], z: [0, 0, -1])

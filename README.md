@@ -5,6 +5,7 @@
 | Part | Revision | Status |
 |---|---|---|
 | [Console lid](console-lid/) | 0.4.0 | Fit checked with a printed test frame. This revision has not been printed yet. |
+| [Growl airbox](growl-airbox/) | 0.4.0 | In progress. Sized from scans and calipers. Nothing printed yet. |
 
 ## Layout
 

@@ -28,8 +28,8 @@
  ],
  "before": [
   {
-   "title": "Check four sizes on the car",
-   "note": "This design is fitted to your scans of the stock box and the empty bay, which should be good to about {4 mm as length} around the mounts. With calipers, measure the outside of the air sensor's open end (drawn {outlet.pipe_d as length}), the outside of the funnel tip (drawn {79 mm as length}), the rubber dome where the cup grips (drawn {leg.dome_d - 1 mm as length}) and the width of the slot in the side tab (drawn {8.5 mm as length}). Change the sizes here to match before you print."
+   "title": "Check the side tab",
+   "note": "The air sensor, funnel tip and rubber dome are drawn from your caliper numbers. Still to measure: the width of the slot in the side tab (drawn {8.5 mm as length}, and it must be wider than the {6 mm as length} bolt) and the thickness of its metal (drawn {1.5 mm as length}). The mounts' positions come from the bay scan, which should be good to about {4 mm as length}."
   },
   {
    "title": "Check that the hood clears",
@@ -338,7 +338,7 @@
   },
   {
    "title": "Join it to your air sensor",
-   "note": "Slide the coupler and both clamps onto the outlet, then onto the sensor. Don't touch the element inside. The sensor's arrow points at the engine. Tighten both clamps.",
+   "note": "Trim the coupler to {coupler.length as length}. Slide it and both clamps onto the outlet, then onto the sensor's lip. It should stop just short of the sensor's flange, with the clamp fully on the lip and not on the flange. Don't touch the element inside. The sensor's arrow points at the engine. Tighten both clamps.",
    "moves": [
     {
      "add": "hose_clamps",

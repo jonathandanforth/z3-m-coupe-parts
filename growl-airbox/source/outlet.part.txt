@@ -4,8 +4,8 @@ part "Outlet adapter" {
   color "#5a5d62"
   made by print(walls: 4, infill: 30)
   use tub = part("tub.part")
-  // Measured at 82.6 mm in the bay scan, to be checked with calipers
-  param pipe_d: length = 82.5 in 74..90 "Outlet pipe diameter"
+  // Matches the air sensor, measured with calipers
+  param pipe_d: length = 79.8 in 74..90 "Outlet pipe diameter"
   param neck_d: length = 76.2 in 70..84 "Filter neck diameter"
   param bore: length = 69 in 60..78 "Bore"
   param gap: length = 6 in 4..12 "Gap to the air sensor"
@@ -28,6 +28,8 @@ part "Outlet adapter" {
   plate = extrude(plate_plan, 8, down: true)
   // One smooth bore, so no unfiltered air can slip in at a joint
   passage = cut(along: [at_sensor(gap - 5), b, on_neck(53)], d: bore, bend: 55)
+  // Rounds the mouth inside the filter, since the stock outlet flares there too
+  soft_mouth = fillet(edges(passage, neck.end), 2.4)
   screws = hole(plate.back, at: [[88, 206], [-11, 206], [88, 278], [-11, 278]], d: 5.5)
   frame car = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
   frame screw_seats = axis(screws, at: plate.back)
