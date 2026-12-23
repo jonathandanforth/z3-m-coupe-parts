@@ -46,3 +46,13 @@ Order from: worked out from the parts diagram, not from a BMW procedure. Confirm
 |---|---|---|---|
 | OEM copy | not started | `cad/` | `print/` |
 | Alternative | none yet | | |
+
+### Already published elsewhere
+
+| Model | Site | Cost | Match | License |
+|---|---|---|---|---|
+| [BMW Z3 M HOOD VENT GRILLE (body and arrow)](https://cults3d.com/en/3d-model/art/bmw-z3-m-hood-vent-grille-body-and-arrow) | Cults | Not checked | Likely | Not checked |
+
+- **BMW Z3 M HOOD VENT GRILLE (body and arrow):** Titled as a hood vent. The M Coupe vent is in the fender, so check the pictures.
+
+None of these has been downloaded, measured or test fitted for this project. Check the license before using or changing one.

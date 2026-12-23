@@ -46,3 +46,13 @@ It stops a short circuit. It must cover all bare metal and stay on by itself. Us
 |---|---|---|---|
 | OEM copy | not started | `cad/` | `print/` |
 | Alternative | none yet | | |
+
+### Already published elsewhere
+
+| Model | Site | Cost | Match | License |
+|---|---|---|---|---|
+| [BMW E36 Z3 remote battery terminal cover](https://www.printables.com/model/679615-bmw-e36-z3-remote-battery-terminal-cover) | Printables | Free | Unclear | Not checked |
+
+- **BMW E36 Z3 remote battery terminal cover:** May cover the jump-start post, not the battery. Also on [Thingiverse](https://www.thingiverse.com/thing:5471657).
+
+None of these has been downloaded, measured or test fitted for this project. Check the license before using or changing one.

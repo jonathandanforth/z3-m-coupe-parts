@@ -54,3 +54,13 @@ Order from: BMW repair instruction 51 43 150 ([M Coupe repair instructions](http
 |---|---|---|---|
 | OEM copy | not started | `cad/` | `print/` |
 | Alternative | none yet | | |
+
+### Already published elsewhere
+
+| Model | Site | Cost | Match | License |
+|---|---|---|---|---|
+| [Z3 coupe / M coupe seat belt adjuster trim cover](https://www.yeggi.com/q/bmw+z3/) | Thingiverse, through Yeggi | Free | One piece of it | Not checked |
+
+- **Z3 coupe / M coupe seat belt adjuster trim cover:** Appears to cover only the belt height adjuster. The link is the Yeggi search it was found in.
+
+None of these has been downloaded, measured or test fitted for this project. Check the license before using or changing one.

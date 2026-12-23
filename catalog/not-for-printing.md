@@ -19,6 +19,12 @@ Parts looked at and left out of the catalog.
 | Oil filler cap | 11121405452 | Hot oil, and must seal. |
 | Ashtray | 51168144796, 51168144795 | Hot ash. |
 
+## Roadster only
+
+| Part | BMW number | Why |
+|---|---|---|
+| Soft top frame cap | 51718401844 | Belongs to the convertible top, going by the [published model](https://www.thingiverse.com/thing:6870519), and is not in the M Coupe diagrams read. |
+
 ## Too large, or the wrong material
 
 | Part | BMW number | Why |

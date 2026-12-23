@@ -63,3 +63,14 @@ One adjustable model can cover all the round sizes.
 |---|---|---|---|
 | OEM copy | not started | `cad/` | `print/` |
 | Alternative | none yet | | |
+
+### Already published elsewhere
+
+| Model | Site | Cost | Match | License |
+|---|---|---|---|---|
+| [25mm sheet metal hole plug](https://www.printables.com/model/548031-25mm-sheet-metal-hole-plug) | Printables | Free | 25 mm size only | Not checked |
+| [BMW Z3 Floor Plug](https://www.stlfinder.com/model/bmw-z3-floor-plug/5999378?q=bmw+z3) | Printables, through STLFinder | Free | Size unknown | Not checked |
+
+- **25mm sheet metal hole plug:** Generic, not made for BMW.
+
+None of these has been downloaded, measured or test fitted for this project. Check the license before using or changing one.

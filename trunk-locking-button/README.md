@@ -44,3 +44,13 @@ Order from: worked out from the parts diagram, not from a BMW procedure. Confirm
 |---|---|---|---|
 | OEM copy | not started | `cad/` | `print/` |
 | Alternative | none yet | | |
+
+### Already published elsewhere
+
+| Model | Site | Cost | Match | License |
+|---|---|---|---|---|
+| [BMW Z3 Coupe / M Coupe Trunk Push Pin](https://www.thingiverse.com/thing:6591386) | Thingiverse | Free | Likely | Not checked |
+
+- **BMW Z3 Coupe / M Coupe Trunk Push Pin:** Made for this body style. Its title has no BMW number, so compare it with an original button.
+
+None of these has been downloaded, measured or test fitted for this project. Check the license before using or changing one.

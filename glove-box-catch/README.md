@@ -46,3 +46,15 @@ Order from: worked out from the parts diagram, not from a BMW procedure. Confirm
 |---|---|---|---|
 | OEM copy | not started | `cad/` | `print/` |
 | Alternative | none yet | | |
+
+### Already published elsewhere
+
+| Model | Site | Cost | Match | License |
+|---|---|---|---|---|
+| [BMW Z3 Glovebox Strike Plate](https://www.stlfinder.com/model/bmw-z3-glovebox-stirke-plate/5905996?q=bmw+z3) | Printables, through STLFinder | Free | Likely | Not checked |
+| [Glove Box Latch components for BMW vehicles](https://www.thingiverse.com/thing:798715) | Thingiverse | Free | Unclear | Not checked |
+
+- **BMW Z3 Glovebox Strike Plate:** Compare with the four catch pieces.
+- **Glove Box Latch components for BMW vehicles:** The title does not say which BMW.
+
+None of these has been downloaded, measured or test fitted for this project. Check the license before using or changing one.

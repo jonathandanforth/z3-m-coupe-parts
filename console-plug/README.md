@@ -1,6 +1,6 @@
-# Console plug
+# Console switch blank, small
 
-Blanking plug in the console.
+Blank cap for an unused switch opening in the center console.
 
 **Status:** not started. No model, not measured.
 
@@ -42,3 +42,13 @@ Order from: worked out from the parts diagram, not from a BMW procedure. Confirm
 |---|---|---|---|
 | OEM copy | not started | `cad/` | `print/` |
 | Alternative | none yet | | |
+
+### Already published elsewhere
+
+| Model | Site | Cost | Match | License |
+|---|---|---|---|---|
+| [Centre Console Switch Blank Trim Cap](https://www.thingiverse.com/thing:2447630) | Thingiverse | Free | Likely | Not checked |
+
+- **Centre Console Switch Blank Trim Cap:** The title has no BMW number. A printed part sold on Etsy under 51168400712 has the same description.
+
+None of these has been downloaded, measured or test fitted for this project. Check the license before using or changing one.

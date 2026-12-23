@@ -1,6 +1,6 @@
-# Console cover
+# Console switch blank, large
 
-Cover in the console trim diagram.
+Blank cover for an unused switch opening in the center console.
 
 **Status:** not started. No model, not measured.
 
@@ -21,15 +21,14 @@ No published sizes were found. To measure:
 - [ ] Size of the hole or recess it fits
 - [ ] Leg or tab length, thickness and catch depth
 - [ ] Thickness of the material it grips
-- [ ] Exact location
 
 Label every size `measured`, `scanned`, `catalog` or `estimated`.
 
 ## Installation
 
-1. Order is to be confirmed at the car.
+1. Presses into the console trim last.
 
-Order from: no procedure was found.
+Order from: worked out from the parts diagram, not from a BMW procedure. Confirm at the car.
 
 ## Printing
 
@@ -43,3 +42,11 @@ Order from: no procedure was found.
 |---|---|---|---|
 | OEM copy | not started | `cad/` | `print/` |
 | Alternative | none yet | | |
+
+### Already published elsewhere
+
+| Model | Site | Cost | Match | License |
+|---|---|---|---|---|
+| [Center Console Switch Blank Trim Cover 51.16-2 492 136](https://www.thingiverse.com/thing:2481694) | Thingiverse | Free | Same BMW number | Not checked |
+
+None of these has been downloaded, measured or test fitted for this project. Check the license before using or changing one.

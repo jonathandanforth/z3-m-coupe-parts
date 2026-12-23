@@ -51,3 +51,15 @@ Also made in other interior colors as 51162491397 to 51162491401.
 |---|---|---|---|
 | OEM copy | not started | `cad/` | `print/` |
 | Alternative | none yet | | |
+
+### Already published elsewhere
+
+| Model | Site | Cost | Match | License |
+|---|---|---|---|---|
+| [BMW Z3 - M Style Centre Console Lower Trim Piece](https://www.crealitycloud.com/model-detail/bmw-z3m-style-centre-console-lower-trim-piece) | Creality Cloud | Free | Likely | Not checked |
+| [BMW z3 m center console shift trim LHD](https://cults3d.com/en/3d-model/various/bmw-z3-m-center-console-shift-trim-lhd) | Cults | Paid | Likely | Not checked |
+
+- **BMW Z3 - M Style Centre Console Lower Trim Piece:** Probably made to give a regular Z3 the M look, so check it against an M console.
+- **BMW z3 m center console shift trim LHD:** Left-hand drive.
+
+None of these has been downloaded, measured or test fitted for this project. Check the license before using or changing one.

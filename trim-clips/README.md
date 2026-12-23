@@ -63,3 +63,14 @@ New BMW clips are cheap and hold better than prints. The sizes matter more: ever
 |---|---|---|---|
 | OEM copy | not started | `cad/` | `print/` |
 | Alternative | none yet | | |
+
+### Already published elsewhere
+
+| Model | Site | Cost | Match | License |
+|---|---|---|---|---|
+| [Door Sill Panel Clip for BMW vehicle](https://www.thingiverse.com/thing:2201864) | Thingiverse | Free | Unclear | Not checked |
+| [Trim Clips for BMW](https://www.thingiverse.com/thing:4598343) | Thingiverse | Free | Unclear | Not checked |
+
+- **Door Sill Panel Clip for BMW vehicle:** Compare with the 14.1 and 14.85 mm sill clips.
+
+None of these has been downloaded, measured or test fitted for this project. Check the license before using or changing one.

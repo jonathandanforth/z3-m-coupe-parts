@@ -48,3 +48,16 @@ Two versions by build date. Check the date on the door jamb.
 |---|---|---|---|
 | OEM copy | not started | `cad/` | `print/` |
 | Alternative | none yet | | |
+
+### Already published elsewhere
+
+| Model | Site | Cost | Match | License |
+|---|---|---|---|---|
+| [BMW Z3 center console with two cup holders](https://makerworld.com/en/models/1129209-bmw-z3-cub-holder-center-console) | MakerWorld | Free | Alternative | CC BY-NC-SA 4.0 |
+| [BMW E36 Z3 Cup Holder](https://makerworld.com/en/models/2388879-bmw-e36-z3-cup-holder) | MakerWorld | Free | Alternative | No sharing of files or prints, or of changed versions |
+| [BMW Z3 cup holder](https://www.thingiverse.com/thing:4948918) | Thingiverse | Free | Alternative | Not checked |
+
+- **BMW Z3 center console with two cup holders:** Replaces more than the cup holder. Also on [Printables](https://www.printables.com/model/748910-bmw-z3-center-console).
+- **BMW E36 Z3 Cup Holder:** Listed for the 1997 to 2002 Z3. No reviews yet.
+
+None of these has been downloaded, measured or test fitted for this project. Check the license before using or changing one.

@@ -31,7 +31,7 @@ Label every size `measured`, `scanned`, `catalog` or `estimated`.
 
 ## Installation
 
-1. Fit the clips to the roof first, press the strip on, then the [roof seal end cap](../roof-seal-end-cap/).
+1. Fit the clips to the roof first, press the strip on.
 
 Order from: worked out from the parts diagram, not from a BMW procedure. Confirm at the car.
 

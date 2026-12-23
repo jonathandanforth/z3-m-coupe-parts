@@ -8,6 +8,7 @@ Non-metal parts of the 1999 BMW M Coupe (US, S52) that could reasonably be 3D pr
 - **Possible:** probably longer than the 256 mm bed, or a visible surface that needs finishing.
 - Suitability is a judgment made before measuring.
 - Almost no sizes are published for these parts. Anything unmeasured is a checklist in the part's folder, never a guess.
+- Models other people have published are in [existing-models.md](existing-models.md). Look there before starting a part.
 - Parts that should not be printed are in [not-for-printing.md](not-for-printing.md).
 
 ## OEM parts with alternatives
@@ -131,10 +132,10 @@ This is the reverse of the removal order in the [BMW repair instructions](https:
 | [Front console tray](../console-tray-front/) | 51168119624 | 1 | Good | Not started |
 | [Rear console tray](../console-tray-rear/) | 51168399088 | 1 | Good | Not started |
 | [Console tray frame](../console-tray-frame/) | 51168399321, 51168398836 +1 more | 1 each | Good | Not started |
-| [Console plug](../console-plug/) | 51168400712 | 1 | Good | Not started |
+| [Console switch blank, small](../console-plug/) | 51168400712 | 1 | Good | Not started |
 | [Shifter surround](../shifter-surround/) | 51162491396, 51168411423 | 1 | Good | Not started |
 | [Shifter covering insert](../shifter-insert/) | 25112491560 | 1 | Good | Not started |
-| [Console cover](../console-cover/) | 51162492136 | 1 | Good | Not started |
+| [Console switch blank, large](../console-cover/) | 51162492136 | 1 | Good | Not started |
 
 ### Doors, sills and roof
 
@@ -163,7 +164,7 @@ This is the reverse of the removal order in the [BMW repair instructions](https:
 | [Kidney grille](../kidney-grille/) | 51138397503, 51138397504 +2 more | 1 per side | Possible | Not started |
 | [Side fender grille](../fender-grille/) | 51132492949, 51132492950 | 1 per side | Good | Not started |
 | [Roof edge cover](../roof-rail-cover/) | 51138399291, 51138399292 +2 more | 1 per side | Possible | Not started |
-| [Roof seal end cap](../roof-seal-end-cap/) | 51718401844 | to be confirmed | Good | Not started |
+| [Spoiler sliding piece](../spoiler-sliding-piece/) | 51718407091 | to be confirmed | Good | Not started |
 | [Rear side window covering](../rear-side-window-cover/) | 51368399227, 51368399228 | 1 per side | Possible | Not started |
 | [Primed body cover](../body-trim-cover-primed/) | 51138412853, 51138412854 | 1 per side | Good | Not started |
 | [Windshield cowl cover](../cowl-cover/) | 51318397500, 51318413095 | 1 | Possible | Not started |

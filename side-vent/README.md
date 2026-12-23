@@ -45,3 +45,13 @@ Order from: no procedure was found.
 |---|---|---|---|
 | OEM copy | not started | `cad/` | `print/` |
 | Alternative | none yet | | |
+
+### Already published elsewhere
+
+| Model | Site | Cost | Match | License |
+|---|---|---|---|---|
+| [2001 BMW Z3 Passenger Side Vent](https://www.printables.com/model/227125-2001-bmw-z3-passenger-side-vent) | Printables | Free | Likely | None shown on the page |
+
+- **2001 BMW Z3 Passenger Side Vent:** Right side only. No reviews or photos of it fitted. Its settings are for PLA, so reprint in ASA.
+
+None of these has been downloaded, measured or test fitted for this project. Check the license before using or changing one.

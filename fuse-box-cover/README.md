@@ -47,3 +47,13 @@ Must keep water off the fuses. Reuse the original gasket.
 |---|---|---|---|
 | OEM copy | not started | `cad/` | `print/` |
 | Alternative | none yet | | |
+
+### Already published elsewhere
+
+| Model | Site | Cost | Match | License |
+|---|---|---|---|---|
+| [BMW E36 Relay Fuse Box Cover Lid](https://cults3d.com/en/3d-model/gadget/bmw-e36-tapa-fusibles-fuse-box-cover-lid) | Cults | Not checked | Unclear | Not checked |
+
+- **BMW E36 Relay Fuse Box Cover Lid:** Made for the regular E36.
+
+None of these has been downloaded, measured or test fitted for this project. Check the license before using or changing one.

@@ -42,3 +42,13 @@ Order from: worked out from the parts diagram, not from a BMW procedure. Confirm
 |---|---|---|---|
 | OEM copy | not started | `cad/` | `print/` |
 | Alternative | none yet | | |
+
+### Already published elsewhere
+
+| Model | Site | Cost | Match | License |
+|---|---|---|---|---|
+| [BMW E36 windshield wiper arm nut cover cap](https://cults3d.com/en/3d-model/various/bmw-e36-318-323-325-328-m3-windshield-wiper-arm-nut-cover-cap) | Cults | Not checked | Unclear | Not checked |
+
+- **BMW E36 windshield wiper arm nut cover cap:** Made for the regular E36.
+
+None of these has been downloaded, measured or test fitted for this project. Check the license before using or changing one.
