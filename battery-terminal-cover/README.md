@@ -1,0 +1,48 @@
+# Battery positive terminal cover
+
+Cover over the positive battery terminal.
+
+**Status:** not started. No model, not measured.
+
+## BMW part numbers
+
+| Number | Version |
+|---|---|
+| 61211385139 | one version |
+
+- **Used per car:** 1
+- **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_electrical_system/battery.html)
+
+## Dimensions
+
+No published sizes were found. To measure:
+
+- [ ] Overall length, width and height
+- [ ] Size of the hole or recess it fits
+- [ ] Leg or tab length, thickness and catch depth
+- [ ] Thickness of the material it grips
+
+Label every size `measured`, `scanned`, `catalog` or `estimated`.
+
+## Installation
+
+1. Disconnect the negative terminal first. Fit the cover after the cable clamp is tight.
+
+Order from: worked out from the parts diagram, not from a BMW procedure. Confirm at the car.
+
+## Printing
+
+- **Suitability:** good candidate (judgment, before measuring)
+- **Material:** ASA. PETG for test fits only, no PLA.
+- **Printer:** 256 mm bed. Split the part if it is longer.
+
+## Watch for
+
+It stops a short circuit. It must cover all bare metal and stay on by itself. Use an unfilled material, never carbon fiber.
+
+## Models
+
+| Version | Model | CAD | Print file |
+|---|---|---|---|
+| OEM copy | not started | `cad/` | `print/` |
+| Alternative | none yet | | |

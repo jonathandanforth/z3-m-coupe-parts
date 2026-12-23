@@ -1,0 +1,65 @@
+# Body blind plugs
+
+Plugs that close holes in the body. Sizes are the hole in the body.
+
+**Status:** not started. No model, not measured.
+
+## BMW part numbers
+
+| Number | Version |
+|---|---|
+| 51711904603 | 6 mm |
+| 51711911299 | 6.9 mm |
+| 51718110199 | 12 mm |
+| 33111236826 | 14 mm |
+| 51718170298 | 15 mm |
+| 51711964810 | 20 mm |
+| 07147140850 | 20 mm |
+| 51711801066 | 20 mm |
+| 51718174490 | 20 mm |
+| 51718126605 | 25 mm |
+| 07147140849 | 35 mm |
+| 51211975404 | 24 x 12 mm |
+| 51711872829 | 30 x 36 mm |
+| 51711852763 | 20 x 50 mm |
+| 51718150840 | locking plug, 132 mm |
+
+- **Used per car:** varies
+- **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/sealing_cap_plug.html)
+
+## Dimensions
+
+| Size | Value | From |
+|---|---|---|
+| Hole sizes | listed with each number | catalog |
+
+Still to measure:
+
+- [ ] Head diameter and thickness
+- [ ] Groove depth and width
+- [ ] Sheet-metal thickness
+
+Label every size `measured`, `scanned`, `catalog` or `estimated`.
+
+## Installation
+
+1. Clean the hole, press in, and seal underbody plugs against water.
+
+Order from: worked out from the parts diagram, not from a BMW procedure. Confirm at the car.
+
+## Printing
+
+- **Suitability:** good candidate (judgment, before measuring)
+- **Material:** TPU for a sealing plug, ASA for a dry cosmetic one.
+- **Printer:** 256 mm bed. Split the part if it is longer.
+
+## Watch for
+
+One adjustable model can cover all the round sizes.
+
+## Models
+
+| Version | Model | CAD | Print file |
+|---|---|---|---|
+| OEM copy | not started | `cad/` | `print/` |
+| Alternative | none yet | | |

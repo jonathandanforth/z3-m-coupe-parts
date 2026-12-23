@@ -1,0 +1,45 @@
+# Tailgate trim insert
+
+Insert that covers fixings in the lower tailgate panel.
+
+**Status:** not started. No model, not measured.
+
+## BMW part numbers
+
+| Number | Version |
+|---|---|
+| 51498407096 | black |
+| 51498407097 | beige |
+
+- **Used per car:** 1
+- **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/trim_panel_rear_trunk_trunk_lid.html)
+
+## Dimensions
+
+No published sizes were found. To measure:
+
+- [ ] Overall length, width and height
+- [ ] Size of the hole or recess it fits
+- [ ] Leg or tab length, thickness and catch depth
+- [ ] Thickness of the material it grips
+
+Label every size `measured`, `scanned`, `catalog` or `estimated`.
+
+## Installation
+
+1. Fits after the [tailgate lower trim panel](../tailgate-lower-panel/). It comes out first on removal.
+
+Order from: BMW repair instruction 51 49 512 ([M Coupe repair instructions](https://workshop-manuals.com/bmw/3_series_e36/m_coupe_s52_coupe/2_repair_instructions/51__body_equipment_(coupe)/)). Confirm at the car.
+
+## Printing
+
+- **Suitability:** good candidate (judgment, before measuring)
+- **Material:** ASA. PETG for test fits only, no PLA.
+- **Printer:** 256 mm bed. Split the part if it is longer.
+
+## Models
+
+| Version | Model | CAD | Print file |
+|---|---|---|---|
+| OEM copy | not started | `cad/` | `print/` |
+| Alternative | none yet | | |

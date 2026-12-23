@@ -16,6 +16,8 @@ Each part has its own folder:
 - `reference/`: photos and scans the part was measured from
 - `CHANGELOG.md`: what changed in each revision
 
+Parts that have not been started yet have the same folders, empty, and a README with the BMW numbers, the sizes to measure and the install order. See the [parts catalog](catalog/) for the full list.
+
 ## Revisions
 
 Each part is versioned on its own, and releases are tagged like `console-lid-v0.4.0`.
