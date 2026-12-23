@@ -1,0 +1,28 @@
+partdown 2
+part "Cone air filter" {
+  material "Cotton and rubber" (density: 0.0003 g/mm3)
+  color "#b8483c"
+  bought
+  designation "3 in neck, about 5 in base, 4 in top, 4 in tall"
+  param inner_d: length = 76.2 in 70..90 "Neck bore"
+  param tall: length = 98 in 80..130 "Pleated height"
+  let n = 44
+  let low_star = formula(rr, is: polygon(plot(t, from: 0, to: 87, count: 88, at: [(rr - 5 * (t / 2 - floor(t / 2)) * 2) * cos(t * 180 deg / 44), (rr - 5 * (t / 2 - floor(t / 2)) * 2) * sin(t * 180 deg / 44)])))
+  sketch neck_plan on xy { outline = circle(d: inner_d + 9) - circle(d: inner_d) }
+  neck = extrude(neck_plan, 26)
+  sketch base_plan on xy(20) { outline = circle(d: 127) - circle(d: inner_d) }
+  base_ring = extrude(base_plan, 10)
+  sketch low on xy(29) { outline = low_star(61) }
+  sketch high on xy(20 + tall) { outline = low_star(49) }
+  pleats = loft([low, high])
+  sketch cap_plan on xy(19 + tall) { outline = circle(d: 102) }
+  cap = extrude(cap_plan, 7)
+  soft_cap = fillet(edges(cap.end), 3)
+  sketch inside_plan on xz { half = polygon([[0, 10], [inner_d / 2, 10], [inner_d / 2, 32], [34, tall + 12], [0, tall + 12]]) }
+  inside = cut(inside_plan, axis: y)
+  color neck "#3f4247"
+  color base_ring "#5a5d62"
+  color cap "#5a5d62"
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame clamp_seat = place(origin: [0, 0, 5], z: [0, 0, 1], x: [1, 0, 0])
+}

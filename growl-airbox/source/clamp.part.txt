@@ -1,0 +1,14 @@
+partdown 2
+part "Hose clamp" {
+  material "304 stainless"
+  color "#b9bec4"
+  bought
+  designation "Worm-drive hose clamp, 78 to 98 mm"
+  sketch plan on xy {
+    band = circle(d: 87) - circle(d: 85.3)
+    screw_box = rect(16, 9, center: [0, 47.4], corner: 1)
+    outline = band + screw_box
+  }
+  strap = extrude(plan, 11)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,35 @@
+partdown 2
+part "Airbox lid" {
+  material "ASA" (density: 0.00107 g/mm3)
+  color "#5a5d62"
+  made by print(walls: 4, infill: 30)
+  or made by layup, material "Carbon fiber"
+  use tub = part("tub.part")
+  param thick: length = 4 in 3..6 "Top thickness"
+  param rise: length = 20 in 18..30 "Lid height"
+  let w = tub.width + 30
+  let d = tub.depth + 30
+
+  sketch plan on xy { outline = rect(w, d, corner: 43) }
+  // One solid slab with a broad sloped edge
+  slab = extrude(plan, rise)
+  slope = chamfer(edges(slab.top, slab.sides), 15)
+  // Hollow underneath adds air volume
+  sketch hollow_plan on slab.bottom { outline = rect(tub.width - 2 * tub.wall, tub.depth - 2 * tub.wall, corner: 24) }
+  hollow = cut(hollow_plan, depth: rise - thick)
+  // Ribs inside stop the flat top drumming
+  sketch rib_plan on xy(rise - thick - 9) { bars = repeat(rect(4, tub.depth - 4), at: row(from: [-54, 0], to: [54, 0], count: 4)) }
+  ribs = extrude(rib_plan, 10)
+  // Shallow grooves give the top its ribbed look
+  sketch groove_plan on slab.top { grooves = repeat(slot(from: [0, -46], to: [0, 80], width: 9), at: row(from: [-72, 0], to: [72, 0], count: 7)) }
+  grooves = cut(groove_plan, depth: 1)
+  sketch label on slab.top { words = text("S52", height: 16, font: bold, at: [0, -79], align: center) }
+  lettering = cut(label, depth: 1)
+  // Screw holes sunk into the sloped edge
+  sketch head_plan on xy(rise) { heads = repeat(circle(d: 10.5), at: mirrored([[tub.width / 2 + 7.5, 42], [42, tub.depth / 2 + 7.5]], across: both)) }
+  head_pockets = cut(head_plan, depth: rise - 5)
+  lid_screws = hole(slab.bottom, at: mirrored([[tub.width / 2 + 7.5, 42], [42, tub.depth / 2 + 7.5]], across: both), d: 5.5)
+  frame rim = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame screw_seats = axis(lid_screws, at: head_pockets.floor)
+  frame print_bed = place(slab.top, at: [0, 0])
+}

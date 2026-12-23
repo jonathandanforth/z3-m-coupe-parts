@@ -1,0 +1,10 @@
+partdown 2
+part "M5 heat-set insert" {
+  material "360 brass"
+  color "#c9a24a"
+  bought
+  designation "M5 heat-set insert, 7 mm long, 6.4 mm hole"
+  sketch plan on xy { outline = circle(d: 6.4) - circle(d: 5.02) }
+  sleeve = extrude(plan, 7, down: true)
+  frame top = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

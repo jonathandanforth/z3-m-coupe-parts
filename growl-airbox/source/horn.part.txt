@@ -1,0 +1,29 @@
+partdown 2
+part "Bellmouth horn" {
+  material "ASA" (density: 0.00107 g/mm3)
+  color "#5a5d62"
+  made by print(walls: 4, infill: 30)
+  or made by print(process: "SLS"), material "PA12"
+  use tub = part("tub.part")
+  param length: length = 86 in 50..140 "Horn length"
+  param wall: length = 3.5 in 2.5..5 "Wall thickness"
+  let r = tub.port_d / 2
+  let flare = 20
+
+  sketch flange_plan on xy { outline = circle(d: 132) - circle(r: r) }
+  // Flange that clamps to the front wall
+  flange_ring = extrude(flange_plan, 6)
+  // Smooth flare lets air in cleanly, with a 45 degree back so it prints without supports
+  sketch profile on xz {
+    half = path([r, 0], line([r + wall, 0]), line([r + wall, length - flare - 6.5]), line([r + flare + 3, length - 3]), line([r + flare + 3, length]), line([r + flare, length]), arc([r, length - flare], center: [r + flare, length - flare], way: ccw))
+  }
+  horn = revolve(profile, axis: y)
+  // Gussets between the screws
+  sketch gusset_side on xz { tri = polygon([[r + 1, 3], [r + 15, 3], [r + 15, 8], [r + 1, 34]]) }
+  gusset = extrude(gusset_side, 5, both: true)
+  gussets = spin(gusset, count: 6, about: z)
+  bolt_holes = hole(flange_ring.end, at: ring(center: [0, 0], d: 118, count: 6, start: 30 deg), d: 5.5)
+  frame base = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame bolts = axis(bolt_holes, at: flange_ring.end)
+  frame print_bed = place(origin: [0, 0, 0], z: [0, 0, -1])
+}

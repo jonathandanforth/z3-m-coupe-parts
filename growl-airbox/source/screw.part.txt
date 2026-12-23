@@ -1,0 +1,16 @@
+partdown 2
+part "M5 button screw" {
+  material "304 stainless"
+  color "#c3c8ce"
+  bought
+  designation "ISO 7380 M5 x {length}"
+  param length: length = 16 in 8..30 "Length"
+  sketch head_plan on xy { head = circle(d: 9.5) }
+  head = extrude(head_plan, 2.75)
+  dome = fillet(edges(head.end), 1.6)
+  sketch shank_plan on xy { shank = circle(d: 5) }
+  shank = extrude(shank_plan, length, down: true)
+  sketch key_plan on xy(2.75) { key = ngon(6, across: 3) }
+  key = cut(key_plan, depth: 1.6)
+  frame under_head = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

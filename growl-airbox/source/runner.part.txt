@@ -1,0 +1,23 @@
+partdown 2
+part "Tuning runner" {
+  material "ASA" (density: 0.00107 g/mm3)
+  color "#d97a2b"
+  made by print(walls: 4, infill: 30)
+  or made by print(process: "SLS"), material "PA12"
+  use tub = part("tub.part")
+  // Swap this part for a shorter or longer one to move the growl
+  param length: length = 30 in 12..60 "Runner length"
+  param wall: length = 3.5 in 2.5..5 "Wall thickness"
+  let r = tub.port_d / 2
+  sketch flange_plan on xy { outline = circle(d: 132) - circle(r: r) }
+  // Flange inside the box that holds the inserts
+  flange_ring = extrude(flange_plan, 10)
+  sketch tube_plan on xy { outline = circle(r: r + wall) - circle(r: r) }
+  // Length added inside the box
+  pipe = extrude(tube_plan, length)
+  soft_end = fillet(edges(pipe.end), 1.5)
+  inserts = hole(flange_ring.start, at: ring(center: [0, 0], d: 118, count: 6, start: 30 deg), d: 6.4, depth: 7.5)
+  frame base = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame insert_tops = axis(inserts, at: flange_ring.start)
+  frame print_bed = place(origin: [0, 0, 0], z: [0, 0, -1])
+}

@@ -1,0 +1,12 @@
+partdown 2
+part "Lid seal cord" {
+  material "Silicone" (density: 0.00115 g/mm3)
+  color "#8a4a3a"
+  bought
+  designation "3 mm silicone cord, about 800 mm"
+  use tub = part("tub.part")
+  // Drawn squeezed, as it sits under the lid
+  sketch plan on xy { outline = rect(tub.width + 4.07, tub.depth + 4.07, corner: 30.035) - rect(tub.width - 2.07, tub.depth - 2.07, corner: 26.965) }
+  cord = extrude(plan, 2.3)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}
