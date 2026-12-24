@@ -41,6 +41,8 @@ Order from: BMW repair instruction 51 47 151 ([M Coupe repair instructions](http
 
 Print only the cap. The lashing eye itself carries cargo loads and stays original.
 
+The photos of the car show three: one on each side and one at the rear edge.
+
 ## Models
 
 | Version | Model | CAD | Print file |

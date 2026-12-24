@@ -51,6 +51,10 @@ Order from: no procedure was found.
 - **Material:** ASA. PETG for test fits only, no PLA.
 - **Printer:** 256 mm bed. Split the part if it is longer.
 
+## Watch for
+
+Removed from the [reference car](../catalog/reference-car.md), so there is no neighboring trim in place to check the gaps against.
+
 ## Models
 
 | Version | Model | CAD | Print file |

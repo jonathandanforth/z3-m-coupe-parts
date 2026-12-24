@@ -37,6 +37,10 @@ Order from: worked out from the parts diagram, not from a BMW procedure. Confirm
 - **Material:** ASA. PETG for test fits only, no PLA.
 - **Printer:** 256 mm bed. Split the part if it is longer.
 
+## Watch for
+
+The photos of the car seem to show six square outlines on the sill, but BMW lists four caps. Check which ones lift out.
+
 ## Models
 
 | Version | Model | CAD | Print file |

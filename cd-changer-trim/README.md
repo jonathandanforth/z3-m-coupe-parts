@@ -16,7 +16,12 @@ Trim around the CD changer or amplifier.
 
 ## Dimensions
 
-No published sizes were found. To measure:
+| Size | Value | From |
+|---|---|---|
+| Ledge it sits on, width | 88 cm | estimated with a phone measuring app, nearest centimeter |
+| Ledge it sits on, front to back | 20 cm right, 22 cm left | estimated with a phone measuring app, nearest centimeter |
+
+Still to measure:
 
 - [ ] Overall length, width and depth
 - [ ] Wall thickness, and the shape of the edge lip
@@ -24,6 +29,7 @@ No published sizes were found. To measure:
 - [ ] Each screw hole: position and diameter
 - [ ] Surface curve: a 3D scan with a ruler in frame
 - [ ] Gap or overlap at each neighboring part
+- [ ] Bracket positions: about 12, 27, 35, 55 and 75 cm from the left end of the ledge, to be measured
 
 Label every size `measured`, `scanned`, `catalog` or `estimated`.
 
@@ -44,6 +50,8 @@ Order from: worked out from the parts diagram, not from a BMW procedure. Confirm
 ## Watch for
 
 Only for cars with that option.
+
+The ledge is shared with the [subwoofer trim panel](../subwoofer-trim/), so 88 cm is the space for both, not the size of this part. Five steel brackets stand along its rear edge, and one still holds a white clip. That matches the five clips BMW lists. The [reference car](../catalog/reference-car.md) now has a low-profile subwoofer here, so this trim may not fit over it.
 
 ## Models
 

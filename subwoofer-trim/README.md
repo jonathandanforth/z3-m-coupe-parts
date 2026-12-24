@@ -16,7 +16,12 @@ Trim over the subwoofer. Harman Kardon cars only.
 
 ## Dimensions
 
-No published sizes were found. To measure:
+| Size | Value | From |
+|---|---|---|
+| Ledge it sits on, width | 88 cm | estimated with a phone measuring app, nearest centimeter |
+| Ledge it sits on, front to back | 20 cm right, 22 cm left | estimated with a phone measuring app, nearest centimeter |
+
+Still to measure:
 
 - [ ] Overall length, width and depth
 - [ ] Wall thickness, and the shape of the edge lip
@@ -38,6 +43,10 @@ Order from: worked out from the parts diagram, not from a BMW procedure. Confirm
 - **Suitability:** possible, likely needs splitting or surface work (judgment, before measuring)
 - **Material:** ASA. PETG for test fits only, no PLA.
 - **Printer:** 256 mm bed. Split the part if it is longer.
+
+## Watch for
+
+The ledge is shared with the [CD changer and amplifier trim](../cd-changer-trim/), so 88 cm is the space for both, not the size of this part. The [reference car](../catalog/reference-car.md) no longer has the stock subwoofer box under it.
 
 ## Models
 

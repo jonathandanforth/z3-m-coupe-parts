@@ -51,6 +51,10 @@ Order from: BMW repair instruction 51 16 240, 51 46 041 ([M Coupe repair instruc
 - **Material:** ASA. PETG for test fits only, no PLA.
 - **Printer:** 256 mm bed. Split the part if it is longer.
 
+## Watch for
+
+Removed from the [reference car](../catalog/reference-car.md). That car had a subwoofer box that looks like the Harman Kardon one, so it probably used a Harman Kardon version. Check the number molded into the part.
+
 ## Models
 
 | Version | Model | CAD | Print file |

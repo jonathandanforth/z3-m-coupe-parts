@@ -26,6 +26,7 @@ No published sizes were found. To measure:
 - [ ] Each screw hole: position and diameter
 - [ ] Surface curve: a 3D scan with a ruler in frame
 - [ ] Gap or overlap at each neighboring part
+- [ ] Recess near the front end with two studs in it: position and size
 
 Label every size `measured`, `scanned`, `catalog` or `estimated`.
 

@@ -38,6 +38,10 @@ Order from: worked out from the parts diagram, not from a BMW procedure. Confirm
 - **Material:** ASA. PETG for test fits only, no PLA.
 - **Printer:** 256 mm bed. Split the part if it is longer.
 
+## Watch for
+
+The door speakers in the [reference car](../catalog/reference-car.md) are not original, and the door tweeters are gone. Check the clearance over the new speaker before modeling.
+
 ## Models
 
 | Version | Model | CAD | Print file |

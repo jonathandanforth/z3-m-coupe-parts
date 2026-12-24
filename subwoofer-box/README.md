@@ -15,7 +15,12 @@ Double speaker box behind the seats. Harman Kardon cars only.
 
 ## Dimensions
 
-No published sizes were found. To measure:
+| Size | Value | From |
+|---|---|---|
+| Ledge it sits on, width | 88 cm | estimated with a phone measuring app, nearest centimeter |
+| Ledge it sits on, front to back | 20 cm right, 22 cm left | estimated with a phone measuring app, nearest centimeter |
+
+Still to measure:
 
 - [ ] Overall length, width and depth
 - [ ] Wall thickness
@@ -42,6 +47,8 @@ Order from: worked out from the parts diagram, not from a BMW procedure. Confirm
 ## Watch for
 
 Needs thick, airtight walls. Its volume sets the sound, so measure that first.
+
+The ledge is shared with the amplifier, so 88 cm is not the size of this box. The stock box is out of the [reference car](../catalog/reference-car.md), so it can be measured on a bench. The studs on the ledge probably hold it. Confirm that before modeling the feet.
 
 ## Models
 

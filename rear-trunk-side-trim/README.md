@@ -47,6 +47,8 @@ Order from: BMW repair instruction 51 47 151 ([M Coupe repair instructions](http
 
 Probably needs three or more printed sections. A low-priority print unless the original is gone.
 
+Sizes of the trunk around this panel are on the [reference car](../catalog/reference-car.md) page.
+
 ## Models
 
 | Version | Model | CAD | Print file |

@@ -46,6 +46,8 @@ Order from: worked out from the parts diagram, not from a BMW procedure. Confirm
 
 The right side has two versions. Check whether the car has the CD changer or hi-fi option before modelling.
 
+The [reference car](../catalog/reference-car.md) had the amplifier, so its right panel is probably a CD changer or hi-fi version. Sizes of the space are on that page.
+
 ## Models
 
 | Version | Model | CAD | Print file |

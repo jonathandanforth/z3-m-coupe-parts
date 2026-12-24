@@ -2,7 +2,7 @@
 
 Non-metal parts of the 1999 BMW M Coupe (US, S52) that could reasonably be 3D printed.
 
-239 OEM parts and 1 alternative, covering 568 BMW part numbers. Each part has its own folder with a brief: numbers, sizes to measure, install order and print notes. [parts.csv](parts.csv) has one row per BMW number, for sorting and filtering.
+239 OEM parts and 2 alternatives, covering 568 BMW part numbers. Each part has its own folder with a brief: numbers, sizes to measure, install order and print notes. [parts.csv](parts.csv) has one row per BMW number, for sorting and filtering.
 
 - **Good:** small or simple enough to print as it is.
 - **Possible:** probably longer than the 256 mm bed, or a visible surface that needs finishing.
@@ -10,6 +10,7 @@ Non-metal parts of the 1999 BMW M Coupe (US, S52) that could reasonably be 3D pr
 - Almost no sizes are published for these parts. Anything unmeasured is a checklist in the part's folder, never a guess.
 - Models other people have published are in [existing-models.md](existing-models.md). Look there before starting a part.
 - Parts left out, with the reason, are in [not-for-printing.md](not-for-printing.md).
+- Trunk sizes, and how the car being measured differs from stock, are in [reference-car.md](reference-car.md).
 - The parts lists of all 317 BMW diagram pages for the car were read. [coverage.md](coverage.md) lists them with links.
 
 ## OEM parts with alternatives
@@ -18,6 +19,7 @@ Non-metal parts of the 1999 BMW M Coupe (US, S52) that could reasonably be 3D pr
 |---|---|---|---|
 | Air box, 13711406502 | [v0.1.0, not a drop-in yet](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/oem-airbox/oem-airbox) | [Growl air box](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/growl-airbox/growl-airbox), custom and louder | v0.4.0, not printed, paused |
 | Three-piece ducktail, 82110004278 | [being modeled now](../ducktail-spoiler/) | Same spoiler with a rear wiper cutout | being modeled now |
+| Antenna rod, 65218375160 | none, electrical part | [Antenna hole plug](../antenna-plug/), custom | printed in yellow PLA, on the car |
 
 To add one, give the alternative its own folder, link it from the OEM part's Models table, and add a row here.
 
@@ -223,13 +225,14 @@ This is the reverse of the removal order in the [BMW repair instructions](https:
 | [Radio support pin](../radio-support-pin/) | 65128370535 | 1 | Good | Not started |
 | [Subwoofer box](../subwoofer-box/) | 65108400253 | 1 | Possible | Not started |
 | [Alarm spacer](../alarm-siren-spacer/) | 61311387263 | 1 | Good | Not started |
+| [Antenna hole plug](../antenna-plug/) | custom | 1 | Good | Printed, on the car |
 
 ### Exterior
 
 | Part | BMW number | Per car | Suitability | Status |
 |---|---|---|---|---|
 | [Kidney grille](../kidney-grille/) | 51138397503, 51138397504 +2 more | 1 per side | Possible | Not started |
-| [Side fender grille](../fender-grille/) | 51132492949, 51132492950 | 1 per side | Good | Not started |
+| [Side fender grille](../fender-grille/) | 51132492949, 51132492950 | 1 per side | Possible | Not started |
 | [Roof edge cover](../roof-rail-cover/) | 51138399291, 51138399292 +2 more | 1 per side | Possible | Not started |
 | [Spoiler sliding piece](../spoiler-sliding-piece/) | 51718407091 | 3 | Good | Not started |
 | [Rear side window covering](../rear-side-window-cover/) | 51368399227, 51368399228 | 1 per side | Possible | Not started |

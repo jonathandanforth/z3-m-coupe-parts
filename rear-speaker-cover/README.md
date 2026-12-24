@@ -39,6 +39,10 @@ Order from: BMW repair instruction 51 44 (headliner) ([M Coupe repair instructio
 - **Material:** ASA. PETG for test fits only, no PLA.
 - **Printer:** 256 mm bed. Split the part if it is longer.
 
+## Watch for
+
+The rear speakers in the [reference car](../catalog/reference-car.md) are not original. Check the clearance over the new speaker before modeling.
+
 ## Models
 
 | Version | Model | CAD | Print file |
