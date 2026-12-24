@@ -2,7 +2,7 @@
 
 Non-metal parts of the 1999 BMW M Coupe (US, S52) that could reasonably be 3D printed.
 
-239 OEM parts and 2 alternatives, covering 568 BMW part numbers. Each part has its own folder with a brief: numbers, sizes to measure, install order and print notes. [parts.csv](parts.csv) has one row per BMW number, for sorting and filtering.
+239 OEM parts and 3 alternatives, covering 568 BMW part numbers. Each part has its own folder with a brief: numbers, sizes to measure, install order and print notes. [parts.csv](parts.csv) has one row per BMW number, for sorting and filtering.
 
 - **Good:** small or simple enough to print as it is.
 - **Possible:** probably longer than the 256 mm bed, or a visible surface that needs finishing.
@@ -20,6 +20,7 @@ Non-metal parts of the 1999 BMW M Coupe (US, S52) that could reasonably be 3D pr
 | Air box, 13711406502 | [v0.1.0, not a drop-in yet](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/oem-airbox/oem-airbox) | [Growl air box](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/growl-airbox/growl-airbox), custom and louder | v0.4.0, not printed, paused |
 | Three-piece ducktail, 82110004278 | [being modeled now](../ducktail-spoiler/) | Same spoiler with a rear wiper cutout | being modeled now |
 | Antenna rod, 65218375160 | none, electrical part | [Antenna hole plug](../antenna-plug/), custom | printed in yellow PLA, on the car |
+| [Door](../door-speaker-cover/) or [rear](../rear-speaker-cover/) speaker cover, not confirmed which | not started | [Speaker adapter or grille](../speaker-adapter/), custom | made in Tinkercad, worked |
 
 To add one, give the alternative its own folder, link it from the OEM part's Models table, and add a row here.
 
@@ -226,6 +227,7 @@ This is the reverse of the removal order in the [BMW repair instructions](https:
 | [Subwoofer box](../subwoofer-box/) | 65108400253 | 1 | Possible | Not started |
 | [Alarm spacer](../alarm-siren-spacer/) | 61311387263 | 1 | Good | Not started |
 | [Antenna hole plug](../antenna-plug/) | custom | 1 | Good | Printed, on the car |
+| [Speaker adapter or grille, custom](../speaker-adapter/) | custom | to be confirmed | Good | Made and working |
 
 ### Exterior
 
