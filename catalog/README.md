@@ -20,7 +20,7 @@ Non-metal parts of the 1999 BMW M Coupe (US, S52) that could reasonably be 3D pr
 | Air box, 13711406502 | [v0.1.0, not a drop-in yet](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/oem-airbox/oem-airbox) | [Growl air box](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/growl-airbox/growl-airbox), custom and louder | v0.4.0, not printed, paused |
 | Three-piece ducktail, 82110004278 | [being modeled now](../ducktail-spoiler/) | Same spoiler with a rear wiper cutout | being modeled now |
 | Antenna rod, 65218375160 | none, electrical part | [Antenna hole plug](../antenna-plug/), custom | printed in yellow PLA, on the car |
-| Original speaker mount, door or rear not confirmed | none, the speakers are electrical | [Speaker adapter](../speaker-adapter/), custom, converts the hole pattern | made in Tinkercad, worked |
+| Original speaker mounts | none, the speakers are electrical | [Speaker adapter](../speaker-adapter/), custom, for 5.25 and 6.5 inch speakers | made in Tinkercad, worked |
 
 To add one, give the alternative its own folder, link it from the OEM part's Models table, and add a row here.
 
@@ -344,7 +344,7 @@ This is the reverse of the removal order in the [BMW repair instructions](https:
 | Part | BMW number | Per car | Suitability | Status |
 |---|---|---|---|---|
 | [Trim screw cap](../trim-screw-cap/) | 51161949793, 51168398920 +1 more | 2 tailgate, 2 console, some in the dash | Good | Not started |
-| [Trim clips](../trim-clips/) | 51411973500, 51437194187 +9 more | varies | Good | Not started |
+| [Trim clips](../trim-clips/) | 51411973500, 51437194187 +9 more | varies | Good | One clip modeled |
 | [Expanding rivets and grommets](../expanding-rivets/) | 51471911992, 51111944537 +11 more | varies | Good | Not started |
 | [Body blind plugs](../blind-plugs/) | 51711904603, 51711911299 +13 more | varies | Good | Not started |
 | [Insulation push button](../insulation-button/) | 51481923999, 61131373669 +1 more | varies | Good | Not started |

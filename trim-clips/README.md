@@ -2,7 +2,7 @@
 
 Every push-in trim clip met so far.
 
-**Status:** not started. No model, not measured.
+**Status:** one of the clips, 51138399231, is modeled. The rest are not started, and none is measured against a BMW clip.
 
 ## BMW part numbers
 
@@ -30,6 +30,8 @@ Every push-in trim clip met so far.
 | 51471840960 length | 13.2 mm | catalog |
 | 51478236385 length | 14.1 mm | catalog |
 | 51478413209 length | 14.85 mm | catalog |
+| 51138399231 widest disc | 14.7 mm | measured from the owner's model, not from a BMW clip |
+| 51138399231 overall height | 14.3 mm | measured from the owner's model, not from a BMW clip |
 
 Still to measure:
 
@@ -61,8 +63,8 @@ New BMW clips are cheap and hold better than prints. The sizes matter more: ever
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
-| Alternative | none yet | | |
+| 51138399231, by the owner | Tinkercad, March 5, 2026. Not known if it was printed | none | [STL](print/clip-51138399231.stl) |
+| The other clips | not started | | |
 
 ### Already published elsewhere
 

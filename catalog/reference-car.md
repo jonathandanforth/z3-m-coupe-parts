@@ -14,7 +14,7 @@ The parts are measured on one 1999 M Coupe. It is not fully stock, so check this
 | Door tweeters | Removed, not replaced | Door panels |
 | Antenna rod | Removed. A printed yellow PLA screw closes the hole | [Antenna hole plug](../antenna-plug/) |
 
-The exact speaker sizes are not recorded yet. The one photographed is a coaxial with its tweeter standing up in the center, so a cover needs room above it.
+The [speaker adapters](../speaker-adapter/) are for 5.25 and 6.5 inch speakers, so the doors probably have 5.25 inch and the rear 6.5 inch. That is not confirmed. The one photographed is a coaxial with its tweeter standing up in the center, so a cover needs room above it.
 
 ## Trunk sizes
 

@@ -49,4 +49,4 @@ The door speakers in the [reference car](../catalog/reference-car.md) are not or
 | OEM copy | not started | `cad/` | `print/` |
 | Alternative | none yet | | |
 
-The owner's [speaker adapter](../speaker-adapter/) may sit behind this cover. Whether it was made for the doors or the rear is not confirmed.
+A [speaker adapter](../speaker-adapter/) sits behind this cover when a non-BMW speaker is fitted.
