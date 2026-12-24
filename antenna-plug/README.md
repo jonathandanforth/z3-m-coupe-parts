@@ -1,8 +1,8 @@
 # Antenna hole plug
 
-Printed screw that closes the hole in the roof antenna base after the antenna rod is taken off. A custom part, listed as the alternative to the BMW antenna rod, 65218375160.
+Printed M6 screw with a smooth round head. It closes the hole in the roof antenna base after the antenna rod is taken off. A custom part, listed as the alternative to the BMW antenna rod, 65218375160.
 
-**Status:** printed in yellow PLA and on the car. The model file is not in this repository yet.
+**Status:** printed in yellow PLA and on the car. The sizes come from the owner's print project.
 
 ## BMW part numbers
 
@@ -10,22 +10,28 @@ None. Custom part, used in place of 65218375160.
 
 ## Dimensions
 
-No published sizes were found. To measure:
+| Size | Value | From |
+|---|---|---|
+| Thread | M6 x 1 mm pitch, 5.9 mm outside diameter | measured from the model file |
+| Length under the head | 8 mm | measured from the model file |
+| Head | 10.5 mm wide, 3.3 mm tall, domed | measured from the model file |
+| Overall length | 11.3 mm | measured from the model file |
+
+Still to measure:
 
 - [ ] Overall length, width and height
 - [ ] Size of the hole or recess it fits
 - [ ] Leg or tab length, thickness and catch depth
 - [ ] Thickness of the material it grips
-- [ ] Thread diameter and pitch, from the original rod
+- [ ] Thread of the original antenna rod, to confirm M6 x 1
 - [ ] Thread depth in the base
-- [ ] Head diameter and height
 
 Label every size `measured`, `scanned`, `catalog` or `estimated`.
 
 ## Installation
 
 1. Unscrew the antenna rod.
-2. Screw the plug into the antenna base by hand. Do not force it, because the base stays on the car.
+2. Screw the plug into the antenna base by hand. The head is smooth, with no slot or socket. Do not force it, because the base stays on the car.
 
 Order from: worked out, not from a BMW procedure.
 
@@ -39,8 +45,10 @@ Order from: worked out, not from a BMW procedure.
 
 PLA softens at about 60 C, and a roof in summer sun can get close to that. Check it now and then for sagging or looseness, and reprint it in ASA. Check that no water gets in. The radio will receive poorly without the rod.
 
+The owner made it with MakerWorld's Parametric Model Maker, from a published screw generator. The file does not state a license, so it is not copied here. The sizes above are enough to make the same screw again.
+
 ## Models
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| Custom, yellow PLA | printed, on the car | not here yet | not here yet |
+| Custom, yellow PLA | printed, on the car. MakerWorld screw generator, July 19, 2026 | none | not here, license unknown |
