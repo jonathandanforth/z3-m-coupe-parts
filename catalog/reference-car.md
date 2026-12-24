@@ -9,12 +9,12 @@ The parts are measured on one 1999 M Coupe. It is not fully stock, so check this
 | Rear plastic trim | Removed | [Rear storage box](../rear-storage-box/), [partition side panel](../partition-side-panel/), [CD changer and amplifier trim](../cd-changer-trim/), [subwoofer trim panel](../subwoofer-trim/) |
 | Amplifier and CD player | Removed. A low-profile JBL subwoofer sits there now, not yet photographed | [CD changer and amplifier trim](../cd-changer-trim/) |
 | Stock subwoofer box | Removed. It looks like the box in BMW's Harman Kardon drawing | [Subwoofer box](../subwoofer-box/) |
-| Door speakers | Replaced | [Door speaker cover](../door-speaker-cover/) |
-| Rear speakers | Replaced | [Rear speaker cover](../rear-speaker-cover/) |
+| Door speakers | Replaced with JL Audio, the smaller of the two sizes | [Door speaker cover](../door-speaker-cover/) |
+| Rear speakers | Replaced with JL Audio, a larger size than the doors | [Rear speaker cover](../rear-speaker-cover/) |
 | Door tweeters | Removed, not replaced | Door panels |
 | Antenna rod | Removed. A printed yellow PLA screw closes the hole | [Antenna hole plug](../antenna-plug/) |
 
-At least one replacement speaker is a JL Audio coaxial. Its tweeter stands up in the center, so a cover needs room above it. Whether it is for a door or the rear is not confirmed.
+The exact speaker sizes are not recorded yet. The one photographed is a coaxial with its tweeter standing up in the center, so a cover needs room above it.
 
 ## Trunk sizes
 
