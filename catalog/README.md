@@ -2,7 +2,7 @@
 
 Non-metal parts of the 1999 BMW M Coupe (US, S52) that could reasonably be 3D printed.
 
-238 OEM parts and 1 alternative, covering 567 BMW part numbers. Each part has its own folder with a brief: numbers, sizes to measure, install order and print notes. [parts.csv](parts.csv) has one row per BMW number, for sorting and filtering.
+239 OEM parts and 1 alternative, covering 568 BMW part numbers. Each part has its own folder with a brief: numbers, sizes to measure, install order and print notes. [parts.csv](parts.csv) has one row per BMW number, for sorting and filtering.
 
 - **Good:** small or simple enough to print as it is.
 - **Possible:** probably longer than the 256 mm bed, or a visible surface that needs finishing.
@@ -17,6 +17,7 @@ Non-metal parts of the 1999 BMW M Coupe (US, S52) that could reasonably be 3D pr
 | OEM part | OEM copy | Alternative | Alternative status |
 |---|---|---|---|
 | Air box, 13711406502 | [v0.1.0, not a drop-in yet](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/oem-airbox/oem-airbox) | [Growl air box](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/growl-airbox/growl-airbox), custom and louder | v0.4.0, not printed, paused |
+| Three-piece ducktail, 82110004278 | [being modeled now](../ducktail-spoiler/) | Same spoiler with a rear wiper cutout | being modeled now |
 
 To add one, give the alternative its own folder, link it from the OEM part's Models table, and add a row here.
 
@@ -93,6 +94,7 @@ This is the reverse of the removal order in the [BMW repair instructions](https:
 | [Tailgate outer grip](../tailgate-handle/) | 51228400128 | 1 | Possible | Not started |
 | [Rear license plate base](../rear-plate-base/) | 51138411032 | 1 | Possible | Not started |
 | [Rear spoiler](../rear-spoiler/) | 51718401850 | 1 | Possible | Not started |
+| [Ducktail spoiler, three-piece](../ducktail-spoiler/) | 82110004278 | 1 kit | Possible | Being modeled now |
 | [Tailgate rod clip](../tailgate-securing-clip/) | 51247065559 | 2 | Good | Not started |
 
 ### Luggage cover and storage boxes

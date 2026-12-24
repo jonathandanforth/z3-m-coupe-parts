@@ -48,3 +48,5 @@ Wide exterior part. If it comes off at speed it is dangerous to others. Use the 
 |---|---|---|---|
 | OEM copy | not started | `cad/` | `print/` |
 | Alternative | none yet | | |
+
+The [three-piece ducktail](../ducktail-spoiler/) is BMW's accessory spoiler for the same car. It is being modeled now.
