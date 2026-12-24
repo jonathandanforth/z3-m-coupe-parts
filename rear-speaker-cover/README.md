@@ -50,4 +50,4 @@ The rear speakers in the [reference car](../catalog/reference-car.md) are not or
 | OEM copy | not started | `cad/` | `print/` |
 | Alternative | none yet | | |
 
-The owner's [custom speaker part](../speaker-adapter/) may belong here. Whether it is an adapter or a grille is not confirmed.
+The owner's [speaker adapter](../speaker-adapter/) may sit behind this cover. Whether it was made for the doors or the rear is not confirmed.
