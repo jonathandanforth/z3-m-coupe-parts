@@ -3,7 +3,7 @@
 Models other people have published that match, or may match, a part in this catalog. Searched on December 23, 2026: GitHub, MakerWorld, Thingiverse, Printables, Cults, Creality Cloud, Yeggi and STLFinder.
 
 - **Nothing here has been downloaded, measured or test fitted.** Most matches come from the listing title, because Thingiverse and Cults did not let their pages be read.
-- Link to these models. Do not copy the files into this repository unless the license allows it. This repository is CC BY-NC 4.0, and a CC BY-NC-SA model cannot be put under it.
+- Link to these models. Do not copy the files into this repository unless the license allows it. This repository is CC BY-NC 4.0, and a CC BY-NC-SA model cannot be put under it. Such a file has to keep its own license, as the [antenna hole plug](../antenna-plug/) does.
 
 ## Matched to a catalog part
 

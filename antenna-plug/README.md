@@ -45,10 +45,10 @@ Order from: worked out, not from a BMW procedure.
 
 PLA softens at about 60 C, and a roof in summer sun can get close to that. Check it now and then for sagging or looseness, and reprint it in ASA. Check that no water gets in. The radio will receive poorly without the rod.
 
-The owner made it with MakerWorld's Parametric Model Maker, from a published screw generator. The file does not state a license, so it is not copied here. The sizes above are enough to make the same screw again.
+The owner made it in MakerWorld's Parametric Model Maker from [Screw Generator](https://makerworld.com/en/models/1055250) by Koolm. The STL is under CC BY-NC-SA 4.0, not this repository's license. See [its license note](print/LICENSE.md).
 
 ## Models
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| Custom, yellow PLA | printed, on the car. MakerWorld screw generator, July 19, 2026 | none | not here, license unknown |
+| Custom, yellow PLA | printed, on the car. MakerWorld screw generator, July 19, 2026 | none | [STL](print/antenna-plug-m6x8.stl) |

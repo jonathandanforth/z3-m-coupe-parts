@@ -31,3 +31,5 @@ These are hobby designs. Check fit and strength yourself before relying on one.
 ## License
 
 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Use, change and share these for non-commercial purposes, with credit to [jonathandanforth](https://github.com/jonathandanforth). Full terms are in [LICENSE](LICENSE).
+
+Exception: the [antenna plug STL](antenna-plug/print/LICENSE.md) is made from someone else's design and stays under CC BY-NC-SA 4.0.
