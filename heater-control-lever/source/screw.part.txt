@@ -1,0 +1,17 @@
+partdown 2
+part "Pin, M2 x 16 cap screw" {
+  material "304 stainless"
+  color "#b9bdc2"
+  bought
+  designation "ISO 4762 M2 x {length} A2-70"
+  param length: length = 16 in 12..25 "Length"
+  param head_d: length = 3.8 in 3..5 "Head, rides in the knob's track"
+  sketch plan on xy { rod = circle(d: 2) }
+  shank = extrude(plan, length, down: true)
+  sketch head_plan on xy { disc = circle(d: head_d) }
+  head = extrude(head_plan, 2)
+  sketch key_plan on head.top { hex = ngon(6, across: 1.5) }
+  key = cut(key_plan, depth: 1)
+  head_rim = fillet(edges(head.top, head.sides), 0.2)
+  frame under_head = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

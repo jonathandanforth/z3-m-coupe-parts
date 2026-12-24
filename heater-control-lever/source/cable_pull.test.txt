@@ -1,0 +1,56 @@
+{
+ "title": "Hard cable pull",
+ "format": "3.149",
+ "target": 2,
+ "body": "lever",
+ "inputs": [
+  "20 N * lever.pivot_to_cable / lever.px"
+ ],
+ "partMaterial": "ASA",
+ "madeFor": {
+  "loads": "source=d105zrfg2166136261;axis=z;parts=czyni,1,1 gzcab,2,2 s7qly,1,1;czyni:contact=-7,76,30.9,34.7 -7,22.1,15.7,19.5 0,17,4.1,17;gzcab:contact=-7,76,29.8,30.5,35.1,35.7 -7,22.1,14.8,15.6,19.6,20.5 0,17,5.6,13.4,7.2,15;s7qly:contact=-7,76,-7,13 -7,22.1,-7,13 0,17,0,17;s7qly:material=ABS;20 N * lever.pivot_to_cable / lever.px=42.66661;#=x5qkl8",
+  "touches": "0=1;0:s7qly=1;1=0;2=1;2:czyni=1;2:gzcab=0.32",
+  "strength": "formed=",
+  "answer": "source=d105zrfg2166136261;axis=z;solid=3918714134;strength=1504666494;up=[0,0,1];asked=890970818;seconds=20"
+ },
+ "partBox": [
+  [-7.05,-7.05,0],
+  [75.99,22.11,17]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "seconds": 3600000,
+ "allowances": [
+  {
+   "name": "warm dash, 60 °C",
+   "strength": 0.7,
+   "stiffness": 0.8
+  }
+ ],
+ "clamps": [
+  {
+   "name": "Pivot",
+   "faces": [
+    "bore hole [0,0,-1] from [-4.6,-4.6,0.5] to [4.6,4.6,16.6] 0t7z-lpm3-314-@jxgg"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Stiff cable",
+   "faces": [
+    "cable_eye hole [0,0,-1] from [67.41,-2.49,6.8] to [72.4,2.49,13.2] 0t7z-lpm3-282-@iiho"
+   ],
+   "newtons": [0,-20,0],
+   "supports": false
+  },
+  {
+   "name": "Knob on the pin",
+   "faces": [
+    "screw_hole hole [0,0,-1] from [31.67,16.51,7.2] to [33.87,18.71,13.4] 0t7z-lpm3-314-@3nun"
+   ],
+   "newtons": [0,42.4279706,0],
+   "supports": true
+  }
+ ]
+}

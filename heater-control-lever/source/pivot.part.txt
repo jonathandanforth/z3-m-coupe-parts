@@ -1,0 +1,14 @@
+partdown 2
+part "Car's pivot post, stand-in" {
+  use lever = part("lever.part")
+  material "ABS"
+  color "#5d6167"
+  bought
+  // rough: only shows what the lever turns on. The real control box, its clip and its knob track are not drawn.
+  sketch plate_plan on xy { plate = circle(d: 26) }
+  plate = extrude(plate_plan, 3, down: true)
+  sketch post_plan on xy(-1) { post = circle(d: lever.bore_d - 0.4) }
+  post = extrude(post_plan, lever.hub_h + 3)
+  tip = chamfer(edges(post.top, post.sides), 0.8)
+  frame seat = place(origin: [0, 0, 0.3], z: [0, 0, 1])
+}

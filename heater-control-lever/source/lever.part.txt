@@ -1,0 +1,122 @@
+partdown 2
+part "Lever" {
+  material "ASA"
+  color "#e9e4bd"
+  made by print(walls: 5, infill: 100, supports: true)
+  or made by print(process: "SLS"), material "PA12"
+
+  // rough: every size here was read off one photo, taking the ball stud as about 3.8 across. All of them can be 5 to 10 percent off, together. Measure the first three first.
+  param pivot_to_pin: length = 37.2 in 25..50 "Pivot center to pin center"
+  param pin_to_cable: length = 41.1 in 28..55 "Pin center to cable hole center"
+  param pivot_to_cable: length = 69.9 in 50..90 "Pivot center to cable hole center"
+  param bore_d: length = 9.2 in 5..12 "Pivot bore"
+  param hub_d: length = 14.1 in 10..20 "Hub diameter"
+  param hub_step_d: length = 13.4 in 9..20 "Hub diameter, lower part"
+  param hub_step: length = 8 in 2..14 "Height of the lower part"
+  param hub_h: length = 17 in 10..25 "Hub height"
+  param arm_top: length = 13.2 in 8..22 "Arm top, above the hub's foot"
+  param arm_low: length = 6.8 in 2..10 "Underside of the cable arm"
+  param cable_d: length = 5 in 2..8 "Cable hole"
+  param slit: length = 1.6 in 0.6..4 "Slot into the cable hole"
+  // why: the original is about 7.4 wide here. Printed that thin, it falls short in the cable pull test.
+  param short_w: length = 9 in 6..12 "Width, pivot to pin"
+  param long_w: length = 12.2 in 8..18 "Width, pin to cable"
+  param rail: length = 1.6 in 1.2..3 "Rail thickness"
+  param pocket: length = 3.5 in 0..5 "Pocket depth"
+  param bend_r: length = 6 in 1..8 "Radius inside the bend"
+  param nut_across: length = 4.2 in 4..4.5 "Nut pocket, across flats"
+  param nut_seat: length = 7.2 in 4..9 "Nut seat, above the hub's foot"
+  param screw_d: length = 2.2 in 2..2.6 "Screw hole"
+
+  // The pin's place follows from the three distances.
+  let px = (pivot_to_pin * pivot_to_pin - pin_to_cable * pin_to_cable + pivot_to_cable * pivot_to_cable) / (2 * pivot_to_cable)
+  let py = sqrt(pivot_to_pin * pivot_to_pin - px * px)
+  let pin = [px, py]
+  let cable = [pivot_to_cable, 0]
+  let lean = atan2(py, px)
+  let fall = atan2(0 - py, pivot_to_cable - px)
+  let pad_z = arm_top - 0.8
+  let root_at = 6
+  let boss_z = pad_z + 1
+
+  // Short arm, pivot to pin, full height so it prints from the bed
+  sketch short_plan on xy {
+    arm = slot(from: [0, 0], to: pin, width: short_w)
+    foot = move(turn(slot(from: [root_at, 0], to: [root_at + 1, 0], width: long_w - 0.4), fall), by: pin)
+    joined = round(arm + foot, bend_r)
+  }
+  short_arm = extrude(short_plan, arm_top)
+
+  // Upper web: the long arm, joined to the short one with rounded corners. The outer corner is trimmed flat, as on the original
+  sketch long_plan on xy(arm_low) {
+    web = slot(from: pin, to: cable, width: long_w)
+    short = slot(from: [0, 0], to: pin, width: short_w)
+    keepin = rect(200, 200, center: [0, py + 3.7 - 100])
+    trimmed = round((web + short) & keepin, bend_r)
+  }
+  long_arm = extrude(long_plan, arm_top - arm_low)
+
+  // why: without this ramped root under the bend, the long arm shears off its layers there in the cable pull test
+  sketch root_low on xy { foot = move(turn(slot(from: [root_at, 0], to: [root_at + 1, 0], width: long_w - 0.4), fall), by: pin) }
+  sketch root_high on xy(arm_low + 0.5) { foot = move(turn(slot(from: [root_at, 0], to: [root_at + arm_low + 0.5, 0], width: long_w - 0.4), fall), by: pin) }
+  root = loft([root_low, root_high])
+
+  // Hub, in two diameters with a small ramp between them
+  sketch hub_section on xz {
+    half = polygon([[0, 0], [hub_step_d / 2, 0], [hub_step_d / 2, hub_step], [hub_d / 2, hub_step + 0.5], [hub_d / 2, hub_h], [0, hub_h]])
+  }
+  hub = revolve(hub_section, axis: y)
+
+  // Rounded upper edges, as on the original
+  arm_rim = fillet(edges(long_arm.end, long_arm.sides, convex), 0.6)
+
+  // Pockets in the top leave thin rails, like the original
+  sketch short_pocket_plan on xy(arm_top) {
+    a = move(turn(rect(pivot_to_pin * 0.66 - hub_d / 2 - 1, short_w - 2 * rail, center: [(pivot_to_pin * 0.66 + hub_d / 2 + 1) / 2, 0], corner: 0.8), lean), by: [0, 0])
+  }
+  short_pocket = cut(short_pocket_plan, depth: pocket)
+  sketch long_pocket_plan on xy(arm_top) {
+    a = move(turn(rect(pin_to_cable * 0.25, long_w - 2 * rail, center: [pin_to_cable * 0.34, 0], corner: 1), fall), by: pin)
+    b = move(turn(rect(pin_to_cable * 0.31, long_w - 2 * rail, center: [pin_to_cable * 0.66, 0], corner: 1), fall), by: pin)
+  }
+  long_pocket = cut(long_pocket_plan, depth: pocket)
+
+  // Low pad round the pin, open on the outer side
+  sketch pad_plan on xy(arm_top) {
+    pad = move(rect(12.6, 9, center: [0, 1.9], corner: 1), by: pin)
+  }
+  pad = cut(pad_plan, depth: arm_top - pad_z)
+
+  // Boss that the lock nut tightens on
+  sketch boss_plan on xy(pad_z - 1) { boss = circle(d: 5.6, center: pin) }
+  boss = extrude(boss_plan, boss_z - pad_z + 1)
+
+  // Screw hole, and a pocket below for the captive M2 nut
+  sketch screw_plan on xy(boss_z) { hole = circle(d: screw_d, center: pin) }
+  screw_hole = cut(screw_plan)
+  sketch nut_plan on xy(nut_seat) { hex = move(turn(ngon(6, across: nut_across), lean), by: pin) }
+  nut_pocket = cut(nut_plan, depth: nut_seat)
+
+  // rough: the bore is drawn right through. The photo doesn't show its far end or the clip.
+  sketch bore_plan on xy(hub_h) { bore = circle(d: bore_d) }
+  bore = cut(bore_plan)
+
+  // Cable hole, with a slot at the tip where the cable end snaps in
+  sketch cable_plan on xy(arm_top) {
+    eye = circle(d: cable_d, center: cable)
+    gap = move(turn(rect(long_w, slit, center: [long_w / 2, 0]), fall), by: cable)
+    both = eye + gap
+  }
+  cable_eye = cut(cable_plan)
+
+  // Soft rim on the hub, as on the original
+  hub_rim = fillet(edges(near: [0 - hub_d / 2, 0, hub_h]), 0.8)
+  // Bevels keep the first layer from squeezing into the bore, and lead the post in
+  bore_in = chamfer(edges(near: [0 - bore_d / 2, 0, 0]), 0.5)
+  bore_out = chamfer(edges(near: [0 - bore_d / 2, 0, hub_h]), 0.4)
+
+  frame pivot = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame pin_top = place(origin: [px, py, boss_z], z: [0, 0, 1])
+  frame nut_under = place(origin: [px, py, nut_seat], z: [0, 0, 1], x: [cos(lean), sin(lean), 0])
+  frame print_bed = place(origin: [0, 0, 0], z: [0, 0, -1])
+}

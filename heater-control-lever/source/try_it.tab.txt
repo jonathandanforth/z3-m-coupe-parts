@@ -1,0 +1,15 @@
+{"title": "Try it", "show": "world", "format": "3.149", "physics": 7, "result": "simulated",
+ "place": "workbench",
+ "design": {"fixed": true, "hollow": ["lever"]},
+ "joints": {"swing": {"friction": "0.02 N·m"}},
+ "props": {
+  "flap": {"material": "steel", "color": "#8f959c", "grams": "120 g", "at": ["lever.pivot_to_cable", -95, 0],
+   "shapes": [{"box": [34, 24, 14], "at": [0, 0, 7], "round": 2}, {"cylinder": [4, 8], "at": [0, 9, 14], "ghost": true}]},
+  "screwdriver": {"model": "screwdriver", "at": [-70, 90, 0], "turn": [0, 0, 20]}},
+ "ropes": [{"path": [["lever", "lever.pivot_to_cable", 0, 10], ["flap", 0, 12, 10]], "color": "#c9ccd0", "d": 1.6}],
+ "grips": {"pin": {"kind": "pinch", "at": [0, 0, 1], "from": [0, 0, 1], "thumb": [-1, 0, 0]}},
+ "camera": {"from": [22, 38], "at": [38, -42, 8], "span": 270},
+ "scenes": [
+  {"title": "Pull the cable", "seconds": 4, "expect": ["travel of flap over 15 mm", "joint of swing over 20 deg"], "inputs": ["55 mm < lever.pivot_to_cable < 85 mm"],
+   "steps": [{"t": 0.7, "for": 1.6, "drive": "swing", "to": 26, "hand": false, "button": "Move the pin"}],
+   "readouts": [{"name": "Lever", "joint": "swing"}, {"name": "Cable pulled", "travel": "flap"}]}]}

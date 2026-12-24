@@ -1,0 +1,17 @@
+partdown 2
+assembly "Climate control lever" {
+  // rough: how far the head stands up is read from a photo of a repaired lever. Screw it in or out to suit, then tighten the lock nut.
+  param pin_top: length = 8.9 in 6..13 "Top of the pin, above the arm"
+  use post = part("pivot.part")
+  use lever = part("lever.part")
+  use pin = part("screw.part")
+  use lock_nut = part("nut.part")
+  use held_nut = part("nut.part")
+  joint swing = revolute(post.seat, lever.pivot, limit: -30..30 deg, at: 0 deg, same_way: true)
+  joint pin_in = fixed(lever.pin_top, pin.under_head, same_way: true, offset_a: place(origin: [0, 0, pin_top - 2.2], z: [0, 0, 1]))
+  joint lock_on = fixed(lever.pin_top, lock_nut.base, same_way: true)
+  joint held_on = fixed(lever.nut_under, held_nut.top, same_way: true)
+  fit lock_thread = threaded(pin, lock_nut)
+  fit held_thread = threaded(pin, held_nut)
+  check no_collisions(sweep: [])
+}
