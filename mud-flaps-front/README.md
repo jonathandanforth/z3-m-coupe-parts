@@ -31,11 +31,16 @@ Label every size `measured`, `scanned`, `catalog` or `estimated`.
 
 ## Installation
 
-1. Clean the paint behind the flap and check it for rust.
-2. Hold the flap in place and turn the steering from lock to lock. It must clear the tire.
-3. Fix it to the car. How the original attaches was not found.
+1. Take the wheel off or turn it fully to one side. Clean the fender edge inside and out, and check it for rust.
+2. Press the flap inward and up until it sits flush with the car.
+3. Hold the plastic clips in place and fold the flap's tabs over the inner edge of the fender.
+4. Slide the metal clips over the folded tabs and squeeze them down with pliers. Do not over-compress them.
+5. Adjust the flap to the fender shape, then start the screws and finish them by hand, so they do not strip the fender liner.
+6. Turn the steering from lock to lock and check that the flap clears the tire.
 
-Order from: worked out, not from a BMW procedure.
+Order from: the [instructions for the Echo Tech replica set](https://cdn.shopify.com/s/files/1/0727/6861/8773/files/2023.09.27_Z3_InstructionsFront.pdf?v=1759785580), not from a BMW procedure. A printed flap needs the same tabs for this to work.
+
+**Fasteners:** The replica set comes with 4 plastic clips, 4 painted stainless clips and 4 painted steel fender screws, for both sides together.
 
 ## Printing
 
@@ -45,7 +50,7 @@ Order from: worked out, not from a BMW procedure.
 
 ## Watch for
 
-**Fit is not confirmed.** The number is on an accessory list for the Z3 coupe, and nothing found names the M Coupe.
+**Fit of the BMW part is not confirmed.** The number is on an accessory list for the Z3 coupe, which does not name the M Coupe. The [Echo Tech replica set](https://echo-tech.co/products/replica-mud-guards-for-bmw-z3-models) is made for the Z3, Z3 M, Z3 coupe and M Coupe, so one front shape appears to fit them all.
 
 Dirt, salt and water collect behind mud flaps. One [M Coupe owner](https://zroadster.org/threads/extremely-rare-z3-rear-mudflaps-brand-new-never-been-fitted.58223/) who ran both pairs found rust on the front wings and sill covers. Take the flaps off regularly and clean behind them.
 
@@ -57,3 +62,5 @@ The flap sits close to a spinning tire. Check that it is tight and clears the ti
 |---|---|---|---|
 | OEM copy | not started | `cad/` | `print/` |
 | Alternative | none yet | | |
+
+Can be bought: the [Echo Tech replica set](https://echo-tech.co/products/replica-mud-guards-for-bmw-z3-models), injection molded, front pair only. It was sold out at $165 on December 25, 2026.

@@ -13,6 +13,8 @@ The parts are measured on one 1999 M Coupe. It is not fully stock, so check this
 | Rear speakers | Replaced with JL Audio, a larger size than the doors | [Rear speaker cover](../rear-speaker-cover/) |
 | Door tweeters | Removed, not replaced | Door panels |
 | Antenna rod | Removed. A printed yellow PLA screw closes the hole | [Antenna hole plug](../antenna-plug/) |
+| Door handles | Replaced with bought low-profile ones from [3DBimmer](https://3dbimmer.com). Which product, and whether they are the inner or outer handles, is not recorded | [Outer door handle cover](../door-handle-cover-outer/), [outer door handle base](../door-handle-base/), [inner door handle](../door-handle-inner/) |
+| Front mud flaps | Bought, not printed. Probably the [Echo Tech replica set](https://echo-tech.co/products/replica-mud-guards-for-bmw-z3-models), not confirmed | [Mud flaps, front](../mud-flaps-front/) |
 
 The [speaker adapters](../speaker-adapter/) are for 5.25 and 6.5 inch speakers, so the doors probably have 5.25 inch and the rear 6.5 inch. That is not confirmed. The one photographed is a coaxial with its tweeter standing up in the center, so a cover needs room above it.
 
