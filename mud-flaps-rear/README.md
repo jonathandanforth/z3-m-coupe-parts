@@ -2,7 +2,7 @@
 
 BMW accessory mud flaps for the rear wheels, sold as a pair. Not in the parts diagrams for this car.
 
-**Status:** not started. No model, not measured.
+**Status:** being modeled now in the 3D Printable Models project. No sizes or files in this repository yet.
 
 ## BMW part numbers
 
@@ -57,5 +57,4 @@ This is not the [rear wheel housing splash guard](../rear-mudguard-strip/), whic
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
-| Alternative | none yet | | |
+| Rear pair, made for this car | in progress | not here yet | not here yet |
