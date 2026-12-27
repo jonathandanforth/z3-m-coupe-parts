@@ -2,7 +2,7 @@
 
 Speaker grille in the door.
 
-**Status:** not started. No model, not measured.
+**Status:** not started. No model. Outline estimated from a photo, not measured by hand.
 
 ## BMW part numbers
 
@@ -16,7 +16,12 @@ Speaker grille in the door.
 
 ## Dimensions
 
-No published sizes were found. To measure:
+| Size | Value | From |
+|---|---|---|
+| Overall length | about 210 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
+| Greatest width | about 85 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
+
+Still to measure:
 
 - [ ] Overall length, width and depth
 - [ ] Slat or hole size and spacing

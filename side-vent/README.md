@@ -2,7 +2,7 @@
 
 Fresh air vent at each end of the dash.
 
-**Status:** not started. No model, not measured.
+**Status:** not started. No model. Outline estimated from a photo, not measured by hand.
 
 ## BMW part numbers
 
@@ -16,7 +16,12 @@ Fresh air vent at each end of the dash.
 
 ## Dimensions
 
-No published sizes were found. To measure:
+| Size | Value | From |
+|---|---|---|
+| Face width | about 130 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
+| Face height | about 95 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
+
+Still to measure:
 
 - [ ] Overall length, width and depth
 - [ ] Slat or hole size and spacing

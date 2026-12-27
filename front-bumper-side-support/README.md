@@ -2,7 +2,7 @@
 
 Ribbed plastic support behind the corner of the front bumper.
 
-**Status:** not started. No model, not measured.
+**Status:** not started. No model. Outline estimated from a photo, not measured by hand.
 
 ## BMW part numbers
 
@@ -16,7 +16,12 @@ Ribbed plastic support behind the corner of the front bumper.
 
 ## Dimensions
 
-No published sizes were found. To measure:
+| Size | Value | From |
+|---|---|---|
+| Long edge | about 110 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
+| Overall height | about 110 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
+
+Still to measure:
 
 - [ ] Overall length, width and height
 - [ ] Fixing holes: position and diameter

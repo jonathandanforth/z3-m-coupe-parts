@@ -10,6 +10,7 @@ Non-metal parts of the 1999 BMW M Coupe (US, S52) that could reasonably be 3D pr
 - Almost no sizes are published for these parts. Anything unmeasured is a checklist in the part's folder, never a guess.
 - Models other people have published are in [existing-models.md](existing-models.md). Look there before starting a part.
 - Parts left out, with the reason, are in [not-for-printing.md](not-for-printing.md).
+- Parts identified from photos of a loose lot, including roadster and non-printable ones, are in [photographed-parts.md](photographed-parts.md).
 - Trunk sizes, and how the car being measured differs from stock, are in [reference-car.md](reference-car.md).
 - The parts lists of all 317 BMW diagram pages for the car were read. [coverage.md](coverage.md) lists them with links.
 
