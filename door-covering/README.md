@@ -1,6 +1,6 @@
 # Door covering
 
-Small covering in the door diagram.
+Flat, tapered snap-in cover for the upper front of the door trim, number 17 in the door diagram. The wide end is cut off at an angle.
 
 **Status:** not started. No model, not measured.
 
@@ -16,7 +16,11 @@ Small covering in the door diagram.
 
 ## Dimensions
 
-No published sizes were found. To measure:
+No published sizes were found.
+
+- Length and width about 165 x 45 mm (`estimated` from a photo of a loose left-hand part, about 10 percent either way)
+
+To measure:
 
 - [ ] Overall length, width and height
 - [ ] Size of the hole or recess it fits
@@ -25,6 +29,15 @@ No published sizes were found. To measure:
 - [ ] Exact location, and that it is not part of the airbag cover
 
 Label every size `measured`, `scanned`, `catalog` or `estimated`.
+
+## How to recognize it
+
+Checked against a loose right-hand part and [product photos of 51418407768](https://www.turnermotorsport.com/p-9692-51418407768-genuine-bmw-part/).
+
+- **Markings on the back:** ALLIBERT INDUSTRIE, the BMW roundel, what looks like R-107-B-004, and >ABS+PC<. The BMW part number is not on it.
+- **Fixing:** three small fixed tabs on the long straight edge, and three upright spring clips along the other edges. The clips snap off at the base, which leaves three small rectangular scars.
+- **Side:** seen from the back with the straight edge at the bottom, the right-hand part has its wide end on the left.
+- **Supply:** two sellers list it as discontinued or no longer available (December 2026).
 
 ## Installation
 

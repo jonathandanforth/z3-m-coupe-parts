@@ -15,6 +15,7 @@ Parts identified from four photos the owner supplied on December 27, 2026. The p
 |---|---|---|---|---|
 | 2 louvered vents with flaps | [Cabin air outlet](../cabin-air-outlet/) | 64228390234 | Confident | 130 x 120 mm |
 | 2 mesh covers, two round openings behind each | [Door speaker cover](../door-speaker-cover/) | 51418397539, 51418397540 | Confident | 210 x 85 mm |
+| Flat black four-sided plate | [Door covering](../door-covering/) | 51418407767 | Likely. Same outline as the right-hand part, 51418407768, but mirrored | 165 x 45 mm |
 | Double dash vent | [Center air vent](../center-vent/) | 64228397713 | Confident | 260 x 95 mm face |
 | Single dash vent | [Side air vent](../side-vent/) | 64228397715 or 64228397716 | Confident, side not known | 130 x 95 mm face |
 | Ribbed bracket with three square holes | [Front bumper side support](../front-bumper-side-support/) | 51118401801 or 51118401802 | Confident, side not known | 110 x 110 mm |
@@ -80,8 +81,7 @@ The first three are plastic and could be printed, but they have no folder becaus
 
 | Seen | Estimated size | What would settle it |
 |---|---|---|
-| Long black trim with a pocket, clip slots and two half-round notches | 350 x 75 mm | Back side, any molded number |
-| Flat, glossy black four-sided plate | 165 x 45 mm | Back side |
+| Long black trim with a pocket, clip slots and two half-round notches. The pocket's shape and slots look right for the [door covering](../door-covering/) | 350 x 75 mm | Back side, any molded number |
 | Mirrored pair of box-shaped covers with a molded channel | 160 x 100 mm | Molded number. The soft-top joint covers are one candidate |
 | Small housing with a window and a clip | 130 x 120 mm | Molded number, back side |
 | Recessed grip plate with wires behind | 235 x 90 mm | Back side and the plug |
