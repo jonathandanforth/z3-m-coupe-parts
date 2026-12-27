@@ -1,6 +1,6 @@
 # Door covering
 
-Flat, tapered snap-in cover for the upper front of the door trim, number 17 in the door diagram. The wide end is cut off at an angle.
+Flat, tapered snap-in cover in the door card, number 17 in the door diagram. It sits behind the tweeter cavity, between the cavity and the window glass (location confirmed by the owner). The wide end is cut off at an angle.
 
 **Status:** not started. No model, not measured.
 
@@ -26,7 +26,7 @@ To measure:
 - [ ] Size of the hole or recess it fits
 - [ ] Leg or tab length, thickness and catch depth
 - [ ] Thickness of the material it grips
-- [ ] Exact location, and that it is not part of the airbag cover
+- [ ] Clearance to the window glass and to the tweeter cavity
 
 Label every size `measured`, `scanned`, `catalog` or `estimated`.
 
