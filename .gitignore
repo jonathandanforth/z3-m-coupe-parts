@@ -4,3 +4,5 @@
 *.gcode.3mf
 .DS_Store
 Thumbs.db
+__pycache__/
+overlay.png
