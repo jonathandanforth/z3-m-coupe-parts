@@ -43,3 +43,5 @@ Make a 3MF only when asked.
 ## After the print
 
 Ask for a close-up in good light. A dark photo can't show that a part is clean. Then record the version, material, settings, result and fit in the part's README and changelog, and update the main README.
+
+The full history behind these lessons is in [printing-lessons/LESSONS.md](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/printing-lessons/LESSONS.md) on the drafts branch. The [texture library](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/texture-library) there has a script that puts a texture on any curved part.
