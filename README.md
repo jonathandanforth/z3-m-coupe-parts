@@ -20,9 +20,12 @@ The console lid's newest version, [0.8.0](console-lid/), has the same size, hing
 
 | Design | What it is | Status |
 |---|---|---|
-| [Window switch brace](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/window-switch-brace) | repair for switches that push through the console | A printed test piece held the switch well, but the brace itself hits the console frame. **Don't print it yet.** |
+| [Window switch brace](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/window-switch-brace) | repair for switches that push through the console | Setting tool and test piece printed, and the switch clicked in well. Brace 0.9.3 hits the console frame. 0.9.4 is drawn to clear it, not printed. **Don't print any brace yet.** |
+| [Shifter and switch trim, one piece](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/shifter-trim) | replacement trim with stronger switch mounts built in | Draft 0.2, not printed |
 | [Heater control lever](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/climate-lever/heater-control-lever) | lever with a steel pin instead of the plastic one that snaps | Not printed. Sizes from one photo, and some are known to be wrong |
 | [Door handle repair bracket](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/door-handle-bracket) | holds a broken inner door handle | Not printed. Sizes from one photo |
+| [Cargo cover holder](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/cargo-cover-holder) | the hooks near the hatch | Draft 1, not printed |
+| [Cargo cover roller case](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/cargo-cover-case) | the case behind the seats, with its end covers | Draft 5.3, known to be wrong in places. **Don't print it** |
 | [Rear mud flaps](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/mud-flaps-rear) | curved and flat versions | Not printed |
 | [Front mud flaps](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/mud-flaps-front) | one piece a side | Not printed |
 | [Ducktail spoiler](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/ducktail-spoiler) | plain, and with a rear wiper cutout | Not printed |
@@ -33,7 +36,27 @@ The console lid's newest version, [0.8.0](console-lid/), has the same size, hing
 | [Stock air box copy](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/oem-airbox/oem-airbox) | copy of the original | Not printed, not a drop-in yet |
 | [Trim clip 51138399231](trim-clips/) | one of eleven clips | No record of a print |
 
-**For reference, not for printing:** the [whole car model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) with its [engine bay](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/engine-bay), [interior](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/interior), [dashboard](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/dashboard) and [underbody](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/underbody), and [phone scans of the car](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/scans).
+### The whole car, for reference
+
+These show where everything sits. They are not for printing parts that fit.
+
+| Model | Parts |
+|---|---|
+| [Whole stock car](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) | 2,609 |
+| [Engine bay](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/engine-bay), inside of the engine included | 830 |
+| [Interior](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/interior) | 349 |
+| [Underbody and wheels](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/underbody) | 295 |
+| [Lights](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/lights) | 177 |
+| [Dashboard](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/dashboard) | 150 |
+| [Inside of the doors](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/door-inside) | 58 |
+
+## Research
+
+- [Printing lessons](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/printing-lessons/LESSONS.md): what test prints in ASA taught, and how sure each lesson is
+- [Texture tiles](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/texture-tiles): 13 printed samples with their settings
+- [Texture library](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/texture-library): textures for curved parts, with a script. A sample plate is printed
+- [Overlay check](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/overlay-check): mismatches found by laying the model over photos and scans
+- [Phone scans of the car](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/scans)
 
 ## Layout
 
@@ -46,6 +69,10 @@ Each part has its own folder:
 - `CHANGELOG.md`: what changed in each revision
 
 Parts that have not been started yet have the same folders, empty, and a README with the BMW numbers, the sizes to measure and the install order. See the [parts catalog](catalog/) for the full list.
+
+## Badges and names
+
+BMW's roundels, M badges and label texts are left out of the models. Blank badges mark their places. BMW, M and Z3 are trademarks of BMW AG, used here only to say which car a part fits. Other people's photos are linked, not copied.
 
 ## Revisions
 

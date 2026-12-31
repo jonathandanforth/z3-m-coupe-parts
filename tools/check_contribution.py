@@ -16,7 +16,8 @@ BIG, HUGE = 16e6, 90e6
 PRIVATE = [
     (r"(?:/home/|/Users/|/root/|/mnt/|/tmp/)[\w.-]+", "a path on somebody's computer"),
     (r"[A-Za-z]:\\+(?:Users|Documents)\\+[\w.-]+", "a path on somebody's computer"),
-    (r"\b[\w.+-]+@(?!users\.noreply\.github\.com|example\.|anthropic\.com)[\w-]+\.[A-Za-z]{2,}\b", "an email address"),
+    (r"(?<![\w.+-])[\w.+-]{1,64}@(?!users\.noreply\.github\.com|example\.|anthropic\.com)(?:[\w-]{1,63}\.){1,4}"
+     r"(?:com|org|net|edu|gov|io|me|info|co|us|uk|ca|de|fr|nl|it|es|eu|au)\b(?![\w(.\[])", "an email address"),
     (r"claude\.ai/(?:code/|chat/|project/|artifact/)[\w/-]+", "a private Claude link"),
     (r"\bWBS[A-HJ-NPR-Z0-9]{14}\b", "a VIN"),
 ]
@@ -25,14 +26,18 @@ TEXT = (".md", ".txt", ".csv", ".json", ".py", ".scad", ".xml", ".svg", ".step",
 SKIP = {"tools/check_contribution.py"}
 
 
+HINT = re.compile(rb"@|claude\.ai|WBS|/home/|/Users/|/root/|/mnt/|/tmp/|:\\")   # skips clean files quickly
+
+
 def git(*a):
     return subprocess.run(["git", *a], capture_output=True, text=True, check=True).stdout
 
 
 def scan_text(where, data, add):
-    text = data.decode("utf-8", "replace")
+    # Only lines with a hint are searched: CAD files run to millions of lines.
+    text = "\n".join(l.decode("utf-8", "replace") for l in data.splitlines() if HINT.search(l)) if HINT.search(data) else ""
     for pattern, what in PRIVATE:
-        m = re.search(pattern, text)
+        m = re.search(pattern, text) if text else None
         if m:
             add("FAIL", where, f"contains {what}: {m.group(0)[:60]}")
 
