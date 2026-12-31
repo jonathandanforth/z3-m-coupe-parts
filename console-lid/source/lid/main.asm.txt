@@ -1,4 +1,4 @@
-partdown 2
+partdown 3
 assembly "Z3 console lid" {
   use console = part("console.part")
   use rod = part("rod.part")

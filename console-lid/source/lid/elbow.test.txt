@@ -1,19 +1,16 @@
 {
  "title": "Elbow on the lid",
- "format": "2.127",
+ "format": "5.160",
  "target": 2,
- "maxDeflection_mm": 4,
+ "maxDeflection": "4 mm",
  "body": "lid",
- "dependsOn": [
-  "rod",
-  "console"
- ],
  "partMaterial": "ASA",
- "partMade": {
-  "formedBy": "",
-  "others": "d9az51w2166136261:0wlaq,155qd vhsg4 yxns1 0.0446 8090 0 -1.4 34.5 9.5,ddj9l 624w9 an40t 0.0733 995000 0 -0.2 0 -9.6",
-  "touchedWhenRun": [1,1,1,0,1,1],
-  "ranOn": "d9az51w2166136261z 1628505375 1418808409 [0,0,1] 543323608 67"
+ "madeFor": {
+  "loads": "source=d12ugfli2166136261@3;axis=z;parts=0wlaq,2,2 155qd,1,1 ddj9l,1,1;0wlaq:contact=-113.9,112.5,-89.9,85.2,-88.1,87 -42.2,41.9,23.7,23.7,39.6,39.6 -7,29,4.4,4.4,18.9,18.9;155qd:contact=-113.9,112.5,-102.7,99.8 -42.2,41.9,31.3,37.7 -7,29,6.3,12.7;ddj9l:contact=-113.9,112.5,-113.9,112.5 -42.2,41.9,-42.1,41.9 -7,29,-7,16.4;ddj9l:material=ABS;0wlaq:all=1sjw5qt/1uqrioh;155qd:all=giat8y/1h1daup;ddj9l:all=ww5vro/tgk7ou;#=yjpoiu",
+  "touches": "0=1;0:ddj9l=1;1=1;1:ddj9l=1;2=1;2:ddj9l=1;3=0;4=1;4:ddj9l=1;4:155qd=1;5=1;5:ddj9l=1;5:155qd=1",
+  "strength": "formed=",
+  "answer": "source=d12ugfli2166136261@3;axis=z;solid=2722182160;strength=1418808409;up=[0,0,1];asked=543323608;seconds=53",
+  "edges": "8rygeh=none"
  },
  "partBox": [
   [-113.9,-42.2,-7],
@@ -21,7 +18,7 @@
  ],
  "partUp": [0,0,1],
  "down": [0,0,-1],
- "seconds": 0,
+ "loadDuration": 0,
  "clamps": [
   {
    "name": "Front edges",
@@ -50,8 +47,8 @@
    "faces": [
     "top_face curved [-0.03,0,1] from [-108.1,-36.32,21.29] to [105.93,36.32,28.97] 0t7z-lpm3-100"
    ],
-   "spot": [-0.79,0,28.85],
-   "newtons": [0,0,-200],
+   "spot": ["-0.79 mm",0,"28.85 mm"],
+   "force": [0,0,"-200 N"],
    "supports": false
   },
   {
@@ -59,7 +56,7 @@
    "faces": [
     "front_hinge concave [1,0,0] from [-95.5,32.8,9.5] to [-93.1,36.2,11.21] 0t7z-lpm3-157-@bpu4"
    ],
-   "newtons": [0,0,45],
+   "force": [0,0,"45 N"],
    "supports": true
   },
   {
@@ -67,7 +64,7 @@
    "faces": [
     "rear_hinge concave [1,0,0] from [90.2,32.8,9.5] to [92.6,36.2,11.21] 0t7z-lpm3-157-@8h0v"
    ],
-   "newtons": [0,0,45],
+   "force": [0,0,"45 N"],
    "supports": true
   }
  ]
