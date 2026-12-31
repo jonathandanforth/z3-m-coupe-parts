@@ -155,7 +155,7 @@ This is the reverse of the removal order in the [BMW repair instructions](https:
 
 | Part | BMW number | Per car | Suitability | Status |
 |---|---|---|---|---|
-| [Console lid](../console-lid/) | not confirmed | 1 | Good | Model v0.5.0, test frame fitted, not printed |
+| [Console lid](../console-lid/) | not confirmed | 1 | Good | Model v0.8.0 (satin), not printed; v0.5.0 printed and in use |
 | [Cup holder](../cup-holder/) | 51168398250, 51168413622 +1 more | 1 | Good | Not started |
 | [Phone connection cover](../phone-connection-cover/) | 51162497214, 51168412639 | 1 | Good | Not started |
 | [Rear switch panel](../rear-switch-cover/) | 51168407211 | 1 | Good | Not started |
