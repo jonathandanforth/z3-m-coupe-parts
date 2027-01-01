@@ -60,6 +60,8 @@ part-name/
 
 **Update the READMEs in the same pull request.** When a part is added, changed, printed or tried in a car, change its own README, its status in `catalog/README.md` and `catalog/parts.csv`, and its row in the main [README](README.md). Nobody should have to ask for that.
 
+If a new part is printed and used, or a file shown in [START-HERE.md](START-HERE.md) moves, update that page too. It is written for people who have never used GitHub, so keep it in plain words.
+
 ## What must stay out
 
 This repository is public, and its history is permanent.
