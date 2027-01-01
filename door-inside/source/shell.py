@@ -136,7 +136,7 @@ def build():
     wy=lambda x,zz:float(np.interp(x,*(lambda c:(c[::-1],Y[:,0][:140][::-1]))(F[:140,int((zz-290)/G)])))    # where the front wall stands
     y0=wy(754,486); fr=lambda e,ya,yb:mf.Manifold.extrude(mf.CrossSection([np.array(shapely.geometry.polygon.orient(box(743-e,463-e,764+e,508+e).buffer(-2).buffer(3)).exterior.coords)[:-1]]),yb-ya).rotate((90,0,0)).translate((0,yb,0))
     print('front wall at the wiring slot',y0,'at the strap',wy(716,625)); M=M+(fr(3.2,y0-2.2,y0+1.4)-fr(.6,y0-9,y0+9)); M=M-fr(0,y0-14,y0+14)   # rectangular opening of the wiring, with its pressed rim
-    M=M-bx(630,722,1865,1950,543,575)                                 # latch opening, cut through the corner
+    M=M-mf.Manifold.extrude(mf.CrossSection([np.array([(1858.7,543.5),(1888,539.),(1950,539.),(1950,574.9),(1891,574.9),(1866.6,577.5)])]),54).rotate((90,0,90)).translate((630,0,0))-mf.Manifold.extrude(mf.CrossSection([np.array([(683.9,-539.),(683.9,-575.8),(698,-577.5),(724,-577.5),(724,-542.5)])]),70).rotate((-90,0,0)).translate((0,1880,0))                                 # latch opening, cut through the corner
     for y0 in(852,1800): M=M-bx(745,790,y0,y0+13,300,316)       # drain slots at both lower corners
     c_=lambda x,y,r,z0=290,h=62:mf.Manifold.cylinder(h,r,r,48).translate((x,y,z0))
     zw=lambda x,y:float(np.interp(-x,-F[int(round((y-806)/G)),20:75],Z[0,20:75]))          # height of the lower wall

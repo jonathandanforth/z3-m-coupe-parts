@@ -7,7 +7,7 @@ SM='zinc-coated steel sheet'
 def hump(d):
     """hollow space under the pan: centre tunnel and the pocket for the front pipes; d grows it by the sheet thickness"""
     import tunnel
-    t=tunnel.body(9-d,559-(0 if d else 4),1870+(0 if d else 4),160. if d else 150.)          # sloped sides from two scans of the console, d=2 is the outside of the steel
+    t=tunnel.body(9-d,559-(0 if d else 4),1975+(0 if d else 4),160. if d else 150.)          # sloped sides from two scans of the console, d=2 is the outside of the steel
     R_=lambda cx,y,top,w,r=30,zb=105.: rrect(cx,y,(top+d-zb+d)/2+zb-d,w+2*d,top-zb+2*d,r)      # top: underside of the steel
     e=0 if d else 4; lo=lambda *q: loft(list(q))
     # over the front pipes, 12 to 15 mm above them and falling with them (two photos through the open doors: steel near Z 225 to 232 from Y 700 to 1000); flat floor again from Y 1160
@@ -25,18 +25,19 @@ def fl():
     s+=[poly([(1824,z),(1826,z),(1838,z+24),(1844,436),(1842,436),(1836,z+24.4)],-690,690,0,'YZ').intersect(box(-560,1800,100,560,1900,500)),box(-560,1842,434,560,2400,436),box(-545,2399,434,545,3000,436),box(-470,2998,434,470,3102,436),poly([(3100,434),(3152,448),(3164,538),(3162,538),(3150.2,449.6),(3100,436)],-440,440,0,'YZ')]
     t0,p0=hump(0); t2,p2=hump(k); low=box(-900,0,0,900,3100,z+h+.6)
     front=box(-335,300,100,335,560.5,600); back=box(-320,1845.5,100,320,1890,433.6)
-    import tunnel; t2s=tunnel.body(8,1290,1780,160.); tm=tunnel.body(8,555,1874,160.);      # middle of the sheet: pieces that join the tunnel end inside it, never on one of its faces
-    sh=[t2.cut(t0).cut(p0).cut(low).cut(front).cut(box(-320,1845.5,100,320,1890,600)),p2.cut(p0).cut(t0).cut(low).cut(front)]
+    import tunnel; t2s=tunnel.body(8,1290,1780,160.); tm=tunnel.body(8,1790,1985,150.);      # middle of the sheet: pieces that join the tunnel end inside it, never on one of its faces
+    beh=poly([(1843.2+(100-232)*.6477,100),(1843.2+(700-232)*.6477,700),(2200,700),(2200,100)],-320,320,0,'YZ').cut(box(-330,1700,90,330,2210,233)).fuse(poly([(1840.5,90),(1840.5,233.5),(2200,233.5),(2200,90)],-320,320,0,'YZ'))      # everything behind the middle of the slanted wall
+    sh=[t2.cut(t0).cut(p0).cut(low).cut(front).cut(beh),p2.cut(p0).cut(t0).cut(low).cut(front)]
     flat=[q.cut(t0).cut(p0).cut(back) if q.BoundingBox().ymin<1850 and q.BoundingBox().zmin<430 else q for q in s]
     o=flat[0]
-    tun=sh.pop(0); TC[:]=[p0,low,front,box(-320,1845.5,100,320,1890,600)]; TA[:]=[]      # the tunnel's own sheet joins at the end: its many-pointed surface makes every step slow
+    tun=sh.pop(0); TC[:]=[p0,low,front,beh]; TA[:]=[]      # the tunnel's own sheet joins at the end: its many-pointed surface makes every step slow
     for q in flat[1:]+sh: o=o.fuse(q)
     # floor beside the tank halves: the left half of the tank is narrower (lift photos)
     for q in(box(470,1824,z,690,1912,z+k),box(470,1826,z,472,1912,435),box(470,1910,z,690,1912,435),box(-690,1824,z,-556,1912,z+k),box(-558,1826,z,-556,1912,435),box(-690,1910,z,-556,1912,435)): o=o.fuse(q)
     o=o.cut(box(472.01,1820,z+k,560,1909.9,433.9),box(-556,1820,z+k,-558.01,1909.9,433.9) if 0 else box(-560.1,1820,z+k,-558.01,1909.9,433.9),box(472.01,1820,z+k,690,1900,z+40),box(-690,1820,z+k,-558.01,1900,z+40))
     c_=[box(-252,1826.1,100,252,1845,212)]; o=o.cut(*c_); tun=tun.cut(*c_); TC.extend(c_)   # room for the exhaust shields where they flare at the tank
     # recess in the cargo floor so the console's storage box clears it: top at Z 411 back to Y 1960 (box depth from the phone scan)
-    c_=[box(-131,1815,407,131,1960,440)]; o=o.cut(*c_); tun=tun.cut(*c_); TC.extend(c_)
+    o=o.cut(box(-131,1815,407,131,1960,440))
     # behind the seats one sloped wall runs from the floor up to the front edge of the cargo shelf (Z 622, Y 2090 in photos of this car); the tank stands behind it
     KW=.6477; YW=lambda z:1842+(z-232)*KW; TOPW=604.
     ws=lambda x0,x1,z0=232:poly([(YW(z0),z0),(YW(z0)+2.4,z0),(YW(TOPW)+2.4,TOPW),(YW(TOPW),TOPW)] if z0>232 else [(1836.4,230),(1844.4,230),(1845,232),(YW(TOPW)+2.4,TOPW),(YW(TOPW),TOPW),(1842,232.6),(1836.4,232.6)],x0,x1,0,'YZ')
@@ -46,12 +47,8 @@ def fl():
     keep=box(-560,2010,400,-540,2160,437).fuse(box(540,2010,400,560,2160,437))
     out=o.intersect(box(-560,1825,433,560,2160,437)).intersect(keep)
     o=o.cut(poly([(1780,330),(1840.05,322),(2012,436),(2012,520),(1780,520)],560,700,0,'YZ'),poly([(1780,330),(1840.05,322),(2012,436),(2012,520),(1780,520)],-700,-560,0,'YZ'))
-    c_=[box(-558,1830,233,-131,2160,700),box(131,1830,233,472.5,2160,700),box(472,1830,335.5,558,2160,700),box(-134,1962,234,134,2160,700)]; o=o.cut(*c_); tun=tun.cut(*c_); TC.extend(c_)
-    xz=lambda P,y0,y1:poly(P,y0,y1,0,'XZ'); fr=poly([(1700,100),(YW(100)+1.2,100),(YW(700)+1.2,700),(1700,700)],-300,300,0,'YZ')      # end of the tunnel: roof at Z 407, shoulders slanted so the seat backs clear them
-    c_=[box(-133.5,1836,407.01,133.5,2160,700),*[xz([(q*134.5,350),(q*134.5,409),(q*108,409)],1836,2160) for q in(1,-1)]]; o=o.cut(*c_); tun=tun.cut(*c_); TC.extend(c_)
-    end=xz([(-133,231),(-133,351),(-108,407),(108,407),(133,351),(133,231)],1838,2060).cut(xz([(-131,200),(-131,350.6),(-106.7,405),(106.7,405),(131,350.6),(131,200)],1800,2100)).intersect(fr)
-    o=o.fuse(ws(-560,-131)).fuse(ws(131,472)).fuse(ws(471,560,334)).fuse(ws(-133.5,133.5,340).cut(xz([(-132,300),(-132,350.8),(-107.4,406),(107.4,406),(132,350.8),(132,300)],1800,2100))).fuse(poly([(1840,220),(1910.6,220),(1910.6,336),(1908.4,336),(1842.5,232)],470,472,0,'YZ')).fuse(poly([(1840,220),(1910.6,220),(1910.6,336),(1908.4,336),(1842.5,232)],-558,-556,0,'YZ'))
-    tun=tun.fuse(end); TA.append((end,0))
+    o=o.cut(box(-558,1830,233,472.5,2160,700),box(472,1830,335.5,558,2160,700))
+    o=o.fuse(ws(-560,472).cut(tm)).fuse(ws(471,560,334)).fuse(poly([(1840,220),(1910.6,220),(1910.6,336),(1908.4,336),(1842.5,232)],470,472,0,'YZ')).fuse(poly([(1840,220),(1910.6,220),(1910.6,336),(1908.4,336),(1842.5,232)],-558,-556,0,'YZ'))
     for q in((558,690),(-690,-558)): o=o.fuse(old(*q))
     for q in(558.9,-560.9): o=o.fuse(poly([(1910.7,336.4),(1910.7,366.7),(1944.2,388.7)],q,q+2,0,'YZ')).fuse(poly([(1943.2,388),(2012.3,433.9),(2012.4,434.9),(2159.3,434.9),(2159.3,480),(2209.3,480),(2209.3,603.2),(2083.6,603.2)],q,q+2,0,'YZ'))
     o=o.fuse(poly([(-544,435),(544,435),(544,475),(560.2,475),(560.2,602.6),(-560.2,602.6),(-560.2,475),(-544,475)],2207.2,2209.2,0,'XZ'))      # upright sheet behind the tank, up to the shelf (estimated)
@@ -94,7 +91,7 @@ def rpoly(P,r,d,z0,z1):
 def under_console(o,A=lambda s:s):
     """airbag unit's pad, sunk tray of the handbrake, pockets for the console's side walls: shapes taken over from the car model (tunnelsteel.py, 1 January)"""
     import tunnel
-    B_=getattr(A,'body',tunnel.body); t7,t9=B_(6.8,960,1846.,200.),B_(9.2,958,1848.,198.)      # 0.2 mm proud of the sheet, so no two faces coincide
+    B_=getattr(A,'body',tunnel.body); t7,t9=B_(6.8,960,1900.,200.),B_(9.2,958,1902.,198.)      # 0.2 mm proud of the sheet, so no two faces coincide
    
     # level pad for the airbag unit, top at Z 457.5
     a,b,c,d=-87.4,85.4,1011.6,1147.4; w=A(box(a,c,420,b,d,505)).cut(box(a+1.4,c+1.4,410,b-1.4,d-1.4,510))
@@ -106,10 +103,8 @@ def under_console(o,A=lambda s:s):
         q=cq.Solid.makeLoft([lo,hi],True); q=q if q.Volume()>0 else Solid(q.wrapped.Reversed())
         e=[cq.Edge.makeSpline([V(-100,y,z-g) for y,z in F],tangents=[V(0,1,0),V(0,1,0)]),cq.Edge.makeLine(V(-100,1900,340-g),V(-100,1900,300)),cq.Edge.makeLine(V(-100,1900,300),V(-100,1600,300)),cq.Edge.makeLine(V(-100,1600,300),V(-100,1600,358.6-g))]
         return q.cut(cq.Solid.extrudeLinear(cq.Wire.assembleEdges(e),[],V(200,0,0)))
-    cav,tub,mid=well(0),well(1.5),well(.75); roof=poly([(-120,231),(-120,350),(-107,407.2),(107,407.2),(120,350),(120,231)],1845.5,1890,0,'XZ')
-    bowl=A(tub).cut(cav); o=o.cut(mid).fuse(bowl.intersect(t7),bowl.intersect(roof))
-    # narrow pockets where the lower edges of the console's side walls pass the crossmember behind the seats (estimated)
-    for x0,x1 in((-94.,-80.),(91.,102.)): o=o.cut(box(x0-1.3,1834.7,361,x1+1.3,1954.3,420)).fuse(A(box(x0-1.3,1834.7,361,x1+1.3,1954.3,407)).cut(box(x0,1836,362.3,x1,1953,420)))
+    cav,tub,mid=well(0),well(1.5),well(.75)
+    bowl=A(tub).cut(cav); o=o.cut(mid).fuse(bowl.intersect(t7))
     for h in TRAYH: o=o.cut(h)
     return max(o.Solids(),key=lambda q:q.Volume())
 TRAYH=[cyl((-4,1686,345),(-4,1686,372),7),cyl((-15,1849,330),(-15,1849,350),7.4)]      # drain and cable holes of the tray
@@ -255,13 +250,13 @@ def ST_(y):      # follows the tunnel's sloped side, 8 to 11 mm inside the steel
     from tunnel import WS as TW
     c=lambda x,m:min(x,m) if y>1280 else x      # beside the step for the seat rail
     return [(c(TW(y,182)-9-10,150),170),(c(TW(y,190)-9-10,140),184),(c(TW(y,214)-9-11,140),214),(TW(y,300)-9-10,300),(TW(y,322)-9-10,322)]
-def rear(k,xf,xt,xe): return [(1500,[(xf,170),*ST_(1500)]),(1790,[(xf-2,170),*ST_(1790)]),(1840,[(xf+2,168),*ST_(1800)]),(1880,[(xt-22,166),(xt-46,172),(xe+34,214),(xe+4,300),(xe-10,336)]),(1960,[(xt-4,160),(xt-30,168),(xe+32,214),(xe,300),(xe-12,340)]),(2048,[(xt,158),(xt-26,166),(xe+30,214),(xe,300),(xe-14,344)])]
+def rear(k,xf,xt,xe): return [(1500,[(xf,170),*ST_(1500)]),(1790,[(xf-2,170),*ST_(1790)]),(1840,[(xf+2,168),*ST_(1800)]),(1880,[(xt-22,166),(xt-46,172),(xe+30,214),(91,300),(83.5,331)]),(1905,[(xt-16,164),(xt-40,170),(xe+33,214),(97,300),(84.5,333)]),(1926,[(xt-12,162),(xt-37,169),(xe+33,214),(xe+2,300),(xe-11,338)]),(1960,[(xt-4,160),(xt-30,168),(xe+32,214),(xe,300),(xe-12,340)]),(2048,[(xt,158),(xt-26,166),(xe+30,214),(xe,300),(xe-14,344)])]
 @part('heat_shield_exhaust_left','Heat shield beside the resonators, left',B,False,SH,AF,'detailed',Q)
 def he(): return shield(rear(1,208,250,134),17,[(181,1757,169.6)])
 @part('heat_shield_exhaust_right','Heat shield beside the resonators, right',B,False,SH,AF,'detailed',Q)
 def hr(): return shield(rear(-1,204,190,132),16,[(181,1757,169.6)],-1)
 @part('heat_shield_exhaust_top','Heat shield over the resonator pipes',B,False,SH,AF,'detailed',Q+'; seen between the two pipes')
-def het(): return quilt([(y,[(-116,331),(-60,346),(60,346),(116,331)]) for y in(1880,2048)],16,cell=14.,t=1.,amp=1.5,side=1)
+def het(): return quilt([(y,[(-116,331),(-60,346),(60,346),(116,331)]) for y in(1919,2048)],16,cell=14.,t=1.,amp=1.5,side=1)
 def mid(y0): return [(y,[(208+8*(y-y0)/(1484-y0),170),*ST_(y)[:-1],(ST_(y)[-2][0]-1,302)]) for y in sorted({*map(float,np.linspace(y0,1484,6)),1262.,1284.})]
 @part('heat_shield_exhaust_mid_left','Heat shield beside the catalysts, left',B,False,SH,AF,'detailed',Q)
 def hml(): return shield(mid(1200),14,[(186,1430,169.6)])

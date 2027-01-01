@@ -17,7 +17,7 @@ G=[('floor_steel_rear','Rear floor steel: side member, side panels, brackets',1,
 ('steering_lines','Steering hoses, cooling pipe, rack bolts and stop buffer',0,'steel','#6d7074','steering_pressure_hose steering_cooling_pipe steering_return_hose steering_rack_bolts x_brace_stop_buffer'),
 ('valve_stem_set_front','Tire valve stem and the pupils of its cap, front',1,'rubber','#17181a','valve_stem_front valve_cap_pupils_front'),
 ('valve_stem_set_rear','Tire valve stem and the pupils of its cap, rear',1,'rubber','#17181a','valve_stem_rear valve_cap_pupils_rear'),
-('oxygen_sensors','Oxygen sensors before and behind the catalysts',0,'steel','#8d9094','oxygen_sensors_front oxygen_sensors_rear'),
+('oxygen_sensors','Oxygen sensors before and behind the catalysts, front pipe nuts',0,'steel','#8d9094','oxygen_sensors_front oxygen_sensors_rear exhaust_front_nuts'),
 ('exhaust_shields','Heat shields beside and over the exhaust',0,'embossed aluminum sheet','#c4c5c2','heat_shield_exhaust_left heat_shield_exhaust_right heat_shield_exhaust_mid_left heat_shield_exhaust_mid_right heat_shield_exhaust_top'),
 ('tunnel_felt','Tunnel insulation mat, battery well drain',0,'felt and rubber','#1a1b1c','tunnel_insulation battery_well_drain')]
 def rows(P):

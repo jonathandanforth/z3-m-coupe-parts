@@ -58,7 +58,7 @@ class Mh:
     def Solids(s): return [Mh(c) for c in s.m.decompose()]
     def Volume(s): return s.m.volume()
 def union(s,limit=19500):
-    import body; o,t,C,A=body.FLOOR; G=Mh.body(7,559,1870,160.); r=G.cut(Mh.body(9,555,1874,160.),*C).fuse(*[G.intersect(x) if k else x for x,k in A]); print('bare tunnel',r.Volume()/1e3,'kernel',t.Volume()/1e3); r=body.under_console(r,Mh); print('tunnel mesh',r.Volume()/1e3,flush=True)
+    import body; o,t,C,A=body.FLOOR; G=Mh.body(7,559,1975,160.); r=G.cut(Mh.body(9,555,1979,160.),*C).fuse(*[G.intersect(x) if k else x for x,k in A]); print('bare tunnel',r.Volume()/1e3,'kernel',t.Volume()/1e3); r=body.under_console(r,Mh); print('tunnel mesh',r.Volume()/1e3,flush=True)
     for x in o.Solids(): r=r.fuse(x)
     print('joined into',[round(c.Volume()/1e3,1) for c in r.Solids()],flush=True); q=max(r.Solids(),key=lambda c:c.Volume()).m
     for e in(.01,.02,.03,.05,.07,.1):

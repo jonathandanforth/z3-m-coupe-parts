@@ -30,8 +30,9 @@ R={r['part']:(float(r['up_mm']),float(r['rearward_mm'])) for r in csv.DictReader
 for n in('door_spot_welds','door_lower_clips'): rigid(n,each)      # every weld and clip by its own place
 for n,(u,b) in R.items(): rigid(n,lambda c,u=u,b=b:np.array([0,b,u]))
 rigid('door_label',each)
-# striker: the car model's own, drawn from four photos, turned 7 degrees and moved (5, 2.6, 12)
-m=trimesh.load('m-coupe-master/stage-2027-01-01-tunnel-and-gills/stl/f_striker.stl'); c0=m.bounds.mean(0); T=trimesh.transformations.rotation_matrix(np.radians(-7),[1,0,0],c0); T[:3,3]+=[5,2.6,12]
-m.apply_transform(T); m.merge_vertices(digits_vertex=4); m.export(O+'stl/door_striker.stl'); print('striker',m.is_watertight,m.bounds.round(1).tolist()); solid(m,'door_striker')
-for n in('striker_gasket','striker_plate'):
-    s=cq.importers.importStep(O+f'step/{n}.step').val().rotate(cq.Vector(*c0),cq.Vector(c0[0]+1,*c0[1:]),-7).translate(cq.Vector(5,2.6,12)); cq.exporters.export(cq.Workplane(s),O+f'step/{n}.step'); k=trimesh.load(O+f'stl/{n}.stl'); k.apply_transform(T); k.export(O+f'stl/{n}.stl')
+# striker: the car model's own of 1 January, redrawn on a photo of the door post; pin, wedge, screws, plate and gasket lie in their final places
+import manifold3d as mf
+DP='m-coupe-master/for-other-threads-2027-01-01/door-post/'
+def rd_(n): m=trimesh.load(DP+n+'.stl'); m.merge_vertices(digits_vertex=4); return mf.Manifold(mf.Mesh(np.asarray(m.vertices,np.float32),np.asarray(m.faces,np.uint32)))
+for n,L in(('door_striker',('f_striker','f_striker_pin','f_striker_screws')),('striker_gasket',('f_striker_gasket18',)),('striker_plate',('f_striker_plate18',))):
+    q=mf.Manifold.batch_boolean([rd_(k) for k in L],mf.OpType.Add).to_mesh(); m=trimesh.Trimesh(q.vert_properties[:,:3],q.tri_verts,process=False); m.export(O+f'stl/{n}.stl'); print(n,m.is_watertight,m.bounds.round(1).tolist()); solid(m,n)

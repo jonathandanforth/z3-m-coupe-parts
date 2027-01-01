@@ -46,9 +46,9 @@ def outer(y):
     """dense outline of the sheet's outside at Y, 1 degree steps"""
     y=float(y)
     if y in _c: return _c[y]
-    th=np.radians(np.arange(-50,231,1.)); a,r=_old(y); ro=np.interp(th,a,r); k=float(_S((y-1150)/50)*_S((1844-y)/24)) if y>1150 else 0.
+    th=np.radians(np.arange(-50,231,1.)); a,r=_old(y); ro=np.interp(th,a,r); k=float(_S((y-1150)/50)) if y>1150 else 0.      # the same shape runs on to the slanted wall behind the seats (scan of 31 December: no step there)
     if k>0:
-        q=T3.outline(y,7.,205.,(40,40,20)); a,r=_pol(_dens(q,4)); rt=np.interp(th,a,r); w=k*_S((ZC+ro*np.sin(th)-208)/25); ro=ro+(rt-ro)*w
+        q=T3.outline(min(y,1940.),7.,205.,(40,40,20)); a,r=_pol(_dens(q,4)); rt=np.interp(th,a,r); w=k*_S((ZC+ro*np.sin(th)-208)/25); ro=ro+(rt-ro)*w
     x=ro*np.cos(th); z=ZC+ro*np.sin(th); s=float(np.interp(y,SHY,SHX))
     x=x-s*_S((x-83)/36)*_S((z-225)/90)*_S((y-965)/35)*_S((1844-y)/30); _c[y]=(x,z); return x,z
 NS=23

@@ -218,7 +218,7 @@ Cabin floor underside at Z 172 from about Y 690 to Y 1812. It slopes up to about
 ## Floor and tunnel taken over from the car model (1 January 2027)
 The car model had changed six meshes here to fit the finished console and cargo area. They are now drawn in CAD, so STEP files exist as well.
 - **Tunnel** (`source/tunnel.py`): behind Y 1150 the sheet follows the interior's tunnel from the scan with the console out, 7 mm under the carpet: top Z 403 at Y 1400, 387 from Y 1556 to 1790. The driver's side stands up to 11 mm further in between Y 965 and 1250. Against the car model's mesh the flanks agree within about 1 mm behind Y 1220 (a few mm in the short blend at Y 1810 to 1840) and within about 3 mm ahead of it, where the old sheet had small kinks that were not copied.
-- **Under the console:** level pad for the airbag unit (top Z 444.5, Y 981 to 1119), sunk tray for the handbrake (floor Z 359 falling to 340, rear wall Y 1874), two pockets for the console's side walls in the crossmember behind the seats (estimated).
+- **Under the console:** level pad for the airbag unit (top Z 444.5, Y 981 to 1119), sunk tray for the handbrake (floor Z 359 falling to 340, rear wall Y 1874), (the two pockets for the console's side walls are gone again, see "Tunnel runs on to the slanted wall").
 - **Cargo floor:** opening for the battery well X -104 to 108, Y 2669 to 3008.
 - **Floor pan file:** floor and tunnel are two sheets, as they are welded in the car. The STEP holds two solids; the STL is one closed mesh (54,000 triangles, more than the usual 20,000 because of the curved tunnel).
 - **Following parts:** handbrake cables end at the handbrake's tubes at X 52 and 24.7, Y 1790, Z 363.7 (the way there is estimated); shifter bracket, arm and rear bushing 4 mm lower; insulation mat; center bearing bolts end at the sheet; heat shields beside the catalysts and resonators follow the slimmer tunnel.
@@ -255,12 +255,25 @@ Two listing photos through the open doors, matched with cameras by the whole-car
 
 **Open, tunnel side on the passenger's side (reading from the interior model, 1 January, not applied).** The net's lower wire (Y 751 to 1160, Z 274) in two photos of two cars lies 4 to 8 mm inside this steel plus carpet at Y 950 to 1060, and the scan of 31 December reads the side 10 to 20 mm narrower there (Z 250 to 290). Together they suggest about 10 mm less half width on that short stretch. Further forward, Y 700 to 820 above Z 290, the scan reads both sides 15 to 40 mm wider than this steel, and the net's front eye agrees. The evidence against a narrower tunnel (bolts of the gearbox crossmember in the lift photo) covers the driver's side only, below Z 240. To do with the next change of the tunnel: check the gearbox, the front pipes and the heat shields for room, then change both places in one step.
 
-### Engine mount seats moved, 1 January
+### Front crossmember redrawn after the bare part, 1 January
 
-The two round seats on the front crossmember follow the mounts of engine bay 4.6.5: center X 262.8 left and right, Y 8.9 (were X 258, Y 26). Top still Z 254, sheet 3.6 mm, hole 11 mm for the M10 stud, 7.2 mm hole for the locating pin 24 mm ahead of it, and a 28 mm opening from below for the flange nut. Checked against the new mounts, nuts and both arms: they fit. With engine bay 4.6.4 or older the seats do not match. The seat now stands 20 mm out in front of the beam; no photo shows this place, so its shape is an assumption.
+BMW 31112229040. Four [shop photos of the bare part](https://www.bmwpartsdeal.com/oem-bmw-z3_m-front_cross_member.html) (link only) were matched with a camera each by the engine bay model, and the model was laid over them. Needs engine bay 4.6.6: the older mounts do not fit.
 
-**Open, the seats above are in the wrong place.** The engine bay model solved four photos of the bare crossmember, BMW 31112229040 ([bmwpartsdeal](https://www.bmwpartsdeal.com/oem-bmw-z3_m-front_cross_member.html), link only), with this model's plate holes as the scale (about 1 cm). To do in one step once it sends final numbers for the mounts:
+- **Both ends are new:** pressed upper and lower shell with the curved front flange, hollow inside, with the slot and two square holes on top and the small clip tab outside. They follow the photos to about 2 to 5 mm in plan.
+- **Ears for the engine mounts:** welded on behind the beam, leaning 17 degrees down toward the middle. Hole for the bolt at X 323.2, Y 100.4, Z 239.2, for the pin at X 309.2, Y 70.2, Z 236.9 (numbers of engine bay 4.6.6).
+- **Frame bolts:** X 395, Y -68 and 101, BMW's own points, were X 383, Y -32 and 105.
+- **Ball joint stud:** leans 31 degrees, nut at X 308, Y 28.
+- **Brackets over the steering rack's lugs:** new, cut back by 17 mm where the oil pan stands.
 
-- The seat is a welded ear BEHIND the beam, next to the rear frame bolt: two holes near X 326, Y 101 and X 312, Y 73, about 25 mm below the frame bolts' upper faces.
-- Frame bolts at X 393, Y -64 and 102, which fits BMW's points (X 395, Y -68 and 101). Here they are at X 383, Y -32 and 105.
-- The ball joint's plate leans 25 to 30 degrees: upper end of the hole near X 296, ball at X 337.
+**What does not fit yet, and why it matters.** In the photos the middle of the crossmember (rack bolts, X-brace holes) lies 20 to 28 mm lower below the frame bolts than in this model, in three separate views. The ball joints read about 25 mm lower too. Left as it was here, because steering rack, control arms, X-brace and floor hang on that height and were read in photos of whole cars from below. To clear the arms, the lower shell stands 10 to 17 mm higher than in the photos from X 300 out, and the ball joint bush is shorter and 11 mm further out. This is the fourth hint for the open question of heights above: crossmember middle, rack, arms, X-brace and floor may belong about 20 mm lower as one block, while the frame rails and the engine stay. A tape height from the ground to the floor and to the frame rail on the same car would settle it.
+
+**How to settle the height of the crossmember's middle.** One ruler reading, independent of ride height: from the underside of the frame rail beside a front crossmember bolt straight down to the level of the crossmember's flat middle, straightedge held under it. This model: 122 mm. Photos of the bare part: 138 to 156. The dark red car's photo, solved again by the engine bay model, also says lower, without a usable number. If something moves, it is the middle with rack, arms, X-brace and floor, not the frame bolts: engine, mounts and ears tie those together within about 15 mm. The rack brackets end at X 116 now and no longer touch the oil pan.
+
+### Tunnel runs on to the slanted wall, 1 January
+
+Behind Y 1840 the tunnel ended in a square step, X 133 wide, with two slots for the console's side walls. Both were assumptions. The scan of 31 December (console out) shows the tunnel's top running on to about Y 1860 without a step, and the seat backs ran 16 mm into it.
+
+- Flanks and top now keep the shape they have ahead of it (interior draft 13, 7 mm under the carpet) until they meet the slanted wall: half width 102 mm at Z 300, 94 at Z 330, 88 at Z 360; top of the steel Z 407 from about Y 1845 to Y 1957. Beyond X 80 and behind Y 1860 no scan reaches: there it is the same shape carried on.
+- Slots dropped. Seat backs and console (at the old and at the raised height) are clear.
+- The tray for the handbrake is unchanged, its rear wall at Y 1874.
+- The heat shields beside and over the resonators stay inside the narrower tunnel until they are behind the wall.

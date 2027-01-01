@@ -4,9 +4,9 @@ Written while the parts were drawn, newest first. Folders and pictures named her
 
 Left door; the right one is its mirror image. Axes as in the master car.
 
-- parts.csv, stl/, step/: 58 parts in the master's hand-in format. `replaces` names the master's parts they take over.
+- parts.csv, stl/, step/: 59 parts in the master's hand-in format. `replaces` names the master's parts they take over.
 - identified-parts.csv: everything made out in the door photos, with BMW numbers where found.
-- source/: scripts. Order: shell.py, export.py (runs hw.py, more.py), soft.py, seams.py, move20.py, shstep.py, check.py, swing.py, page.py, pack.py.
+- source/: scripts. Order: shell.py, export.py (runs hw.py, more.py), soft.py, seams.py, move20.py, latch24.py, shstep.py, check.py, swing.py, page.py, pack.py.
 
 ## Sources and accuracy
 - Four photos solved together (source/ba4.py, marks in source/marks-four-photos.csv, cameras in source/cams4.npz): a bare black left Z3 door, a whole bare yellow M Coupe door, and the left and right doors of a yellow 1999 M Coupe (https://bringatrailer.com/listing/1999-bmw-m-coupe-97/).
@@ -14,6 +14,15 @@ Left door; the right one is its mirror image. Axes as in the master car.
 - Same pressing: the drain pockets, triangular pressing and latch notch match. The glass in the black door's photo has the roadster's rounded corner and was not used.
 - Most marks agree within 5 pixels; Y and Z of the main steel about 1 cm. Depth (X) is weaker, give or take 8 mm: see draft 1.4.
 - Reference model only. Don't make hinges, latch, striker, check strap, beam or airbag mounts from it for a car.
+
+## New in draft 2.4: door latch redrawn, claw as its own part (59 parts)
+- From two photos of a yellow M Coupe with its doors open (0428 and 0459, link above), which look straight into the latch. Cameras as solved before; each point read in both photos (source/lt.py), 2 to 3 mm.
+- Opening in the steel: leans with the door's rear edge, front edge Y 1873 to 1881, Z 553 to 587 in front, 548 to 584 behind. Its upper rear corner is 3 mm higher than in the photos, so that the wedge clears it.
+- Latch mouth: floor climbs from Z 553 at the cabin side to 563 at the pin, as the wedge does; roof Z 587. Face plate tilted like the rear wall. Case inside the door and its size: not seen.
+- door_latch_claw: its tooth hangs into the mouth from above, right in front of the face plate, tip at Z 561 in the photos. In the files the claw is swung UP (door shut). Door open: turn it -33.5 degrees about (727, 1915.54, 588.2), axis (-0.23146, 0.96035, -0.15543). Pivot assumed.
+- OPEN: how the claw holds the pin. No photo shows it, and the wedge fills the mouth up to the pin, so no tooth is drawn closed around it.
+- Striker, gasket and plate are the car model's of 1 January, pin and screws included. The car model keeps its own.
+- Checked (source/lc.py): shut, the door parts touch neither pin nor wedge; swinging, the steel passes the wedge with 0.2 mm at 1.5 degrees, 0.4 mm or more elsewhere. Shut, the steel touches the car model's post by 0.1 cc and presses its door seal.
 
 ## New in draft 2.3: room for the door panel's map pocket
 - Changed parts: door_shell, door_insulation (door_sealant and door_spot_welds follow by 1.5 mm at most). Hinges, latch and everything else as in 2.2.

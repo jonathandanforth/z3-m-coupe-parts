@@ -6,7 +6,7 @@ def f3(v): return '['+', '.join(f'{a:g} mm' if a else '0' for a in v)+']'
 PIV={}
 for p in P:
     n=p['name']; e='_front' if '_front' in n else '_rear'
-    if n.startswith(('wheel_front','wheel_rear','wheel_cap','wheel_badge','valve_','tyre_','brake_disc','hub_','wheel_bolt')): PIV[n]=((711,0,317) if e=='_front' else (746,2459,314),(1,0,0)); PIV[n]=PIV[n] if not n.endswith('_right') else ((-PIV[n][0][0],)+PIV[n][0][1:],(-1,0,0))
+    if n.startswith(('wheel_front','wheel_rear','wheel_cap','wheel_badge','valve_','tyre_','brake_disc','hub_','wheel_bolt')): PIV[n]=((698.83,0,316.77),(1,0,.0384158)) if e=='_front' else ((746,2459,314),(1,0,0)); PIV[n]=PIV[n] if not n.endswith('_right') else ((-PIV[n][0][0],)+PIV[n][0][1:],(-1,0,0))
 for n in('halfshaft_rear','halfshaft_boot_inner','halfshaft_boot_outer'): PIV[n]=((177,2455,318),(1,0.00875,-0.00875))
 for n in('halfshaft_joint_inner','halfshaft_bolts','differential_output_flange'): PIV[n]=((146,2455,318),(1,0,0))
 for n in('halfshaft_joint_outer','halfshaft_joint_core'): PIV[n]=((746,2459,314),(1,0,0))
