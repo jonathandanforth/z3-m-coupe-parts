@@ -2,7 +2,7 @@
 
 Plastic cover below the windshield.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is [cowl-cover.stl](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/stl/cowl-cover.stl) in the engine bay model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -50,5 +50,5 @@ Several printed sections. Joints must not leak onto the cabin air intake.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/stl/cowl-cover.stl) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

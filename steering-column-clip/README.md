@@ -2,7 +2,7 @@
 
 Push-in clip that joins the two column covers.
 
-**Status:** not started. No model, not measured.
+**Status:** rough stand-in, not measured. The shape is [column_cover_clips.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/column_cover_clips.step) in the interior model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -41,5 +41,5 @@ Order from: worked out from the parts diagram, not from a BMW procedure. Confirm
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [rough stand-in](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/column_cover_clips.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

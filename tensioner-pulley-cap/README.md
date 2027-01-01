@@ -2,7 +2,7 @@
 
 Cap over the bolt of the belt tensioner pulley.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is [tensioner-pulley-cap.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/step/tensioner-pulley-cap.step) in the engine bay model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -45,5 +45,5 @@ Spins with the pulley or sits right beside the belt. It must grip hard, or it en
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/step/tensioner-pulley-cap.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

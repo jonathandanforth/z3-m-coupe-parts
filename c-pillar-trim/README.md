@@ -2,7 +2,7 @@
 
 Rear pillar trim beside the tailgate opening, listed by BMW as "column rear".
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is [c_pillar_trim.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/c_pillar_trim.step) in the interior model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -49,5 +49,5 @@ The right number starts 5113, not 5143 like the left. The parts catalog and a de
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/c_pillar_trim.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

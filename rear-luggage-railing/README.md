@@ -2,7 +2,7 @@
 
 Upper side trim of the trunk, from the front railing back to the tailgate.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is in the [car model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) on the `dev/drafts` branch, as `fill_cargo.step: f_rear_rail_trim`. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -47,5 +47,5 @@ Order from: BMW repair instruction 51 47 155 ([M Coupe repair instructions](http
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

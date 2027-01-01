@@ -2,7 +2,7 @@
 
 Upper trim behind the door, listed by BMW as "column-center, top". The seat belt runs through its guide.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is [b_pillar_trim.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/b_pillar_trim.step) in the interior model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -52,7 +52,7 @@ Order from: BMW repair instruction 51 43 150 ([M Coupe repair instructions](http
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/b_pillar_trim.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |
 
 ### Already published elsewhere

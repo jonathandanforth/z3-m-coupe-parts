@@ -2,7 +2,7 @@
 
 BMW accessory mud flaps for the rear wheels, sold as a pair. Not in the parts diagrams for this car.
 
-**Status:** being modeled now in the 3D Printable Models project. No sizes or files in this repository yet.
+**Status:** two drafts, shaped to phone scans of the left rear arch, about 5 mm either way. The right side is a mirror. **Not measured,** not printed, not fitted. The files are on the [`dev/drafts` branch](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/mud-flaps-rear).
 
 ## BMW part numbers
 
@@ -57,4 +57,5 @@ This is not the [rear wheel housing splash guard](../rear-mudguard-strip/), whic
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| Rear pair, made for this car | in progress | not here yet | not here yet |
+| Curved, like BMW's | [draft 3](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/mud-flaps-rear) | on `dev/drafts` | none yet |
+| Flat ribbed panel | [draft 1](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/mud-flaps-rear) | on `dev/drafts` | on `dev/drafts`, not tried |

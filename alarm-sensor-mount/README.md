@@ -2,7 +2,7 @@
 
 Two frames and a cover for the interior alarm sensor in the roof.
 
-**Status:** not started. No model, not measured.
+**Status:** rough stand-in, not measured. The shape is [alarm_sensor_mount.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/alarm_sensor_mount.step) in the interior model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -46,5 +46,5 @@ Option part, for cars with the alarm. The cover must let ultrasound through its 
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [rough stand-in](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/alarm_sensor_mount.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

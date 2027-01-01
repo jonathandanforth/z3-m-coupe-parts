@@ -2,7 +2,7 @@
 
 Panel across the back of the trunk, below the tailgate opening.
 
-**Status:** not started. No model, not measured.
+**Status:** rough stand-in, not measured. The shape is in the [car model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) on the `dev/drafts` branch, as `fill_cargo.step: f_tail_trim_panel`. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -50,5 +50,5 @@ The regular Z3 coupe lists 51478401787 instead. Use the M Coupe number.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [rough stand-in](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

@@ -2,7 +2,7 @@
 
 Hook at the headliner that holds the luggage net or blind.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is [trim_luggage_net_hook_left.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/trim-parts/cad/car/trim_luggage_net_hook_left.step) in the trim parts model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -45,5 +45,5 @@ Convenience load only. If it holds a cargo safety net in this car, do not print 
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/trim-parts/cad/car/trim_luggage_net_hook_left.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

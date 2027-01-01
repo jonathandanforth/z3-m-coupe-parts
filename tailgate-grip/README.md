@@ -2,7 +2,7 @@
 
 Inside pull used to close the tailgate.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is in the [car model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) on the `dev/drafts` branch, as `tailgate_trim.step: f_gate_grip`. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -45,5 +45,5 @@ It takes a hard pull every time. Print so layers do not split along the pull dir
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

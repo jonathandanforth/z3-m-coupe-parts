@@ -2,7 +2,7 @@
 
 Lower shell around the steering column.
 
-**Status:** not started. No model, not measured.
+**Status:** draft 3. The loose part that draft 2 was traced from is the upper cover, not the lower one, so both are redrawn. Depth is good to about 1 cm. Not measured with calipers, not printed. There is no print file yet. The files are on the [`dev/drafts` branch](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/steering-column-cover-lower).
 
 ## BMW part numbers
 
@@ -46,5 +46,5 @@ Near your knees in a crash. Keep the edges rounded and the walls no stiffer than
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/steering-column-cover-lower) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

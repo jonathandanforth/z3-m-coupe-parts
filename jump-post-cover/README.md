@@ -2,7 +2,7 @@
 
 The lid with the plus sign and the side cover of the jump start terminal under the hood.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is [jump-start-cover.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/step/jump-start-cover.step) in the engine bay model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -45,5 +45,5 @@ Covers a live terminal wired straight to the battery. The print must cover the m
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/step/jump-start-cover.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

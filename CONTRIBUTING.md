@@ -17,7 +17,7 @@ Parts with evidence that they break come first:
 | [Luggage cover end cover](roller-blind-end-cover/) and [support](roller-blind-support/) | cracks, and the screw disc breaks off | both are ready for a first test fit |
 | [Heater control lever](heater-control-lever/) | the plastic pin snaps off | [draft 2.1](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/climate-lever/heater-control-lever) with a steel pin, needs its bore, thickness and cable end measured |
 
-After those, any "Good" part in the [catalog](catalog/) that is not started.
+After those, any "Good" part in the [catalog](catalog/). Most have a draft model but no measurements, so a few caliper sizes with photos help more than a new drawing.
 
 ## Get only what you need
 

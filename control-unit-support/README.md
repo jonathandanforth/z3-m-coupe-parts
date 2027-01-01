@@ -2,7 +2,7 @@
 
 Slotted tray for control units, and the plug holder that goes with it.
 
-**Status:** not started. No model, not measured.
+**Status:** rough stand-in, not measured. The shape is [control-unit-support.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/step/control-unit-support.step) in the engine bay model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 **Seen in the car:** behind the glove box, holding the cruise control and wiper units (E12 and E16 in the [photographed interior list](../catalog/photographed-interior.md)).
 
@@ -43,5 +43,5 @@ Order from: worked out from the parts diagram, not from a BMW procedure. Confirm
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [rough stand-in](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/step/control-unit-support.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

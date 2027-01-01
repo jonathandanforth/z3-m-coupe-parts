@@ -2,7 +2,7 @@
 
 Cover where the headliner meets the rear pillar.
 
-**Status:** not started. No model, not measured.
+**Status:** rough stand-in, not measured. The shape is [headliner_corner_cover.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/headliner_corner_cover.step) in the interior model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -43,5 +43,5 @@ Order from: no procedure was found.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [rough stand-in](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/headliner_corner_cover.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

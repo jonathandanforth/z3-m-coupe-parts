@@ -2,7 +2,7 @@
 
 Half shell over the heater fan.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is [blower-housing.stl](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/stl/blower-housing.stl) in the engine bay model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -45,5 +45,5 @@ A spinning fan sits just inside it. Check clearance all the way around by hand b
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/stl/blower-housing.stl) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

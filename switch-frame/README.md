@@ -2,7 +2,7 @@
 
 Flat frame around a single switch.
 
-**Status:** not started. No model, not measured.
+**Status:** not started. No model, not measured. The 1999 car in the [interior photos](../catalog/photographed-interior.md) has none: its hazard switch sits in a molded collar of the console.
 
 ## BMW part numbers
 

@@ -2,7 +2,7 @@
 
 Large curved surround around the instruments, driver side.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is in the [car model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) on the `dev/drafts` branch, as `dash_driver_cover`. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -49,5 +49,5 @@ The original has a soft skin. A print needs covering or finishing. Sun on the da
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

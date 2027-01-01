@@ -2,7 +2,7 @@
 
 Outer face of the door handle.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is in the [car model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) on the `dev/drafts` branch, as `door_handle_left`. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -49,5 +49,5 @@ Pulled every time the door opens. The mechanism behind it carries most of the lo
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

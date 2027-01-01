@@ -2,7 +2,7 @@
 
 Panel for three switches at the back of the console.
 
-**Status:** not started. No model, not measured.
+**Status:** not started. No model, not measured. The 1999 car in the [interior photos](../catalog/photographed-interior.md) has an open box at the back of the console instead.
 
 ## BMW part numbers
 

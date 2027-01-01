@@ -2,7 +2,7 @@
 
 Speaker grille in the door.
 
-**Status:** not started. No model. Outline estimated from a photo, not measured by hand.
+**Status:** draft 2, resized after the scale of the photos was corrected. Sizes are estimates from photos, about 4 percent either way, and depths and hidden sides are guesses. Not measured with calipers, not printed. There is no print file for this size yet. The files are on the [`dev/drafts` branch](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/door-speaker-cover).
 
 ## BMW part numbers
 
@@ -18,8 +18,8 @@ Speaker grille in the door.
 
 | Size | Value | From |
 |---|---|---|
-| Overall length | about 210 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
-| Greatest width | about 85 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
+| Overall length | about 191 mm | estimated from a photo, scaled from the floor tiles, about 4 percent either way |
+| Greatest width | about 75 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
 
 Still to measure:
 
@@ -51,7 +51,7 @@ The door speakers in the [reference car](../catalog/reference-car.md) are not or
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/door-speaker-cover) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |
 
 A [speaker adapter](../speaker-adapter/) sits behind this cover when a non-BMW speaker is fitted.

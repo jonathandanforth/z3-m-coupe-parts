@@ -2,7 +2,7 @@
 
 Lower side panel of the trunk, ahead of the wheel housing.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is in the [car model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) on the `dev/drafts` branch, as `fill_cargo.step: f_front_side_panel`. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -52,5 +52,5 @@ The [reference car](../catalog/reference-car.md) had the amplifier, so its right
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |
