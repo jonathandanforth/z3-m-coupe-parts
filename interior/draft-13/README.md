@@ -1,6 +1,6 @@
 # Center console, draft 13.1
 
-The center console, drawn from one taken out of the car. `parts.csv` lists 194 parts: the console with its gauges, switches, plugs, 62 wires, screws, handbrake and shifter, and the neighbors that were fitted to it. **The STL and STEP files are in [interior/cad](../cad/)**, with the same names.
+The center console, drawn from one taken out of the car. `parts.csv` lists 199 parts: the console with its gauges, switches, plugs, 62 wires, screws, handbrake and shifter, and the neighbors that were fitted to it. **The STL and STEP files are in [interior/cad](../cad/)**, with the same names.
 
 **For show only, never print or use a copy:** the handbrake, shifter, steering and lock parts.
 

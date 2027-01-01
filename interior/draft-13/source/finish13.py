@@ -1,4 +1,4 @@
-"""Order for draft 13.1: shiftfam13, console13, trim13, gauge13, bracket13, bolster13 (then marks), hardware13, column13, stalkroot13, covfit13, plugs13, faces13, finish13, shellfix13.
+"""Order for draft 13.1: shiftfam13, console13, trim13, gauge13, bracket13, bolster13 (then marks), hardware13, stalks13 and lock13 (used by column13), contact13, column13, stalkroot13, covfit13, plugs13, faces13, finish13, shellfix13, floors13, mats13 (both use bspl).
 Last touches of draft 13.1, run after the drawing scripts: closed hollows in the two steel brackets filled, stray flat triangles taken out of the meshes.
 python3 finish13.py brackets|meshes"""
 import sys,numpy as np,trimesh
