@@ -11,7 +11,7 @@ The [photos](photos-2026-12-31/README.md) are in this repository, and the [scans
 - **No number** (136): what the part is and does is clear, but BMW sells it only inside a larger part, or no number was found.
 - **Unidentified** (24): seen and described, with its job or its owner unclear. Words such as "possibly" mark an idea to check.
 - **Size:** `scanned` comes from a phone scan and can be a few percent off. `catalog` is BMW's figure. `estimated` is from photos. "Not measured" means just that.
-- **Model:** `draft` is in the drafts of the [dashboard](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/dashboard) or [interior](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/interior). `none` has no model yet: 173 of them. `draft, needs redrawing` means these photos proved the draft wrong: 22 of them.
+- **Model:** `draft` is in the drafts of the [dashboard](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/dashboard) or [interior](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/interior). `none` has no model yet: 173 of them. `draft, needs redrawing` means these photos proved the draft wrong: 20 of them. `draft, redrawn` has been corrected since: 2 of them.
 - "Left" and "right" are as seen from the driver's seat. This is a left-hand-drive car.
 
 ## Sources
@@ -140,7 +140,7 @@ The console lifts off over the shift lever and handbrake. The gauges, switches, 
 | C07 | Recessed seats of the front side screws (4) | Seat for the footwell screws | Molded |  | No number | can be read to about 2 mm | draft, needs redrawing | [1013](photos-2026-12-31/IMG_1013.jpg), [1014](photos-2026-12-31/IMG_1014.jpg) |
 | C08 | Recessed oval seats of the rear side screws (2) | Seat for the rear side screws | Molded |  | No number | can be read to about 2 mm | none | [1013](photos-2026-12-31/IMG_1013.jpg), [1014](photos-2026-12-31/IMG_1014.jpg) |
 | C09 | Molded maker's marks: Allibert Industrie 24222, part box, date clocks | Maker and mold identity | Molded |  | No number | can be read to about 2 mm | none | [1015](photos-2026-12-31/IMG_1015.jpg), [scan](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/scans/center-console-underside.glb) |
-| C10 | [Vent grille in front of the chime](../console-vent-cover/) | Lets the chime be heard | Clipped in from outside | 51168398996 | Likely | can be read to about 2 mm | draft, needs redrawing | [1013](photos-2026-12-31/IMG_1013.jpg), [1001](photos-2026-12-31/IMG_1001.jpg) |
+| C10 | [Vent grille in front of the chime](../console-vent-cover/) | Lets the chime be heard | Clipped in from outside | 51168398996 | Likely | face 56.3 x 33.3 mm, measured from a photo, about 0.5 mm either way | draft, redrawn | [1013](photos-2026-12-31/IMG_1013.jpg), [1001](photos-2026-12-31/IMG_1001.jpg) |
 | C11 | Green dot sticker on the driver side wall | Factory inspection mark (a guess) | Stuck on |  | No number | can be read to about 3 to 5 mm | none | [1013](photos-2026-12-31/IMG_1013.jpg), [1014](photos-2026-12-31/IMG_1014.jpg), [scan](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/scans/center-console-underside.glb) |
 | C12 | White crayon marks inside | Factory mark (a guess) | Drawn by hand |  | No number | not measured | none | [0999](photos-2026-12-31/IMG_0999.jpg), [1001](photos-2026-12-31/IMG_1001.jpg) |
 | C13 | Grey tape or foam patches inside (3) | Stops rattles (a guess) | Stuck on |  | No number | can be read to about 3 to 5 mm | none | [1015](photos-2026-12-31/IMG_1015.jpg), [1016](photos-2026-12-31/IMG_1016.jpg), [scan](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/scans/center-console-underside.glb) |
@@ -158,7 +158,7 @@ The console lifts off over the shift lever and handbrake. The gauges, switches, 
 | C25 | Storage lid | Closes the compartment | Hinge pegs and latch |  | No number | can be read to about 0.5 mm | draft |  |
 | C26 | Loose tray inside the storage insert | Small items | Lies loose |  | No number | can be read to about 2 mm | draft |  |
 | C27 | Cupholder base | Holds two cups | Two screws from above |  | No number | about 150 mm long, 5 mm either way, estimated from the space behind the lid | draft, needs redrawing |  |
-| C28 | Cupholder lid | Cover | Hinge rod |  | No number | about 150 mm long, 5 mm either way, estimated from the space behind the lid | draft, needs redrawing |  |
+| C28 | Cupholder lid | Cover | Hinge rod |  | No number | 166 x 83.6 mm, measured from photos and two caliper sizes, 1 to 1.5 mm either way | draft, redrawn |  |
 | C29 | Cupholder hinge rod | Hinge | Pushed in |  | No number | can be read to about 2 mm | draft |  |
 | C30 | Cupholder springs (2) | Push the lid open | On the rod |  | No number | can be read to about 2 mm | draft |  |
 | C31 | Cupholder screws, not in a photo (2) | Hold the cupholder |  |  | No number | not measured | none |  |
