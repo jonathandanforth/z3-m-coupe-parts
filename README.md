@@ -2,9 +2,13 @@
 
 3D-printable replacement parts for the BMW Z3 and M Coupe. Not affiliated with or endorsed by BMW.
 
-![Console lid, four views](console-lid/images/overview.png)
+**New here? [Start here](START-HERE.md).** It needs no account and no 3D know-how. Or go straight to the [3D car](https://claude.ai/artifact/SVAQA4KYfgMKqn2wbD2Y2a): spin it, sit inside, look under the hood and pull it apart, in your browser.
+
+[![Yellow M Coupe computer model. Click to open the 3D car](guide/images/start-car.jpg)](https://claude.ai/artifact/SVAQA4KYfgMKqn2wbD2Y2a)
 
 ## Printed and in use
+
+![Console lid, four views](console-lid/images/overview.png)
 
 | Part | Version | What has been proven |
 |---|---|---|
