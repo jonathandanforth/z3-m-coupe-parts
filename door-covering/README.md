@@ -2,7 +2,9 @@
 
 Flat, tapered snap-in cover in the door card, number 17 in the door diagram. It sits behind the tweeter cavity, between the cavity and the window glass (location confirmed by the owner). The wide end is cut off at an angle.
 
-**Status:** not started. No model, not measured.
+**Status:** 0.1.0, ready for a first test fit. Outline and tabs sized from photos on a printed grid. The spring clips are drawn from product photos. Not printed yet.
+
+![Right door covering, four views](images/door-covering-right.png)
 
 ## BMW part numbers
 
@@ -16,19 +18,20 @@ Flat, tapered snap-in cover in the door card, number 17 in the door diagram. It 
 
 ## Dimensions
 
-No published sizes were found.
+| Size | Value | From |
+|---|---|---|
+| Length x width | about 150 x 42 mm | `measured` from three photos on a grid sheet, about 0.5 mm |
+| Plate | 1.7 mm | `measured` the same way |
+| Rib on the back | 4.2 mm deep | `measured` the same way |
+| Distance between the small tabs | 46.6 mm | `measured` the same way |
+| Spring clips | | `estimated` from product photos, about 1 mm. They are snapped off on the measured part |
 
-- Length and width about 165 x 45 mm (`estimated` from a photo of a loose left-hand part, about 10 percent either way)
+An earlier guess of 165 x 45 mm was wrong.
 
-To measure:
+Still to measure:
 
-- [ ] Overall length, width and height
-- [ ] Size of the hole or recess it fits
-- [ ] Leg or tab length, thickness and catch depth
-- [ ] Thickness of the material it grips
-- [ ] Clearance to the window glass and to the tweeter cavity
-
-Label every size `measured`, `scanned`, `catalog` or `estimated`.
+- [ ] The clips on a whole part: height, thickness, hook
+- [ ] The slots in the door trim
 
 ## How to recognize it
 
@@ -47,13 +50,18 @@ Order from: no procedure was found.
 
 ## Printing
 
-- **Suitability:** good candidate (judgment, before measuring)
-- **Material:** ASA. PETG for test fits only, no PLA.
-- **Printer:** 256 mm bed. Split the part if it is longer.
+Both sides are on one plate: 2 h 59 min, 27 g.
+
+- **Settings in the print file:** black ASA, 0.16 mm layers, 4 walls, 40% gyroid, outer wall at 60 mm/s, tree supports on, 8 mm outer brim. Preheat the closed printer with the bed at 100 °C for an hour or more.
+- **Direction:** standing on edge, so the spring clips bend along the layers. Lying flat, they would snap between two layers like the originals.
+- The STL files are turned for printing, with 0.4 mm taken off the lowest edge so that the part has something to stand on. The STEP files are whole.
+- `check_print.py` reports floating or overhanging spots, because the clips, the tabs and the rib stick out sideways. The print file has supports for them. In the sliced file, every spot that starts over air sits on a support or spans only a few millimeters.
+- **Strength:** not tested. If a clip is too stiff, shave it with a knife before forcing it.
 
 ## Models
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
-| Alternative | none yet | | |
+| 0.1.0, left and right | drawn for the [interior model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/interior) | [left](cad/door-covering-left.step), [right](cad/door-covering-right.step), STL beside them | [3MF](print/door-coverings-0.1.0-asa.3mf) |
+
+The right one is the left one mirrored, without the maker's marks.

@@ -2,7 +2,9 @@
 
 Holder at the trunk side that carries the end of the luggage cover.
 
-**Status:** not started. No model, not measured.
+**Status:** 0.1.0, ready for a first test fit. Drawn from scans of a right holder whose screw disc is broken off. Not measured with calipers, not printed yet. The left one is the mirror image.
+
+![Right holder, four views](images/cargo-cover-holder-right.png)
 
 ## BMW part numbers
 
@@ -18,16 +20,19 @@ Holder at the trunk side that carries the end of the luggage cover.
 
 ## Dimensions
 
-No published sizes were found. To measure:
+| Size | Value | From |
+|---|---|---|
+| Overall | 128.6 x 60 x 88 mm | `scanned` on a grid sheet |
+| Outer skin | | `scanned`. Half of it within 0.5 mm of the scan, 90% within 1.8 |
+| Distance between the two pins | 55 mm | `scanned` |
+| Pins | 6.5 mm at the root, 5.6 at the tip | `scanned` |
+| Disc that the screw clamps | 3 mm thick, 6 mm hole | `estimated`. It is what breaks off, so it was missing. The screw is 4.8 x 19 mm (`catalog`) |
+| Wall | 2.5 mm | `estimated` |
 
-- [ ] Overall length, width and height
-- [ ] Fixing holes: position and diameter
-- [ ] Wall thickness at the loaded points
-- [ ] Contact surfaces with the part it holds
-- [ ] Socket shape for the blind end
-- [ ] Load direction when the blind is pulled out
+Still to measure, on a holder that is whole:
 
-Label every size `measured`, `scanned`, `catalog` or `estimated`.
+- [ ] Thickness of the screw disc, and its hole
+- [ ] Distance between the two pins, and their thickness
 
 ## Installation
 
@@ -37,13 +42,20 @@ Order from: BMW repair instruction 51 47 155 ([M Coupe repair instructions](http
 
 ## Printing
 
-- **Suitability:** good candidate (judgment, before measuring)
-- **Material:** ASA. PETG for test fits only, no PLA.
-- **Printer:** 256 mm bed. Split the part if it is longer.
+| Plate | Time | Plastic |
+|---|---|---|
+| 1, right | 2 h 29 min | 30 g |
+| 2, left | 2 h 28 min | 30 g |
+
+- **Settings in the print file:** black ASA, 0.16 mm layers, 4 walls, 40% gyroid, outer wall at 60 mm/s, tree supports on, 8 mm outer brim. Preheat the closed printer with the bed at 100 °C for an hour or more.
+- The STL files are turned for printing, with 0.6 mm taken off the lowest edge so that the part has something to stand on. The STEP files are whole.
+- `check_print.py` reports floating or overhanging spots, because the two pins and the boss start in mid-air. The print file has supports for them. In the sliced file, every spot that starts over air sits on a support or spans only a few millimeters.
+- **Strength:** not tested. Tighten the screw by hand, and stop when the holder sits still.
 
 ## Models
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
-| Alternative | none yet | | |
+| 0.1.0, right and left | [source](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/cargo-cover-holder) on `dev/drafts` | [right](cad/cargo-cover-holder-right.step), [left](cad/cargo-cover-holder-left.step), STL beside them | [3MF](print/cargo-cover-holders-0.1.0-asa.3mf) |
+
+The molded lettering is left out.

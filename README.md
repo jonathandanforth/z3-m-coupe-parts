@@ -14,18 +14,34 @@
 
 The console lid's newest version, [0.8.0](console-lid/), has the same size, hinge and latch as 0.5.0, a satin surface and a redrawn inside. **It has not been printed yet.** Two trial versions between them, with a fine grain and a leather texture, were also printed in ASA. The leather one came out well overall, but both had a line about 40 mm up, and 0.8.0 may have it too.
 
+## Ready for a first test fit
+
+**None of these has been printed or tried in a car yet.** Each has a print file for Bambu Studio with supports and settings in it, and STEP files. They are listed in the order that the originals break and are worth replacing.
+
+| Part | Version | Print first | Sizes come from |
+|---|---|---|---|
+| [Cargo cover end covers](roller-blind-end-cover/) | 5.4.0 | the small fit test on plate 1 | calipers and a scan of a broken one |
+| [Door coverings](door-covering/) | 0.1.0 | the pair | photos on a grid sheet. The spring clips come from product photos |
+| [Cargo flap knobs](trunk-locking-button/) | 0.1.0 | the single knob on plate 1 | a photo on a grid sheet |
+| [Cargo cover holders](roller-blind-support/) | 0.1.0 | one side | scans. The screw disc is a guess |
+| [Window switch brace](shifter-surround/) | 0.9.4 | the whole plate, **dry fit only, no glue** | calipers for the switch, photos for the room around it |
+| [Diagnostic socket cover](phone-connection-cover/) | 0.13.0 | the cover | a photo of its back, and a scan. Some heights are guesses |
+| [Console side grille](console-vent-cover/) | 0.13.0 | the grille, **test fit** | a photo. The clips behind it are guesses |
+| [Cup holder lid](cup-holder/) | 0.13.1 | the lid, **test fit**, after measuring the old lid and its hinge rod | five photos and two caliper sizes. Hinge plates and latch hook are guesses |
+
+If you print one, please [open an issue](https://github.com/jonathandanforth/z3-m-coupe-parts/issues) and say what fit and what didn't.
+
 ## Drafts
 
 **None of these is ready to fit to a car.** Sizes come mostly from photos and phone scans. Most live on other branches until they are measured.
 
 | Design | What it is | Status |
 |---|---|---|
-| [Window switch brace](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/window-switch-brace) | repair for switches that push through the console | Setting tool and test piece printed, and the switch clicked in well. Brace 0.9.3 hits the console frame. 0.9.4 is drawn to clear it, not printed. **Don't print any brace yet.** |
+| [Window switch brace, older versions](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/window-switch-brace) | repair for switches that push through the console | Setting tool and test piece printed, and the switch clicked in well. Braces up to 0.9.3 hit the console frame, so **don't print them.** Use [0.9.4](shifter-surround/) |
 | [Shifter and switch trim, one piece](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/shifter-trim) | replacement trim with stronger switch mounts built in | Draft 0.2, not printed |
 | [Heater control levers](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/climate-lever/heater-control-lever) | the three levers behind the heater knobs, and a heat lever with a steel pin instead of the plastic one that snaps | Draft 2.1, not printed. Outlines scanned, thickness and cable ends estimated |
 | [Door handle repair bracket](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/door-handle-bracket) | holds a broken inner door handle | Not printed. Sizes from one photo |
-| [Cargo cover holder](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/cargo-cover-holder) | the hooks near the hatch | Draft 1, not printed |
-| [Cargo cover roller case](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/cargo-cover-case) | the case behind the seats, with its end covers | Draft 5.3, known to be wrong in places. **Don't print it** |
+| [Cargo cover roller case](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/cargo-cover-case) | the case behind the seats | Draft 5.3, known to be wrong in places. **Don't print it.** Its end covers are [ready for a test fit](roller-blind-end-cover/) |
 | [Rear mud flaps](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/mud-flaps-rear) | curved and flat versions | Not printed |
 | [Front mud flaps](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/mud-flaps-front) | one piece a side | Not printed |
 | [Ducktail spoiler](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/ducktail-spoiler) | plain, and with a rear wiper cutout | Not printed |
