@@ -1,7 +1,5 @@
 name,title,material,note,stl_MB
-c_pillar_trim,Rear pillar trim beside the hatch,,"BMW repair manual photos of the coupe trims (R51 1183, R51 1184), fitted to the rear pillar of the body model, about 1 cm",1.34
 cargo_floor_carpet,Floor carpet of the cargo area,,"open-hatch photo of a silver 1999 M Coupe with matched camera, about 1 cm; lies on the rims of tool tray and jack tray, about 4.5 cm over the steel floor, and runs over the battery cover; fold line where it lifts",0.22
-cargo_shelf,Shelf behind the seats,,measured cargo photos,0.04
 cargo_side_carpet_left,"Molded side carpet of the cargo area, left",,"open-hatch photo of a silver 1999 M Coupe with matched camera, about 1 cm; front end against the cover behind the seats, rear part to the sill trim from the owner's measured points",1.63
 cargo_side_carpet_right,"Molded side carpet of the cargo area, right",,"open-hatch photo of a silver 1999 M Coupe with matched camera, about 1 cm; runs behind the tool flap",0.76
 cowl_seal,Rubber seal along the base of the windshield,,"nine photos of a like 1999 car with its hood open, one matched camera for each, checked against the scan of this car",0.9
@@ -12,12 +10,10 @@ door_connector,"Door wiring connector, housing",,"long housing with a square scr
 door_connector_insert,"Door wiring connector, contact insert",,"round contacts at one end, flat ones at the other, from the photo of a bare left Z3 door, straightened and scaled on the car model's door outline",0.21
 door_loom_boot,Rubber boot of the wiring between door and body,,"eleven folds, root 46 mm high at Z 463 to 508, over the rectangular opening in the front face,, from the photo of a bare left Z3 door, straightened and scaled on the car model's door outline",0.77
 foot_rest,Driver's foot rest,,"the owner's own scan of 29 December (place 1 cm, sizes 2 mm) and a photo of the driver's footwell of a 1999 M Coupe; eight round lengthwise ribs that stop short of the plain lower end; lies flat on the toe board, about 4 cm thick; length at the top, under the dash, is a guess",0.44
-front_crossmember,Front crossmember,,"solved together from three underside photos of a 1999 M roadster on a ramp and lift photos of an M Coupe (cameras within 1 to 3 pixels); widths and lengths good to about 5 mm, heights to about 1 cm",0.9
 fuel_cap,Fuel cap (16111184664 or 16116754492),,"the owner's photos of the loose part on floor tiles, about 10 percent on size; position from the fuel door in photos",0.6
 fuel_filler_pipe,Fuel filler pipe,,"joins the filler pot behind the fuel door to the right tank half; ends set by both parts, the run between them is hidden",0.77
 hatch_hinge,Tailgate hinge,,"the owner's open-hatch photo and a reference photo of another Z3 coupe, sizes estimated",0.07
 hatch_inner_rail,"Tailgate inner frame, upper rail",,"the owner's open-hatch photo and a reference photo of another Z3 coupe, sizes estimated",16.5
-hatch_sill_cover,"Tailgate sill cover, outer",,"the owner's open-hatch photo and a reference photo of another Z3 coupe, sizes estimated",2.63
 hatch_striker,Tailgate lock striker,,"the owner's open-hatch photo and a reference photo of another Z3 coupe, sizes estimated",0.08
 hatch_strut_body,"Tailgate gas strut 51248399296, tube",,"the owner's open-hatch photo and a reference photo of another Z3 coupe, sizes estimated",0.15
 hatch_strut_rod,"Tailgate gas strut 51248399296, rod",,"the owner's open-hatch photo and a reference photo of another Z3 coupe, sizes estimated",0.19
@@ -28,7 +24,6 @@ kidney,Kidney grille,,photos,4.06
 quarter_trim,"Padded side trim along the side glass, front piece",,"open-hatch photo of a silver 1999 M Coupe with matched camera, about 1 cm; one soft roll down to the side carpet, pocket for the luggage cover's case, seam to the rear piece",1.43
 rear_side_panel_inner,Inner side panel behind the wheel housing,,shape from the BMW parts drawing https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/bodywork/floor_panel_trunk_wheel_housing_rear.html; size and place fitted between the parts around it,0.26
 roof_lip,Rear spoiler,,photos,5.38
-seat_occupancy_module,Seat sensor electronics under the passenger seat,,"In BMW's parts list (electric parts airbag, items 3 and 4), passenger seat only; Made the way such a part is normally made, sized to the free space around it; on the floor under the seat",0.41
 side_airbag_sensor,"Side airbag sensor, outside housing",,"BMW's parts list has one each side (electric parts airbag, item 5) with two screws. Made the way such a part is normally made, sized to the free space around it; a closed plastic housing on the inside of the sill, behind the carpet. Outside shape only. Safety part: never print",0.29
 sunroof_seal,Sunroof seal,,"the owner's side photos of the car, about 1 cm",0.7
 trunk_side_panel,Side floor panel behind the wheel,,shape from the BMW parts drawing https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/bodywork/floor_panel_trunk_wheel_housing_rear.html; size and place fitted between the parts around it,0.69
@@ -46,7 +41,6 @@ f_battery_terminal_cover,Battery positive terminal cover,Polypropylene,"square c
 f_cargo_cover_holder,Cargo cover holder,ABS+PC,"BMW 51478400115 / 51478401697 left, 51478400116 / 51478401698 right; on the crest of the side rail, turned to the outline in the owner's photo",4.87
 f_cargo_cover_holder_screw,Screw of the cargo cover holder,Steel,"4.8 x 19 mm, per BMW",0.02
 f_cargo_floor_panel,Loose floor panel,Fiber board with needle felt,"lies over battery, tool tray and jack tray",0.02
-f_cargo_rear_carpet,Carpet strip below the loading sill,Needle felt,rises from the floor to the sill trim and up both sides,1.01
 f_cargo_rear_panel_left,Panel behind the left wheel arch,Needle felt on fiber board,fixed; the right side has the loose flap with the tire kit behind it,1.41
 f_cargo_side_carpet_front_left,"Side carpet over the wheel arch, left",Needle felt on fleece,front flap of the side carpet,0.13
 f_cargo_side_carpet_front_right,"Side carpet over the wheel arch, right",Needle felt on fleece,front flap of the side carpet,0.13
@@ -88,13 +82,9 @@ f_post_pad,"Door post insulation, right lower",Foam,"on the right side only, per
 f_rear_absorber,Rear bumper crash plate,Steel,flange of the rear crash tube on the body; the tube itself is inside the rear frame member and not shown,0.07
 f_rear_bumper_top_rivets,Rivets in the bumper's top edge (2),PA,black expanding rivets that hold the bumper's top ledge to the steel shelf under the tailgate; seen in two open-tailgate photos,0.46
 f_rear_cable_cover,Rear cable cover,ABS,"long bent channel over the wiring behind the left side trim, with slots and two hooks at its foot; which way its foot points is a guess",0.12
-f_rear_rail_trim,"Upper side trim, rear end beside the hatch",ABS,"removable end of the side rail, with the opening behind the cargo cover holder and the narrow face along the hatch seal; BMW repair manual pictures R51 1180 to 1184 and the owner's cargo photos",1.33
 f_roof_frame_front,Inner side frame: windshield post and roof edge,Steel,"pressed hat section that closes the outer frame into a box, with the round access holes",1.75
 f_roof_rear_frame,"Rear window frame, upper part",Steel,panel under the rear of the roof with the two round loudspeaker openings and one in the middle,1.52
 f_sill_box,"Door sill, inner steel box",Steel,"outer plate with twelve 36 mm holes in raised rims, shelf 80 mm above it, upright wall up to the door seal",1.22
-f_sill_cover_plug,"Sill cover, round plug (rear end)",PE,covers the screw in the upright side of the sill cover,0.03
-f_sill_top_panel,"Door sill, painted top panel",Steel,"wall and shelf over the inner box, cut out around the three clip plates",0.28
-f_tail_panel,Rear body panel behind the tail lights,Steel,"pressed sheet with the five bulb openings, the window, two lamp studs and ribs as on the car; a shelf that slopes out below the bumper's top edge; the middle under the lock from BMW's parts drawing",7.56
 f_trunk_floor_pad,Cargo floor insulation,Felt,BMW 51488399040; fills the height between steel floor and carpet,0.95
 f_trunk_side_floor,Trunk floor beside the pan,Steel,"closes the floor between the pan and the inner side panel; the yellow strip beside the trays in the photo from above, its outer part is under the corner well and the tire kit",0.1
 f_water_channel_rear,"Water channel cover, rear",ABS,"smooth black corner cover beside the tail light, its edges and bends measured in two open-tailgate photos",1.36

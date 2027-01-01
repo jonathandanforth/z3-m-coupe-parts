@@ -1,10 +1,10 @@
 # Hood hinge, side walls, floor trim and doors, 1 January 2027
 
-**Status:** in progress, **measured in photos and scans, not printed and not test fitted.** 77 parts as STL. STEP files follow as one set with the other stages.
+**Status:** in progress, **measured in photos and scans, not printed and not test fitted.** 62 parts as STL. STEP files follow as one set with the other stages.
 
 Axes as always: mm, zero on the ground at the center line under the front axle, +Y rearward, +Z up, +X the car's left. Parts that exist on both sides are drawn for the left unless the name ends in `_right`.
 
-77 parts in `stl/`, listed with title, material and note in `parts.csv`. They replace the same names in the earlier stage folders. Exact CAD files (STEP) for all stages follow as one set.
+The parts in `stl/` are listed with title, material and note in `parts.csv`. They replace the same names in the earlier stage folders. Exact CAD files (STEP) for all stages follow as one set.
 
 ## Hood hinge and gas strut (new)
 - Solved from five photos of open hoods with matched cameras. The model's hood opened 48 degrees before; the real hinge opens it to 62.
@@ -35,3 +35,5 @@ Axes as always: mm, zero on the ground at the center line under the front axle, 
 Hinge pivots about 5 mm, side walls about 5 mm, flank edge about 5 mm, arm lengths about 3 mm. Nothing here was measured on the car with calipers. Hinges, gas strut and hood lock are for reference only: don't make them for a car.
 
 Hinges, gas strut, door check, latch and seat rail parts are for show only: never print or use a copy. Every part here already stands in its final place: don't add the values of [moved-parts.csv](../stage-2027-01-01-cabin-height/moved-parts.csv) to it.
+
+Parts that were redrawn after this, such as the tailgate sill trim, door post, striker, door insides, dashboard, seats and floor, are in [tailgate, door post and cabin](../stage-2027-01-01-tailgate-doorpost-cabin/) and no longer here.

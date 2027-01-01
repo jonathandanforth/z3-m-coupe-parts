@@ -1,19 +1,9 @@
 name,title,material,stl_MB
-f_striker,Door striker,Steel,0.1
-f_striker_pin,"Door striker, steel pin",Steel,0.02
-f_striker_screws,"Door striker, Torx screws (2)",Steel,0.06
-f_striker_gasket18,"Door striker, gasket",Rubber,0.03
-f_striker_plate18,"Door striker, threaded plate in the post",Steel,0.04
 f_tunnel_pad,"Tunnel insulation, front",Felt,0.44
 f_tunnel_collar,Steel between firewall and transmission tunnel,Steel,0.02
 f_trim_storage_box_bracket,Foot bracket of the storage box,"steel, zinc plated",0.17
 tunnel_carpet_shifter_panel,Loose carpet piece round the shifter,carpet,0.09
-door_molding,"Molding under the upper roll, widening to a wedge at the front",PVC,0.21
 steering_column_tube,Steering column jacket tube,"steel, painted",1.2
 steering_spindle,Steering spindle in the column,steel,0.93
-dash_body,dash body,,2.77
-dash_instrument_tunnel,dash instrument tunnel,,4.76
-dash_driver_cover,dash driver cover,,12.65
-dash_passenger_cover,dash passenger cover,,8.39
 dash_front_panel,dash front panel,,1.52
 console_insert,"Storage box, two cup holders and coin dish, one piece",ABS,5.76

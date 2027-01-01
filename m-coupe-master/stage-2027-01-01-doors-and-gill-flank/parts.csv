@@ -1,6 +1,4 @@
 name,title,material,note,stl_MB
-b_pillar_trim,B-pillar trim,ABS,"the owner's two cargo photos, about 2 cm; set against the roof frame of the body model",0.23
-b_pillar_trim_front,"B-pillar trim, belt slot strip",ABS,"the owner's two cargo photos, about 2 cm",0.19
 belt_guide,Seat belt upper guide,steel and plastic,"the owner's two cargo photos, about 2 cm",0.74
 belt_height_rail,Seat belt height adjuster rail,steel,"BMW repair manual picture R72 0173: channel with toothed slots and three bolts; length taken from the pillar in the same picture, about 1 cm. Safety part: never print",0.04
 belt_height_slider,Slider of the belt height adjuster,steel and plastic,BMW repair manual picture R72 0173. Safety part: never print,0.03
@@ -11,15 +9,8 @@ door_frame_seal,Door window seal on the body,,"the owner's photos of the loose p
 door_glass,Door glass,,photos,0.51
 door_insert_rear,"Door leather insert, rear piece",leather over foam,"straight-on photos of both doors of a stock 1999 M Coupe and a close-up of a second one (listings, links in the README), BMW repair manual photos R51 0658, 0659 and 1742 and photos of the loose panel, front and back; cameras of five door photos solved together; depth from BMW's hip room (54.1 in) and shoulder room (51.7 in), about 1 cm",0.15
 door_panel_clips,Door panel clips (7),nylon,"seven places from BMW's photo of the back of the panel with side airbag (R51 1743), laid over the panel's outline, about 1 cm; the two in front agree with the holes in the bare door steel",0.46
-door_panel_main,Door panel with armrest and map pocket,vinyl over molded board,"straight-on photos of both doors of a stock 1999 M Coupe and a close-up of a second one (listings, links in the README), BMW repair manual photos R51 0658, 0659 and 1742 and photos of the loose panel, front and back; cameras of five door photos solved together; depth from BMW's hip room (54.1 in) and shoulder room (51.7 in), about 1 cm; draft 13.3: same shape, finer STL",3.76
-f_door_seal18,Door seal on the body,EPDM,"rubber profile pushed onto the welded flange around the door opening, with a round bulb that the door presses on; how full the bulb is at the rear post is a guess",1.49
 f_gill_grid,"Side fender grille, fine diamond ribs on the black insert",ABS,"factory texture; sanded smooth on this car, so off by default",2.78
 f_hood_mat,Hood insulation mat,Foam,molded mat with a pressed edge and the raised round field in its middle,10.34
-f_latch_post,Door latch post,Steel,"painted face behind the door: raised pad for the striker, bend toward the cabin, flange that carries the rubber seal, folded edge at the fender",1.24
-f_pillar_b_upper,"Door post reinforcement, upper",Steel,"hat section behind the belt guide, from the shoulder up to the roof",0.13
-f_post_band,Black band between door post and rear fender,Rubber,"flat band with a raised lip along the fender edge, from the sill cover up to the joint below the window",0.36
-f_post_band_top,Black cover at the top of the door post,Rubber,"fills the corner between the painted post, the rubber corner and the fender edge",0.08
-f_seal_corner,Molded rubber corner of the door seal,Rubber,joins the seal along the door post to the seal around the window,0.77
 f_side_trim_lip,"Side trim behind the door, front edge",ABS,"one piece with the side trim in the car, separate here",0.37
 f_trim_gill_clips,"Clips, side fender grille (6 a side)",nylon,"51132495559, no picture found; drawn as a usual push-in clip",0.68
 f_trim_pillar_clips,"Clips, B-pillar trim (2 a side)",nylon,"51471840960 ; shape from photos of the BMW part on bmwpartsdeal.com, size 13.2 mm long per the catalog",0.15
@@ -32,8 +23,6 @@ headliner_side_edge,Headliner side edge over the door and side glass,fabric over
 hood,Hood,,photos,57.99
 ignition_switch,Ignition switch at the back of the lock,nylon,"BMW repair manual picture 31 61 129: round switch with a ring of plug contacts, pushed onto the end of the lock; size from the lock; draft 13: moved 30 mm toward the wheel with the covers; draft 13.1: moved with the lock, 26 mm across now, because the column cover leaves no more room",0.07
 knee_panel,Trim under the steering column,ABS,"bulged one-piece panel seen in photos of the footwell of a 1999 M Coupe, top edge under the lip of dashboard draft 7, curve and lower end from the owner's scan of the driver's footwell, about 1 cm; toward the tunnel estimated; draft 13: cut clear of the console and its steel bracket; draft 13.2: one clean opening for the steering column, 4 mm clear of the column covers; the round notch at the old place of the ignition lock is filled again; the part toward the tunnel stays estimated",0.67
-seat_belt_webbing,Seat belt webbing,polyester,"path from three photos of another M Coupe with matched cameras, about 1 cm; the guide sits where the owner's photo shows it (it can be moved up and down)",0.21
 side_panel,Front fender,,photos,14.36
 side_trim_rear_lower,"Side trim behind the door, lower part",ABS,"BMW repair manual picture R51 1350: one molded piece that sweeps from the window shelf down to the sill, bulged in the middle; fitted to the door seal of the body model of 28 December, about 1.5 cm. It was a flat carpet panel before",0.13
-tunnel_carpet,Carpet of the transmission tunnel with its openings,carpet,scans of 27 and 31 December,5.42
 tunnel_insulation,Insulation mat in the tunnel beside the gearbox,felt,black mat on the tunnel walls in the photos from below; thickness estimated,0.57

@@ -1,10 +1,10 @@
 # Doors, door seal and the hood flank above the side gill, 1 January 2027
 
-**Status:** in progress, **measured in photos and scans, not printed and not test fitted.** 38 parts as STL. STEP files follow as one set with the other stages.
+**Status:** in progress, **measured in photos and scans, not printed and not test fitted.** 27 parts as STL. STEP files follow as one set with the other stages.
 
 Axes as always: mm, zero on the ground at the center line under the front axle, +Y rearward, +Z up, +X the car's left. Parts that exist on both sides are drawn for the left unless the name ends in `_right`.
 
-The parts in `stl/`, listed with title, material and note in `parts.csv`. They replace the same names in the earlier stage folders. Exact CAD files (STEP) for all stages follow as one set.
+The parts in `stl/` are listed with title, material and note in `parts.csv`. They replace the same names in the earlier stage folders. Exact CAD files (STEP) for all stages follow as one set.
 
 ## Side gill and the painted panels around it
 - The gill is draft 5.6 of the trim parts: body 507 x 98 mm, chrome bar 430 mm. In the car its nose is at Y 305.9, its rear edge at Y 811 to 815.4, its height Z 609.5 to 707.3.
@@ -42,3 +42,5 @@ Outline of the gill and the hood flank: about 2 mm. Seal corner and post trim: a
 Hinge post, latch, latch post, striker and seat belt parts are for show only: never print or use a copy. Every part here already stands in its final place: don't add the values of [moved-parts.csv](../stage-2027-01-01-cabin-height/moved-parts.csv) to it.
 
 Parts that were redrawn last, such as the hood hinge, firewall, inner fenders, door hinges, door shell, floor, carpets and mats, are in [hood hinge and side walls](../stage-2027-01-01-hood-hinge-and-side-walls/) and no longer here.
+
+Parts that were redrawn after this, such as the tailgate sill trim, door post, striker, door insides, dashboard, seats and floor, are in [tailgate, door post and cabin](../stage-2027-01-01-tailgate-doorpost-cabin/) and no longer here.
