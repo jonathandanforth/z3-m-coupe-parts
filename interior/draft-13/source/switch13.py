@@ -92,7 +92,7 @@ def switch(kind):
     pl=plate(); W=[]; 
     if kind in('seat_left','seat_right'):
         d,st=26.3,9.; sl=extrude(SlotOverall(31.,17.),5).moved(Location((0,0,-.7),(0,0,90))); pl=one(pl-sl); base=extrude(SlotOverall(30.2,16.2),1.1).moved(Location((0,0,-1.),(0,0,90)))
-        D=[one(Pos(0,y,.2)*dome(8.05,3.)&(bb(-9,9,0,20,-3,9) if y>0 else bb(-9,9,-20,0,-3,9))) for y in(7.05,-7.05)]; D2=[Pos(0,y,.2)*dome(8.05,3.,.12) for y in(7.05,-7.05)]; pads=[one(base+D[0]+D[1])]; M=put(seat(3),pads[0],D2[0],0,7.05)+put(seat(1),pads[0],D2[1],0,-7.05); win=[(8.6,-21.3,5.,2.6),(-8.6,-21.3,5.,2.6)]
+        D=[one(Pos(0,y,.2)*dome(8.05,3.)&(bb(-9,9,0,20,-3,9) if y>0 else bb(-9,9,-20,0,-3,9))) for y in(7.,-7.)]; D2=[Pos(0,y,.2)*dome(8.05,3.,.12) for y in(7.,-7.)]; pads=[one(base+D[0]+D[1])]; M=put(seat(3),pads[0],D2[0],0,7.05)+put(seat(1),pads[0],D2[1],0,-7.05); win=[(8.6,-21.3,5.,2.6),(-8.6,-21.3,5.,2.6)]
     elif kind=='ac':
         d,st=34.7,17.3; pl=one(pl-[cy(7.55,-.8,4,0,y) for y in(7.5,-7.5)]); pads=[Pos(0,y,0)*button(7.2,4.6,14.,1.2) for y in(7.5,-7.5)]; D2=[Pos(0,y,0)*button(7.2,4.6,14.,1.2,.12) for y in(7.5,-7.5)]; M=put(flake(),pads[0],D2[0],0,7.5)+put(recirc(),pads[1],D2[1],0,-7.5); win=[(13.5,-12.4,3.6,3.),(-13.7,-12.6,3.6,3.),(10.4,-30.,4.6,3.6)]
     else:

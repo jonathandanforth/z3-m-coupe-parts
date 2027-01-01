@@ -46,12 +46,15 @@ for i in range(NI+1):
             if (i+j)%2==0 and 0<=i+di<=NI: C.append((np_(i,j),np_(i+di,j+1)))
 for i in range(NI): C.append((np_(i,NJ),np_(i+1,NJ))); C.append((np_(i,0),np_(i+1,0)))
 C=list({tuple(sorted((tuple(np.round(a,3)),tuple(np.round(b,3))))):(a,b) for a,b in C}.values()); C=[(np.array(a),np.array(b)) for a,b in C if np.linalg.norm(np.array(a)-b)>.5]
-for rk,rr in((2.4,1.5),(2.45,1.5),(2.5,1.52),(2.37,1.47),(2.6,1.5)):
-    kn=[Pos(*p)*Sphere(rk) for p in {tuple(np.round(q,4)) for e in C for q in e}]; nt=[cyl(tuple(a),tuple(b-a),rr,float(np.linalg.norm(b-a))) for a,b in C]; NT=nt[0].fuse(*nt[1:],*kn)
-    if not NT.is_valid: NT=NT.fix()
-    print(rk,rr,NT.is_valid,len(NT.solids()),round(NT.volume),flush=True)
-    if NT.is_valid and len(NT.solids())==1: NT=one(NT); break
-ms=[_tm.creation.cylinder(1.55,segment=[a,b],sections=8) for a,b in C]
-for p in {tuple(np.round(q,4)) for e in C for q in e}: q=_tm.creation.icosphere(1,2.45); q.apply_translation(p); ms.append(q)
+# cords and knots as plain touching bodies: fused into one they come back damaged from a STEP file
+RK,RR=2.9,1.5; key=lambda q:tuple(np.round(q,4)); KN=[np.array(k) for k in {key(q) for e in C for q in e}]; BD=[Pos(*p)*Sphere(RK) for p in KN]
+for a,b in C:
+    L=float(np.linalg.norm(b-a))
+    if L>2*RK+.5: BD.append(one(Plane(origin=tuple(a),z_dir=tuple((b-a)/L)).location*(Pos(0,0,2)*Cylinder(RR,L-4,align=(Align.CENTER,Align.CENTER,Align.MIN))-Sphere(RK)-Pos(0,0,L)*Sphere(RK))))
+NT=Compound([x.solids()[0] for x in BD]); print('bodies',len(BD),'knots',len(KN))
+ms=[_tm.creation.cylinder(RR*1.02,segment=[a,b],sections=12) for a,b in C]
+for p in KN: q=_tm.creation.icosphere(2,RK*1.01); q.apply_translation(p); ms.append(q)
 mu=_tm.boolean.union(ms,engine='manifold'); print('net mesh',len(mu.faces),mu.is_watertight,'valid',NT.is_valid,[q.is_valid for q in frm],mu.bounds.round().tolist())
 export_step(NT,D+'footwell_net.step'); mu.export(D+'footwell_net.stl'); export_step(Compound(frm),D+'footwell_net_frame.step'); mf_.export(D+'footwell_net_frame.stl')
+from build123d import import_step
+for n in('footwell_net','footwell_net_frame'): r=import_step(D+n+'.step'); m=_tm.load(D+n+'.stl'); print(n,'read back',r.is_valid,len(r.solids()),all(q.is_valid for q in r.solids()),round(r.volume),'mesh',round(m.volume),m.is_watertight)
