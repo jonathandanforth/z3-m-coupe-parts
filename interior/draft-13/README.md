@@ -1,12 +1,19 @@
-# Center console, draft 13.3
+# Center console, draft 13.4
 
-The center console, drawn from one taken out of the car. `parts.csv` lists 221 parts: the console with its gauges, switches, plugs, 62 wires, screws, handbrake and shifter, and the neighbors that were fitted to it. **The STL and STEP files are in [interior/cad](../cad/)**, with the same names.
+The center console, drawn from one taken out of the car. `parts.csv` lists 234 parts: the console with its gauges, switches, plugs, 62 wires, screws, handbrake and shifter, and the neighbors that were fitted to it. **The STL and STEP files are in [interior/cad](../cad/)**, with the same names.
 
 **For show only, never print or use a copy:** the pedals, handbrake, shifter, steering and lock parts.
 
 **Status:** **not printed and not tested for strength.** Most outlines are measured to 1 to 2 mm in photos of a console taken out of the car. Do not print a part to fit a car without checking its row in `parts.csv` first.
 
 The owner's photos and scans of 31 December 2026 were matched with cameras, then every outline was drawn with true lines and arcs and laid back over the photos. At the end the whole model was laid over all nine photos and corrected.
+
+## What changed in 13.4
+
+- The scan of 29 December lies 24 mm too far forward behind the doors' front edge, so what was placed from it has moved: sill strip, its tread, foam and clips, and the seat floor rails. The strip is 793 mm long, before it was 731.
+- Floor mats redrawn from two photos through the open doors. Each has a second turn lock beside the tunnel: seen on another 1999 M Coupe, not confirmed on this one.
+- Footwell side trims meet the sill trim. Smooth clip plate behind the door panel.
+- Open: the sill tread cuts into the lower side trim at its rear end. Clutch and gas pedal may sit 5 to 9 mm too far forward.
 
 ## What changed in 13.3
 
