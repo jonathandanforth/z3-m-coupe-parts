@@ -4,6 +4,8 @@ Bracket for the diagnostic socket.
 
 **Status:** not started. No model, not measured.
 
+**Seen in the car:** behind the opening in the passenger side of the console (C116 in the [photographed interior list](../catalog/photographed-interior.md)).
+
 ## BMW part numbers
 
 | Number | Version |

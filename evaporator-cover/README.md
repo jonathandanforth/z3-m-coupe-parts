@@ -4,6 +4,8 @@ Cover on the side of the heater housing, over the evaporator.
 
 **Status:** not started. No model, not measured.
 
+**Seen in the car:** at the passenger end of the heater housing, with its seal (H05 in the [photographed interior list](../catalog/photographed-interior.md)).
+
 ## BMW part numbers
 
 | Number | Version |

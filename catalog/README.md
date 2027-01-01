@@ -11,6 +11,7 @@ Non-metal parts of the 1999 BMW M Coupe (US, S52) that could reasonably be 3D pr
 - Models other people have published are in [existing-models.md](existing-models.md). Look there before starting a part.
 - Parts left out, with the reason, are in [not-for-printing.md](not-for-printing.md).
 - Parts identified from photos of a loose lot, including roadster and non-printable ones, are in [photographed-parts.md](photographed-parts.md).
+- Every part seen in the interior with the console and glove box out, metal, wiring and safety parts included, is in [photographed-interior.md](photographed-interior.md). Its photos are in [photos-2026-12-31](photos-2026-12-31/README.md).
 - Trunk sizes, and how the car being measured differs from stock, are in [reference-car.md](reference-car.md).
 - The parts lists of all 317 BMW diagram pages for the car were read. [coverage.md](coverage.md) lists them with links.
 
@@ -157,7 +158,7 @@ This is the reverse of the removal order in the [BMW repair instructions](https:
 |---|---|---|---|---|
 | [Console lid](../console-lid/) | not confirmed | 1 | Good | Model v0.8.0 (satin), not printed; v0.5.0 printed and in use |
 | [Cup holder](../cup-holder/) | 51168398250, 51168413622 +1 more | 1 | Good | Not started |
-| [Phone connection cover](../phone-connection-cover/) | 51162497214, 51168412639 | 1 | Good | Not started |
+| [Diagnostic socket cover](../phone-connection-cover/) | 51162497214, 51168412639 | 1 | Good | Not started |
 | [Rear switch panel](../rear-switch-cover/) | 51168407211 | 1 | Good | Not started |
 | [Front console tray](../console-tray-front/) | 51168119624 | 1 | Good | Not started |
 | [Rear console tray](../console-tray-rear/) | 51168399088 | 1 | Good | Not started |

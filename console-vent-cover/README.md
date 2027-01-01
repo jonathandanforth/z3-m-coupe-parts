@@ -4,6 +4,8 @@ Small slotted cover on the side of the center console.
 
 **Status:** not started. No model, not measured.
 
+**Seen in the car:** in front of the warning chime on the driver side (C10 in the [photographed interior list](../catalog/photographed-interior.md)).
+
 ## BMW part numbers
 
 | Number | Version |
