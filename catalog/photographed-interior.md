@@ -131,7 +131,7 @@ The console lifts off over the shift lever and handbrake. The gauges, switches, 
 
 | Id | Part | What it does | Held by | BMW number | Sure? | Size | Model |
 |---|---|---|---|---|---|---|---|
-| C01 | Console shell, one piece with both side walls | Carries everything between the seats | 2 screws each side in front, 1 each side at the rear, 1 under the plug behind the handbrake, 2 large screws in the tray |  | No number | can be read to about 2 mm | draft, needs redrawing |
+| C01 | Console shell, one piece with both side walls | Carries everything between the seats | 2 screws each side in front, 1 each side at the rear, 1 under the plug behind the handbrake, 2 large screws in the tray |  | No number | 1042 mm long, scanned; about 100 mm deep at the handbrake, estimated; the rear end rises about 45 mm above the tray, scanned | draft, needs redrawing |
 | C02 | Cover of the handbrake well, with seams | Trim surface round the handbrake | Glued or wrapped (not visible) |  | No number | can be read to about 2 mm | draft |
 | C03 | Stitching of the handbrake well | Seam | Sewn |  | No number | can be read to about 2 mm | draft |
 | C04 | Ribs on the inside of the shell (14) | Stiffen the side walls | Molded |  | No number | can be read to about 2 mm | none |
@@ -157,12 +157,12 @@ The console lifts off over the shift lever and handbrake. The gauges, switches, 
 | C24 | Storage insert with lid hinge | Storage compartment | Two screws into the tray tabs |  | No number | can be read to about 1 mm | draft |
 | C25 | Storage lid | Closes the compartment | Hinge pegs and latch |  | No number | can be read to about 0.5 mm | draft |
 | C26 | Loose tray inside the storage insert | Small items | Lies loose |  | No number | can be read to about 2 mm | draft |
-| C27 | Cupholder base | Holds two cups | Two screws from above |  | No number | about 150 mm long, 3 mm either way | draft, needs redrawing |
-| C28 | Cupholder lid | Cover | Hinge rod |  | No number | about 150 mm long, 3 mm either way | draft, needs redrawing |
+| C27 | Cupholder base | Holds two cups | Two screws from above |  | No number | about 150 mm long, 5 mm either way, estimated from the space behind the lid | draft, needs redrawing |
+| C28 | Cupholder lid | Cover | Hinge rod |  | No number | about 150 mm long, 5 mm either way, estimated from the space behind the lid | draft, needs redrawing |
 | C29 | Cupholder hinge rod | Hinge | Pushed in |  | No number | can be read to about 2 mm | draft |
 | C30 | Cupholder springs (2) | Push the lid open | On the rod |  | No number | can be read to about 2 mm | draft |
 | C31 | Cupholder screws, not in a photo (2) | Hold the cupholder |  |  | No number | not measured | none |
-| C32 | Rear opening in the rising end | Takes the rear insert | Molded |  | No number | 88 mm wide, scanned | draft, needs redrawing |
+| C32 | Rear opening in the rising end | Takes the rear insert | Molded |  | No number | 88 mm wide and 54 mm long seen from above, scanned; it slopes, so its true length is greater | draft, needs redrawing |
 | C33 | Insert of the rear opening | Small tray | Clips into the notches |  | No number | can be read to about 5 mm | draft |
 | C34 | Rear face of the console | Closes the rear |  |  | No number | can be read to about 5 mm | draft, needs redrawing |
 | C35 | Dish behind the handbrake | Coin dish | Molded in the shell |  | No number | can be read to about 2 mm | draft, needs redrawing |
@@ -175,7 +175,7 @@ The console lifts off over the shift lever and handbrake. The gauges, switches, 
 | C42 | Frame wall behind the window switches, with three clips | Takes the rear tabs of the trim | Molded |  | No number | can be read to about 1 to 2 mm | none |
 | C43 | Screws of the trim at the window switches (2) | Hold the trim to the ledge | Into the trim posts |  | No number | can be read to about 1 to 2 mm | none |
 | C44 | Screws of the trim at the switch row (4) | Hold trim and gauge panel |  |  | No number | can be read to about 2 mm | none |
-| C45 | [Shifter and window switch trim](../shifter-surround/) | Holds ring, switches, lighter | Screws and rear tabs | 51162491396 | Confirmed | can be read to about 1 to 2 mm | draft |
+| C45 | [Shifter and window switch trim](../shifter-surround/) | Holds ring, switches, lighter | Screws and rear tabs | 51162491396 | Confirmed | window switch holes 138 to 143 mm apart, center to center, estimated from photos with a ruler | draft |
 | C46 | Gauge and radio panel | Holds gauges, heater rings, radio | Side screws, two locating pins on top |  | No number | can be read to about 2 mm | draft, needs redrawing |
 | C47 | [Rings of the heater openings](../gauge-ring/) (3) | Trim | Pressed in | 51162491394 | Likely | can be read to about 1 mm | draft |
 | C48 | Felt strips on the top edge of the panel (2) | Seal and silence against the dash | Glued |  | No number | can be read to about 2 mm | none |
@@ -257,7 +257,7 @@ The console lifts off over the shift lever and handbrake. The gauges, switches, 
 | C125 | Handbrake grip | Grip | Pushed on | 34412227557 | Likely | can be read to about 3 to 5 mm | draft |
 | C126 | Release button | Releases the ratchet |  | 34411152393 | Likely | can be read to about 3 to 5 mm | draft |
 | C127 | Handbrake boot | Closes the slot | Frame clips into the slot | 34408407619 | Likely | can be read to about 5 mm | draft |
-| C128 | Frame of the handbrake boot | Holds the boot | Four clips and a rear tongue |  | No number | can be read to about 2 mm | none |
+| C128 | Frame of the handbrake boot | Holds the boot | Four clips and a rear tongue |  | No number | the slot it fits is about 53 x 288 mm, scanned | none |
 | C129 | Clips round the handbrake slot (4) | Hold the boot frame | Molded |  | No number | can be read to about 2 mm | none |
 | C130 | Base of the handbrake | Carries the lever | Bolts | 34411158013 | Likely | can be read to about 5 mm | draft, needs redrawing |
 | C131 | Cable ends with threads (2) | Pull the rear brakes |  |  | No number | can be read to about 3 mm | draft, needs redrawing |
