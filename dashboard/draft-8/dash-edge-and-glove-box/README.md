@@ -1,11 +1,11 @@
 # Dashboard draft 8: Dash lower lip, leather underside, glove box
 
-23 parts in `stl/`, 22 of them also in `step/`. Shared car axes: mm, zero on the ground, centerline, under the front axle; +Y rearward, +Z up, +X the car's left.
+24 parts in `stl/`, 23 of them also in `step/`. Shared car axes: mm, zero on the ground, centerline, under the front axle; +Y rearward, +Z up, +X the car's left.
 
 `parts.csv` lists every part with its title, the id in the catalog of photographed parts, how it is held, how sure its place is, color and size.
 
 - Places come from matched cameras of up to five photos of the owner's car (31 December 2026), lens bend taken out, lined up with a phone LiDAR scan. Outlines lie within about 2 mm of the photos where a photo shows them. Scan to car: about 5 mm.
-- 8 parts are marked estimated: hidden, or seen in one photo only.
+- 9 parts are marked estimated: hidden, or seen in one photo only.
 - Where the `note` column says so, the mesh has small clearances cut where it touches a neighbor, and the STEP file is the part before those cuts.
 - Parts of the airbag system are outside shapes for looks only.
 - No 3MF files: the owner has not asked for them. Have someone qualified check any steel, brake, steering or airbag related part before real use.

@@ -1,6 +1,6 @@
 # Dashboard
 
-The dashboard as 150 parts, front, back and behind: covers, vents, ducts, gauges, heater box and controls, glove box, switches.
+The dashboard as 149 parts, front, back and behind: covers, vents, ducts, gauges, heater box and controls, glove box, switches.
 
 **Status:** draft 7.2, **not measured.** Do not print this to fit a car without checking the sizes first.
 
@@ -15,7 +15,7 @@ A cleaner version is growing in [draft-8](draft-8/). Its skin, the steel, contro
 ## Files
 
 - `parts.csv`: every part, with side, color, material, source and whether it is detailed or approximate
-- `cad/`: STL and STEP, one file per part. 5 files have no STEP here because it is too large or was never made; use the STL.
+- `cad/`: STL and STEP, one file per part. 4 files have no STEP here because it is too large or was never made; use the STL.
 - `NOTES.md`: what changed in each draft, checks and open questions
 - `source/`: the scripts, kept as a record. They need scans and private photos, and their paths need editing, before they run elsewhere
 
