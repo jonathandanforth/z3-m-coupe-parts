@@ -2,9 +2,54 @@
 
 Written while the parts were drawn, newest first. Folders and pictures named here that are not in this repository hold other people's photos and are not shared.
 
-850 parts of the 1999 BMW M Coupe engine bay (US S52), 2026-12-31. Each part is one closed STL and one STEP file, already in place on the car's shared axes. 538 are modeled in detail, 312 are approximate.
+863 parts of the 1999 BMW M Coupe engine bay (US S52), 2027-01-01. Each part is one closed STL and one STEP file, already in place on the car's shared axes. 547 are modeled in detail, 316 are approximate.
 
 Axes in mm: zero on the ground at the centerline under the front axle, +Y rearward, +Z up, +X the car's left. **The master model moves this whole set down 10 mm, as before.**
+
+## What changed in 4.6.3
+
+**The cylinder head is redrawn all round, and everything that touches it follows.** 93 parts changed or are new, 2 are gone (`changed-in-4.6.3.csv`).
+
+- **`cylinder-head`:** the front corner with the tower of the chain tensioner; an underside with six combustion chambers, flat squish areas and the holes of the deck; an intake side whose flange leans 27.5 degrees; the valley with six spark plug tubes; the rear end with its caps and plugs.
+- **`valve-cover`:** one piece from the front edge over the timing chains to the rear, with eleven bolts, washers and rubber rings. Its ribs, clips and pins are exact bodies, 1.8 to 3 mm thick. The separate front cover of earlier versions (`timing-cover`, `timing-cover-bolts`) does not exist on this engine and is gone.
+- **New: `valve-cover-gasket`, `valve-cover-plug-gaskets`:** the rubber loop in the rim of the cover, round every bolt and the two half-round tongues at the back, and six rings at the spark plug wells. BMW sells them as one set.
+- **Ignition coils:** the plate sits 12.6 mm lower, on two rubber mounts with studs. Ground strap and screw are new.
+- **`intake-manifold`:** feet, flange, injector seats and seal grooves are drawn clean on the leaning face of the head. The lumps of the scan in the tubes' roots are gone.
+- **`lower-timing-case`, `timing-chain-tensioner`, `head-gasket`, `chain-housing-nose`, `cam-adjuster`:** follow the head. The tensioner screws into the head, not into the timing case.
+- **`heater-outlet`:** a cast elbow with its bolts at the back of the head. The hose and its clamp meet it.
+- **New at the head:** `cylinder-head-front-plug`, `-side-plug`, `-rear-plug`, `-rear-plug-ring`, `-core-plug`.
+- **New: `oxygen-cable-shield`** (BMW 11 78 1 744 154) with its bolt M6 x 12.
+- **`engine-block`:** the six connecting rods cut 0.1 cm3 each into the crankcase. They have about 1 mm of room now.
+- **`cowl-cover`:** the waves are gone. Rear edge, tray and slopes are each one smooth surface; the round recess at the middle wiper spindle is drawn on purpose. Clips, flange and grilles moved with it.
+- **Edges:** head, valve cover, lower timing case and intake manifold had edges with a fine saw tooth, left by the way they are computed. They are sharp now.
+
+**How sure is it?**
+
+| What | How it is known | Error |
+|---|---|---|
+| Head: bolt and stud places, chambers, deck outline | photos of a bare head and of the block, one matched camera each | about 1 mm |
+| Head: front corner, intake side, rear end, top | five photos, one matched camera each | about 2 mm |
+| Valve cover: outline, steps, bolts, necks | three photos of an S52 with its stock cover | 2 to 3 mm |
+| Heater outlet | two photos of the rear corner | about 2 mm |
+| Lean of the intake flange | the faces of bare studs and nuts in two photos | about 1 degree |
+| Height of the manifold's stud bosses (26 mm) | nuts that stand 40 mm off a bare head | about 3 mm |
+| Guide shield: outline | BMW's drawing, scaled on its bolt holes. Drawn weight 0.042 kg, listed weight 0.043 kg | about 2 mm |
+| Guide shield: how far it leans back, its lower end | estimated, no photo shows it in place | not known |
+| Water passages, port roofs, depth of pockets, inside of the valve cover, cutouts for the rods | estimated | not known |
+| Way and cross-section of the valve cover's rubber gaskets | reasoned from edge, bolts and tongues | not known |
+| Small screw plug beside the tensioner, ground strap's way, washer hoses' way | assumed | not known |
+| Size of the oil sticker | made to fit its flat field | open |
+
+Checked: none of the changed parts runs into another, apart from threads, press fits and contact faces. Crankshaft, rods, camshafts, trigger wheel and valves were moved through a full turn: nothing touches head, block or valve cover. The camshafts still graze their bearing ledges by 0.05 cm3, as before. Every part is one closed body or a set of closed pieces.
+
+**Found, not changed:**
+
+- **The whole engine seems to stand about 12 mm too low and 10 mm too far forward in the car,** and to be rolled 1 to 2 degrees too little. `source/engine-place-in-car.txt` has the numbers. Moving it touches most of the engine bay, so it waits for its own plan.
+- The deck of the head ends 4 to 5 mm behind block and gasket.
+- The fuel damper and a fuel line press up to 8 mm into the top of two intake tubes.
+- The engine's heater hose still touches the heater valve and one cable clip (0.3 cm3 each), as in 4.6.2.
+
+Photos and drawings, to look at rather than copy: [S52 built and bare, many sides](https://brentfordracing.com/2019/10/10/bmw-e36-s52-engine-swap-long-block-strip-and-planning/), [bare head of the same family](https://brentfordracing.com/2020/06/30/bmw-e36-m50-s50-m52-s52-high-performance-head-rebuild-upgrade/), [guide shield](https://bmwpartsdeal.com/parts/bmw-guide_shield-11781744154.html), [names of the oxygen sensor fixings](https://leebmann24.com/li/en/component/lambda-probe-fixings-116071).
 
 ## What changed in 4.6.2
 
@@ -33,7 +78,7 @@ Axes in mm: zero on the ground at the centerline under the front axle, +Y rearwa
 | Roof of the ports, guide bosses inside them | estimated | not known |
 | Wall of the tubes 2.2 mm, outlet plate 15 mm, gaskets 1.5 mm, weld beads | estimated | not known |
 | Threaded boss beside each outlet | seen. The front oxygen sensors sit there: BMW lists them with the engine, and its drawing of the pipes has openings only behind the catalysts. The sensors are in the underbody set (`oxygen_sensors_front`) | |
-| Guide shield for the sensor cables, BMW 11781744154 | not modeled yet | |
+| Guide shield for the sensor cables, BMW 11781744154 | modeled in 4.6.3 | see there |
 
 Checked: the new parts run into none of the others, apart from threads and press fits. Crankshaft, rod 1, camshafts, trigger wheel and valves were moved through a full turn: nothing new touches. Rod 1 still grazes the block by 0.1 cm3, as in 4.6.1. Every part is one closed body or a set of closed pieces.
 
@@ -46,7 +91,7 @@ Checked: the new parts run into none of the others, apart from threads and press
 
 The pipe's flange starts 1.5 mm further out, after the gasket. Threaded bosses (M18): front at -152.7, 185.4, 348.4 pointing 0.404, 0.402, 0.822; rear at -187.0, 358.2, 366.6 pointing 0.938, 0.309, 0.160.
 
-**Found, not changed:** the front exhaust corner of the head really reaches about 27 mm further out, over the chain tensioner. The lower timing case and the head gasket would change with it.
+**Found here, changed in 4.6.3:** the front exhaust corner of the head reaches about 27 mm further out, over the chain tensioner.
 
 Photos, to look at rather than copy: [rear manifold](https://www.bmwpartsdeal.com/parts/bmw-exhaust_manifold_rear-11621744251.html), [BMW's list for the exhaust manifolds](https://www.bmwpartsdeal.com/parts-list/1999-bmw-323i-convertible_e36/engine/exhaust_manifold.html), [bare S52 head and block](https://brentfordracing.com/2019/10/10/bmw-e36-s52-engine-swap-long-block-strip-and-planning/), [head rebuild, same family](https://brentfordracing.com/2020/06/30/bmw-e36-m50-s50-m52-s52-high-performance-head-rebuild-upgrade/), [gasket](https://www.fcpeuro.com/products/bmw-exhaust-manifold-gasket-e36-11621744252), [stud kit](https://www.turnermotorsport.com/p-348631-m50m52s50s52-6-cylinder-head-to-exhaust-manifold-stud-nut-kit/), [flange made for this head](https://www.turboloch.com/Flansch-Abgaskruemmer-BMW-M50-10mm-14571-Edelstahl_1). None of them is stored here. Cameras and measured points: `source/draft-4.6.2/photos/exhaust-manifold-measurements.json`.
 
@@ -221,7 +266,7 @@ No part is new or gone, no file name changed. 285 parts have new files: `draft` 
 - `photo-parts-2026-12-29.csv`: every part in the three photos behind 4.4, 123 rows.
 - `cowl-4.5/`: the cover under the windshield, handed to the master model early.
 - `cad/stl/`, `cad/step/`: the parts in car position, each STL under 20,000 triangles.
-- `pictures/`: renders of the model with each airbox, with the engine covers off, of the front panel and fan, the front of the engine, the washer tank and its hoses, from below, with the cover under the windshield on and off, of the open blower, the wiper linkage, the coolant tank and the inside of the engine.
+- `pictures/`: two before-and-after sheets of 4.6.3 (`*-4.6.2-to-4.6.3.jpg`), renders of the model with each airbox, with the engine covers off, of the front panel and fan, the front of the engine, the washer tank and its hoses, from below, with the cover under the windshield on and off, of the open blower, the wiper linkage, the coolant tank and the inside of the engine.
 - `source/`: the CadQuery scripts. `draft-4.6/` has the scripts of 4.6: the move (`move46.py`), the trimming, the redrawn parts and the tools that match a camera to a photo and measure lines in several photos at once. `draft-4.5.1/` has the parts of 4.5.1. `draft-4.5/` has the redrawn parts (`sheets/`), the camera and overlay tools (`overlay/`), the checks and the pages. `draft-4.4/` draws the parts of 4.4 (`p3_zt.py` the front end, `p3_zu.py` the front of the engine, `p3_zv.py` the washer tank set and the loose ends, `tank44.py` the tank itself). `draft-4.3/` turns the 4.2 files into the 4.3 ones: `turn43.py` for the move, then `fix43.py` with `hose mount boot fan cover pan`. `draft-4.2/` is complete for everything drawn since draft 3, including the page of the engine's inside; `draft-4/` and `draft-4.1/` are the older states; `shaping/` holds the sheet metal, `hand-over/` the scripts that write these files. They need the scans, which are not stored here.
 
 They are made only when asked for.

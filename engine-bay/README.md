@@ -1,8 +1,8 @@
 # Engine bay
 
-832 parts of the 1999 M Coupe engine bay (US S52): sheet metal, engine inside and out, both airboxes, wiring, hoses, cooling, wipers and heater blower.
+845 parts of the 1999 M Coupe engine bay (US S52): sheet metal, engine inside and out, both airboxes, wiring, hoses, cooling, wipers and heater blower.
 
-**Status:** draft 4.6.2, **not measured.** Do not print this to fit a car without checking the sizes first.
+**Status:** draft 4.6.3, **not measured.** Do not print this to fit a car without checking the sizes first.
 
 ![With the growl airbox](images/growl-airbox.jpg)
 ![With the stock airbox, engine covers off](images/stock-airbox.jpg)
@@ -10,6 +10,8 @@
 ![Engine from the front](images/engine-front.jpg)
 ![Inside of the engine](images/engine-inside.jpg)
 ![Exhaust side: manifolds, and cylinder 1 cut open before and after](images/exhaust-side.jpg)
+![Cylinder head and valve cover, before and after](images/head-and-valve-cover.jpg)
+![Head from below, intake manifold and cowl cover, before and after](images/head-underside-intake-cowl.jpg)
 ![From below](images/from-below-front.jpg)
 ![Heater blower, open](images/blower-open.jpg)
 ![Wiper motor and linkage](images/wiper-motor-and-linkage.jpg)
@@ -19,7 +21,7 @@ Axes are the [car model](../m-coupe-master/)'s: millimeters, zero on the ground 
 ## Files
 
 - `parts.csv`: every part, with side, color, material, source and whether it is detailed or approximate
-- `cad/`: STL and STEP, one file per part. 270 files have no STEP here because it is too large or was never made; use the STL.
+- `cad/`: STL and STEP, one file per part. 275 files have no STEP here because it is too large or was never made; use the STL.
 - `NOTES.md`: what changed in each draft, checks and open questions
 - `source/`: the scripts, kept as a record. They need scans and private photos, and their paths need editing, before they run elsewhere
 
@@ -28,6 +30,8 @@ Axes are the [car model](../m-coupe-master/)'s: millimeters, zero on the ground 
 - Nine photos of a like 1999 car were matched with a camera each, and the model was laid over them. The median distance is 3 to 6 mm. The table is in [overlay-check](../overlay-check/).
 - The bay's place and tilt follow those photos, because the phone scan stretches about 2.5 percent along the car there.
 - Exhaust ports, flanges and studs: about 1 mm, from photos of bare heads and of the manifolds. Manifold tubes: 1 to 2 mm. How far the front outlet stands from the block: about 8 mm either way. Wall thicknesses are estimates.
+- Cylinder head: bolt places and deck about 1 mm, its sides and top about 2 mm. Valve cover: 2 to 3 mm. Both from photos of bare parts with matched cameras. Water passages and the inside of the valve cover are estimates.
+- The whole engine seems to stand about 12 mm too low and 10 mm too far forward in the car. Not corrected yet.
 - No photo or scan shows the back of the engine, the undersides of the intake and engine covers, or the inside of the relay box. They come from BMW's parts drawings and what they mount to.
 - Nothing has been printed or strength tested.
 
