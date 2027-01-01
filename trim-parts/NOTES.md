@@ -2,6 +2,19 @@
 
 Written while the parts were drawn, newest first. Folders and pictures named here that are not in this repository hold other people's photos and are not shared.
 
+**Draft 5.5, 2027-01-01 (morning):** both steering column covers redrawn again. The passenger side of 5.3 was wrong.
+
+![Both covers, draft 5.5](images/steering-column-covers.jpg)
+
+- There is only one version in the car: BMW lists one upper (32311091698) and one lower cover (32311093274) for every Z3. The owner's photo IMG_1007 and a photo of a black 1999 M Coupe from the passenger seat show the same windows, seam and lock hole within 2 mm. Drafts 4.8 and 5.3 each used only one of them.
+- On the passenger side the upper cover reaches much lower. The joint runs straight from 38.6 mm below the driver's side joint at the stalks to 51 mm at the front, through the middle of a round lock hole of 49 mm. Behind it a straight seam, the wiper stalk's window (20.5 x 27 mm) and the cruise stalk's window in the lower cover (19 x 30 mm, round at the bottom). Below the lock hole the lower cover has a notch.
+- The shop's picture of the lower cover shows its lock hole about 25 mm nearer the wheel and its joint level, so that is not the owner's version. It counts only for the slot, the screw pocket, the finger hollow and the outline.
+- One shape, six cameras, solved together (`source/draft-5/cf13.py`): 0.7 mm in the black car, about 1 mm in the owner's car and the shop photos, 2 mm on the loose pair. The rim sits up to 5 mm outside the loose pair's outline at its left rear corner. That is the largest miss.
+- Drawn as one smooth surface each (`col6.py`, `col6b.py`): closed, valid solids, wall 2.5 mm measured square to the outside, no overlap between the two. Size: upper 159 long, 167 wide, 119 high with its low side; lower 159 long, 166 wide, 81 high with its pins.
+- Estimated, in no photo: wall thickness, catches and pins, the front edge of the notch below the lock, the inside.
+- Ignition key, blade and battery cover (draft 5.5): shape unchanged, moved into the lock of interior draft 13.1. The head clears the covers by 4.5 mm and the lock's rim by 2.9 mm.
+- Checked against interior draft 13 with its moved lock and stalks: all three stalks and the lock cylinder clear the covers. Still cutting in: the steering lock housing under the front of the sunken panel (it stands about 5 mm too high there), the lock body and ring antenna at the front edge of the lock hole (about 4 mm), the ignition switch at the screw pocket, and the left end of the column switches (6 mm).
+
 **Draft 5.4, 2027-01-01 (night):** side fender gills redrawn as clean CAD, wheel pin and ignition key moved.
 
 ![Side gill, front and back](images/side-gill.jpg)
@@ -20,7 +33,6 @@ Written while the parts were drawn, newest first. Folders and pictures named her
 - Size: upper 154 long, 147 wide, 62 high over the joint; lower 149 long, 60 deep. Joint, rim, crease, sunken panel, stalk windows, front slot, screw pocket, finger hollow and the opening for the lock come from the photos. Edges land within about 1 to 2 mm, on the loose pair about 2 mm.
 - Unsure: front tips of the upper cover (the photos differ by 4 mm), rear lower edge of the lower cover (the owner's car shows it running forward as it goes down, the shop photo does not; up to 10 mm), wall thickness 2.5, catches inside.
 - The pair stands 4 degrees steeper than the column. It clears the column tube, the contact ring and the wheel. Still cutting into it, because these follow the older covers: turn signal and wiper stalks with their switches (about 20 mm too far forward), ignition lock and switch (about 30 mm too far forward), and the dashboard's driver cover at the front left corner (up to 10 mm).
-- The black car's pair (4.7 and 4.8) is kept in `other-column-covers-black-car/`.
 
 **Draft 5.2, 2027-01-01 (night):** only `tool_tow_eye`. Shape unchanged, but its STEP file held the ring inside out (volume read 4.3 cm3, really 28.1 cm3). Use the new file. All other STEP files were checked the same way (`source/draft-5/volchk.py`) and are sound. The 3D page now shows the cargo pieces; `page_step.py` and `page5.py` put them there.
 
