@@ -1,0 +1,81 @@
+partdown 3
+part "Windshield lever, red" {
+  material "POM" (density: 1410 kg/m3)
+  color "#a8433f"
+  made by injection_mold as "Factory molding"
+  or made by print, material "ASA"
+
+  // Same frame as the pale lever: pivot at the origin, pin on +X, Z is the height above the base plate's back face.
+  param pivot_to_pin = 37.1 mm in 36..38 mm "Pivot to pin"
+  param arm_low = 25 mm in 24.5..26 mm "Arm, face toward the panel"
+  param arm_high = 30.5 mm in 29.5..31.5 mm "Arm, back face"
+  param pocket = 1.7 mm in 1..2 mm "Pocket depth"
+  param shaft_d = 8.6 mm in 8..9 mm "Shaft"
+  param socket_d = 6 mm in 5..6.6 mm "Hollow in the shaft"
+  // why: an owner measured the factory pin with calipers: ball 4.5, stem 3.6, 6.5 high.
+  param ball_d = 4.5 mm in 4..5 mm "Pin ball"
+  param stem_d = 3.6 mm in 3..4 mm "Pin stem"
+  param pin_h = 6.5 mm in 5.5..7 mm "Pin height"
+  // rough: cable end sizes are scaled from photos.
+  param barrel_d = 4.8 mm in 4..6 mm "Cable end hole"
+  // rough: the clip end is scaled from two slanted photos, give or take 3 mm in length.
+  param clip_top = -5 mm in -8..-3 mm "Shaft ends, clip begins"
+  param clip_end = -15 mm in -18..-12 mm "Clip tip"
+
+  let out = [[0 mm, 6.3 mm], [19 mm, 4.7 mm], [37.6 mm, 3.2 mm], [40.7 mm, -1.6 mm], [64.55 mm, -36.17 mm], [54.77 mm, -43.28 mm], [33.6 mm, -15.4 mm], [28.6 mm, -10.2 mm], [13 mm, -8.2 mm], [0 mm, -6.7 mm]]
+  let cable_at = [56 mm, -34.6 mm]
+
+  sketch arm_plan on xy(arm_low) { outline = polygon(out, corner: [0 mm, 0 mm, 3 mm, 5 mm, 6 mm, 6 mm, 8 mm, 5 mm, 0 mm, 0 mm]) + circle(d: 13.3 mm) }
+  arm = extrude(arm_plan, arm_high - arm_low)
+
+  let first = [[6.7 mm, 2.3 mm], [31.3 mm, 0.7 mm], [31.7 mm, -0.9 mm], [25.5 mm, -3.9 mm], [15.4 mm, -6.1 mm], [6.2 mm, -4.9 mm], [7.1 mm, -2.6 mm]]
+  let second = [[22 mm, -7.3 mm], [27.2 mm, -4.9 mm], [33.1 mm, -2.6 mm], [36.8 mm, -4.4 mm], [38.9 mm, -16.4 mm], [38 mm, -17.2 mm], [33.9 mm, -11.6 mm], [29.6 mm, -8.6 mm]]
+  let third = [[38.9 mm, -3.4 mm], [55.6 mm, -27.5 mm], [51.3 mm, -29.9 mm], [47 mm, -29.4 mm], [41.6 mm, -22.2 mm]]
+  sketch back_plan on arm.top { a = polygon(first, corner: 0.4 mm)
+    b = polygon(second, corner: 0.4 mm)
+    c = polygon(third, corner: 0.6 mm) }
+  back_pockets = cut(back_plan, depth: pocket)
+  sketch front_plan on xy(arm_low + pocket) { a = polygon(first, corner: 0.4 mm)
+    b = polygon(second, corner: 0.4 mm)
+    c = polygon(third, corner: 0.6 mm) }
+  front_pockets = cut(front_plan, depth: 9 mm)
+
+  // The shaft runs down through the pale hub, the green hub and the base plate.
+  sketch shaft_plan on xy(clip_top) { rod = circle(d: shaft_d) }
+  shaft = extrude(shaft_plan, arm_low - clip_top + 0.5 mm)
+  sketch clip_plan on xy(clip_end) {
+    round_end = circle(d: 7 mm)
+    gap = rect(2.6 mm, 10 mm)
+    sides = rect(10 mm, 4.6 mm)
+    outline = (round_end & sides) - gap
+  }
+  prongs = extrude(clip_plan, clip_top - clip_end + 2 mm)
+  // rough: barbs that catch the front of the base plate.
+  sketch barb_plan on xz {
+    right_barb = polygon([[2 mm, clip_end], [3.6 mm, clip_end], [4.7 mm, clip_end + 2.2 mm], [4.7 mm, clip_end + 3 mm], [2 mm, clip_end + 3 mm]])
+    left_barb = mirror(right_barb, across: y)
+    outline = right_barb + left_barb
+  }
+  barbs = extrude(barb_plan, 4.6 mm, both: true)
+
+  socket = hole(arm.top, at: [0, 0], d: socket_d, depth: 24 mm)
+
+  sketch pin_half on xz {
+    stem = rect(stem_d / 2, pin_h - ball_d / 2 + 1 mm, center: [pivot_to_pin + stem_d / 4, arm_low - (pin_h - ball_d / 2) / 2 + 0.5 mm])
+    ball = circle(d: ball_d, center: [pivot_to_pin, arm_low - pin_h + ball_d / 2])
+    right = rect(20 mm, 100 mm, center: [pivot_to_pin + 10 mm, 0])
+    outline = (stem + ball) & right
+  }
+  pin = revolve(pin_half, axis: y, at: pivot_to_pin)
+  pin_mark = hole(arm.top, at: [pivot_to_pin, 0], d: 1.2 mm, depth: 0.5 mm)
+
+  sketch barrel_plan on xy(arm_high - 1 mm) { barrel = circle(d: barrel_d, center: cable_at) }
+  barrel = cut(barrel_plan, depth: 12 mm)
+  sketch slit_plan on xy(arm_low + 3.1 mm) { slit = polygon([[55.52 mm, -35.17 mm], [64.71 mm, -42.89 mm], [65.67 mm, -41.74 mm], [56.48 mm, -34.03 mm]]) }
+  slit = cut(slit_plan, depth: 9 mm)
+  sketch slot_plan on xy(arm_low + 3.2 mm) { fan = polygon([[56 mm, -34.6 mm], [64.49 mm, -43.09 mm], [69.28 mm, -39.04 mm], [67.88 mm, -32.93 mm]]) }
+  slot = cut(slot_plan, depth: 1.5 mm)
+
+  frame pivot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  check min_wall >= 0.8 mm
+}

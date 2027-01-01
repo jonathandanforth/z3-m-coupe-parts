@@ -1,0 +1,106 @@
+partdown 3
+part "Heat lever, steel pin" {
+  material "POM" (density: 1410 kg/m3)
+  color "#cfc79a"
+  made by injection_mold as "Factory molding"
+  or made by print, material "ASA"
+  or made by machine, material "POM"
+
+  // The pivot is at the origin and the pin is on +X. Z is the height above the back face of the base plate, seen from behind the panel.
+  // why: the pin distance was measured at 37.1 on a scan and a photo of two different levers.
+  param pivot_to_pin = 37.1 mm in 36..38 mm "Pivot to pin"
+  param hub_d = 13.8 mm in 12.5..15 mm "Hub diameter"
+  param bore_d = 9 mm in 8.6..9.6 mm "Hub bore"
+  // rough: read from side photos, give or take about 1 mm.
+  param hub_low = 9.3 mm in 9..10 mm "Hub, face toward the panel"
+  param hub_high = 24.9 mm in 24..25.5 mm "Hub, face toward you"
+  param pad_low = 17 mm in 15..18 mm "Short arm, face toward the dial"
+  param pad_high = 22 mm in 21..23.5 mm "Short arm, back face"
+  param long_low = 12.5 mm in 11.5..14 mm "Long arm, face toward the panel"
+  param long_high = 18.7 mm in 17.5..19.5 mm "Long arm, back face"
+  param pocket = 1.8 mm in 1..2.1 mm "Pocket depth"
+  // why: an M2 head fits the groove without grinding and an M2.5 does not, by the same owner's account.
+  param screw_hole_d = 2.3 mm in 2.1..2.5 mm "Screw hole, M2"
+  param nut_w = 4.2 mm in 4.05..4.4 mm "Nut pocket, flats. An M2 nut is 4"
+  param nut_deep = 1.8 mm in 1.6..2.2 mm "Nut pocket depth"
+  // rough: cable end sizes are scaled from photos.
+  param barrel_d = 4.8 mm in 4..6 mm "Cable end hole"
+  param slit_w = 1.5 mm in 1..2.5 mm "Cable slit"
+
+  let out = [[0 mm, -4.9 mm], [19 mm, -4.6 mm], [38.3 mm, -3.9 mm], [42.6 mm, 5.2 mm], [61.75 mm, 40.47 mm], [50.19 mm, 46.48 mm], [32.3 mm, 10.9 mm], [28.6 mm, 8 mm], [14 mm, 7 mm], [0 mm, 6.6 mm]]
+  let cable_at = [52.5 mm, 37.5 mm]
+
+  // why: the long arm stands nearer the panel than the short arm. Drawn as a tall slab, then sloped on both faces.
+  sketch long_plan on xy(long_low) {
+    whole = polygon(out, corner: [0 mm, 0 mm, 3.5 mm, 6 mm, 6.2 mm, 6.2 mm, 6 mm, 4 mm, 0 mm, 0 mm])
+    region = polygon([[45.27 mm, 0.33 mm], [81.66 mm, 70.23 mm], [10.69 mm, 107.17 mm], [-25.69 mm, 37.27 mm]])
+    outline = whole & region
+  }
+  long_arm = extrude(long_plan, pad_high - long_low)
+  frame side_view = place(origin: [0, 0, 0], z: [0.88701, -0.46175, 0], x: [0.46175, 0.88701, 0])
+  sketch front_slope_plan on side_view { slope = polygon([[10 mm, 0], [26 mm, 0], [26 mm, long_low], [25 mm, long_low], [22 mm, pad_low], [10 mm, pad_low]]) }
+  front_slope = cut(front_slope_plan, depth: 90 mm, both: true)
+  sketch back_slope_plan on side_view { slope = polygon([[22.4 mm, pad_high], [24.9 mm, long_high], [90 mm, long_high], [90 mm, 40 mm], [22.4 mm, 40 mm]]) }
+  back_slope = cut(back_slope_plan, depth: 90 mm, both: true)
+
+  sketch short_plan on xy(pad_low) {
+    whole = polygon(out, corner: [0 mm, 0 mm, 3.5 mm, 6 mm, 6.2 mm, 6.2 mm, 6 mm, 4 mm, 0 mm, 0 mm])
+    region = polygon([[34.75 mm, -63.19 mm], [63.52 mm, -7.92 mm], [-42.92 mm, 47.49 mm], [-71.69 mm, -7.78 mm]])
+    outline = whole & region
+  }
+  short_arm = extrude(short_plan, pad_high - pad_low)
+
+  // why: only the inside of the bend is deep. The pin side stays thin so that it passes over the dial's rim.
+  sketch rail_plan on xy(11.5 mm) {
+    whole = polygon(out, corner: [0 mm, 0 mm, 3.5 mm, 6 mm, 6.2 mm, 6.2 mm, 6 mm, 4 mm, 0 mm, 0 mm])
+    strip = polygon([[0 mm, 4.7 mm], [14 mm, 5 mm], [28.9 mm, 6.1 mm], [31.6 mm, 8 mm], [34.2 mm, 10.9 mm], [36.6 mm, 15.5 mm], [24 mm, 20 mm], [0 mm, 12 mm]])
+    outline = whole & strip
+  }
+  deep_rail = extrude(rail_plan, 6.5 mm)
+
+  sketch hub_plan on xy(hub_low) { disc = circle(d: hub_d) }
+  hub = extrude(hub_plan, hub_high - hub_low)
+
+  let first = [[8.6 mm, -2.9 mm], [20.4 mm, -2.4 mm], [20.4 mm, 4.5 mm], [8.6 mm, 4.5 mm]]
+  let second = [[22.6 mm, -2.3 mm], [32.2 mm, -1.9 mm], [33.6 mm, 2.2 mm], [35.9 mm, 3.9 mm], [38 mm, 4.3 mm], [32.8 mm, 7.2 mm], [29.9 mm, 6 mm], [22.6 mm, 4.8 mm]]
+  let third = [[41.8 mm, 8 mm], [46.4 mm, 16.7 mm], [39.4 mm, 20.3 mm], [35.3 mm, 11.3 mm]]
+  let fourth = [[47.2 mm, 18.6 mm], [52 mm, 27.9 mm], [51.2 mm, 31.2 mm], [47.4 mm, 33 mm], [41.1 mm, 22.2 mm]]
+  sketch short_front_plan on xy(pad_low + pocket) { a = polygon(first, corner: 0.5 mm)
+    b = polygon(second, corner: 0.3 mm) }
+  short_front = cut(short_front_plan, depth: 9 mm)
+  sketch short_back_plan on xy(30 mm) { a = polygon(first, corner: 0.5 mm)
+    b = polygon(second, corner: 0.3 mm) }
+  short_back = cut(short_back_plan, depth: 30 mm - pad_high + pocket)
+  sketch long_front_plan on xy(long_low + pocket) { c = polygon(third, corner: 0.5 mm)
+    d = polygon(fourth, corner: 0.5 mm) }
+  long_front = cut(long_front_plan, depth: 9 mm)
+  sketch long_back_plan on xy(30 mm) { c = polygon(third, corner: 0.5 mm)
+    d = polygon(fourth, corner: 0.5 mm) }
+  long_back = cut(long_back_plan, depth: 30 mm - long_high + pocket)
+
+  bore = hole(hub.top, at: [0, 0], d: bore_d)
+
+  // why: this boss stands 1.5 mm out past the original's corner, so that the nut has a wall all round. It passes above the dial's rim.
+  sketch boss_plan on xy(pad_low) { boss = circle(d: 8.6 mm, center: [pivot_to_pin, 0]) }
+  boss = extrude(boss_plan, pad_high - pad_low)
+  // why: the molded pin is what snaps, so an M2 x 10 cap screw takes its place. Its head rides in the dial's groove.
+  // One nut sits in the back. The other locks against the arm's front, and sets how far the head stands out.
+  screw_hole = hole(short_arm.end, at: [pivot_to_pin, 0], d: screw_hole_d)
+  sketch nut_plan on place(origin: [pivot_to_pin, 0, 30 mm], z: [0, 0, 1], x: [1, 0, 0]) { nut = ngon(6, across: nut_w) }
+  nut_pocket = cut(nut_plan, depth: 30 mm - pad_high + nut_deep)
+
+  // rough: the hole stops at a thin skin on the back. The cable lies in the slit and the slot.
+  sketch barrel_plan on xy(long_high - 1 mm) { barrel = circle(d: barrel_d, center: cable_at) }
+  barrel = cut(barrel_plan, depth: 12 mm)
+  sketch slit_plan on xy(long_low + 3.6 mm) { slit = polygon([[53.06 mm, 37 mm], [61.01 mm, 45.99 mm], [59.89 mm, 46.98 mm], [51.94 mm, 38 mm]]) }
+  slit = cut(slit_plan, depth: 9 mm)
+  sketch slot_plan on xy(long_low + 3.7 mm) { fan = polygon([[52.5 mm, 37.5 mm], [59.64 mm, 47.15 mm], [64.97 mm, 43.86 mm], [64.5 mm, 37.6 mm]]) }
+  slot = cut(slot_plan, depth: 1.5 mm)
+
+  frame screw_seat = place(origin: [pivot_to_pin, 0, 12.5 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame lock_seat = place(origin: [pivot_to_pin, 0, pad_low - 1.6 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame held_seat = place(origin: [pivot_to_pin, 0, pad_high - nut_deep], z: [0, 0, 1], x: [1, 0, 0])
+  frame pivot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame cable_end = place(origin: [52.5 mm, 37.5 mm, 14.5 mm], z: [0, 0, 1])
+  check min_wall >= 0.8 mm
+}

@@ -1,0 +1,51 @@
+partdown 3
+part "Floor and face vent lever, green" {
+  material "POM" (density: 1410 kg/m3)
+  color "#3f8a52"
+  made by injection_mold as "Factory molding"
+  or made by print, material "ASA"
+
+  // Most of this lever hides under the left dial in every photo. The hub, the width and the cable end are read from photos.
+  // rough: one edge of the arm shows beside the other two levers. That sets its place within about 3 mm.
+  param hub_d = 16 mm in 15..17 mm "Hub diameter"
+  param hub_low = 0.3 mm in 0..1 mm "Hub, face toward the panel"
+  param hub_high = 9.2 mm in 8.8..9.3 mm "Hub, face toward you"
+  param arm_low = 3.2 mm in 2.5..4 mm "Arm, face toward the panel"
+  param arm_w = 11 mm in 10..12.5 mm "Arm width"
+  param bore_d = 9 mm in 8.6..9.6 mm "Hub bore"
+  param barrel_d = 4.8 mm in 4..6 mm "Cable end hole"
+  // rough: no photo shows this pin. It is a guess, 33 mm from the pivot, where it would sit under the dial's disc.
+  param pin_h = 6.5 mm in 3..7 mm "Pin height (guess)"
+
+  let cable_at = [-19.08 mm, 62.96 mm]
+  let pin_at = [-11.94 mm, 30.75 mm]
+  sketch arm_plan on xy(arm_low) {
+    arm = slot(from: [-7.7 mm, 11.61 mm], to: cable_at, width: arm_w)
+    web = polygon([[7.76 mm, 1.72 mm], [-2.54 mm, 13.78 mm], [-13.28 mm, 11.4 mm], [-7.76 mm, -1.72 mm]])
+    outline = arm + web
+  }
+  arm = extrude(arm_plan, hub_high - arm_low)
+  sketch hub_plan on xy(hub_low) { disc = circle(d: hub_d) }
+  hub = extrude(hub_plan, hub_high - hub_low)
+  bore = hole(hub.top, at: [0, 0], d: bore_d)
+
+  // Only the pocket next to the cable end shows in the photos.
+  let pocket = [[-13.62 mm, 54.96 mm], [-17.67 mm, 56.62 mm], [-20.65 mm, 53.4 mm], [-16.97 mm, 36.8 mm], [-9.94 mm, 38.36 mm]]
+  sketch back_plan on xy(20 mm) { a = polygon(pocket, corner: 0.6 mm) }
+  back_pocket = cut(back_plan, depth: 20 mm - hub_high + 1.8 mm)
+  sketch front_plan on xy(arm_low + 1.8 mm) { a = polygon(pocket, corner: 0.6 mm) }
+  front_pocket = cut(front_plan, depth: 9 mm)
+
+  sketch pin_plan on xy(hub_high - 0.5 mm) { stem = circle(d: 3.6 mm, center: pin_at) }
+  pin = extrude(pin_plan, pin_h + 0.5 mm)
+
+  sketch barrel_plan on xy(hub_high - 1 mm) { barrel = circle(d: barrel_d, center: cable_at) }
+  barrel = cut(barrel_plan, depth: 12 mm)
+  sketch slit_plan on xy(arm_low + 3.1 mm) { slit = polygon([[-18.35 mm, 63.13 mm], [-20.94 mm, 74.84 mm], [-22.41 mm, 74.52 mm], [-19.81 mm, 62.8 mm]]) }
+  slit = cut(slit_plan, depth: 9 mm)
+  sketch slot_plan on xy(arm_low + 3.2 mm) { fan = polygon([[-19.08 mm, 62.96 mm], [-27.19 mm, 71.81 mm], [-22.11 mm, 76.63 mm], [-15.47 mm, 74.41 mm]]) }
+  slot = cut(slot_plan, depth: 1.5 mm)
+
+  frame pivot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  check min_wall >= 0.8 mm
+}

@@ -1,17 +1,18 @@
-partdown 2
-assembly "Climate control lever" {
-  // rough: how far the head stands up is read from a photo of a repaired lever. Screw it in or out to suit, then tighten the lock nut.
-  param pin_top: length = 8.9 in 6..13 "Top of the pin, above the arm"
-  use post = part("pivot.part")
-  use lever = part("lever.part")
-  use pin = part("screw.part")
-  use lock_nut = part("nut.part")
-  use held_nut = part("nut.part")
-  joint swing = revolute(post.seat, lever.pivot, limit: -30..30 deg, at: 0 deg, same_way: true)
-  joint pin_in = fixed(lever.pin_top, pin.under_head, same_way: true, offset_a: place(origin: [0, 0, pin_top - 2.2], z: [0, 0, 1]))
-  joint lock_on = fixed(lever.pin_top, lock_nut.base, same_way: true)
-  joint held_on = fixed(lever.nut_under, held_nut.top, same_way: true)
-  fit lock_thread = threaded(pin, lock_nut)
-  fit held_thread = threaded(pin, held_nut)
+partdown 3
+assembly "Heater control levers" {
+  // Seen from behind the panel, with the cable ends up. The levers stand where they stood on the scanned panel.
+  use plate = part("base_plate.part")
+  use green = part("green_lever.part")
+  use pale = part("pale_lever.part")
+  use red = part("red_lever.part")
+  use left_dial = part("left_dial.part")
+  use middle_dial = part("middle_dial.part")
+  // rough: the green lever's range is a guess, since its pin and its track are hidden.
+  joint green_swing = revolute(plate.pivot, green.pivot, limit: -3..20 deg, at: 0 deg, same_way: true)
+  // why: 70 and 137.7 degrees are the angles read from the scan. The ranges follow from how far each dial's groove moves the pin.
+  joint pale_swing = revolute(plate.pivot, pale.pivot, limit: 41..70 deg, at: 70 deg, same_way: true)
+  joint red_swing = revolute(plate.pivot, red.pivot, limit: 109..138 deg, at: 137.7 deg, same_way: true)
+  joint left_turn = revolute(plate.left_shaft, left_dial.seat, limit: -180..180 deg, at: 0 deg, same_way: true)
+  joint middle_turn = revolute(plate.middle_shaft, middle_dial.seat, limit: -300..10 deg, at: 0 deg, same_way: true)
   check no_collisions(sweep: [])
 }

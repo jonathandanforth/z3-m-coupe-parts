@@ -1,0 +1,14 @@
+partdown 3
+part "M2 x 10 cap screw" {
+  material "304 stainless"
+  color "#b9bdc2"
+  bought
+  designation "ISO 4762 M2 x 10 A2-70"
+  sketch plan on xy { rod = circle(d: 2 mm) }
+  shank = extrude(plan, 10 mm)
+  sketch head_plan on xy { disc = circle(d: 3.8 mm) }
+  head = extrude(head_plan, 2 mm, down: true)
+  sketch key_plan on head.bottom { hex = ngon(6, across: 1.5 mm) }
+  key = cut(key_plan, depth: 1 mm)
+  frame under_head = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

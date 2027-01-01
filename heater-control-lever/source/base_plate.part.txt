@@ -1,0 +1,23 @@
+partdown 3
+part "Base plate, section" {
+  material "ABS"
+  color "#e9dcc0"
+  made by injection_mold as "Factory molding"
+
+  // rough: only the piece behind the two dials, to carry the levers. The full panel is drawn with the dashboard.
+  // The levers' pivot is at the origin, and the back face is at Z 0.
+  param thick = 2.5 mm in 2..3 mm "Plate thickness"
+  sketch plan on xy { outline = polygon([[-65.3 mm, -13 mm], [52 mm, -14.6 mm], [52 mm, 68 mm], [47.7 mm, 67.1 mm], [7.9 mm, 52.9 mm], [-8.7 mm, 48.2 mm], [-63.3 mm, 46.7 mm]], corner: 1 mm) }
+  plate = extrude(plan, thick, down: true)
+  // The red lever's shaft runs through this tube, and its clip catches the front end.
+  sketch tube_plan on xy(-11.8 mm) { tube = circle(d: 13 mm) }
+  tube = extrude(tube_plan, 11.8 mm)
+  sketch post_plan on xy(-1 mm) { posts = repeat(circle(d: 9 mm), at: [[-31.8 mm, 16.9 mm], [31.4 mm, 16.6 mm]]) }
+  posts = extrude(post_plan, 8.5 mm)
+  shaft_hole = hole(posts.top, at: [[-31.8 mm, 16.9 mm], [31.4 mm, 16.6 mm]], d: 5.8 mm)
+  sketch bore_plan on xy(5 mm) { bore = circle(d: 9 mm) }
+  pivot_bore = cut(bore_plan, depth: 30 mm)
+  frame pivot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame left_shaft = place(origin: [-31.8 mm, 16.9 mm, 0 mm], z: [0, 0, 1], x: [1, 0, 0])
+  frame middle_shaft = place(origin: [31.4 mm, 16.6 mm, 0 mm], z: [0, 0, 1], x: [1, 0, 0])
+}
