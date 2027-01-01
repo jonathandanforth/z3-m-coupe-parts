@@ -14,7 +14,7 @@ def Ef(y,z,c):
     return poly(y,z,c)-r*sxp((np.asarray(z)-zT(y))/LT)-s*sxp(-(np.asarray(z)-610)/LB)
 bd=[PTS.index(k) for k in('TL','BL','TR','BR','bf','br')]; PT=z[SL['pt']].reshape(-1,3)[bd]
 if PT[0,0]<600: PT=np.array([o['pt'][i] for i in bd]) if 'pt' in o else PT
-data=[(T[::4],1.),(L[::3],1.),(R[::3],1.),(CT[::4],1.2),(CL[::4],1.2),(PT[:4],1.5),(PT[4:],2.5)]
+data=[(T[::4],1.),(L[::3],1.),(R[::3],1.),(CT[::4],5.),(CL[::4],1.2),(PT[:4]-[.6,0,0],.8),(PT[4:]-[2.5,0,0],1.)]+[(B3[i_,j_][None]-[.3,0,0],1.) for i_ in np.flatnonzero(((yy>371)&(yy<386))|((yy>705)&(yy<797)))[::3] for j_ in(0,-1)]
 def rs2(c,full=0):
     r=[(Ef(D[:,1],D[:,2],c)-D[:,0]+ref(D[:,1]))/s for D,s in data]; 
     if full: return [(a*s).round(1) for a,(D,s) in zip(r,data)]
@@ -28,7 +28,7 @@ if __name__=='__main__':
             if best is None or s.cost<best[0]: best=(s.cost,LT,LB,s.x)
             print(LT,LB,round(s.cost,2))
     _,LT,LB,c=best; np.savez('efit.npz',c=c,LT=LT,LB=LB,ZT=ZT)
-    for k,a in zip('T L R CT CL badge bar'.split(),rs2(c,1)): print(k,a.tolist())
+    for k,a in list(zip('T L R CT CL badge bar'.split(),rs2(c,1)))+[('bar foot',[np.round(float(q[0]),1) for q in rs2(c,1)[7:]])]: print(k,list(map(float,a)))
     for y in(330,360,400,450,500,580,660,740,800): print(y,[(zz,round(float(Ef(y,zz,c)),1)) for zz in(612,624,634,645,657,670,685,695,700,705)])
     for k in range(0,len(yy),8):
         b=B3[k]; print('bar y',yy[k].round(0),'zc',b[12,2].round(1),'half',((b[0,2]-b[-1,2])/2).round(1),'base u',(b[0,0]-ref(yy[k])).round(1),'base l',(b[-1,0]-ref(yy[k])).round(1),'crown',(b[:,0].max()-ref(yy[k])).round(1),'E',Ef(yy[k],b[12,2],c).round(1))

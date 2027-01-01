@@ -13,8 +13,8 @@ Fx=lambda y,z:float(ev(cF,np.array([y]),np.array([z]))[0]); Bx=lambda y,z:float(
 prism=outline(OUT,700,860); skin=shell.intersect(prism); skin=skin.Solids()[0] if isinstance(skin,cq.Shape) else skin; say('skin',skin.isValid(),round(skin.Volume()))
 # ---------- the chrome bar: crown, flanks and keel, as sections along y
 yy,B3=d['yy'],d['bar']; zc=B3[:,12,2]; w=(B3[:,0,2]-B3[:,-1,2])/2; bu=B3[:,0,0]-ref(yy); bl=B3[:,-1,0]-ref(yy); cr=B3[:,:,0].max(1)-ref(yy)
-m=(yy>372)&(yy<798); pf=lambda a,n:np.poly1d(np.polyfit((yy[m]-585)/215,a[m],n)); pz,pw,pu,pl,pc=pf(zc,4),pf(w,6),pf(bu,5),pf(bl,5),pf(cr,5); N=lambda y:(y-585)/215
-Y0,Y1=372.3,800.8
+m=(yy>368)&(yy<796); pf=lambda a,n:np.poly1d(np.polyfit((yy[m]-585)/215,a[m],n)); pz,pw,pu,pl,pc=pf(zc,4),pf(w,6),pf(bu,5),pf(bl,5),pf(cr,5); N=lambda y:(y-585)/215
+Y0,Y1=367.8,797.5
 def tip(y):
     a=min(1,np.sqrt(max(0,1-max(0,(Y0+8-y)/8)**2.6))); b=min(1,np.sqrt(max(0,1-max(0,(y-(Y1-4))/4)**2.3))); return max(a*b,.08)
 def rail(y):

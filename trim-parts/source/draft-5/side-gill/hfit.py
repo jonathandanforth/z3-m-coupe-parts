@@ -17,14 +17,14 @@ def fade(y): t=np.clip((y-Y0_)/(Y1_-Y0_),0,1); return 1-t**3*(10-15*t+6*t*t)
 def Kf(y,z,q): u=(y-540)/150; w=(z-659)/35; return q[15]+q[16]*u+q[17]*u*u+q[18]*u**3+(q[19]+q[20]*u+q[21]*u*u)*w+(q[22]+q[23]*u+q[24]*u*u)*w*w
 def Ff(y,z,q):
     y,z=np.asarray(y,float),np.asarray(z,float); e_=E_(y,z); return e_-np.maximum(e_-Kf(y,z,q),0)*fade(y)*H(y,z,q)
-PUf=PU[(PU[:,2]>663)][::3]; PLf=PL[(PL[:,2]<652)][::3]; GG=np.vstack([o[k][::4] for k in('G1','G2','G3')]); LG=np.array([(ref(479)-3.,479,650),(ref(484)-2,484,642),(ref(492)+1,492,634),(ref(555)-3,555,645),(ref(622)+1,622,646)])
+PUf=PU[(PU[:,2]>663)][::3]; PLf=PL[(PL[:,2]<652)][::3]; GG=np.vstack([o[k][::4] for k in('G1','G2','G3')]); _f=np.load('feet.npz'); LG=np.array([(a[2]+ref(a[0]),a[0],a[1]) for k_ in('H1','H2','H3') for a in _f[k_][[0,1,2]]])
 CTf=CT[(CT[:,1]>405)&(CT[:,1]<690)][::6]; CLf=CL[(CL[:,1]>440)&(CL[:,1]<700)][::6]
 def rh(q,full=0):
     r=[(Ff(D[:,1],D[:,2],q)+ref(D[:,1])-D[:,0]) for D in(PUf,PLf,GG,LG,CTf,CLf)]
     if full: return r
     _,sU=H(PUf[:,1],PUf[:,2],q,1); _,sL=H(PLf[:,1],PLf[:,2],q,1)
     g=(Ff(CTf[:,1],CTf[:,2]+.5,q)-Ff(CTf[:,1],CTf[:,2]-.5,q)); gl=(Ff(CLf[:,1],CLf[:,2]+.5,q)-Ff(CLf[:,1],CLf[:,2]-.5,q))
-    return np.concatenate([r[0]/1.,r[1]/1.,r[2]/1.5,r[3]/2,r[4]/.8,r[5]/1,(sU-.75)/.3,(sL-.75)/.3,g/1.,gl/1.,(q-q0)[:15]/np.array([2,2,2,2,5,.3,8,.4,2,3,3,2,2,2,3]),q[16:]/6])
+    return np.concatenate([r[0]/1.,r[1]/1.,r[2]/1.5,r[3]/2,r[4]/.8,r[5]/1,(sU-.75)/.3,(sL-.75)/.3,g/1.,gl/1.,(q-q0)[:15]/np.array([2,2,2,2,5,.3,8,.4,2,3,3,2,2,2,3]),(q[16:])/12])
 if __name__=='__main__':
     s=least_squares(rh,q0,loss='soft_l1'); q=s.x; np.save('hfit.npy',q); print(round(s.cost,1),q.round(2).tolist())
     for n_,a in zip('PU PL G LG CT CL'.split(),rh(q,1)): print(n_,a.round(1).tolist())

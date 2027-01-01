@@ -2,6 +2,17 @@
 
 Written while the parts were drawn, newest first. Folders and pictures named here that are not in this repository hold other people's photos and are not shared.
 
+**Draft 5.6, 2027-01-01 (morning):** side fender gills solved again. 5.4 was tilted: one of the two ruler photos was taken at a different zoom than assumed.
+
+![Side gill, front and back](images/side-gill.jpg)
+
+- **How it was sized:** the two ruler photos and six photos of a yellow 1999 M Coupe taken from about 10 m away, one shape and eight cameras in one fit (`source/draft-5/side-gill/gs.py`). Outline, paint line, bar and blade ends land within 0.5 to 1 mm in the ruler photos and about 2 mm on the car. The ruler itself was left out of the fit and reads the bar right within 1 mm.
+- **What changed:** front tip 12 mm longer at the top, rear edge leans the other way, hollow 8 to 15 mm deep under the bar (4 to 5 mm deeper), blades deeper, clip posts moved a few mm. Body 507 long, 98 high, chrome bar 430 long.
+- **Corner points in car axes (left side):** nose Y 308, Z 690; top rear corner Y 815, Z 705; bottom rear corner Y 809, Z 610; bottom front corner Y 367, Z 611.
+- **Good to about 4 to 6 mm only:** the blades' feet and the floor of the hollow. They are dark or hidden in most photos.
+- **Estimated:** wall 2.5 mm, underside of the chrome bar, the closed panel behind the bar's two ends, tabs of the blades, clip size.
+- Checked: every file closed, one solid each (black paint areas 3, clips 6), no faces crossing. Bar and body overlap by under 3 mm3 in total.
+
 **Draft 5.5, 2027-01-01 (morning):** both steering column covers redrawn again. The passenger side of 5.3 was wrong.
 
 ![Both covers, draft 5.5](images/steering-column-covers.jpg)
@@ -16,8 +27,6 @@ Written while the parts were drawn, newest first. Folders and pictures named her
 - Checked against interior draft 13 with its moved lock and stalks: all three stalks and the lock cylinder clear the covers. Still cutting in: the steering lock housing under the front of the sunken panel (it stands about 5 mm too high there), the lock body and ring antenna at the front edge of the lock hole (about 4 mm), the ignition switch at the screw pocket, and the left end of the column switches (6 mm).
 
 **Draft 5.4, 2027-01-01 (night):** side fender gills redrawn as clean CAD, wheel pin and ignition key moved.
-
-![Side gill, front and back](images/side-gill.jpg)
 
 - **What the real part is:** one painted body whose hollow is painted satin black, one chrome insert (bar, six blades, tabs on the back), a small badge, six clips a side. The older model had a separate backing and three clips.
 - **How it was sized:** two of the owner's photos with a steel ruler, one shape and both cameras solved in one fit. Outline, paint line, bar and blades land within about 1 mm, blade feet about 2.5 mm. The back (flanges, six posts, slots) was read from two shop photos, about 1.5 mm; those are linked in parts.csv, not copied.

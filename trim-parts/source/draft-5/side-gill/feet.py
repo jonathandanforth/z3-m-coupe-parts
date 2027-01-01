@@ -6,8 +6,8 @@ H={'H1':([(872.5,645),(905,680),(945,720)],[(900,1108),(917,1127),(967,1154),(99
 'H3':([(1570,650),(1600,675),(1650,715)],[(1358,1028),(1378,1042),(1410,1060)],[(614,652,3),(620,645,5),(627,640,7),(635,635,8)])}
 OUT={}
 for k,(a,b,p) in H.items():
-    a,b=np.array(a,float),np.array(b,float); p0=np.array(p,float)
+    a,b=np.array(a,float),np.array(b,float); p0=np.array(p,float); p0[:,0]-=4.5; dp={'H1':(-13,-10,-6,-2.5),'H2':(-9,-7,-4,-1.5),'H3':(-5,-4,-2.5,-1)}[k]; p0[:,2]=[float(S(y_,z_))-ref(y_)+d_ for (y_,z_,_),d_ in zip(p0,dp)]
     def f(q,full=0):
-        Q=q.reshape(-1,3); c=crv(Q,30); X=np.c_[c[:,2]+ref(c[:,0]),c[:,0],c[:,1]]; d1,d2=dist(a,V['1'](X)),dist(b,V['2'](X)); return (d1,d2,Q) if full else np.r_[d1/1.5,d2/2,(np.diff(Q,2,axis=0)/3).ravel(),((Q-p0)[:,0])/15,(Q-p0)[:,2]/10,(Q-p0)[[0,-1],1]/1.5]
-    s=least_squares(f,p0.ravel()); d1,d2,Q=f(s.x,1); OUT[k]=Q; print(k,d1.round(1),d2.round(1),Q.round(1).tolist())
+        Q=q.reshape(-1,3); c=crv(Q,30); X=np.c_[c[:,2]+ref(c[:,0]),c[:,0],c[:,1]]; d1,d2=dist(a,V['1'](X)),dist(b,V['2'](X)); return (d1,d2,Q) if full else np.r_[d1/1.5,d2/2,(np.diff(Q,2,axis=0)/3).ravel(),((Q-p0)[:,0])/15,(Q-p0)[:,2]/1.,(Q-p0)[[0,-1],1]/1.5]
+    s=least_squares(f,p0.ravel()); d1,d2,Q=f(s.x,1); OUT[k]=Q; print(k,'depth',(Q[:,2]-p0[:,2]+dp).round(1),d1.round(1),d2.round(1),Q.round(1).tolist())
 np.savez('feet.npz',**OUT)
