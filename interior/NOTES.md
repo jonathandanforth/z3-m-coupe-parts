@@ -2,11 +2,11 @@
 
 Written while the parts were drawn, newest first. Folders and pictures named here that are not in this repository hold other people's photos and are not shared.
 
-434 parts in the master model's shared axes (mm, zero on the ground at the centerline under the front axle, +Y rearward, +Z up, +X the car's left). Everything in the cabin except the dashboard and the parts in ../trim-parts. The detail column in `parts.csv` says for every part what was measured, how well, and what is an estimate.
+435 parts in the master model's shared axes (mm, zero on the ground at the centerline under the front axle, +Y rearward, +Z up, +X the car's left). Everything in the cabin except the dashboard and the parts in ../trim-parts. The detail column in `parts.csv` says for every part what was measured, how well, and what is an estimate.
 
 
 - `parts.csv`: name, title, area, side, color, material, detailed or approximate, source, option, what it replaces. "left with a mirrored right" means one file, mirrored across X = 0.
-- `cad/stl/`, `cad/step/`: one closed mesh (under 20,000 triangles, except the parts from ../shifter-surround) and one solid per part, same names.
+- `cad/stl/`, `cad/step/`: one closed mesh (earlier drafts under 20,000 triangles; the draft 13 parts are finer) and one solid per part, same names.
 - Print files: only ../printable-releases has them. The older STL drafts are in `old/draft-12-replaced/print/`; the diagnostic socket cover stood upright for printing is `draft13/stl/obd_cover_upright.stl`.
 - `source/`: build123d scripts of the earlier drafts; those of the new console are in `draft13/source/`.
 

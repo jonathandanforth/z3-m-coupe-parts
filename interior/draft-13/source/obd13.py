@@ -59,6 +59,10 @@ def opening():
     q=SB(OPX[0],OPY[0],OPX[1],OPY[1]).buffer(-2).buffer(2,quad_segs=8)
     for a,b in NOTCH: q=q.union(SB(a,OPY[0]-NDEP,b,0).buffer(-.6).buffer(.6,quad_segs=4))
     return frame()*poly(list(q.simplify(.01).exterior.coords)[:-1],-10,10)
+SEAT=(-42.6,42.,-30.6,31.,4.)      # flat seat molded into the curved side wall, as large as the cover plus 2 mm: its edges show on the photo of the open cover (IMG_0977 group)
+def seat():      # wall 3 mm thick under the seat; what stands above it is cut away (up to 3.4 mm at two opposite corners, nothing at the other two)
+    a,b,c,d,r=SEAT; q=Pos((a+b)/2,(c+d)/2,0)*RectangleRounded(b-a+5,d-c+5,r+2); t=Pos((a+b)/2,(c+d)/2,0)*RectangleRounded(b-a,d-c,r); F=frame()
+    return F*(Pos(0,0,-3.)*extrude(q,2.55)),F*extrude(t,9)
 if __name__=='__main__':
     P_=plate(); c=one(marks(eject(one(back(P_))))); q=one(back(P_,True)); print(c.is_valid,q.is_valid,len(c.solids()),round(c.volume),round(q.volume),c.bounding_box().size)
     for n,o in(('obd_cover',c),('obd_cover_upright',q)): export_stl(o,f'work/w/c13/obd/{n}.stl',tolerance=.01,angular_tolerance=.15); export_step(o,f'work/w/c13/obd/{n}.step')

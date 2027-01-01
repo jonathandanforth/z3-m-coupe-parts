@@ -6,13 +6,13 @@ shift_ring|Chrome ring around the shifter|#d5d8dc|chromed plastic|measured 0.5 m
 gauge_panel|Gauge, heater and radio panel|#3a3b3e|ABS|measured 1 to 2 mm|{B}
 gauge_clamp|Strip that holds the three gauges|#1d1e20|plastic|measured 1 mm, thickness estimated|IMG_1015, 1016
 panel_felt|Felt strips on the panel's top edge (2)|#2c3350|felt|measured 2 mm|IMG_1011, 1012
-bracket_driver|Steel bracket, driver side (51 16 8 399 499)|#8b9097|painted steel|mirrored from the passenger one, 3 mm|IMG_1015, 1016; no photo of it alone
+bracket_driver|Steel bracket, driver side (51 16 8 399 499)|#8b9097|painted steel|mirror of the passenger side one, moved to its screw hole; the owner confirmed that it is a mirror image|IMG_1015, 1016; no photo of it alone
 bracket_passenger|Steel bracket, passenger side (51 16 8 410 192)|#8b9097|painted steel|measured 2 mm, thickness estimated|IMG_0998, 1015, 1016
 strap|Steel strap across the console|#b4b7bb|galvanized steel|measured 2 mm|IMG_1015, 1016
 strap_clip_nut|Clip nut of the strap|#a9acb0|spring steel|estimated|IMG_1016
 bolster_cover_driver|Knee bolster, driver side: leather cover (51 16 2 491 375)|#2b2c2e|leather|measured 2 mm, depth 3 mm|bolster photos, IMG_1013
 bolster_cover_passenger|Knee bolster, passenger side: leather cover (51 16 2 491 376)|#2b2c2e|leather|measured 2 mm, depth 3 mm|IMG_1011, 1014
-bolster_carrier_driver|Knee bolster, driver side: carrier, drawn unbroken|#333438|ABS+PC|measured 2 to 3 mm, middle post estimated|photos of the broken one
+bolster_carrier_driver|Knee bolster, driver side: carrier, drawn unbroken|#333438|ABS+PC|measured 2 to 3 mm, middle post estimated; molded marks placed within 3 mm|photos of the broken one; marks 51 16 8 397 525, 24226 H and the materials read from them
 bolster_carrier_passenger|Knee bolster, passenger side: carrier|#333438|ABS+PC|mirror of the driver one, 3 mm|IMG_1014
 bolster_stitches_driver|Knee bolster, driver side: seam|#1b1b1d|thread|measured 2 mm|bolster photos
 bolster_stitches_passenger|Knee bolster, passenger side: seam|#1b1b1d|thread|measured 2 mm|IMG_1014
@@ -136,6 +136,7 @@ gauge_clamp_screws|Screws of the gauge strip (2)|#1d1e20|black steel|heads measu
 panel_top_screws|Screws beside the radio's upper corners, into the dash (2)|#1d1e20|black steel|holes measured, screws estimated|holes on IMG_1011, 1012; the owner took them out
 shift_ring_screws|Screws of the chrome ring (10)|#d5d8dc|chromed steel|heads measured 0.5 mm, length estimated|IMG_1011, 1012
 shift_ring_clips|Spring clips of the shifter trim, they hold the boot (7)|#c9ccd0|spring steel|places measured 1 mm, shape of the tongue estimated|IMG_1015, 1016
+bolster_sticker|Oval paper sticker inside the knee bolster, driver side, handwriting left out|#e9e9e4|paper|20.6 x 17.4 mm, 1 mm; thickness estimated|photos of the broken one
 bolster_screws|Screws of the knee bolsters, from inside (6)|#1d1e20|black steel|heads measured 1 mm on the passenger side, driver side mirrored|IMG_1015, 1016
 footwell_screws|Screws in the footwells (4)|#1d1e20|black steel|holes measured, screws estimated|the owner's account; holes on IMG_1013, 1014
 rear_side_screws|Screws at the rear end, one each side (2)|#1d1e20|black steel|holes measured, screws estimated|IMG_1013, 1014

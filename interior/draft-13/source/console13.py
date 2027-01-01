@@ -152,7 +152,7 @@ for s in(1,-1):
     ADD+=[ob(2.6,-9.,-1.5)]; CUT+=[ob(0,-3.6,5),wcyl(s,y,z,8.5,-6.4,2),wcyl(s,y,z,3.,-14,2)]
 OBD=[(1073.5,531),(1107.5,477),(1143,489),(1109,555.5)]; VQ=[(1073,452),(1045,498),(1073,515),(1101,469)]
 def inset(Q,d): c=np.mean(Q,0); return [tuple(c+(np.array(q)-c)*(1-d/np.linalg.norm(np.array(q)-c))) for q in Q]
-import obd13,chime13; CUT+=[obd13.opening(),chime13.opening()]
+import obd13,chime13; CUT+=[obd13.opening(),chime13.opening(),obd13.seat()[1]]; OBDSEAT=obd13.seat()[0]
 CUPS=[(1200,490.5,11,12),(1392,459.,11,11.5),(1105,641,11,14)]; WIN=[(1098.8,622.3,7.,3.8,53.6,1.),(1117,602.9,6,6.5,0,[5.9,.8,.8,5.9]),(1318,466.5,5.2,5.8,0,2.5)]
 CUPP={}
 for s in(1,-1):
@@ -216,7 +216,7 @@ def ringm(x,y,z,r,w=.5,h=.35): return one(hole(x,y,r,z-h,z+.2)-hole(x,y,r-w,z-1,
 MK=[]; ZF=418.5
 MK+=mark('24222',-44,1733,ZF,5)
 MK+=[ringm(-58,1716,ZF,6),ringm(-58,1748,ZF,6),ringm(-58,1716,ZF,3),ringm(-58,1748,ZF,3)]+[one(bx(-62.5,-53.5,1694,1706,ZF-.35,ZF+.2)-bx(-62,-54,1694.5,1705.5,ZF-1,ZF+1))]+mark('>ABS<',-58,1700,ZF,2.6)
-ADD+=MK
+ADD+=MK+[OBDSEAT]
 if __name__=='__main__':
     import sys
     S0=S; S=one(S+[q if isinstance(q,Solid) else one(q) for q in ADD]); say('adds',S.is_valid,round(S.volume/1e3)); S=one(S-CUT); say('cuts',S.is_valid,round(S.volume/1e3),len(S.faces()))

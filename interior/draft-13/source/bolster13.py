@@ -81,9 +81,41 @@ def bolster(s):
         if a.Y>1426 or not (S.is_inside(Vector(-100,a.Y,a.Z)) and S.is_inside(Vector(-100,b.Y,b.Z))): continue
         st.append(Plane(origin=a,z_dir=(b-a))*Cylinder(.45,(b-a).length,align=(Align.CENTER,Align.CENTER,Align.MIN)))
     say('stitches',len(st)); return cov,car,Compound(st)
+SIM=(.0147029618,-.220492041,1400.4331,422.424185)      # photo of the driver's one from above (pixels at .72 of the upright photo) to Y,Z: five points, 1 to 3 mm
+def yz(p): a,b,c,d=SIM; return np.array([a*p[0]+b*p[1]+c,a*p[1]-b*p[0]+d])
+def marks(car):     # molded marks on the inside of the driver's carrier and the oval sticker; the emblem in the box and the maker's name are left out
+    d_=yz((455,1146))-yz((630,1259)); d_/=np.linalg.norm(d_); n=None
+    def pl(p): c=yz(p); return Plane(origin=(60,*c),x_dir=(0,*d_),z_dir=(-1,0,0))
+    txt=lambda t,p,h,w:(lambda f:f.scale(1) if 0 else f)(pl(p)*(lambda f:scale(f,(w/f.bounding_box().size.X,1,1)))(Text(t,h*1.38,font='Liberation Sans')))
+    F=[txt('5116 8397525',(505,1197),2.3,19.5),txt('OUT/FOIL >PVC<',(519,1187),2.5,27.),txt('INSERT >ABS+PC<',(529,1174),2.5,28.),txt('LH',(376,1133),2.7,4.2),txt('24226 H',(687,1282),2.7,14.5)]
+    bx2=lambda p,w,h,t:pl(p)*(Rectangle(w+t,h+t)-Rectangle(w-t,h-t))
+    F+=[bx2((542.5,1202.5),45.5,10.8,.35),pl((402,1103))*(Circle(4.)-Circle(3.7))]
+    g=pl((321,1049)); W_,H_=27.5,18.; G=Rectangle(W_+.35,H_+.35)-Rectangle(W_-.35,H_-.35)      # date table: a column with the years, twelve with the months, nine rows
+    for i in range(1,13): G+=Pos(-W_/2+W_*i/13,0)*Rectangle(.3,H_)
+    for i in range(1,9): G+=Pos(0,-H_/2+H_*i/9)*Rectangle(W_,.3)
+    F.append(g*G); R=[]
+    for f in F:
+        for q in f.faces(): R.append(extrude(q,90,dir=(1,0,0)))
+    return R
 if __name__=='__main__':
     import sys
-    O='work/w/c13/out/'
+    if sys.argv[1:]==['marks']:
+        O='/tmp/w/c13/out/'; car=import_step(O+'bolster_carrier_driver.step').solids()[0]; c=yz((542,1202)); print('box at',c,'volume',car.volume)
+        # inward normal of the wall at the box, from the first two crossings of three rays
+        def hit(y,z): q=[v.X for e in car.intersect(Edge.make_line((20,y,z),(160,y,z))).edges() for v in e.vertices()] if 0 else None; import trimesh as T; m=hit.m; l,_,_=m.ray.intersects_location([[20,y,z]],[[1,0,0]]); return l[:,0].min()
+        import trimesh; hit.m=trimesh.load(O+'bolster_carrier_driver.stl'); h=hit(*c); gy=(hit(c[0]+4,c[1])-hit(c[0]-4,c[1]))/8; gz=(hit(c[0],c[1]+4)-hit(c[0],c[1]-4))/8; n=np.array([-1,gy,gz]); n/=np.linalg.norm(n); print('wall at',h,n)
+        reg=Plane(origin=(100,*yz((520,1180))),x_dir=(0,*((yz((455,1146))-yz((630,1259)))/np.linalg.norm(yz((455,1146))-yz((630,1259))))),z_dir=(-1,0,0))*Pos(0,0,0)*Box(150,46,90); loc=one(car&reg); up=Pos(*(n*.35))*loc; print('wall piece',loc.volume,len(loc.solids()),flush=True)
+        L=[]
+        for p in marks(car):      # each mark reaches from just above the wall into its middle
+            q=(p&up); q=[t for t in q.solids() if t.volume>1e-3]; L.append(min(q,key=lambda t:t.center().X))
+        print('pieces',len(L),flush=True); import time; t0=time.time(); A=car
+        loc_=loc
+        for k in range(0,len(L),11): A=one(A+L[k:k+11]); print(k,A.is_valid,round(time.time()-t0),flush=True)
+        print('marks',A.is_valid,len(A.solids()),A.volume-car.volume,flush=True)
+        export_step(A,'/tmp/w/c13/mk_carrier.step'); fmesh(A,.06,.15).export('/tmp/w/c13/mk_carrier.stl')
+        c=yz((857,1293)); P_=Plane(origin=(60,*c),x_dir=(0,*(yz((900,1320))-yz((857,1293)))/np.linalg.norm(yz((900,1320))-yz((857,1293)))),z_dir=(-1,0,0)); e=extrude((P_*Ellipse(10.3,8.7)).faces()[0],90,dir=(1,0,0)); h=hit(*c); gy=(hit(c[0]+4,c[1])-hit(c[0]-4,c[1]))/8; gz=(hit(c[0],c[1]+4)-hit(c[0],c[1]-4))/8; n=np.array([-1,gy,gz]); n/=np.linalg.norm(n); print('sticker',c,h,n)
+        q=(e&(Pos(*(n*.17))*car))-(Pos(*(n*.02))*car); q=max(q.solids(),key=lambda s_:s_.volume); print('sticker',q.is_valid,q.volume,q.bounding_box()); export_step(q,O+'bolster_sticker.step'); fmesh(q,.05,.2).export(O+'bolster_sticker.stl'); raise SystemExit
+    O='/tmp/w/c13/out/'
     for s,n in((-1,'passenger'),(1,'driver')):
         if len(sys.argv)>1 and sys.argv[1]!=n: continue
         for q,m in zip(bolster(s),('cover','carrier','stitches')):
