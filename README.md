@@ -14,24 +14,41 @@
 
 The console lid's newest version, [0.8.0](console-lid/), has the same size, hinge and latch as 0.5.0, a satin surface and a redrawn inside. **It has not been printed yet.** Two trial versions between them, with a fine grain and a leather texture, were also printed in ASA. The leather one came out well overall, but both had a line about 40 mm up, and 0.8.0 may have it too.
 
+## Ready for a first test fit
+
+**None of these has been printed or tried in a car yet.** Each has a print file for Bambu Studio with supports and settings in it, and STEP files. They are listed in the order that the originals break and are worth replacing.
+
+| Part | Version | Print first | Sizes come from |
+|---|---|---|---|
+| [Cargo cover end covers](roller-blind-end-cover/) | 5.4.0 | the small fit test on plate 1 | calipers and a scan of a broken one |
+| [Door coverings](door-covering/) | 0.1.0 | the pair | photos on a grid sheet. The spring clips come from product photos |
+| [Cargo flap knobs](trunk-locking-button/) | 0.1.0 | the single knob on plate 1 | a photo on a grid sheet |
+| [Cargo cover holders](roller-blind-support/) | 0.1.0 | one side | scans. The screw disc is a guess |
+| [Window switch brace](shifter-surround/) | 0.9.4 | the whole plate, **dry fit only, no glue** | calipers for the switch, photos for the room around it |
+| [Diagnostic socket cover](phone-connection-cover/) | 0.13.0 | the cover | a photo of its back, and a scan. Some heights are guesses |
+| [Console side grille](console-vent-cover/) | 0.13.0 | the grille, **test fit** | a photo. The clips behind it are guesses |
+| [Cup holder lid](cup-holder/) | 0.13.1 | the lid, **test fit**, after measuring the old lid and its hinge rod | five photos and two caliper sizes. Hinge plates and latch hook are guesses |
+
+If you print one, please [open an issue](https://github.com/jonathandanforth/z3-m-coupe-parts/issues) and say what fit and what didn't.
+
 ## Drafts
 
 **None of these is ready to fit to a car.** Sizes come mostly from photos and phone scans. Most live on other branches until they are measured.
 
 | Design | What it is | Status |
 |---|---|---|
-| [Window switch brace](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/window-switch-brace) | repair for switches that push through the console | Setting tool and test piece printed, and the switch clicked in well. Brace 0.9.3 hits the console frame. 0.9.4 is drawn to clear it, not printed. **Don't print any brace yet.** |
+| [Window switch brace, older versions](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/window-switch-brace) | repair for switches that push through the console | Setting tool and test piece printed, and the switch clicked in well. Braces up to 0.9.3 hit the console frame, so **don't print them.** Use [0.9.4](shifter-surround/) |
 | [Shifter and switch trim, one piece](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/shifter-trim) | replacement trim with stronger switch mounts built in | Draft 0.2, not printed |
-| [Heater control lever](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/climate-lever/heater-control-lever) | lever with a steel pin instead of the plastic one that snaps | Not printed. Sizes from one photo, and some are known to be wrong |
+| [Heater control levers](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/climate-lever/heater-control-lever) | the three levers behind the heater knobs, and a heat lever with a steel pin instead of the plastic one that snaps | Draft 2.1, not printed. Outlines scanned, thickness and cable ends estimated |
 | [Door handle repair bracket](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/door-handle-bracket) | holds a broken inner door handle | Not printed. Sizes from one photo |
-| [Cargo cover holder](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/cargo-cover-holder) | the hooks near the hatch | Draft 1, not printed |
-| [Cargo cover roller case](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/cargo-cover-case) | the case behind the seats, with its end covers | Draft 5.3, known to be wrong in places. **Don't print it** |
+| [Cargo cover roller case](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/cargo-cover-case) | the case behind the seats | Draft 5.3, known to be wrong in places. **Don't print it.** Its end covers are [ready for a test fit](roller-blind-end-cover/) |
 | [Rear mud flaps](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/mud-flaps-rear) | curved and flat versions | Not printed |
 | [Front mud flaps](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/mud-flaps-front) | one piece a side | Not printed |
 | [Ducktail spoiler](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/ducktail-spoiler) | plain, and with a rear wiper cutout | Not printed |
 | [Armrest with cupholder](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/armrest) | custom, replaces the cup holder and console lid | Concept, not printed |
 | [Shifter surround](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/shifter-surround) | trim around the shifter and window switches | Not printed |
-| [Trim parts](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/trim-parts) | 74 parts: trunk trim, clips, caps, covers and more | Not printed |
+| [Trim parts](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/trim-parts) | 110 parts: cargo area and tailgate trim, clips, caps, covers and more | Not printed |
+| [Loose hardware](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/loose-hardware) | 15 screws, clips, nuts and caps | Draft 1, sized from photos, not printed |
 | [Growl air box](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/growl-airbox/growl-airbox) | custom, louder | Not printed, paused |
 | [Stock air box copy](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/oem-airbox/oem-airbox) | copy of the original | Not printed, not a drop-in yet |
 | [Trim clip 51138399231](trim-clips/) | one of eleven clips | No record of a print |
@@ -42,12 +59,12 @@ These show where everything sits. They are not for printing parts that fit.
 
 | Model | Parts |
 |---|---|
-| [Whole stock car](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) | 2,609 |
-| [Engine bay](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/engine-bay), inside of the engine included | 830 |
-| [Interior](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/interior) | 349 |
-| [Underbody and wheels](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/underbody) | 295 |
+| [Whole stock car](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) | 2,609, with newer parts in its `stage-2027-01-01` folders |
+| [Engine bay](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/engine-bay), inside of the engine included | 847 |
+| [Interior](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/interior), with a [redrawn console](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/interior/draft-13) | 414 |
+| [Underbody and wheels](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/underbody) | 296 |
 | [Lights](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/lights) | 177 |
-| [Dashboard](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/dashboard) | 150 |
+| [Dashboard](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/dashboard) | 150, and 518 in the [newer draft 8](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/dashboard/draft-8) |
 | [Inside of the doors](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/door-inside) | 58 |
 
 ## Files you can edit
@@ -63,13 +80,14 @@ These show where everything sits. They are not for printing parts that fit.
 
 | STEP files | How many |
 |---|---|
-| [Engine bay](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/engine-bay/cad/step) | 563 |
-| [Interior](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/interior/cad/step) | 343 |
-| [Underbody, wheels and suspension](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/underbody/cad/step) | 295 |
-| [Lights](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/lights/cad) | 213 |
-| [Dashboard](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/dashboard/cad/step) | 145 |
-| [Trim parts](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/trim-parts/cad) | 92 |
-| [Inside of the doors](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/door-inside/cad/step) | 54 |
+| [Engine bay](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/engine-bay/cad/step) | 533 |
+| [Interior](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/interior/cad/step) | 413 |
+| [Underbody, wheels and suspension](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/underbody/cad/step) | 296 |
+| [Lights](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/lights/cad) | 201 |
+| [Dashboard](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/dashboard/cad/step) | 145, and 425 in [draft 8](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/dashboard/draft-8) |
+| [Trim parts](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/trim-parts/cad) | 152 |
+| [Inside of the doors](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/door-inside/cad/step) | 53 |
+| [Loose hardware](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/loose-hardware/cad/step) | 15 |
 | [Whole stock car](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master/cad) | seven zip files |
 | [Console lid](console-lid/cad/) | 4, on `main` |
 

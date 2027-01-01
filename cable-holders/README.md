@@ -2,7 +2,7 @@
 
 Clips that hold wiring and thin hoses to the body. Every one is a different small shape.
 
-**Status:** rough stand-in, not measured. The shape is [cable-holder-01.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/step/cable-holder-01.step) in the engine bay model on the `dev/drafts` branch. Not checked with calipers, not printed.
+**Status:** rough stand-in, not measured. The shape is [cable-holder-02.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/step/cable-holder-02.step) in the engine bay model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -74,5 +74,5 @@ A shared BMW list, so not every shape will be on this car.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | [rough stand-in](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/step/cable-holder-01.step) | on `dev/drafts` | none yet |
+| OEM copy | [rough stand-in](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/step/cable-holder-02.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

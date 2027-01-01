@@ -61,10 +61,10 @@ This is the reverse of the removal order in the [BMW repair instructions](https:
 | [Rear luggage railing (upper side trim)](../rear-luggage-railing/) | 51478400113, 51478400114 +2 more | 1 per side | Possible | Draft model, not measured |
 | [Front luggage side panel](../front-luggage-side-panel/) | 51478400119, 51478401668 +3 more | 1 per side | Possible | Draft model, not measured |
 | [Rear trunk side trim (wheel housing)](../rear-trunk-side-trim/) | 51478399997, 51478401834 +2 more | 1 per side | Possible | Draft model, not measured |
-| [Roller blind support](../roller-blind-support/) | 51478400115, 51478400116 +2 more | 1 per side | Good | Not started |
+| [Roller blind support](../roller-blind-support/) | 51478400115, 51478400116 +2 more | 1 per side | Good | 0.1.0, ready for a first test fit |
 | [Lashing eye cap](../lashing-eye-cap/) | 51478149010, 51478400799 | 3 | Good | Draft model, not measured |
 | [Trunk side trim support](../trunk-side-support/) | 51478400375, 51478400376 | 1 per side | Good | Draft model, not measured |
-| [Trunk panel locking button](../trunk-locking-button/) | 51468401895, 51468400411 | 6 | Good | Not started |
+| [Trunk panel locking button](../trunk-locking-button/) | 51468401895, 51468400411 | 6 | Good | 0.1.0, ready for a first test fit |
 | [Water channel cover, side](../trunk-water-channel-cover/) | 51498407089, 51498407090 | 1 per side | Possible | Draft model, not measured |
 | [Luggage cover clamp](../roller-blind-clamp/) | 51478410040 | 4 | Good | Draft model, not measured |
 
@@ -108,7 +108,7 @@ This is the reverse of the removal order in the [BMW repair instructions](https:
 
 | Part | BMW number | Per car | Suitability | Status |
 |---|---|---|---|---|
-| [Luggage cover end cover](../roller-blind-end-cover/) | 51478400135, 51478400136 +2 more | 1 per side | Good | Not started |
+| [Luggage cover end cover](../roller-blind-end-cover/) | 51478400135, 51478400136 +2 more | 1 per side | Good | 5.4.0, ready for a first test fit |
 | [Luggage net hook](../roller-blind-hook/) | 51448400407, 51448400408 | 1 per side | Good | Draft model, not measured |
 | [Roller blind spacer](../roller-blind-spacer/) | 11742241414 | 4 | Good | Draft model, not measured |
 | [Rear storage box](../rear-storage-box/) | 51468400131, 51468401474 +12 more | 1 | Possible | Draft model, not measured |
@@ -152,24 +152,24 @@ This is the reverse of the removal order in the [BMW repair instructions](https:
 | [Dash air duct set](../dash-air-ducts/) | 51458398109 | 1 | Possible | Draft model, not measured |
 | [Evaporator cover](../evaporator-cover/) | 64111376851 | 1 | Possible | Rough stand-in, not measured |
 | [Heater blower housing](../blower-housing/) | 64111370934 | 1 | Possible | Draft model, not measured |
-| [Heater control lever](../heater-control-lever/) | none found | to be confirmed | Good | Draft 1, sizes estimated |
+| [Heater control lever](../heater-control-lever/) | none found | to be confirmed | Good | Draft 2.1, outline scanned, rest estimated |
 
 ### Center console
 
 | Part | BMW number | Per car | Suitability | Status |
 |---|---|---|---|---|
 | [Console lid](../console-lid/) | not confirmed | 1 | Good | Model v0.8.0 (satin), not printed; v0.5.0 printed and in use |
-| [Cup holder](../cup-holder/) | 51168398250, 51168413622 +1 more | 1 | Good | Not started |
-| [Diagnostic socket cover](../phone-connection-cover/) | 51162497214, 51168412639 | 1 | Good | Not started |
+| [Cup holder](../cup-holder/) | 51168398250, 51168413622 +1 more | 1 | Good | Lid 0.13.1, ready for a first test fit. Cup holder not released |
+| [Diagnostic socket cover](../phone-connection-cover/) | 51162497214, 51168412639 | 1 | Good | 0.13.0, ready for a first test fit |
 | [Rear switch panel](../rear-switch-cover/) | 51168407211 | 1 | Good | Not started |
 | [Front console tray](../console-tray-front/) | 51168119624 | 1 | Good | Draft model, measured in photos |
 | [Rear console tray](../console-tray-rear/) | 51168399088 | 1 | Good | Draft model, measured in photos |
 | [Console tray frame](../console-tray-frame/) | 51168399321, 51168398836 +1 more | 1 each | Good | Draft model, not measured |
 | [Console switch blank, small](../console-plug/) | 51168400712 | 1 | Good | Not started |
-| [Shifter surround](../shifter-surround/) | 51162491396, 51168411423 +5 more | 1 | Good | Not started |
+| [Shifter surround](../shifter-surround/) | 51162491396, 51168411423 +5 more | 1 | Good | Repair brace 0.9.4 for a dry fit. Trim not released |
 | [Shifter covering insert](../shifter-insert/) | 25112491560 | 1 | Good | Draft model, not measured |
 | [Console switch blank, large](../console-cover/) | 51162492136 | 1 | Good | Not started |
-| [Console side grille](../console-vent-cover/) | 51168398996, 51168398997 | 1 | Good | Not started |
+| [Console side grille](../console-vent-cover/) | 51168398996, 51168398997 | 1 | Good | 0.13.0, ready for a first test fit |
 | [Console rear cover](../console-rear-cover/) | 51168399268, 51168399269 | 1 | Good | Not started |
 | [Console side trim](../console-side-trim/) | 51162491375, 51162491376 +4 more | 1 per side | Possible | Draft model, measured in photos |
 | [Center gauge and radio panel](../center-gauge-panel/) | 51162491388, 51162491389 +5 more | 1 | Possible | Draft model, measured in photos |
@@ -183,7 +183,7 @@ This is the reverse of the removal order in the [BMW repair instructions](https:
 | [Door speaker cover](../door-speaker-cover/) | 51418397539, 51418397540 | 1 per side | Good | Draft model, not measured |
 | [Door coin box](../door-coin-box/) | 51418397813 | 1 | Good | Rough stand-in, not measured |
 | [Door molding](../door-molding/) | 51418398737, 51418398738 +4 more | 1 per side | Possible | Draft model, not measured |
-| [Door covering](../door-covering/) | 51418407767, 51418407768 | 1 per side | Good | Not started |
+| [Door covering](../door-covering/) | 51418407767, 51418407768 | 1 per side | Good | 0.1.0, ready for a first test fit |
 | [Door screw cover](../door-screw-cover/) | 51411903734, 51418398921 | to be confirmed | Good | Draft model, not measured |
 | [Door trim bush](../door-bush/) | 51418144139 | 2 | Good | Rough stand-in, not measured |
 | [Inner sill strip](../sill-inner-strip/) | 51478399867, 51478399868 | 2 | Possible | Draft model, not measured |

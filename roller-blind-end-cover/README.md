@@ -2,7 +2,9 @@
 
 End cover of the roller blind cassette.
 
-**Status:** not started. No model, not measured.
+**Status:** 5.4.0, ready for a first test fit. Drawn from a broken right cover with calipers and a scan. Not printed yet. The left one is the mirror image of the right, not measured itself.
+
+![Right end cover, four views](images/end-cover-right.png)
 
 ## BMW part numbers
 
@@ -18,14 +20,25 @@ End cover of the roller blind cassette.
 
 ## Dimensions
 
-No published sizes were found. To measure:
+| Size | Value | From |
+|---|---|---|
+| Overall, in its own axes | about 98 x 165 x 85 mm | `scanned`, five broken pieces put back together. 1 to 2 mm |
+| Skin thickness | 2.54 mm | `measured` |
+| Gap in the clip pockets | 8.90 mm on the real part, 9.1 drawn | `measured` |
+| Pocket walls | 1.41 mm on the real part, 3.0 drawn | `measured`, then made thicker |
+| Direction of the ribs | 23.6 degrees off the skin | `measured` from two photos |
+| Rib heights | 6 to 13 mm | `estimated` from the scan |
+| Tip of the tab, rear wall of the rear pocket | | `estimated`, both are broken off on the real part |
+| Ramp that the clip hooks behind | about 2 mm | `estimated` |
 
-- [ ] Overall length, width and height
-- [ ] Size of the hole or recess it fits
-- [ ] Leg or tab length, thickness and catch depth
-- [ ] Thickness of the material it grips
+Still to measure:
 
-Label every size `measured`, `scanned`, `catalog` or `estimated`.
+- [ ] The left cover, if yours is whole
+- [ ] The tab's tip on a whole cover
+
+## Different from the original
+
+The clip pockets are what breaks, so their walls are about twice as thick, the long ribs are 2.2 mm, and the roots are rounded. The molded lettering is left out.
 
 ## Installation
 
@@ -35,13 +48,23 @@ Order from: BMW repair instruction 51 47 (roller blind) ([M Coupe repair instruc
 
 ## Printing
 
-- **Suitability:** good candidate (judgment, before measuring)
-- **Material:** ASA. PETG for test fits only, no PLA.
-- **Printer:** 256 mm bed. Split the part if it is longer.
+1. **Print plate 1 first.** It is a 15 g piece of the right cover with both clip pockets, and a notch that points to the front of the car. Push it onto the two spring clips of the roller case.
+2. If it clips on and holds, print plate 2 (right) and plate 3 (left).
+
+| Plate | Time | Plastic |
+|---|---|---|
+| 1, fit test | 1 h 24 min | 15 g |
+| 2, right | 3 h 55 min | 56 g |
+| 3, left | 3 h 55 min | 56 g |
+
+- **Settings in the print file:** black ASA, 0.16 mm layers, 4 walls, 40% gyroid, outer wall at 60 mm/s, tree supports on, 8 mm outer brim. Preheat the closed printer with the bed at 100 °C for an hour or more.
+- **Direction:** standing on the front edge, so the layers run along the pocket walls and the clips don't pull the layers apart.
+- The STL files are turned for printing, with 0.6 mm taken off the lowest edge so that the part has something to stand on. The STEP files are whole.
+- `check_print.py` reports floating or overhanging spots, because the ends and the pockets hang over. The print file has supports for them. In the sliced file, every spot that starts over air sits on a support or spans only a few millimeters.
+- **Strength:** not tested.
 
 ## Models
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
-| Alternative | none yet | | |
+| 5.4.0, right and left | [source of 5.3](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/cargo-cover-case) on `dev/drafts` | [right](cad/end-cover-right.step), [left](cad/end-cover-left.step), [fit test](cad/end-cover-fit-test.step), STL beside them | [3MF](print/cargo-cover-end-covers-5.4.0-asa.3mf) |
