@@ -1,6 +1,6 @@
 import numpy as np
 from scipy.optimize import least_squares
-S={n:np.load(f'/root/w/scan/{n}g.npz')['P'].astype(float) for n in 'RW'}
+S={n:np.load(f'project/w/scan/{n}g.npz')['P'].astype(float) for n in 'RW'}
 pts=[]
 for n in 'RW':
     for s in(1,-1):

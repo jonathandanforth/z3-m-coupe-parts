@@ -1,5 +1,5 @@
-import sys;sys.path.insert(0,'/tmp');exec(open('/tmp/pics4.py').read().split("if __name__")[0])
-P='/home/user/w/pic42/';os.makedirs(P,exist_ok=True);k=sys.argv[1]
+import sys;sys.path.insert(0,'work');exec(open('work/pics4.py').read().split("if __name__")[0])
+P='project/w/pic42/';os.makedirs(P,exist_ok=True);k=sys.argv[1]
 def sel(f):
     o=[]
     for n,r in R.items():

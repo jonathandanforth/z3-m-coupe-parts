@@ -1,4 +1,4 @@
-import sys;sys.path.insert(0,'/tmp')
+import sys;sys.path.insert(0,'work')
 from vq import *
 from PIL import ImageDraw,ImageFont
 F=lambda s:ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',s)

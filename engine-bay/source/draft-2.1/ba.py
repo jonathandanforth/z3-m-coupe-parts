@@ -1,7 +1,7 @@
 import numpy as np
 from scipy.optimize import least_squares
 from scipy.spatial.transform import Rotation as Ro
-z=np.load('/home/user/w/car_old.npz');v=z['v'];from trimesh import Trimesh
+z=np.load('project/w/car_old.npz');v=z['v'];from trimesh import Trimesh
 n=Trimesh(v,z['f'],process=False).vertex_normals
 def S(x,y,r=5,q=50):
     h=np.hypot(v[:,0]-x,v[:,1]-y);r=max(r,np.sort(h[(n[:,2]>.3)])[5]+.1);k=(h<r)&(n[:,2]>.3);zz=v[k,2];zz=zz[zz>zz.max()-25];return np.array([x,y,np.percentile(zz,q)])

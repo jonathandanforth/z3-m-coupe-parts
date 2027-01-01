@@ -23,6 +23,8 @@ def install():
     for n in('driveshaft_front','driveshaft_slide_nut'): wrap(n,S1)
     wrap('driveshaft_spline',S1b); wrap('driveshaft_rear',S2)
     for n in('driveshaft_rear_flange','driveshaft_flange_bolts','differential_input_flange'): wrap(n,lambda s:s.translate(V(0,0,J2[2]-322)))
+    # scallop in the edge of the bell beside the rear exhaust flange and its nut
+    wrap('gearbox',lambda s:s.cut(cyl((-193.1,403.3+.454*-10,329.4+8.9),(-193.1,403.3+.454*32,329.4-28.5),15.5)))
     from drive2 import cross
     PARTS['driveshaft_joint_crosses']['fn']=lambda:group(cross(*map(float,J1)),cross(*map(float,J2)))
     PARTS['gearbox']['source']+='; line follows engine bay 4.6 (photos and scan of the open hood)'

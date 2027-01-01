@@ -2,7 +2,7 @@
 
 Written while the parts were drawn, newest first. Folders and pictures named here that are not in this repository hold other people's photos and are not shared.
 
-327 parts, right sides mirrored: wheels, tires, brakes, hubs, suspension, gearbox, driveshaft, differential, half shafts, tank, exhaust, floor, arch liners, heat shields, undertray and the small hardware. `parts.csv` marks each one detailed or approximate. Updated 2026-12-30.
+328 parts, right sides mirrored: wheels, tires, brakes, hubs, suspension, gearbox, driveshaft, differential, half shafts, tank, exhaust, floor, arch liners, heat shields, undertray and the small hardware. `parts.csv` marks each one detailed or approximate. Updated 2027-01-01.
 
 The rear wheel, its caps, valve and tire follow the owner's phone scan of the left rear wheel. Everything else in this folder was not measured on the car. Do not make brake, steering, suspension or other load-carrying parts from these files. Prints of them are for display.
 
@@ -20,7 +20,7 @@ Millimeters. Zero on the ground, on the centerline, under the front axle. +Y rea
 - Heights, thicknesses and anything hidden in the photos are estimates.
 
 ## Laid over the photos, 29 December
-The owner asked for the model to be laid over every photo with the camera matched, and unknown sizes worked out from known ones. The full list, part by part, is `../overlay-check/views/underbody.csv`.
+the owner asked for the model to be laid over every photo with the camera matched, and unknown sizes worked out from known ones. The full list, part by part, is `../overlay-check/views/underbody.csv`.
 - Seven underside photos of two other 1999 M Coupes were solved together (typically 1 to 3 pixels, 2 to 6 mm). One set is on https://bringatrailer.com/listing/1999-bmw-m-coupe-97/ .
 - Behind the rear axle the photos read up to 30 mm higher than the owner's scans, because the wheels hang on a lift and give no height. There, shapes follow the photos and heights follow the scans.
 - Floor: the underside is now at Z 172 (182 beside the tunnel), 28 mm lower than before. Photos say 165 to 170, the carpet in the owner's console scan says 175 to 180. A tape from the ground to the floor pan would settle it. The interior set's floor carpet was made for the older floor and now meets the fuel filter recess (up to Z 224).
@@ -80,19 +80,27 @@ Small changes to older parts to make room: gearbox (ears for the shifting arm, o
 Not modeled from the list: the gears and shafts inside the closed gearbox and differential, the tank's pressure sensor and the canister's purge line forward (no room for them above the simplified tank), generic clips, cable ties and connectors, and fluids, labels and repair kits. Intake, injection and steering pump rows belong to the engine bay set.
 
 ### Still approximate
-- Places of the 15 blind plugs, the carpet clip and the oxygen sensors. The plugs have BMW's numbers, not measured shapes.
+- Places of the 15 blind plugs and the carpet clip. The plugs have BMW's numbers, not measured shapes.
 - Underbody cap, rear splash guard: general shape only.
 - Muffler heat shield, fuel filler pipe and clamps, rear shock mount, rear wheel bearing, the inside of the half shaft joints.
 - Bends of the brake hoses and parking brake cables.
 - Tank: solved 29 December, night, see "The tank stands up behind the seats".
 - The place of the charcoal canister: one owner says only that it is beside the rear axle, and no photo shows it.
 
+### Front pipes follow the redrawn manifolds, 1 January
+Engine bay 4.6.2 redrew the exhaust manifolds from photos of BMW's own parts, and both outlets moved. Load this set together with 4.6.2 or later.
+- Both front pipes start at the new outlets, with a triangular flange on the manifold's three bolts and 1.5 mm for the gasket. Behind about Y 560 they are as before, from the lift photos. The pipe from the rear manifold crosses over the other one and runs outboard of it.
+- `exhaust_front_nuts` is new: BMW's six M10 nuts, which were part of the pipes before.
+- **Front oxygen sensors now sit in the manifolds**, in the threaded boss beside each outlet. BMW's [drawing of the front pipes and catalysts](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/cooling_exhaust_system/catalyst_lambda_probe.html) has openings only behind the catalysts, and BMW lists the front sensors with the engine. No photo of the car shows them.
+- **Rear oxygen sensors** moved 10 cm forward, right behind each catalyst, as in that drawing. Their angle is estimated.
+- The edge of the gearbox bell has a small scallop beside the rear outlet's nut. Assumed, for clearance.
+- The front manifold's neck could stand 8 mm nearer to or further from the block (see the engine bay's README); the front pipe would follow.
+
 ### Driveline follows engine bay 4.6, 30 December
 Engine bay 4.6 raised the engine after nine open-hood photos and the owner's scan. Load this set together with 4.6 or later.
 - Line: X -6, Z = 335.5 - 0.0501 x (Y - 75), falling 2.9 degrees to the rear. Taken from the 4.6 files themselves: crankshaft seals, pilot bearing, friction plate and pulley all lie on it within 0.6 mm. The engine bay model confirmed this line.
 - Gearbox, clutch, flex disc and shifter parts moved with it: 8.5 mm up at the clutch, 4 mm at the gearbox's rear end. The center bearing and the differential end stay, so the front driveshaft half slopes a little more.
 - The gearbox rubber mounts are 4 mm taller, because the crossmember is bolted to the floor and stays.
-- Front exhaust pipes: flanges 11 mm higher at the manifolds, back on the old path before the catalysts.
 - Engine mount seats on the front crossmember: top at Z 254 (was 251.5).
 - Small clearances: arch liner at the horn and at the right front cable cover, side shield at the lower front panel.
 
@@ -128,7 +136,7 @@ The interior model read the tunnel's side off the owner's two console scans of 2
 
 ## Wheels and exhaust against the listing photos, 30 December
 The master model laid the whole car over the listing photos and found four differences. The photos are linked above, not stored.
-- **Front wheels lean in 2.2 degrees** at the top, turned about the tire's contact line (X 711, Z 0). Photos read 2.16; the owner's whole-car scan reads 2.2 on the left and 0.3 on the right, with about 1 degree of noise. Tire, disc, caliper, pads, hub, wheel bolts and speed sensor lean with the wheel; ball joints, steering arm and control arm stay. The rear wheels stay upright: the rear photo reads about 0.3 degrees. The owner's rear wheel scan read 2.3 at the rear, so this one is not settled.
+- **Front wheels lean in 2.2 degrees** at the top, turned about the tire's contact line (X 711, Z 0). Photos read 2.16; the owner's whole-car scan reads 2.2 on the left and 0.3 on the right, with about 1 degree of noise. Tire, disc, caliper, pads, hub, wheel bolts and speed sensor lean with the wheel; ball joints, steering arm and control arm stay. The rear wheels stay upright: the rear photo reads about 0.3 degrees. the owner's rear wheel scan read 2.3 at the rear, so this one is not settled.
 - **Front strut foot** moved to X 604, Y -41, Z 239.6 to follow the knuckle (was 613, -41, 236). The tire clears the coilover's lower collar by about 1 mm and the spring by 1.5 mm. On a real car expect nearer 5 mm, so one of the two is a few millimeters off.
 - **Wheel faces** redrawn with crisp creases, a step at each spoke's outer end and round lug pockets 36 to 42 mm across. The outer lip is one flat ring about 27 mm wide (photos: 24 to 29). The second ring in the front lip was a drawing error.
 - **Exhaust tips and mufflers 22 mm higher**, moved as one piece. In the rear photo the tip centers are level with the bumper's lower edge, and so they are in the owner's scans, where the whole car sits lower. 22 is a choice between 16 and 25. If the bumper's lower edge changes, move the tips with it.
@@ -144,7 +152,7 @@ The master model laid the whole car over the listing photos and found four diffe
 - The scan was taken with the car on its wheels and about 2.3 degrees of negative camber. The model's rear wheels stand upright. The arch edge is 331 to 366 mm from the wheel center, about 20 mm from the tire at the top.
 
 ## The tail, from two phone scans
-The owner's rear scan (23 Dec 2026) and whole-car scan (27 Dec 2026) were both placed on the car's axes from the painted rear body. Their ground planes agree within 0.2 mm and their bumper edges within about 3 mm. Everything below follows them, left and right averaged.
+the owner's rear scan (23 Dec 2026) and whole-car scan (27 Dec 2026) were both placed on the car's axes from the painted rear body. Their ground planes agree within 0.2 mm and their bumper edges within about 3 mm. Everything below follows them, left and right averaged.
 
 | What | Where | Model against the rear scan, half of the points within |
 | --- | --- | --- |
@@ -161,14 +169,14 @@ Hidden and assumed: the top of the mufflers, the front end of the well (Y 2714),
 
 
 ## The KW V3 coilovers
-The owner's car has KW V3 coilovers, purple and yellow. The parts follow KW's picture and parts list of kit 35220027 (Z3 M Coupe): https://frsport.com/products/kw-v3-coilover-kit-bmw-z3-mr-c-m-coupe-35220027
+the owner's car has KW V3 coilovers, purple and yellow. The parts follow KW's picture and parts list of kit 35220027 (Z3 M Coupe): https://frsport.com/products/kw-v3-coilover-kit-bmw-z3-mr-c-m-coupe-35220027
 - Scale: the 60 mm bore, 170 mm main spring and 80 mm helper spring in KW's list. Shapes are good to about 3 mm. KW's logo is left off.
 - Each color is its own part: yellow `spring_front`, `spring_helper_front`, `spring_rear`; purple `coilover_collar_front`, `spring_separator_front`, `spring_plate_front`, `spring_adjuster_ring_rear`; bare stainless `coilover_front`, `shock_rear`; black `dust_sleeve_*`, `spring_adjuster_rear`, `sway_link_front`; foam `bump_stop_*`.
 - Drawn with the car on its wheels: helper spring closed, main spring 119 mm, collar 296 mm above the lower end of the strut.
 - Assumed: the rear damper stands in the middle of its travel, which puts its upper mount at Z 673 (it was a guess of 590 before). The rear adjuster sits at the top of the spring. `shock_mount_rear` is BMW's own mount, simplified.
 
 ## Lift photos of another 1999 M Coupe
-The owner sent https://bringatrailer.com/listing/1999-bmw-m-coupe-97/ as the same car. Three of its underside photos were lined up with the model by solving the camera on the jack points and the rear axle carrier mounts (`source/lift-photos/`). The points used fit within about 4 to 25 pixels, roughly 1 to 3 cm. The photos are linked, not stored.
+the owner sent https://bringatrailer.com/listing/1999-bmw-m-coupe-97/ as the same car. Three of its underside photos were lined up with the model by solving the camera on the jack points and the rear axle carrier mounts (`source/lift-photos/`). The points used fit within about 4 to 25 pixels, roughly 1 to 3 cm. The photos are linked, not stored.
 - Changed to match: exhaust heat shields (new, embossed), tank halves (the left one is narrower), floor beside the tank, floor rails (end at Y 1500), floor pressings, brake and fuel lines, front X-brace, front crossmember plate, steering rack with its boots and clamps, rear axle carrier (about 45 mm further forward between its mounts), trailing arm pivots (inner Y 2206, outer Y 2144, X unchanged), differential cover ribs and plugs, exhaust crossover and hangers, brake hoses, parking brake cables.
 - Not copied, because they are that car's own changes: its dampers, solid control arm bushings and subframe reinforcement.
 - That car's underside is coated black. The floor here is dark undercoat too; the battery well keeps the tan metal seen on the owner's own car.
@@ -205,7 +213,7 @@ Cabin floor underside at Z 172 from about Y 690 to Y 1812. It slopes up to about
 - Front crossmember: shallow saddle in the hidden top of the beam, Z 184.6 at X -84 to 127, so the oil pan clears it. The visible plate was checked again in three photos and stays.
 - Front exhaust pipes: triangular flanges on the manifolds' own studs. Gearbox: flange starts at the block's rear face (Y 401), pocket for the starter's nose. Steering: pressure hose from the engine set's steel pipe to the rack, cooling pipe nearer the engine at Z 275 to 290, valve housing of the rack 22 mm further left at its top (hidden there).
 - Engine mount seats on the crossmember: round, 78 mm, top at Z 254 since 30 December, center X 258, Y 26, holes for stud and pin. Place from the engine bay set's mounts, no photo shows them.
-- **Open, heights:** three separate hints say that the engine and gearbox sit about 20 mm higher above the floor and crossmember than here: the gearbox against the floor (10 to 30 mm, lift photos), the oil pan bolts above the crossmember (23 to 27 mm, dark red car), and floor heights read as low as Z 150. The crankshaft pulley in the same photo speaks against it. The scan of the engine bay puts the front of the engine about 8 mm higher than drawn, so part of the difference may be the engine's. If the tape shows the floor near 150 mm from the ground, floor, crossmember, X-brace and rails all move down about 20 mm together. The owner has been asked for that tape height. Update 30 December: engine bay 4.6 raised the engine, which gives about 12 mm at the oil pan and 4 to 8 mm at the gearbox. About half of the difference is left.
+- **Open, heights:** three separate hints say that the engine and gearbox sit about 20 mm higher above the floor and crossmember than here: the gearbox against the floor (10 to 30 mm, lift photos), the oil pan bolts above the crossmember (23 to 27 mm, dark red car), and floor heights read as low as Z 150. The crankshaft pulley in the same photo speaks against it. The scan of the engine bay puts the front of the engine about 8 mm higher than drawn, so part of the difference may be the engine's. If the tape shows the floor near 150 mm from the ground, floor, crossmember, X-brace and rails all move down about 20 mm together. the owner has been asked for that tape height. Update 30 December: engine bay 4.6 raised the engine, which gives about 12 mm at the oil pan and 4 to 8 mm at the gearbox. About half of the difference is left.
 
 ## Known limits
 - Exhaust pipes, mufflers, gearbox and tank are solid shapes, so weights are not real. 

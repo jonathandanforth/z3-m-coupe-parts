@@ -1,4 +1,4 @@
-import sys;sys.path.insert(0,'/tmp')
+import sys;sys.path.insert(0,'work')
 from dq import *
 d=lambda x,y:(1640+x/1.51,300+y/1.51)          # display px of the last picture to photo px
 zz=lambda x,y:(1330+x*1.265/4,330+y*1.265/4)   # zoom 1

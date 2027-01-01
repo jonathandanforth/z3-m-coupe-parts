@@ -1,4 +1,4 @@
-import sys;sys.path.insert(0,'/tmp')
+import sys;sys.path.insert(0,'work')
 from p4side import *
 F_=1510.
 def cx(p,o,x0):return x0+np.array(p)/1.95 if o==0 else x0+np.array(p)/1.95

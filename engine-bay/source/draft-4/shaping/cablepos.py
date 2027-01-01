@@ -1,6 +1,6 @@
 import trimesh,numpy as np,os
 from und import seg
-D='/home/user/w/d3/stl/'
+D='project/w/d3/stl/'
 S={n:trimesh.load(D+n+'.stl') for n in 'front-apron front-apron-right front-panel firewall fender-side-wall fender-side-wall-right rear-inner-fender rear-inner-fender-right left-frame-rail control-box'.split()}
 SM=trimesh.util.concatenate(list(S.values()))
 C='fender-harness right-harness engine-loom second-loom rail-hose fog-cables front-loom lamp-cable brake-pipe-front-left brake-pipe-front-right brake-pipe-rear-left brake-pipe-rear-right brake-pipe-master-front ac-line ac-line-hose fuel-hose fuel-pipe servo-hose charge-cable purge-valve-hose abs-loom rear-conduit cruise-cable fuse-box-loom control-loom jump-start-cable throttle-cable idle-valve-cable radiator-vent-hose oil-line-hose engine-loom-right right-ribbed-cable right-sensor-branch fender-branch fender-cable ground-wire ground-wire-right secondary-air-hose right-headlight-wires control-box-hose woven-hose'.split()

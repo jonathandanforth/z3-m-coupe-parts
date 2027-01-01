@@ -8,7 +8,9 @@ P_=[1.27,.79,-.85,.08,-4.27,-3.13,22.64,-69.36,15.35,-3.73,1.55,62.4,-40.42,21.2
 import os
 if os.path.exists(os.path.dirname(os.path.abspath(__file__))+'/soft.npy'): P_=list(np.load(os.path.dirname(os.path.abspath(__file__))+'/soft.npy'))
 POSE=(532.5,2296.4,834.3,-16.8,-1.9,-.4)     # place in the car: matched to the silver and the black car's photos and to the case
-WALL=2.54; RIB=1.41; PRIB=2.0; GAP=8.9       # the owner's caliper, 2026-12-29
+WALL=2.54; GAP=9.1       # the owner's caliper, 2026-12-29: wall 2.54, pocket 8.90 (0.2 added, printed gaps come out tight)
+PW=3.0; LW=2.2         # stronger than BMW's: pocket walls (original about 2.0) and long ribs (original 1.41)
+PULL=23.58             # degrees: every rib stands along the mold's pull direction, found from two photos
 def smin(a,b,r): h=np.maximum(r-abs(a-b),0)/r; return np.minimum(a,b)-h**3*r/6.
 def Zi(x,y):
     p=P_;u=(x-50)/50;v=(y+70)/60
@@ -38,38 +40,85 @@ def outline(z0=-200,h=260):
 def strip(a,b,t,z0=-140,z1=20,ea=0,eb=0):
     a,b=np.array(a,float),np.array(b,float); d=(b-a)/np.linalg.norm(b-a); n=np.array([-d[1],d[0]])*t/2; a=a-d*ea; b=b+d*eb
     return xy([tuple(a+n),tuple(b+n),tuple(b-n),tuple(a-n)],z0,z1)
-def build():
+CP_,SP_=np.cos(np.radians(PULL)),np.sin(np.radians(PULL))
+def ws(x,v):
+    """depth w of the skin's inside at (x, v), measured along the pull direction; w grows away from the skin"""
+    lo,hi=-90.,60.; g=lambda w: SP_*v-CP_*w-float(Zi(x,CP_*v+SP_*w))
+    for _ in range(40):
+        m=(lo+hi)/2
+        if g(m)>0: lo=m
+        else: hi=m
+    return lo
+UP=lambda w: w.rotate((0,0,0),(1,0,0),PULL)      # frame (x, v, -w) back to the cover's axes
+def wall(prof,vin,t,ro=2.0,ri=0.,step=4.):
+    """rib standing on the skin. prof: (x, w of its free edge); vin(x): its flat inner face; t: thickness, minus = towards -v;
+    ro, ri: radius at the root on the outer and the inner side"""
+    xs=[];px=[p[0] for p in prof];pw=[p[1] for p in prof]
+    for a,b in zip(px,px[1:]): xs+=list(np.linspace(a,b,max(2,int(abs(b-a)/step)+1)))[:-1]
+    xs.append(px[-1]); s=1 if t>0 else -1; T=abs(t); W_=[]
+    for x in xs:
+        v0=vin(x); lo=-s*ri; hi=s*(T+ro); sk0=max(ws(x,v0+u) for u in np.linspace(lo,hi,5)); top=max(np.interp(x,px,pw),sk0+.4); h=top-sk0
+        def arc(side,v,r):
+            if r==0: return [(v,ws(x,v)-1.6)]
+            r=min(r,h*.75); q=[(v+side*r,ws(x,v+side*r)-1.6)]
+            for k in (0,30,60,90):
+                an=np.radians(k); u=v+side*r*(1-np.sin(an)); q.append((u,ws(x,u)-.25+(r+.25)*(1-np.cos(an))))
+            return q
+        P=arc(-s,v0,ri)+[(v0,top),(v0+s*T,top)]+arc(s,v0+s*T,ro)[::-1]
+        W_.append(cq.Wire.makePolygon([V(float(x),float(p[0]),float(-p[1])) for p in P],close=True))
+    out=None
+    for a,b in zip(W_,W_[1:]):
+        q=cq.Workplane(cq.Solid.makeLoft([a,b],True)); out=q if out is None else out.union(q)
+    return UP(out)
+def block(xw,v0,v1):
+    """solid with the side view xw (x, w), from v0 to v1"""
+    return UP(cq.Workplane('XZ',origin=(0,v0,0)).polyline([(x,-w) for x,w in xw]).close().extrude(-(v1-v0)))
+SK=.034                                                                      # the walls run 2 degrees off the x axis
+F_in=lambda x:SK*x-102.75-GAP/2; F_re=lambda x:SK*x-102.75+GAP/2              # front pocket, inner faces
+R_in=lambda x:SK*x-60.8-GAP/2; R_re=lambda x:SK*x-60.8+GAP/2                  # rear pocket
+def inside():
+    """ribs, clip pockets and tab"""
+    r=[]
+    # front pocket: its front wall runs on as the long stiffener
+    r.append(wall([(16.2,-45.0),(33.4,-29.0),(38.9,-33.0)],F_in,-PW))
+    r.append(wall([(38.9,-33.0),(51,-34.6),(58.6,-31.0),(59.6,-28.3),(84,-10.4),(91.5,-9.6)],lambda x:-108.0-.045*(x-58),-LW,1.4,1.2))
+    r.append(wall([(16.2,-43.2),(21.1,-36.6),(41.5,-37.6),(46.5,-39.6)],F_re,PW))
+    r.append(block([(20.4,-41.5),(26.2,-37.1),(27.2,-37.1),(27.8,-45),(20,-48)],F_in(24)-1,F_re(24)+1))        # ramp, the clip hooks behind its edge
+    r.append(block([(39.4,-36.2),(41.8,-36.2),(42.6,-46),(38.6,-46)],F_in(40)-1,F_re(40)+1))                  # stop
+    # rear pocket: its rear wall runs on as the brace to the outer edge
+    r.append(wall([(27.2,-30.6),(37,-21.1),(56,-21.8),(60.5,-24.8)],R_in,-PW))
+    r.append(wall([(29.6,-24.6),(36.5,-18.3),(47.6,-9.0),(50.5,-9.0),(56,-13.6)],R_re,PW))
+    r.append(wall([(54,-13.0),(64,-13.6),(75,-8.4),(88.6,-2.6)],lambda x:-56.6,LW,1.4,1.2))
+    r.append(block([(31.4,-25.0),(40.6,-19.5),(41.6,-19.5),(42.2,-30),(31,-31)],R_in(36)-1,R_re(36)+1))
+    # short brace behind the rear pocket
+    b=[(50.9,0),(53.1,0),(53.6,0)]
+    r.append(UP(cq.Workplane('YZ',origin=(50.8,0,0)).polyline([(-54.5,10.6),(-44,ws(52,-44)*-1-.6),(-44,34),(-54.5,34)]).close().extrude(2.2)))
+    return r
+def rib(a,b,t,ha,hb,ea=0,eb=0):
+    """rib square to the roof with a straight top: ha, hb = height above the skin at each end"""
+    a,b=np.array(a,float),np.array(b,float); L=np.linalg.norm(b-a); d=(b-a)/L; a=a-d*ea; b=b+d*eb; L=np.linalg.norm(b-a)
+    za,zb=Zi(*a)-ha,Zi(*b)-hb; pl=cq.Plane(origin=(a[0],a[1],0),xDir=(d[0],d[1],0),normal=(d[1],-d[0],0))
+    return cq.Workplane(pl).polyline([(0,za),(L,zb),(L,20),(0,20)]).close().extrude(t/2,both=True)
+def tab():
+    """hooks under the edge of the side trim. The original's tongue is broken off below w = -10: the rest is an estimate"""
+    r=[]; P=[]
+    for v,x0,w0,x1,w1 in ((-92.3,83.2,-16.5,87.0,-10),(-72.6,81.2,-12.2,85.3,-9.6)):
+        P.append(cq.Wire.makePolygon([V(x,v,-w) for x,w in ((x0-1.6,w0-5),(x0,w0),(x1,w1),(x1+.2,TON-1.2),(x1+.8,TON),(x1+1.8,TON),(x1+2.6,TON-1.2),(x1+2.6,w1+1),(x1+1.6,w1-7))],close=True))
+    r.append(UP(cq.Workplane(cq.Solid.makeLoft(P,True))))
+    r.append(block([(84.5,-24),(98,-24),(98,-3.6),(92,-6.2),(86,-7.2)],-92.3,-90.1))
+    r.append(block([(83,-24),(98,-24),(98,.8),(92,-1.9),(84,-5.6)],-74.8,-72.6))
+    return r
+TON=0.5
+def build(parts=False):
     out=under(WALL); inn=under(0); mid=under(1.0); ol=outline()
     s=out.cut(inn).intersect(ol)
     # thin rim along the inner edge, 2.5 wide, stepped from the inside
     s=s.cut(box(-5,2.5,-118,-9,-60,20).intersect(under(1.0).cut(under(-3))))
     body=mid.intersect(ol)
-    deep={}
-    def rib(a,b,t,ha,hb,ea=0,eb=0):
-        """rib with a straight top: ha, hb = height above the skin at each end"""
-        a,b=np.array(a,float),np.array(b,float); L=np.linalg.norm(b-a); d=(b-a)/L; a=a-d*ea; b=b+d*eb; L=np.linalg.norm(b-a)
-        za,zb=Zi(*a)-ha,Zi(*b)-hb
-        pl=cq.Plane(origin=(a[0],a[1],0),xDir=(d[0],d[1],0),normal=(d[1],-d[0],0))
-        w=cq.Workplane(pl).polyline([(0,za),(L,zb),(L,20),(0,20)]).close().extrude(t/2,both=True)
-        return w.intersect(body)
-    R_=[]
-    # stiffener along the front, tall outboard half and low neck beside the front clip pocket
-    R_+=[rib((44,-111.6),(46,-114.4),RIB,4,4,eb=.5),rib((46,-114.4),(61.5,-113.7),RIB,4,4,eb=.5),rib((61.5,-113.7),(63.4,-112),RIB,4,10,eb=.5),rib((62.7,-112),(85.6,-106.7),RIB,10,10),rib((85.6,-106.7),(92.5,-105.1),RIB,10,1.2)]
-    # clip pockets: two side ribs 8.9 apart, a web between them and a stop bar
-    def pocket(o,ang,x0,x1,web,bar,h0,h1,open_=False):
-        c,s_=np.cos(np.radians(ang)),np.sin(np.radians(ang)); T=lambda u,v:(o[0]+u*c-v*s_,o[1]+u*s_+v*c); g=GAP/2+PRIB/2
-        r=[rib(T(x0,-g),T(x1,-g),PRIB,h0,h1)]
-        r+=[rib(T(x0,g),T(x0+7,g),PRIB,h0,h0),rib(T(x0+6,g),T(x1,g),PRIB,4,4)] if open_ else [rib(T(x0,g),T(x1,g),PRIB,h0,h1)]
-        r.append(rib(T(web[0],0),T(web[1],0),GAP+.6,1.0,5.0)); r.append(rib(T(bar,-g),T(bar,g),1.6,4.5,4.5)); return r
-    R_+=pocket((29.5,-109.2),6,-12.5,13.5,(-10,0),13.0,6,13,True)
-    R_+=pocket((43.0,-64.6),16,-14,16.4,(-12,1.6),15.9,7,13)
-    # brace from the rear pocket to the outer edge, it crosses the break between the clip piece and the triangle
-    R_+=[rib((55,-60.6),(88.6,-52.5),1.8,8,2.5),rib((55,-51.6),(55,-46.0),1.4,6,1)]
+    R_=inside()+tab()
     # brace from the front pocket down to the front wall
-    R_+=[rib((43.3,-114.5),(45.6,-131.5),1.8,7,3)]
-    # tab at the outer edge: hollow block with a tongue; the tongue is broken off, its length is an estimate
-    R_+=[rib((82.6,-91),(80.9,-71.4),1.8,5.5,5.5),rib((82.6,-90.2),(91.4,-87.2),1.6,5.5,5.5),rib((80.9,-72.2),(90.5,-72.6),1.6,5.5,5.5)]
-    for r in R_: s=s.union(r)
+    R_.append(rib((43.3,-114.5),(45.6,-131.5),2.2,7,3))
+    for r in R_: s=s.union(r.intersect(body))
     # turned-in flange along the inner lower edge of the front wall
     base=[(35.1,-167.4,-81.7),(33.6,-164,-74.6),(30.6,-159.5,-65.2),(25.8,-154.5,-54.8),(15.1,-148.2,-41.9),(3.6,-142.5,-30.2)]; tp=[(32,-158.4,-85.1),(30.2,-155,-77.9),(27.1,-150.7,-69),(21.9,-147.1,-59.2),(12.7,-141.6,-45.7),(2.1,-136.5,-33)]
     t=np.array(tp)-np.array(base); base=np.array(base)-t*.12; k=2.0
@@ -83,10 +132,11 @@ def build():
     fl=cq.Solid.makeSolid(cq.Shell.makeShell(fs)); fl=cq.Workplane(fl.fix() if hasattr(fl,'fix') else fl)
     if fl.val().Volume()<0: fl=cq.Workplane(cq.Solid(fl.val().wrapped.Reversed()))
     s=s.union(fl.intersect(under(1.2)))
-    # tongue of the tab
-    tg=rib((85.6,-90.2),(84.2,-73),1.8,4.4,4.4)
-    s=s.union(tg)
     return s
+def test():
+    """fit test piece: the patch of the cover that holds both pockets, with a notch in its front edge"""
+    c=box(13,63,-124.5,-46.5,-60,30).edges('|Z').fillet(4).cut(cq.Workplane('XY',origin=(38,-125,-60)).polyline([(-4,0),(4,0),(0,5)]).close().extrude(90))
+    w=build().intersect(c); return cq.Workplane(max(w.solids().vals(),key=lambda q:q.Volume()))
 def place(w,extra=0.):
     R=Ro.from_euler('xyz',POSE[3:],degrees=True).as_matrix(); t=gp_Trsf(); t.SetValues(*[float(v) for i in range(3) for v in (*R[i],POSE[i]+(extra if i==0 else 0))])
     L=cq.Location(t); return cq.Workplane(cq.Compound.makeCompound([s.moved(L) for s in w.solids().vals()])) 

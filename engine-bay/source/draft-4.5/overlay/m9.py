@@ -1,4 +1,4 @@
-import sys;sys.argv=['x'];sys.path.insert(0,'/tmp')
+import sys;sys.argv=['x'];sys.path.insert(0,'work')
 from ov5 import *
 e=-R5.T@T5+np.array((234-.6*G,112.7,-60.3))
 def pl(p,s,h0=-82.,q0=-100.):

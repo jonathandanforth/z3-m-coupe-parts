@@ -1,5 +1,5 @@
 import sys;from show import *;import preg as reg,run,trimesh
-s=np.load('/home/user/w/car.npz');im=np.load('/home/user/w/tex.npy')[::2,::2].copy()
+s=np.load('project/w/car.npz');im=np.load('project/w/tex.npy')[::2,::2].copy()
 def ms(skip=(),only=None,mirror=True):
     o=[]
     for n,p in reg.R.items():
@@ -13,7 +13,7 @@ def scan(view,foc,half,W=1100,H=900,extra=()):
 if __name__=='__main__':
     import trimesh
     def pd(m):return pv.PolyData(np.asarray(m.vertices,float),np.c_[np.full(len(m.faces),3),m.faces].ravel())
-    z=np.load('/home/user/w/box.npz');o=trimesh.load('/home/user/w/oem/oem-airbox/cad/oem-airbox.stl');v=o.vertices;o.vertices=np.c_[-v[:,1],v[:,0],v[:,2]+183]@z['R'].T+z['t']
+    z=np.load('project/w/box.npz');o=trimesh.load('project/w/oem/oem-airbox/cad/oem-airbox.stl');v=o.vertices;o.vertices=np.c_[-v[:,1],v[:,0],v[:,2]+183]@z['R'].T+z['t']
     M=ms()+[(pd(o),'#2b2c2f',1)]
     k=sys.argv[1]
-    a=photo(M,k,bg='#b8c4cc')[...,:3];b=np.array(Image.open(f'/home/user/w/ref/e{k}.jpg').convert('RGB'))[:1125,:1500];Image.fromarray(np.vstack([a,b[:a.shape[0]]])).save(f'p{k}.png')
+    a=photo(M,k,bg='#b8c4cc')[...,:3];b=np.array(Image.open(f'project/w/ref/e{k}.jpg').convert('RGB'))[:1125,:1500];Image.fromarray(np.vstack([a,b[:a.shape[0]]])).save(f'p{k}.png')

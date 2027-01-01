@@ -1,5 +1,5 @@
 import sys,os
-src=open('/home/user/w/s2/near.py').read().split("if __name__")[0];exec(src)
+src=open('project/w/s2/near.py').read().split("if __name__")[0];exec(src)
 def L(o,views):
     n=len(views);W=Image.new('RGB',(n*760,1300),'white')
     for i,(e,f,fv) in enumerate(views):

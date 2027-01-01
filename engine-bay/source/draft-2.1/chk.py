@@ -18,7 +18,7 @@ for a,b in itertools.combinations(A,2):
         if v>1:o.append((v,a,b))
 for v,a,b in sorted(o)[::-1]:print(f'{v:8.1f} {a} | {b}')
 print('--- with body')
-for f in sorted(glob.glob('/home/user/w/mstl/*.stl')):
+for f in sorted(glob.glob('project/w/mstl/*.stl')):
     m=trimesh.load(f);b=m.bounds
     if b[0][1]>620 :continue
     try:k=mf(f)

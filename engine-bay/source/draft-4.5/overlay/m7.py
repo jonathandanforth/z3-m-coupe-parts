@@ -1,4 +1,4 @@
-import sys;sys.argv=['x'];sys.path.insert(0,'/tmp')
+import sys;sys.argv=['x'];sys.path.insert(0,'work')
 from ov5 import *
 from m6 import pr,c,R
 from ef2 import W,loc,Fw,Q,H

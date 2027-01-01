@@ -1,11 +1,11 @@
 """Pressed sheet metal: every face is a low-order surface fitted through the scan (both sides of the car), joined by rounded creases; outlines are lines and arcs, holes are true circles and slots.
 The scan gives size and place only, none of its bumps are kept."""
 import sys,os,math,numpy as np
-sys.path.insert(0,'/home/user/w/s2');sys.path.insert(0,'/home/user/w/cad3');os.chdir('/home/user/w/cad3')
+sys.path.insert(0,'project/w/s2');sys.path.insert(0,'project/w/cad3');os.chdir('project/w/cad3')
 from pfit2 import Poly,mask
 import hlp,cadquery as cq,trimesh
 from hlp import sdist,smooth,sheetmesh,along,ring2
-OUT='/home/user/w/cad3/out/'
+OUT='project/w/cad3/out/'
 # ------------------------------------------------ outlines
 def lines_arcs(P):
     """corner points (x,y[,r]) -> list of ('l',a,b) and ('a',a,mid,b)"""

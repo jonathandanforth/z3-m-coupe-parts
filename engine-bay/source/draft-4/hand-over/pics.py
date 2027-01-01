@@ -3,7 +3,7 @@ from persp import *
 from PIL import Image,ImageDraw,ImageFont
 from reg_all import allparts
 import trimesh,glob
-R=allparts();D='/home/user/w/d3/stl/'
+R=allparts();D='project/w/d3/stl/'
 def ms(air=None,covers=False):
     o=[]
     for n,r in R.items():
@@ -16,7 +16,7 @@ def lab(im,t):
     d=ImageDraw.Draw(im);w=d.textlength(t,font=F);d.rectangle((0,0,w+36,56),fill='#15181c');d.text((18,9),t,font=F,fill='white');return im
 V={'whole-bay':((-330,-1050,1500),(-20,60,640),44),'right-side':((-820,-620,1250),(-480,30,650),42),'control-unit-box':((-820,-60,1230),(-500,370,690),36),'left-side':((640,-620,1250),(330,40,620),46)}
 if __name__=='__main__':
-    P='/home/user/w/pic/';m=ms()
+    P='project/w/pic/';m=ms()
     for k,(e,f,v) in V.items():
         a=Image.fromarray(shot(e,f,v,(1300,1000)));b=Image.fromarray(shot(e,f,v,(1300,1000),models=m,scan=False));c=Image.new('RGB',(2620,1000),'white');c.paste(lab(a,'Your scan'),(0,0));c.paste(lab(b,'Model'),(1320,0));c.save(P+k+'.jpg',quality=90)
     for air,cv in(('stock',0),('growl',0),('stock',1)):

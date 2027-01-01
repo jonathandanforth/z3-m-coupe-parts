@@ -4,7 +4,7 @@ from scipy.spatial import cKDTree as KD
 from multiprocessing import Pool
 K=json.load(open('kind43.json'))
 def S(a):
-    D,n=a;m=trimesh.load(f'/home/user/w/{D}/light/{n}.stl');k=int(min(20000,max(500,m.area/12)));return D,n,np.r_[m.vertices,trimesh.sample.sample_surface(m,k,seed=1)[0]]
+    D,n=a;m=trimesh.load(f'project/w/{D}/light/{n}.stl');k=int(min(20000,max(500,m.area/12)));return D,n,np.r_[m.vertices,trimesh.sample.sample_surface(m,k,seed=1)[0]]
 def P(a):
     x,y,p,q,p2,q2=a;d=KD(q).query(p,distance_upper_bound=6)[0];i=d.argmin()
     if d[i]>2.5:return None

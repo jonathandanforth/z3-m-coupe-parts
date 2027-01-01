@@ -1,12 +1,12 @@
 """rebuild the pressed sheets on the new scan: heights from it (both halves averaged), outlines and details carried over through the landmark warp"""
 import os,sys,numpy as np
-sys.path.insert(0,'/home/user/w/s2');os.chdir('/home/user/w/cad');sys.path.insert(0,'/home/user/w/cad')
+sys.path.insert(0,'project/w/s2');os.chdir('project/w/cad');sys.path.insert(0,'project/w/cad')
 import parts_v2c as M,hlp,trimesh,cadquery as cq
 from hlp import *
 from lm import raw2new,raw2base
 from matplotlib.path import Path
-OUT='/home/user/w/cad3/out/'
-tm=np.load('/home/user/w/s2/topmap.npz');TU,TV,TZ=tm['U'],tm['V'],tm['z']
+OUT='project/w/cad3/out/'
+tm=np.load('project/w/s2/topmap.npz');TU,TV,TZ=tm['U'],tm['V'],tm['z']
 oldA=M.AP();                                   # as in draft 2.1
 oldP=M.PN();M._c.clear();S0old=Surf(np.load('slam2.npy'))
 def zold(p):
@@ -46,7 +46,7 @@ def lay(x0,x1,y0,y1,step,ml,mr,extra,sg,sym=False):
     f=RI(a,b,neighbors=36,smoothing=2.,kernel='linear')(p);r=abs(np.where(k,z,f)-f);k&=r<5
     f=RI(np.r_[p[k],a[len(a)-len(extra):]],np.r_[z[k],b[len(b)-len(extra):]],neighbors=36,smoothing=2.,kernel='linear')(p).reshape(X.shape)
     return np.stack([X,Y,G(f,sg/step,mode='nearest')],-1)
-cA='/home/user/w/s2/cache/apron3.npy';cP='/home/user/w/s2/cache/panel3.npy'
+cA='project/w/s2/cache/apron3.npy';cP='project/w/s2/cache/panel3.npy'
 if '-r' in sys.argv or not os.path.exists(cA):
     ex=[(x,y,471) for x in range(330,350,6) for y in range(-420,120,10)]+[(x,y,473) for x in(362,374) for y in range(-90,120,10)]
     np.save(cA,lay(330,730,-430,125,4,ML,MR,ex,4))
@@ -65,7 +65,7 @@ SYM=[False]
 def wm(m):m.vertices=np.c_[Q(m.vertices[:,:2],SYM[0]),m.vertices[:,2]];return m
 import OCP.GeomAPI as GA
 def psheet(P,outer,holes,t):
-    src=open('/home/user/w/cad/hlp.py').read();return None
+    src=open('project/w/cad/hlp.py').read();return None
 def patchwarp(P,outer,holes,t):
     from OCP.TColStd import TColStd_HArray2OfReal
     from OCP.BRepBuilderAPI import BRepBuilderAPI_MakeEdge,BRepBuilderAPI_MakeWire

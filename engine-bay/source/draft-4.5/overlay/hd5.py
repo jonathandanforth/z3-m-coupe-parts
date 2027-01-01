@@ -1,4 +1,4 @@
-import sys;sys.path.insert(0,'/tmp')
+import sys;sys.path.insert(0,'work')
 from fr123 import *
 from scipy.optimize import least_squares
 c1=lambda x,y:np.array((x/3,640+y/3));c2=lambda x,y:np.array((380+x/1.8,180+y/1.8))

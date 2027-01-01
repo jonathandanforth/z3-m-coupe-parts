@@ -1,10 +1,10 @@
 import json,sys,trimesh,manifold3d as M,glob,os,tempfile
 from clipset import *
 from multiprocessing import Pool
-DD='/home/user/w/d3/stl/'
+DD='project/w/d3/stl/'
 BB={}
 def boxes():
-    f='/tmp/boxes.json'
+    f='work/boxes.json'
     if not os.path.exists(f):json.dump({os.path.basename(x)[:-4]:trimesh.load(x).bounds.tolist() for x in glob.glob(DD+'*.stl')},open(f,'w'))
     return json.load(open(f))
 def man(m):return M.Manifold(M.Mesh(np.asarray(m.vertices,'f4'),np.asarray(m.faces,'u4')))

@@ -1,5 +1,5 @@
 """parts drawn on a view frame of the scan: x right, y up, z toward the viewer"""
-import sys;sys.path.append('/home/user/w/s2')
+import sys;sys.path.append('project/w/s2')
 from hlp import *
 from fld import grid
 class VF:

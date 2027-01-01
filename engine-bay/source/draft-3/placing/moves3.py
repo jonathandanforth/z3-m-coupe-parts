@@ -1,9 +1,9 @@
 """where each kept draft 2.1 part goes in the new frame, as a 3x4 matrix on base-moved coordinates"""
 import numpy as np,trimesh,os,json,sys
-sys.path.insert(0,'/home/user/w/s2')
+sys.path.insert(0,'project/w/s2')
 from lm import W
 from cmp import reg
-B=np.load('/home/user/w/s2/base.npz');BR,Bt=B['R'],B['t'];CAR='/home/user/w/cad/car/'
+B=np.load('project/w/s2/base.npz');BR,Bt=B['R'],B['t'];CAR='project/w/cad/car/'
 _m={}
 def old(n):
     if n not in _m:m=trimesh.load(CAR+n+'.stl');m.vertices=m.vertices@BR.T+Bt;_m[n]=m
@@ -23,7 +23,7 @@ def like(n,L):return any(n==p or (p.endswith('*') and n.startswith(p[:-1])) for 
 def warp(p,right=False):
     q=p.copy()
     if right:q[:,0]*=-1
-    r=W(q);oa,op=old('front-apron'),old('front-panel');na=trimesh.load('/home/user/w/cad3/out/front-apron.stl') if 'na' not in _m else _m['na'];np_=trimesh.load('/home/user/w/cad3/out/front-panel.stl') if 'np' not in _m else _m['np'];_m['na'],_m['np']=na,np_
+    r=W(q);oa,op=old('front-apron'),old('front-panel');na=trimesh.load('project/w/cad3/out/front-apron.stl') if 'na' not in _m else _m['na'];np_=trimesh.load('project/w/cad3/out/front-panel.stl') if 'np' not in _m else _m['np'];_m['na'],_m['np']=na,np_
     a=top(na,r[:,0],r[:,1])-top(oa,q[:,0],q[:,1]);b=top(np_,r[:,0],r[:,1])-top(op,q[:,0],q[:,1]);d=np.where(np.isfinite(b)&(q[:,1]<-300),b,a);o=np.c_[r,d]
     if right:o[:,0]*=-1
     return o
@@ -35,7 +35,7 @@ def fit(p,q,kind):
     else:M=np.linalg.lstsq(np.c_[p-a],q-b,rcond=None)[0].T
     return np.c_[M,b-M@a]
 HAND={}   # name or prefix*: (dx,dy,dz)
-exec(open('/home/user/w/s2/hand.py').read()) if os.path.exists('/home/user/w/s2/hand.py') else None
+exec(open('project/w/s2/hand.py').read()) if os.path.exists('project/w/s2/hand.py') else None
 def move(n):
     for k,v in HAND.items():
         if like(n,[k]):

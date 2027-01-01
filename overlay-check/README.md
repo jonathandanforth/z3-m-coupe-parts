@@ -8,12 +8,12 @@ The pictures themselves are left out: they show other people's photos or private
 |---|---|
 | [dashboard.csv](views/dashboard.csv) | 56 |
 | [doors.csv](views/doors.csv) | 52 |
-| [engine-bay.csv](views/engine-bay.csv) | 109 |
+| [engine-bay.csv](views/engine-bay.csv) | 115 |
 | [interior.csv](views/interior.csv) | 62 |
 | [lights.csv](views/lights.csv) | 32 |
-| [tonneau.csv](views/tonneau.csv) | 23 |
+| [tonneau.csv](views/tonneau.csv) | 25 |
 | [trim.csv](views/trim.csv) | 27 |
-| [underbody.csv](views/underbody.csv) | 84 |
+| [underbody.csv](views/underbody.csv) | 85 |
 
 | Column | What goes in |
 |---|---|

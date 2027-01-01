@@ -1,4 +1,4 @@
-import sys;sys.path.insert(0,'/tmp')
+import sys;sys.path.insert(0,'work')
 from fr123 import *
 c1=lambda x,y:np.array((180+x/3,560+y/3));c2=lambda x,y:np.array((380+x/1.8,180+y/1.8))
 T=lambda n,a,b:print('%-22s'%n,tri((c1(*a),v1),(c2(*b),v2))[0].round(1),tri((c1(*a),v1),(c2(*b),v2))[1])

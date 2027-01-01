@@ -122,7 +122,7 @@ def cowldrop(x,y):
     "how far the master car lowered the cover on 28 December, when its windshield was corrected: smooth, nothing at the hood seal (cowl41.npz: height before and after)"
     if not _dz:
         from scipy.interpolate import RBFInterpolator as RB
-        q=np.load('/home/user/w/s2/cowl41.npz');X,Y,D=q['X'][::3,::3],q['Y'][::3,::3],(q['B']-q['A'])[::3,::3];k=np.isfinite(D)&(np.abs(D)<80);_dz['f']=RB(np.c_[X[k],Y[k]],D[k],kernel='thin_plate_spline',smoothing=30,neighbors=60);P=np.c_[X[k],Y[k]];r=D[k]-_dz['f'](P);k2=np.abs(r)<1.2;_dz['f']=RB(P[k2],D[k][k2],kernel='thin_plate_spline',smoothing=8,degree=1);print('drop fitted to',k2.sum(),'of',len(r),'points, off by',np.percentile(np.abs(D[k][k2]-_dz['f'](P[k2])),[50,99]).round(2))
+        q=np.load('project/w/s2/cowl41.npz');X,Y,D=q['X'][::3,::3],q['Y'][::3,::3],(q['B']-q['A'])[::3,::3];k=np.isfinite(D)&(np.abs(D)<80);_dz['f']=RB(np.c_[X[k],Y[k]],D[k],kernel='thin_plate_spline',smoothing=30,neighbors=60);P=np.c_[X[k],Y[k]];r=D[k]-_dz['f'](P);k2=np.abs(r)<1.2;_dz['f']=RB(P[k2],D[k][k2],kernel='thin_plate_spline',smoothing=8,degree=1);print('drop fitted to',k2.sum(),'of',len(r),'points, off by',np.percentile(np.abs(D[k][k2]-_dz['f'](P[k2])),[50,99]).round(2))
     q=np.stack([np.ravel(x),np.ravel(y)],-1);return np.minimum(_dz['f'](q),0).reshape(np.shape(x))
 # draft 4.2: middle of the cover read from the scan, recess for the wiper, clip pockets, closed inner grilles, wiper hole moved
 GL_=[(551,638,8),(551,690,8),(541,698,8),(520,697,12),(480,687),(440,669),(412,656,3),(409,641,3),(420,634),(544,630,8)]          # left opening: its inner end sits further out, the brake booster is in the way
@@ -140,7 +140,7 @@ def rest(x,y):
     "height of the scan above the older cover, smoothed (cowl42.npz)"
     if not _rs:
         from scipy.interpolate import RBFInterpolator as RB
-        q=np.load('/home/user/w/s2/cowl42.npz');_rs['f']=RB(q['P'],q['r'],kernel='thin_plate_spline',smoothing=400,neighbors=90)
+        q=np.load('project/w/s2/cowl42.npz');_rs['f']=RB(q['P'],q['r'],kernel='thin_plate_spline',smoothing=400,neighbors=90)
     q=np.stack([np.ravel(x),np.ravel(y)],-1);return np.clip(_rs['f'](q),-36,28).reshape(np.shape(x))
 def edges(X,Y):
     rr=ip(abs(X),*zip(*REARC));return rr-Y,676-abs(X)
@@ -158,7 +158,7 @@ def _oe(X,Y):
 def coverz(X,Y):
     """top of the cover, without the pockets"""
     if 'G' not in _zc:
-        xs=np.arange(-690,691,2.);ys=np.arange(490,842,2.);XX,YY=np.meshgrid(xs,ys);Z=_cover0(XX,YY);np.savez('/home/user/w/s2/coverz42.npz',x=xs,y=ys,z=Z);_zc['G']=RGI((ys,xs),Z,bounds_error=False,fill_value=None)
+        xs=np.arange(-690,691,2.);ys=np.arange(490,842,2.);XX,YY=np.meshgrid(xs,ys);Z=_cover0(XX,YY);np.savez('project/w/s2/coverz42.npz',x=xs,y=ys,z=Z);_zc['G']=RGI((ys,xs),Z,bounds_error=False,fill_value=None)
     return _zc['G'](np.stack([np.asarray(Y,float),np.asarray(X,float)],-1))
 def _cover0(X,Y):
     e,ex=edges(X,Y);old=cowlz(X,Y)+cowldrop(X,Y);r0=ip(abs(X),*zip(*REARC));S=old+rest(X,Y)*SO((ex-6)/60);Se=_oe(X,r0-3)
@@ -208,7 +208,7 @@ def cowl():
         out=cq.Workplane(pl).workplane(offset=-.35).rect(2*A_+2.6,2*B_+2.6).workplane(offset=-4.6).rect(2*A_-1.6,2*B_-1.6).loft(ruled=True)
         inn=cq.Workplane(pl).workplane(offset=.8).rect(2*A_+.2,2*B_+.2).workplane(offset=-4.).rect(2*A_-3.2,2*B_-3.2).loft(ruled=True)
         t=out.cut(inn).cut(cq.Workplane(pl).workplane(offset=-8).slot2D(7.,6.2).extrude(9));ps.append(t)
-        f='/tmp/tray.stl';t.val().exportStl(f,.05,.3,False,False);q=trimesh.load(f);q.merge_vertices(digits_vertex=4);pm.append(M.Manifold(M.Mesh(np.asarray(q.vertices,'f4'),np.asarray(q.faces,'u4'))));assert pm[-1].status()==M.Error.NoError
+        f='work/tray.stl';t.val().exportStl(f,.05,.3,False,False);q=trimesh.load(f);q.merge_vertices(digits_vertex=4);pm.append(M.Manifold(M.Mesh(np.asarray(q.vertices,'f4'),np.asarray(q.faces,'u4'))));assert pm[-1].status()==M.Error.NoError
     g=M.Manifold(M.Mesh(np.asarray(m.vertices,'f4'),np.asarray(m.faces,'u4')));assert g.status()==M.Error.NoError,g.status()
     for q in pm:g+=q
     g=g.to_mesh();m2=trimesh.Trimesh(g.vert_properties[:,:3],g.tri_verts);k=m2.split(only_watertight=False);print('mesh pieces',[round(q.volume) for q in k]);m2.export(OUT+'cowl-cover.stl')
@@ -219,7 +219,7 @@ def cowl():
     if not ok:r=cq.Compound.makeCompound([s]+[t.val() for t in ps])
     else:r=r.Solids()[0]
     cq.exporters.export(cq.Workplane(obj=r),OUT+'cowl-cover.step',opt={'write_pcurves':False});print('cowl-cover final',m2.is_watertight,len(m2.faces),m2.volume)
-    np.save('/home/user/w/s2/clips42.npy',np.array([[*o,*u,*v,*n] for o,u,v,n in PLN.values()]))
+    np.save('project/w/s2/clips42.npy',np.array([[*o,*u,*v,*n] for o,u,v,n in PLN.values()]))
 PLN={}
 def mesh_grille(n,G,sg,zoff,t,dom,grow=4,w=1.9,bars=True,ang=-8,p=7.7):
     """wire-like mesh over an opening; sg=-1 for the car's right (polygon given with its own signs)"""

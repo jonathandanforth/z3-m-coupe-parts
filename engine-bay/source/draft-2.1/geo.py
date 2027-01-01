@@ -1,6 +1,6 @@
 import numpy as np
 from ba import *
-_p=np.load('/home/user/w/ba.npy');Q,_m,_d,_X=unpack(_p)
+_p=np.load('project/w/ba.npy');Q,_m,_d,_X=unpack(_p)
 _N=np.array([1,_m[1],_m[2]]);_N/=np.linalg.norm(_N);_y=np.array([0,1.,0]);_y-=_y@_N*_N;_y/=np.linalg.norm(_y);RR=np.array([_N,_y,np.cross(_N,_y)])
 _c=np.array([_m[0],-200,700.]);SH=np.array([0,-195,740.])
 W=lambda P:(np.asarray(P)-_c)@RR.T+SH      # old -> car

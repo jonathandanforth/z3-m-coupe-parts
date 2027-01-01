@@ -2,7 +2,7 @@
 E = bolted to the engine, turned as one; F = hose, cable or mount between engine and body, sheared so that its engine end follows and its body end stays."""
 import json,os,sys,fnmatch,numpy as np,trimesh,shutil
 from scipy.spatial import cKDTree as KD
-D3='/home/user/w/d3_42/';D4='/home/user/w/d3/';R=json.load(open('/home/user/w/s2/R42.json'))
+D3='project/w/d3_42/';D4='project/w/d3/';R=json.load(open('project/w/s2/R42.json'))
 A=np.radians(4-2.27);PV=np.array([0,75.,690.]);TR=np.array([0,-3.,-.7])
 M=np.array([[1,0,0],[0,np.cos(A),-np.sin(A)],[0,np.sin(A),np.cos(A)]])
 T=lambda p:(np.asarray(p)-PV)@M.T+PV+TR
@@ -64,7 +64,7 @@ def pieces(n):
     for x in cq.importers.importStep(D3+f'step/{n}.step').solids().vals():c=x.BoundingBox().center;o.append(x.translate(cq.Vector(*(d*f(np.array(c.toTuple()))))))
     r=cq.Compound.makeCompound(o);cq.exporters.export(cq.Workplane(obj=r),D4+f'step/{n}.step');return n,r.isValid(),len(o),0
 def hose():
-    sys.path.insert(0,'/home/user/w/cad3');import p3_zr as z,cadquery as cq
+    sys.path.insert(0,'project/w/cad3');import p3_zr as z,cadquery as cq
     P=[(-276.6,-211,418.2),(-279,-211.8,428),(-300,-236,428),(-331,-250,400),(-334,-262,278),(-333,-330,261),(-330,-410,261),(-314,-446,330),(-314,-456.5,560),(-314,-456.5,640),(-274,-456.5,640)]
     P=[tuple(T(p)) if i<3 else p for i,p in enumerate(P)];n='ac-hose-condenser';w=z.big(z.fuse(z.tb(P,7.2,22),z.cyl((-273.6,-456.5,640),(-1,0,0),14,10),z.cyl(tuple(T((-276.4,-210.9,417.4))),tuple(M@np.array((-.276,.067,.959))),12,10.6)))
     cq.exporters.export(w,D4+f'step/{n}.step')
@@ -85,4 +85,4 @@ if __name__=='__main__':
     N=sys.argv[1:] or [n for n in K if K[n]!='B'];N.sort(key=lambda n:-os.path.getsize(D3+f'step/{n}.step'))
     with Pool(4) as p:
         r=list(p.imap_unordered(do,N,chunksize=1))
-    print(len(r),'bad',[x for x in r if not x[1]]);json.dump(K,open('/home/user/w/s2/kind43.json','w'))
+    print(len(r),'bad',[x for x in r if not x[1]]);json.dump(K,open('project/w/s2/kind43.json','w'))

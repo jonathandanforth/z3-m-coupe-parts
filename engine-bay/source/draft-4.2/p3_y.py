@@ -1,7 +1,7 @@
 """Stock airbox, draft 3.1: the original clip-on filter cover with its latch, and the rubber mount bolted to the side tab
 (drawn from photos of two like cars and photos of this car's own airbox); the rubber dome under the airbox with its seat.
 The airbox itself comes from its own scan; s2/fit31.py says where it sits."""
-import sys;sys.path.insert(0,'/home/user/w/s2')
+import sys;sys.path.insert(0,'project/w/s2')
 from sc import *
 from preg import *
 from p3_r import YE

@@ -1,4 +1,4 @@
-import sys;sys.argv=['x'];sys.path.insert(0,'/tmp')
+import sys;sys.argv=['x'];sys.path.insert(0,'work')
 from ov5 import *
 D=lambda x,y:(x/1.9,1090+y/1.9)
 def P(n,pts,hs=(-65,-75,-85,-95)):

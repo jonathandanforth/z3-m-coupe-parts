@@ -1,7 +1,7 @@
 import trimesh,numpy as np,preg,run,glob,os
 from scipy.spatial import cKDTree
 from PIL import Image
-z=np.load('/home/user/w/samp.npz');k=list(z.keys());P=z[k[0]];C=z[k[1]];rng=np.random.default_rng(1);i=rng.permutation(len(P))[:250000];P=P[i];C=C[i]
+z=np.load('project/w/samp.npz');k=list(z.keys());P=z[k[0]];C=z[k[1]];rng=np.random.default_rng(1);i=rng.permutation(len(P))[:250000];P=P[i];C=C[i]
 S=[];N=[]
 for n,p in preg.R.items():
     if 'airbox' in p['group'] or not os.path.exists(f'out/{n}.stl'):continue

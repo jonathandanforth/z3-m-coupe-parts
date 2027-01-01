@@ -1,5 +1,5 @@
 """4.3: the few parts that needed a new shape after turn43.py (reads d4, writes d4)"""
-import sys;sys.path[:0]=['/home/user/w/s2','/home/user/w/cad3']
+import sys;sys.path[:0]=['project/w/s2','project/w/cad3']
 import turn43 as t,p3_zi as zi,cadquery as cq,numpy as np,trimesh,manifold3d as MF
 from run import fix
 from lib import *

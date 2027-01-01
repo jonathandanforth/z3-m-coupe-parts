@@ -62,9 +62,9 @@ def go(n):
             m=hlp.MESH[n];m.export(f'out/{n}.stl');m=trimesh.load(f'out/{n}.stl');assert m.is_watertight and abs(m.volume/sh.Volume()-1)<.03,(m.is_watertight,m.volume,sh.Volume())
         for tol,ang,rel in () if m is not None else((.1,.25,0),(.08,.22,0),(.2,.25,0),(.06,.17,0),(.3,.3,0),(.15,.22,1),(.12,.2,1),(.2,.25,1),(.05,.12,1)):
             sh.exportStl(f'out/{n}.stl',tol,ang,False,bool(rel))
-            import shutil;shutil.copy(f'out/{n}.stl',f'/tmp/raw_{n}.stl')
+            import shutil;shutil.copy(f'out/{n}.stl',f'work/raw_{n}.stl')
             for dg in(4,3,2):
-                shutil.copy(f'/tmp/raw_{n}.stl',f'out/{n}.stl')
+                shutil.copy(f'work/raw_{n}.stl',f'out/{n}.stl')
                 try:q=fix(f'out/{n}.stl',dg=dg)
                 except Exception as e:continue
                 if q.is_watertight and abs(q.volume/sh.Volume()-1)<.03:m=q;break
@@ -72,7 +72,7 @@ def go(n):
         if m is None and n in reg.preg_pieces:
             import manifold3d as M
             def mf(x,i):
-                f=f'/tmp/pc_{n}_{i}.stl';x.exportStl(f,.1,.2,False,False);q=fix(f);return M.Manifold(M.Mesh(np.asarray(q.vertices,'f4'),np.asarray(q.faces,'u4')))
+                f=f'work/pc_{n}_{i}.stl';x.exportStl(f,.1,.2,False,False);q=fix(f);return M.Manifold(M.Mesh(np.asarray(q.vertices,'f4'),np.asarray(q.faces,'u4')))
             X=reg.preg_pieces[n]();X,Y=X if isinstance(X,tuple) else (X,[]);U=M.Manifold()
             for i,x in enumerate(X):U+=mf(x,i)
             for i,x in enumerate(Y):U-=mf(x,f'c{i}')

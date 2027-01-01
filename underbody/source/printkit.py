@@ -1,7 +1,7 @@
 """1:5 display wheels as glue-together pieces that print flat, without supports. Uses the same spoke face, tread and sizes as wheels.py."""
 import sys; from wheels import *
 import wheels
-S=.2; OUT='/root/pk/'
+S=.2; OUT='project/pk/'
 def slab(a,b): return box(a,-500,-500,b,500,500)
 def pr(s,name,up,z0):
     # axle to vertical: up=1 keeps the outer side up

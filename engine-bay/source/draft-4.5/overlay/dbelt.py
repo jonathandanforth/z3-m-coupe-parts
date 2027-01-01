@@ -1,4 +1,4 @@
-import sys;sys.path.insert(0,'/tmp')
+import sys;sys.path.insert(0,'work')
 from dr import *
 front=np.array([(1080,650),(1100,655),(1130,659),(1150,658),(1200,651),(1250,642),(1300,631),(1350,622),(1400,613)],float)
 rear=np.array([(1100,617),(1120,620),(1150,621),(1175,617),(1300,595),(1350,588),(1390,580)],float)

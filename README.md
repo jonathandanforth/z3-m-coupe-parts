@@ -23,8 +23,8 @@ Everything in this table is unmeasured or only partly measured, and almost none 
 | [Master model](m-coupe-master/) | the whole stock car, 2,609 parts, in shared axes |
 | [Interior](interior/) | 349 parts: console, seats, door trim, wheel, carpets, headliner |
 | [Dashboard](dashboard/) | 150 parts, front, back and behind |
-| [Engine bay](engine-bay/) | 830 parts, with the stock or the growl airbox and the inside of the engine |
-| [Underbody and wheels](underbody/) | 295 parts, for display, with a printable 1:5 wheel set |
+| [Engine bay](engine-bay/) | 832 parts, with the stock or the growl airbox and the inside of the engine |
+| [Underbody and wheels](underbody/) | 296 parts, for display, with a printable 1:5 wheel set |
 | [Lights](lights/) | 177 parts, all six kinds of lamp, inside and out |
 | [Inside of the doors](door-inside/) | 58 parts: steel, hinges, latch, window lifter, wiring |
 | [Ducktail spoiler](ducktail-spoiler/) | plain, and with a rear wiper cutout |
@@ -33,7 +33,7 @@ Everything in this table is unmeasured or only partly measured, and almost none 
 | [Trim parts](trim-parts/) | 74 parts: stock trunk trim, clips, caps, column covers, cabin air outlet, sill strip and more |
 | [Shifter surround](shifter-surround/) | the trim around the shifter and window switches |
 | [Shifter and switch trim, one piece](shifter-trim/) | custom replacement that carries the window switches |
-| [Window switch brace](window-switch-brace/) | custom repairs for switches that push through. Do not print the braces yet |
+| [Window switch brace](window-switch-brace/) | custom repairs for switches that push through. Brace 0.9.4 is ready for a dry fit, not for glue |
 | [Armrest with cupholder](armrest/) | custom, concept |
 | [Door handle repair bracket](door-handle-bracket/) | custom |
 | [Cargo cover roller case](cargo-cover-case/) | the case behind the seats, with its end covers |

@@ -1,11 +1,11 @@
-"""Cargo cover roller case, draft 5.3: as 5.2 (end cover rebuilt from the owner's five broken pieces), with the 13 mm net slot restored; end cover 4 mm further forward. Left side is +X; right side is its mirror image."""
+"""Cargo cover roller case, draft 5.4: as 5.3, with the end cover's clip pockets, ribs and tab redrawn from two photos and made stronger inside; clips and their posts moved to the pockets. Left side is +X; right side is its mirror image."""
 from lib import *
 import sys, cover
 SW='stock trunk pieces'; AR='Cargo area'
 SRC="camera matched to the owner's photo with the end cover off (pillar, sill and amplifier cover within 5 px, about 4 mm); BMW repair manual photos R51 1195 to 1197"
 CUT=[(542,2162),(545,2181),(554,2228),(561.5,2255),(566.5,2268.5),(570,2272),(593.5,2278.2)]          # end of the top skin, plan view, measured
-CL=[(574.1,2189),(589.1,2232.6)]; CZ=(850.9,840.9); CA=(6,16); STUD=[(606,2194),(600,2262)]; ZF=821.; TF=3.   # the pockets, and so the clips, stand at an angle on the real cover
-def turn(w,i,s=1): c=(CL[i][0],CL[i][1]); return w.rotate((*c,0),(*c,1),CA[i]*s)
+CL=[(571.3,2191.1),(585.6,2235.2)]; CZ=(858.2,846.2); CA=(1.6,1.6); LEAN=6.8; STUD=[(606,2194),(600,2262)]; ZF=821.; TF=3.   # the pockets, and so the clips, stand at an angle on the real cover
+def turn(w,i,s=1): c=(CL[i][0],CL[i][1]); return w.rotate((*c,CZ[i]),(c[0]+1,c[1],CZ[i]),LEAN).rotate((*c,0),(*c,1),CA[i]*s)
 def skin(m=0,x=700):
     """outline of the main chamber seen from the side; m = offset inward"""
     return (cq.Workplane('YZ',origin=(-x,0,0)).moveTo(2176+m,824+m).lineTo(2222+m,824+m).lineTo(2222+m,809+m).lineTo(2274-m,809+m).lineTo(2277-m,812+m).lineTo(2279-m,823).lineTo(2274-m,837.0-.5*m)
@@ -44,8 +44,8 @@ def brk():
     s=s.union(wall)
     s=s.union(rib(543.5,590,2173.4,2.4,850).edges('|Y and >X and >Z').fillet(2)).union(box(549,590,2172.2,2178,ZF,ZF+TF)).union(box(587.6,590,2172.2,2180,ZF,834))
     s=s.union(box(560,598,2174,2183,ZF,829).union(box(573,598,2174,2180,828,834)))                         # steps
-    s=s.union(turn(rib(566,580,CL[0][1],2.4,CZ[0]),0)).union(box(566,568.4,2182,CL[0][1],ZF,838))                            # front clip's upstand
-    s=s.union(turn(rib(560,597,CL[1][1],2.4,CZ[1]).edges('|Y and >X and >Z').fillet(1.5),1)).union(turn(rib(540,562,CL[1][1],2.4,832),1).cut(planx(1)))                             # rear clip's upstand
+    s=s.union(turn(rib(566,586,CL[0][1],2.4,CZ[0]),0)).union(box(566,568.4,2182,CL[0][1],ZF,838))                            # front clip's upstand
+    s=s.union(turn(rib(562,600,CL[1][1],2.4,CZ[1]).edges('|Y and >X and >Z').fillet(1.5),1)).union(turn(rib(540,562,CL[1][1],2.4,832),1).cut(planx(1)))                             # rear clip's upstand
     a,b=(597,2235.4),(586,2262)
     s=s.union(xy([(a[0]-1.1,a[1]-.6),(a[0]+1.1,a[1]+.6),(b[0]+1.1,b[1]+.6),(b[0]-1.1,b[1]-.6)],ZF,834).cut(cq.Workplane('XZ',origin=(0,2300,0)).polyline([(540,836),(586,836),(604,841),(640,841),(640,900),(540,900)]).close().extrude(120)))
     for i,(x,y) in enumerate(CL): s=s.cut(turn(box(x-7,x+7,y-5.6,y-1.25,CZ[i]-9.5,870).union(box(x-7,x+7,y+1.25,y+5.6,CZ[i]-9.5,870)),i))
@@ -60,14 +60,16 @@ def rolls(): return many([cyl((-536,2240,829.5),(1,0,0),14.5,1072).union(cyl((-5
 SRC2="the owner's broken right end cover (marked 51.47 8 399 606, RH, ABS+PC): photo and scan of its five pieces on the sizing sheet, put back together along the breaks; wall, rib and pocket by caliper"
 @part('cargo_cover_case_end','Roller case, end cover',AR,'left with a mirrored right','#2b2d30','ABS+PC, black, fine grain','detailed','trim_luggage_cover_end',SRC2,'over the case end, bracket and nuts; two pockets snap onto the clips','roller-blind-end-cover',SW,'51478400135 51478400136')
 def endc(): return cover.place(cover.build(),DX)
-@part('cargo_cover_case_clips','Spring clips of the roller case end covers (4)',AR,'one','#b9bcc0','spring steel','detailed','trim_luggage_cover_clips','one clip seen in place in the photo, its size from there (12 x 20 x 16 mm); bent shape from R51 1196','on the upstands of the bracket; they grip the ribs of the end cover','roller-blind-clamp',SW,'51478410040')
+@part('cargo_cover_case_end_test','Fit test piece: both clip pockets of the right end cover',AR,'one','#c98a2b','ASA','detailed','',SRC2,'snaps onto the two clips, to try the pockets before a full print; notch points forward','',SW,'')
+def testp(): return mir(cover.place(cover.test(),DX))
+@part('cargo_cover_case_clips','Spring clips of the roller case end covers (4)',AR,'one','#b9bcc0','spring steel','detailed','trim_luggage_cover_clips',"the owner's loose clip: 9.9 mm wide, 15 mm long; bent shape from R51 1196",'on the upstands of the bracket; they grip the ribs of the end cover','roller-blind-clamp',SW,'51478410040')
 def clamps():
     # strip 0.6 mm, 11 wide along the car's width: folded over the upstand, a square window in each leg, ends flared
     pts=[(-3.9,-5.6),(-3.0,-7.2),(-1.75,-3.0),(-3.4,4.2),(-2.3,6.6),(2.3,6.6),(3.4,4.2),(1.75,-3.0),(3.0,-7.2),(3.9,-5.6)]
-    c=cq.Workplane('YZ',origin=(-6,0,0)).polyline(pts).offset2D(.35).extrude(12).cut(box(-2.4,2.4,-12,12,-1.8,3.0))
+    c=cq.Workplane('YZ',origin=(-4.95,0,0)).polyline(pts).offset2D(.35).extrude(9.9).cut(box(-2.4,2.4,-12,12,-1.8,3.0))
     o=[]
     for (x,y),z,a in zip(CL,CZ,CA):
-        for sx in(1,-1): o.append(c.rotate((0,0,0),(0,0,1),a*sx).translate((sx*x,y,z)))
+        for sx in(1,-1): o.append(c.rotate((0,0,0),(1,0,0),LEAN).rotate((0,0,0),(0,0,1),a*sx).translate((sx*x,y,z)))
     return many(o)
 @part('cargo_cover_case_spacers','Roller case, spacers under the feet (4)',AR,'one','#111214','rubber','detailed','trim_luggage_cover_spacers','4.5 mm high per BMW\'s catalog; 16 mm across estimated','on the studs, under the feet','roller-blind-spacer',SW,'11742241414')
 def spc(): return many([cyl((sx*x,y,ZF-4.5),(0,0,1),8,4.5).edges().chamfer(.5).cut(cyl((sx*x,y,810),(0,0,1),3.2,30)) for x,y in STUD for sx in(1,-1)])

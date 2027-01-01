@@ -1,19 +1,19 @@
 """cmp.py out view[,view] [hide=a,b] : scan beside model, same camera. models come from stage/ (new) falling back to base-moved draft 2.1"""
 import sys,os,glob,numpy as np,trimesh
-sys.path.insert(0,'/home/user/w/s2');sys.path.insert(1,'/home/user/w/cad')
+sys.path.insert(0,'project/w/s2');sys.path.insert(1,'project/w/cad')
 from persp import *
 from PIL import Image
 _c={}
 def reg():
     if 'R' not in _c:
-        a=sys.argv;sys.argv=['x'];os.chdir('/home/user/w/cad');import preg,run;os.chdir('/home/user/w/s2');sys.argv=a;_c['R']=preg.R
-        for f in sorted(glob.glob('/home/user/w/s2/p3_*.py')):__import__(os.path.basename(f)[:-3])
+        a=sys.argv;sys.argv=['x'];os.chdir('project/w/cad');import preg,run;os.chdir('project/w/s2');sys.argv=a;_c['R']=preg.R
+        for f in sorted(glob.glob('project/w/s2/p3_*.py')):__import__(os.path.basename(f)[:-3])
     return _c['R']
 def reg_new():
     if 'N' not in _c:
         import subprocess,json
         c="import sys,json;sys.argv=['x'];import run,preg;print('@@'+json.dumps({k:{a:b for a,b in v.items() if a!='fn'} for k,v in preg.R.items()}))"
-        o=subprocess.run([sys.executable,'-c',c],cwd='/home/user/w/cad3',capture_output=True,text=True);_c['N']=json.loads(o.stdout.split('@@')[1])
+        o=subprocess.run([sys.executable,'-c',c],cwd='project/w/cad3',capture_output=True,text=True);_c['N']=json.loads(o.stdout.split('@@')[1])
     return _c['N']
 def mv(n):
     import reg3
@@ -25,7 +25,7 @@ def models(hide=(),only=None):
     def hid(n):return n in hide or any(h.endswith('*') and n.startswith(h[:-1]) for h in hide) or (only and n not in only)
     for n,r in N.items():
         if hid(n) or r['group']:continue
-        p=f'/home/user/w/cad3/out/{n}.stl'
+        p=f'project/w/cad3/out/{n}.stl'
         if not os.path.exists(p):print('MISSING',n);continue
         m=trimesh.load(p);out.append((pv.wrap(m),r['color']))
         if r['side']=='left':q=m.copy();q.apply_transform(np.diag([-1,1,1,1]));out.append((pv.wrap(q),r['color']))
@@ -34,12 +34,12 @@ def _mm(n):
     import moves3;return moves3.move(n)
 def models_old(hide=(),only=None):
     import reg3
-    R=reg();b=np.load('/home/user/w/s2/base.npz');L=[]
+    R=reg();b=np.load('project/w/s2/base.npz');L=[]
     for n,r in R.items():
         if r['group'] or n in hide or any(h.endswith('*') and n.startswith(h[:-1]) for h in hide) or (only and n not in only):continue
         f=f'stage/{n}.stl'
         if os.path.exists(f):m=trimesh.load(f)
-        else:m=trimesh.load(f'/home/user/w/cad/car/{n}.stl');m.vertices=m.vertices@b['R'].T+b['t'];M=_mm(n);m.vertices=m.vertices if M is None else m.vertices@M[:,:3].T+M[:,3]
+        else:m=trimesh.load(f'project/w/cad/car/{n}.stl');m.vertices=m.vertices@b['R'].T+b['t'];M=_mm(n);m.vertices=m.vertices if M is None else m.vertices@M[:,:3].T+M[:,3]
         L.append((pv.wrap(m),r['color']))
         if r['side']=='left' and n not in reg3.LONLY:q=m.copy();q.apply_transform(np.diag([-1,1,1,1]));L.append((pv.wrap(q),r['color']))
     return L

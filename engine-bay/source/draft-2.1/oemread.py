@@ -5,7 +5,7 @@ from OCP.XCAFDoc import XCAFDoc_DocumentTool
 from OCP.TDF import TDF_LabelSequence,TDF_Label
 from OCP.TDataStd import TDataStd_Name
 import cadquery as cq
-d=TDocStd_Document(TCollection_ExtendedString('x'));r=STEPCAFControl_Reader();r.SetNameMode(True);r.ReadFile('/home/user/w/oem/oem-airbox/cad/oem-airbox.step');r.Transfer(d)
+d=TDocStd_Document(TCollection_ExtendedString('x'));r=STEPCAFControl_Reader();r.SetNameMode(True);r.ReadFile('project/w/oem/oem-airbox/cad/oem-airbox.step');r.Transfer(d)
 st=XCAFDoc_DocumentTool.ShapeTool_s(d.Main())
 def nm(l):
     a=TDataStd_Name();return a.Get().ToExtString() if l.FindAttribute(TDataStd_Name.GetID_s(),a) else '?'

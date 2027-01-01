@@ -1,4 +1,4 @@
-import sys;sys.path.insert(0,'/tmp')
+import sys;sys.path.insert(0,'work')
 import gsolve;from gsolve import *
 from scipy.spatial.transform import Rotation as Ro
 gsolve.W,gsolve.H=2936,1427

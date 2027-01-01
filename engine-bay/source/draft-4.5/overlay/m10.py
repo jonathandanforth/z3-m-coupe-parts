@@ -1,4 +1,4 @@
-import sys;sys.argv=['x'];sys.path.insert(0,'/tmp')
+import sys;sys.argv=['x'];sys.path.insert(0,'work')
 from ov5 import *
 from ef2 import W
 C=lambda x,y:(740+x/1.75,1110+y/1.75)

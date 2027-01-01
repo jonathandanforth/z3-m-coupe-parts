@@ -1,5 +1,5 @@
 import trimesh,glob,os,numpy as np,manifold3d as M
-D='/home/user/w/d3/';N=open('/tmp/new42.txt').read().split()+['wiper-hole-cap'];K={};B={}
+D='project/w/d3/';N=open('work/new42.txt').read().split()+['wiper-hole-cap'];K={};B={}
 for f in glob.glob(D+'stl/*.stl'):
     n=os.path.basename(f)[:-4];m=trimesh.load(f);B[n]=m.bounds
     q=M.Mesh(np.asarray(m.vertices,'f4'),np.asarray(m.faces,'u4'));q.merge();K[n]=M.Manifold(q)

@@ -3,7 +3,7 @@ import os,shutil,json,numpy as np,trimesh,cadquery as cq
 from scipy.spatial.transform import Rotation as Ro
 from OCP.gp import gp_Trsf
 from OCP.BRepBuilderAPI import BRepBuilderAPI_Transform as BT
-D='/home/user/w/d3/';K='/home/user/w/d3keep/'
+D='project/w/d3/';K='project/w/d3keep/'
 import fit31 as F
 TS,TM,TG=F.M(F.B),F.M(F.E),F.M(F.G)
 NEW={'stock-airbox-filter-cover','stock-airbox-rubber-mount'}

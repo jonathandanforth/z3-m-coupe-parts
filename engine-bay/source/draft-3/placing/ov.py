@@ -1,6 +1,6 @@
 """ov.py prefix ... : overlap in cm3 of the named parts with every other part (mesh booleans)"""
 import trimesh,numpy as np,glob,os,sys,manifold3d as M
-D='/home/user/w/d3/stl/'
+D='project/w/d3/stl/'
 def mk(n):
     a=trimesh.load(D+n+'.stl');q=M.Mesh(np.asarray(a.vertices,'f4'),np.asarray(a.faces,'u4'));q.merge();return M.Manifold(q),a.bounds
 A={os.path.basename(f)[:-4]:mk(os.path.basename(f)[:-4]) for f in glob.glob(D+'*.stl')}

@@ -1,5 +1,5 @@
 """one registry for draft 3: new parts plus the kept draft 2.1 parts"""
-import sys;sys.path.insert(0,'/home/user/w/s2')
+import sys;sys.path.insert(0,'project/w/s2')
 from cmp import reg,reg_new
 import reg3,json
 def allparts():
@@ -11,7 +11,7 @@ def allparts():
         if n in reg3.LONLY:q['side']='one'
     o['fender-knob']['title']='Rubber stop on the left fender edge'
     for n,p in N.items():q=dict(p);q['draft']='3';q['source']=q['source'].replace('second engine bay LiDAR scan of this car, 27 December','detailed engine bay LiDAR scan of this car');o[n]=q
-    V=json.load(open('/home/user/w/s2/v31.json'));T=(' and photos of this car and a like car')
+    V=json.load(open('project/w/s2/v31.json'));T=(' and photos of this car and a like car')
     for n in V['new']+V['changed']:
         if n not in o:continue
         o[n]['draft']='3.1' if o[n]['draft']=='3' else '2.1, placed again in 3.1'

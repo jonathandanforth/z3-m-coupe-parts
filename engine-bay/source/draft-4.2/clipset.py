@@ -1,7 +1,7 @@
 """Which holder sits on which cable; clipfit.py picks the place along the cable that touches nothing."""
 import json,os
 from clipgen import *
-P=json.load(open('/home/user/w/s2/clips.json'))
+P=json.load(open('project/w/s2/clips.json'))
 B='61138362786 61131267476 61131370742 61138362787 61138374478 61131387626 61138380213 61131393378 61131387089 61138378037 61138368029 61131387066 61102492990 61138355070 61138352970 61108236270 61136916943 64111364073 34521164653 17112228439 61131371074 33181181310 61131379084 61131369668 13311717075 61139224418 61136914025 11787547202'.split()
 F={1:lambda r,D,**k:strap(r,D,**k),2:lambda r,D,**k:c_tree(max(6.4,r),D,w=10,t=2,**k),3:lambda r,D,**k:c_tree(r,D,w=8,t=1.6,rb=6,**k),4:lambda r,D,**k:pinclip(r,D,w=7,**k),
  5:lambda r,D,**k:c_tree(r,D,w=6,t=1.5,rb=5.6,gap=70,**k),6:lambda r,D,**k:p_clip(r,D,w=12,**k),8:lambda r,D,**k:omega(r,D,w=14,t=2.2,**k),9:lambda r,D,**k:strap(r,D,rb=9,**k),10:lambda r,D,**k:pinclip(r,D,w=6,t=1.5,rb=5.4,**k),

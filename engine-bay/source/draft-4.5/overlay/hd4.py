@@ -1,4 +1,4 @@
-import sys;sys.path.insert(0,'/tmp')
+import sys;sys.path.insert(0,'work')
 from fr123 import *
 c5=lambda x,y:np.array((1040+x/3,560+y/3));c4=lambda x,y:np.array((180+x/3,560+y/3));c6=lambda x,y:np.array((1040+x/3,300+y/3));c1=lambda x,y:np.array((x/3,640+y/3))
 P=lambda n,L,q:print(n,[(a,onpl(c5(*a),(0,q,0),(0,1,0))[0].round(1)[[0,2]].tolist()) for a in L])

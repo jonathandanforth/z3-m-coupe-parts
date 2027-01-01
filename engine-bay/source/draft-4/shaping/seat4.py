@@ -1,7 +1,7 @@
 """moves the parts that sit on the redrawn sheets onto them; reads untouched copies in d3keep4.  seat4.py [go]"""
 import sys,os,shutil,numpy as np,trimesh,json
 from moves3 import top
-D='/home/user/w/d3/';K='/home/user/w/d3keep4/';N='/home/user/w/cad3/out/'
+D='project/w/d3/';K='project/w/d3keep4/';N='project/w/cad3/out/'
 XY={'panel-bolt-front':(-3,-5),'panel-bolt':(3,-4),'panel-clip-1':(0,-7),'panel-clip-2':(1,-8),'panel-plug-2':(-3,10),'panel-plug-3':(1,14),'panel-bushing':(-1,-2),'latch-pad':(0,0),'headlight-aim-outer':(0,0)}
 P='hood-stop headlight-knob panel-bushing panel-bolt-front panel-bolt panel-clip-1 panel-clip-2 panel-plug-1 panel-plug-2 panel-plug-3 latch-pad radiator-latch'.split()
 L='strut-collar strut-nut-1 strut-nut-2 strut-nut-3 fender-knob ground-stud ground-terminal ground-wire harness-clip apron-nut headlight-spring-outer airbox-tab'.split()

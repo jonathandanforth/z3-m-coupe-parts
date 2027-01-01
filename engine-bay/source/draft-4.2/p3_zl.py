@@ -4,7 +4,7 @@ from p3_zk import *
 from p3_zk import cut,fuse,big
 import numpy as np
 S10='scan of this car for the places, photos of a public repair write-up for the shape; BMW lists the grommet at 9 mm'
-K=np.load('/home/user/w/s2/clips42.npy').reshape(-1,4,3) if os.path.exists('/home/user/w/s2/clips42.npy') else np.zeros((8,4,3))
+K=np.load('project/w/s2/clips42.npy').reshape(-1,4,3) if os.path.exists('project/w/s2/clips42.npy') else np.zeros((8,4,3))
 FD=-3.8                                            # floor of the pocket below the cover's surface
 def kf(i):o,u,v,n=K[i];return VF(o,n,u)
 def body(f):
@@ -33,7 +33,7 @@ def _():
     r=cq.Workplane(obj=cq.Solid.makeLoft(w,True));return big(cut(r,*[kf(i).cyl(0,0,FL-8,FL+4,4.45) for i in range(8)]))
 # ---- rims and end walls of the air intakes
 from scipy.interpolate import RegularGridInterpolator as RGI_
-_g=np.load('/home/user/w/s2/coverz42.npz');_cz=RGI_((_g['y'],_g['x']),_g['z'],bounds_error=False,fill_value=None);czf=lambda x,y:float(_cz((y,x)))
+_g=np.load('project/w/s2/coverz42.npz');_cz=RGI_((_g['y'],_g['x']),_g['z'],bounds_error=False,fill_value=None);czf=lambda x,y:float(_cz((y,x)))
 S11='photo of a like car for shape and place, scan of this car for the height'
 def rail(P,sec):
     """bar along points on the cover; sec(i) gives (across, up) points"""

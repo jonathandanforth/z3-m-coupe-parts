@@ -1,4 +1,4 @@
-import sys;sys.path.insert(0,'/tmp')
+import sys;sys.path.insert(0,'work')
 from fr123 import *
 c3=lambda x,y:np.array((330+x/2.5,740+y/2.5));c2=lambda x,y:np.array((380+x/1.8,180+y/1.8))
 def P(name,L,u,c=c3):

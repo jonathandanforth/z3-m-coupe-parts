@@ -1,5 +1,5 @@
 """plan.py cam photo x0,x1,y0,y1 z s out : photo laid flat at height z beside the scan and the model's edges, same window, 50 mm grid"""
-import sys;sys.path.insert(0,'/tmp')
+import sys;sys.path.insert(0,'work')
 import numpy as np
 from PIL import Image,ImageDraw
 from scipy.ndimage import map_coordinates as mc

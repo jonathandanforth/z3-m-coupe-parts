@@ -1,5 +1,5 @@
 import trimesh,glob,os,numpy as np,manifold3d as M,sys,itertools,json
-D='/home/user/w/d3/';bad=[];K={};BB={};pc={}
+D='project/w/d3/';bad=[];K={};BB={};pc={}
 for f in sorted(glob.glob(D+'stl/*.stl')):
     n=os.path.basename(f)[:-4];m=trimesh.load(f);
     if not m.is_watertight or len(m.faces)>=20000 or m.volume<=0:bad.append((n,m.is_watertight,len(m.faces),m.volume))

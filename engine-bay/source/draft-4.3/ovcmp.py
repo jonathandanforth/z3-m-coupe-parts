@@ -17,6 +17,6 @@ def run(D):
             if v>.02:o[x+' | '+y]=v
     return o
 if __name__=='__main__':
-    with Pool(2) as p:a,b=p.map(run,['/home/user/w/d3/','/home/user/w/d4/'])
+    with Pool(2) as p:a,b=p.map(run,['project/w/d3/','project/w/d4/'])
     r=sorted(((v-a.get(n,0),v,a.get(n,0),n) for n,v in b.items() if v-a.get(n,0)>.15),reverse=True);print(len(r))
     for d,v,o,n in r:print(f'{v:7.2f} was {o:6.2f}  {n}')

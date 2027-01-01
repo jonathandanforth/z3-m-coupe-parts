@@ -1,4 +1,4 @@
-import sys;sys.path.insert(0,'/tmp')
+import sys;sys.path.insert(0,'work')
 from dbelt import *
 for sl in(2.27,):
     F,U=ax(sl)

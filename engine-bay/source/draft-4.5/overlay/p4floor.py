@@ -1,4 +1,4 @@
-import sys;sys.argv=['x'];sys.path.insert(0,'/tmp')
+import sys;sys.argv=['x'];sys.path.insert(0,'work')
 from p4ov import *
 p,r,H_,_=solve(LOW,0);R,T,C_,a,b=pose(H_,F_)
 S=place(True,(np.radians(-43),np.radians(-66)))

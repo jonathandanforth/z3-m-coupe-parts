@@ -1,6 +1,6 @@
 """draft 4.1: cut the seat of one part into the part that carries it, STL and STEP alike.  Starts from the draft 4 files in d3keep41."""
 import sys,os,shutil,numpy as np,trimesh,manifold3d as M,cadquery as cq
-D='/home/user/w/d3/';K='/home/user/w/d3keep41/'
+D='project/w/d3/';K='project/w/d3keep41/'
 # host : parts cut out of it
 CUT={'air-meter-elbow':['air-meter-plug'],'rear-plug-boot':['engine-loom'],'front-round-plug':['fuse-box'],'brake-master-cylinder':['brake-reservoir'],
 # plain bores and steps where the other part's own outline would leave slivers: ('cyl',x,z,r,y0,y1) along the car, ('box',x0,x1,y0,y1,z0,z1)

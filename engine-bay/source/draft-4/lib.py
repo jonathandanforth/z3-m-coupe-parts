@@ -63,7 +63,7 @@ def fil(w,r,sel=None):
 def mir(w):return cq.Workplane(obj=w.val().mirror('YZ'))
 def box(x0,x1,y0,y1,z0,z1):return cq.Workplane('XY').box(x1-x0,y1-y0,z1-z0,centered=False).translate((x0,y0,z0))
 # --- scan sheet
-_h=np.load('/home/user/w/hf.npz');Ha,Hy=_h['Ha'],_h['Hy'];X0,X1,Y0,Y1=_h['ext'];gx=X0+(np.arange(Ha.shape[1])+.5)*2;gy=Y0+(np.arange(Ha.shape[0])+.5)*2;GX,GY=np.meshgrid(gx,gy)
+_h=np.load('project/w/hf.npz');Ha,Hy=_h['Ha'],_h['Hy'];X0,X1,Y0,Y1=_h['ext'];gx=X0+(np.arange(Ha.shape[1])+.5)*2;gy=Y0+(np.arange(Ha.shape[0])+.5)*2;GX,GY=np.meshgrid(gx,gy)
 def field(x0,x1,y0,y1,use,step=5,sig=1.2,syn=None,yellow=False):
     """smooth height grid; use(X,Y)->bool mask of trusted scan cells; syn: extra [x,y,z]"""
     H=Hy if yellow else Ha;m=use(GX,GY)&np.isfinite(H);

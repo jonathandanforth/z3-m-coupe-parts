@@ -2,9 +2,53 @@
 
 Written while the parts were drawn, newest first. Folders and pictures named here that are not in this repository hold other people's photos and are not shared.
 
-848 parts of the 1999 BMW M Coupe engine bay (US S52), 2026-12-30. Each part is one closed STL and one STEP file, already in place on the car's shared axes. 532 are modeled in detail, 316 are approximate.
+850 parts of the 1999 BMW M Coupe engine bay (US S52), 2026-12-31. Each part is one closed STL and one STEP file, already in place on the car's shared axes. 538 are modeled in detail, 312 are approximate.
 
 Axes in mm: zero on the ground at the centerline under the front axle, +Y rearward, +Z up, +X the car's left. **The master model moves this whole set down 10 mm, as before.**
+
+## What changed in 4.6.2
+
+**The exhaust side of the engine is real now.** Until 4.6.1 it was a guess: bent tubes after the scan, 12 studs, and ports that only joined two holes. Nine parts are redrawn, four are new, two are gone (`changed-in-4.6.2.csv`).
+
+- **`cylinder-head`:** six exhaust ports that fork to their two valves, one flat flange over all six, 24 stud holes, ribs, cast lattice, bolt bosses and oil return holes on the exhaust side. Its rear end was 8 mm short. The intake side, the ends and everything for camshafts and valves are as before.
+- **`exhaust-manifold-front`, `exhaust-manifold-rear`:** redrawn from photos of BMW's own parts 11 62 1 744 250 and 251. Each has one flange plate 263 x 52 x 11 mm, three tubes of 42.5 mm that run into a collector of 48 to 49 mm, a round weld seam, a threaded boss and a triangular outlet with three bolts.
+- **`exhaust-manifold-studs` (new name, 24 studs M7 x 42), `exhaust-manifold-nuts` (24 copper plated nuts):** there were 12 of each in one file.
+- **`exhaust-gaskets`** with all ports and holes, **`exhaust-outlet-gaskets`** (new), **`exhaust-flange-bolts`** (six M10 x 40).
+- **`exhaust-manifold-plugs`, `exhaust-manifold-plug-rings`** (new): two M14 x 1.5 plugs with copper rings. BMW lists them for this car's manifolds. The only holes of that size lead into a flat air channel between ports 2 and 3 and between 4 and 5, so they are placed there. Reasoned, not seen.
+- **`valve-guides`:** the exhaust guides end at the roof of the new ports.
+- **`engine-block`:** a 5 mm plate that stuck out 32 mm on the exhaust side was a modeling error and is gone.
+- **`ac-compressor-switch`:** moved 10 mm outward and 20 mm forward to clear the manifold. Its place is still a guess.
+- **Dropped:** `horn-left`, `horn-bracket-left`. The whole-car model has its own pair of horns.
+
+**How sure is it?**
+
+| What | How it is known | Error |
+|---|---|---|
+| Stud holes, flange plate, port openings | measured in photos, one matched camera each | about 1 mm |
+| Tubes and collector, rear manifold | outline in three photos | median 0.5 to 1 mm |
+| Tubes and collector, front manifold | outline in two photos | 1 to 2 mm; the outlet up to 5 to 10 mm in one of them |
+| How far the front neck stands from the block | scan of this car and the room beside the block | about 8 mm either way |
+| Exhaust side of the head | two photos of bare heads | about 1 mm |
+| Mouth, floor and throats of the ports | a look into a stock port | about 1 mm |
+| Roof of the ports, guide bosses inside them | estimated | not known |
+| Wall of the tubes 2.2 mm, outlet plate 15 mm, gaskets 1.5 mm, weld beads | estimated | not known |
+| Threaded boss beside each outlet | seen. The front oxygen sensors sit there: BMW lists them with the engine, and its drawing of the pipes has openings only behind the catalysts. The sensors are in the underbody set (`oxygen_sensors_front`) | |
+| Guide shield for the sensor cables, BMW 11781744154 | not modeled yet | |
+
+Checked: the new parts run into none of the others, apart from threads and press fits. Crankshaft, rod 1, camshafts, trigger wheel and valves were moved through a full turn: nothing new touches. Rod 1 still grazes the block by 0.1 cm3, as in 4.6.1. Every part is one closed body or a set of closed pieces.
+
+**For the underbody:** both outlets have moved, the rear one by about 11 cm to the rear. Numbers in this set's heights (the master lowers them by 10 mm):
+
+| Outlet | Center of the face | Direction out | Bolts |
+|---|---|---|---|
+| front | -148.0, 206.6, 286.9 | -0.152, 0.480, -0.864 | -133.0, 171.6, 264.8; -120.2, 238.2, 299.6; -190.9, 209.9, 296.3 |
+| rear | -213.1, 368.3, 321.7 | -0.006, 0.454, -0.891 | -257.1, 366.2, 320.9; -189.2, 335.5, 304.8; -193.1, 403.3, 339.4 |
+
+The pipe's flange starts 1.5 mm further out, after the gasket. Threaded bosses (M18): front at -152.7, 185.4, 348.4 pointing 0.404, 0.402, 0.822; rear at -187.0, 358.2, 366.6 pointing 0.938, 0.309, 0.160.
+
+**Found, not changed:** the front exhaust corner of the head really reaches about 27 mm further out, over the chain tensioner. The lower timing case and the head gasket would change with it.
+
+Photos, to look at rather than copy: [rear manifold](https://www.bmwpartsdeal.com/parts/bmw-exhaust_manifold_rear-11621744251.html), [BMW's list for the exhaust manifolds](https://www.bmwpartsdeal.com/parts-list/1999-bmw-323i-convertible_e36/engine/exhaust_manifold.html), [bare S52 head and block](https://brentfordracing.com/2019/10/10/bmw-e36-s52-engine-swap-long-block-strip-and-planning/), [head rebuild, same family](https://brentfordracing.com/2020/06/30/bmw-e36-m50-s50-m52-s52-high-performance-head-rebuild-upgrade/), [gasket](https://www.fcpeuro.com/products/bmw-exhaust-manifold-gasket-e36-11621744252), [stud kit](https://www.turnermotorsport.com/p-348631-m50m52s50s52-6-cylinder-head-to-exhaust-manifold-stud-nut-kit/), [flange made for this head](https://www.turboloch.com/Flansch-Abgaskruemmer-BMW-M50-10mm-14571-Edelstahl_1). None of them is stored here. Cameras and measured points: `source/draft-4.6.2/photos/exhaust-manifold-measurements.json`.
 
 ## What changed in 4.6.1
 
@@ -47,7 +91,7 @@ How well it fits now: median 3 to 6 mm between model and photo at about 150,000 
 
 **Different on the photo car, kept as this car's scan shows them:** yellow front panel, narrower radiator seal, gray-brown intake, camber plates, end of the secondary air pump.
 
-**No photo or scan shows these:** everything listed under "What is still approximate" below, first of all the exhaust side, the engine from behind, the underside of the intake and of both engine covers, and the inside of the relay box.
+**No photo or scan shows these:** everything listed under "What is still approximate" below, first of all the exhaust side (until 4.6.2), the engine from behind, the underside of the intake and of both engine covers, and the inside of the relay box.
 
 ## What changed in 4.5.1
 
@@ -197,7 +241,7 @@ Useful pages, to look at rather than copy: [BMW's parts list with drawings](http
 
 **No scan or photo at all, drawn from BMW's parts list and what the part mounts to:** cable holders, plug holders, insulation buttons, filter frames, fuses and fuse carriers, plug boxes, front cable covers, headlight caps, hood cable clamps, washer hose and fittings, tray, fan and holders in the control unit box, ABS plug cap, siren spacer, tensioner caps, strut caps, front bumper duct covers. BMW's list gives the part, but not which number has which form.
 
-**Guessed in 4.5, no photo or scan shows it:** the exhaust side of the head, the inside of block and head, the rear end of the valve cover, the rear half of the black coolant pipe, the way of the coolant tank's return hose, the rear and neck of the brake booster, the lower run of the brake pipes, the underside of the intake, and which pads of the block hold the engine mount arms, the intake supports and the knock sensors.
+**Guessed in 4.5, no photo or scan shows it:** the exhaust side of the head (real since 4.6.2), the inside of block and head, the rear end of the valve cover, the rear half of the black coolant pipe, the way of the coolant tank's return hose, the rear and neck of the brake booster, the lower run of the brake pipes, the underside of the intake, and which pads of the block hold the engine mount arms, the intake supports and the knock sensors.
 
 **New in 4.4 and approximate:** the lower cross member of the front panel (only its top edge shows), the hidden parts of the silver casting on the front of the engine, the blades, motor and ring of the electric fan (seen only through the grille), the lower ends of the fan's steel tube, the fan resistor's place. Engine-driven fan: BMW lists 420 mm, the scanned shroud leaves room for about 390, which is what is drawn. A tape across the shroud opening would settle it.
 
@@ -205,7 +249,7 @@ Useful pages, to look at rather than copy: [BMW's parts list with drawings](http
 
 **On BMW's list but not drawn:** generic clips, cable ties and connectors, the radiator's plug screw (this car has the temperature switch in its place), dowels, the intake housings of the blower, the battery closing panel 51718398509 and seal 51718401796 (not in this bay), and the headlight washer pump (not on US cars). The hazard relay, crash alarm relay and steering column bracket belong to the cabin; the stop buffer 11811095700 to the underbody.
 
-**Hidden in every scan and photo of this car, shape from photos of other engines:** engine block, head, oil pan, timing cases. **Hidden and guessed:** the lower part of the exhaust manifolds, engine mounts and arms, injectors, thermostat housing, brackets of the pump and compressor, belt tensioner bodies, most of the condenser, lower radiator hose and outlet, frame rails, side walls of the fenders, floor of the control unit box, the middle of the firewall and its insulation, heater return pipe and outlet, thin air conditioning hose.
+**Hidden in every scan and photo of this car, shape from photos of other engines:** engine block, head, oil pan, timing cases. **Hidden and guessed:** engine mounts and arms, injectors, thermostat housing, brackets of the pump and compressor, belt tensioner bodies, most of the condenser, lower radiator hose and outlet, frame rails, side walls of the fenders, floor of the control unit box, the middle of the firewall and its insulation, heater return pipe and outlet, thin air conditioning hose.
 
 **Heater blower:** no photo or scan of this car shows it. Shapes come from the walkthrough above, a Z3 with the same resistor, sized from the fan wheels. Approximate: motor holder, copper winding, brush spring. The rear half of the housing is hidden and drawn plain. The left intake rim is partly hidden and follows the right one.
 
@@ -236,7 +280,7 @@ Useful pages, to look at rather than copy: [BMW's parts list with drawings](http
 - The cover under the windshield, its intakes, clips and pins lift off as one group; then the two straps and `blower-cover` open the blower. The 3D page has a switch for this.
 - The cover follows the scan, which has the lower edge of the glass 12 to 20 mm higher at X 300 to 420 than the body model did on 2026-12-28.
 - **Wipers:** the motor and linkage bring their own spindles with thread. The master model's stand-in pivots go, its wiper nuts and arms stay.
-- **Crankshaft axis** in the master's heights: X -6, Z = 335.5 - 0.0501 x (Y - 75) since 4.6. That is Z 319 at Y 402, falling 2.9 degrees toward the rear. The underbody's gearbox and driveshaft use the same line. The front exhaust manifold's outlet moved with the engine, to about X -142, Y 181, Z 252 (center of its lowest edge); the pipe that meets it has to follow.
+- **Crankshaft axis** in the master's heights: X -6, Z = 335.5 - 0.0501 x (Y - 75) since 4.6. That is Z 319 at Y 402, falling 2.9 degrees toward the rear. The underbody's gearbox and driveshaft use the same line. The outlets of the exhaust manifolds are in the table of 4.6.2; the pipes that meet them have to follow.
 - **Front frame rail** is in two sets: `left-frame-rail` here and `frame_rail_front` in the underbody. Keep one.
 - Options: `airbox` (stock or growl, show one), `engine covers` (on by default since 4.5), `stock parts missing on this car` (strut caps, oil sticker; off by default).
 - The frame rails take the place of the front part of the underbody's rails, ahead of about Y 565.

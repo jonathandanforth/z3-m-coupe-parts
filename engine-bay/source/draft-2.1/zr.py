@@ -1,6 +1,6 @@
 """zr.py CAM out x0 y0 x1 y1 [names] : reference photo crop (4000x3000 px) beside the model from the solved camera, distortion included"""
 import sys,os
-A=sys.argv[:];sys.argv=['x'];sys.path[:0]=['/home/user/w/cad','/home/user/w','/home/user/w/v2'];os.chdir('/home/user/w/cad')
+A=sys.argv[:];sys.argv=['x'];sys.path[:0]=['project/w/cad','project/w','project/w/v2'];os.chdir('project/w/cad')
 import cv2,numpy as np
 import sbs;sbs.MIR=True
 from sbs import parts
@@ -16,7 +16,7 @@ def cam(ms,c,W=3000,H=2250,bg='#30343a'):
     for _ in range(6):k=1+q[7]*(a*a+b*b);a,b=u/k,v/k
     return cv2.remap(I,(a*f+W/2-.5).astype('f4'),(b*f+H/2-.5).astype('f4'),cv2.INTER_LINEAR)
 def zr(c,out,x0,y0,x1,y1,only=None,opt='stock',ov=0):
-    a=np.array(Image.open(f'/home/user/w/ref/hi/{c}.jpg').crop((x0,y0,x1,y1)));I=cam(parts(opt,only),c);k=.75;b=I[int(y0*k):int(y1*k),int(x0*k):int(x1*k)];s=min(950/(x1-x0),1400/(y1-y0));z=(int((x1-x0)*s),int((y1-y0)*s));a,b=[cv2.resize(q,z,interpolation=cv2.INTER_AREA) for q in(a,b)]
+    a=np.array(Image.open(f'project/w/ref/hi/{c}.jpg').crop((x0,y0,x1,y1)));I=cam(parts(opt,only),c);k=.75;b=I[int(y0*k):int(y1*k),int(x0*k):int(x1*k)];s=min(950/(x1-x0),1400/(y1-y0));z=(int((x1-x0)*s),int((y1-y0)*s));a,b=[cv2.resize(q,z,interpolation=cv2.INTER_AREA) for q in(a,b)]
     if ov:b=(a*.5+b*.5).astype('u1')
     Image.fromarray(np.hstack([a,b])).save(out,quality=88)
 if __name__=='__main__':

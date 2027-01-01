@@ -1,7 +1,7 @@
 """draft 3.1: clearance cuts in parts kept from draft 2.1, made on the untouched copies in d3keep.  cut31.py"""
-import sys,os,shutil;sys.path.insert(0,'/home/user/w/cad3');sys.path.insert(0,'/home/user/w/s2');os.chdir('/home/user/w/cad3')
+import sys,os,shutil;sys.path.insert(0,'project/w/cad3');sys.path.insert(0,'project/w/s2');os.chdir('project/w/cad3')
 import cadquery as cq,trimesh,light,numpy as np,manifold3d as M
-D='/home/user/w/d3/';K='/home/user/w/d3keep/'
+D='project/w/d3/';K='project/w/d3keep/'
 JOB={'intake-boot':('air-meter air-meter-plate air-meter-lid','keep'),'stock-airbox-sensor-socket':('air-meter','moved'),'stock-airbox-filter-cover':('stock-airbox-back-half stock-airbox-front-half','new'),
 'engine-cover-right':('valve-cover engine-loom-right-bellows secondary-air-elbow timing-cover','new'),'engine-cover-left':('valve-cover oil-filler-cap timing-cover fuel-rail-bracket fuel-damper','new'),
 'valve-cover':('oil-filler-cap','new'),'coil-loom-channel':('valve-cover','new'),'injector-loom-channel':('valve-cover','new'),'exhaust-manifold':('valve-cover','new'),'secondary-air-elbow':('valve-cover','new'),'timing-cover':('expansion-tank','new')}

@@ -4,7 +4,7 @@ o=ef.EP(0,0,0);F=(ef.EP(1,0,0)-o);L=ef.EP(0,1,0)-o;U=ef.EP(0,0,1)-o
 us=list(map(float,sys.argv[2].split(',')));v0,v1,w0,w1=map(float,sys.argv[3].split(','));f,ax=P.subplots(1,len(us),figsize=(9*len(us),9),squeeze=False)
 for a,u in zip(ax[0],us):
     i=0
-    for g in sorted(glob.glob('/home/user/w/d3/stl/*.stl')):
+    for g in sorted(glob.glob('project/w/d3/stl/*.stl')):
         n=os.path.basename(g)[:-4]
         m=trimesh.load(g);q=(m.bounds-o)
         s=m.section(F,ef.EP(u,0,0))

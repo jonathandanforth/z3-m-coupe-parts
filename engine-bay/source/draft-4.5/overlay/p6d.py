@@ -1,4 +1,4 @@
-import sys;sys.path.insert(0,'/tmp')
+import sys;sys.path.insert(0,'work')
 from p6c import *
 x=np.array((-150.,320.,np.radians(2.),50.,29.,30.));print(res(x).reshape(-1,2).round(0).tolist())
 def c2(p,d):q=P3(p,d,x);return [round(float(q[0])),round(float(q[2]))]

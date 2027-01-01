@@ -3,7 +3,7 @@ import numpy as np,trimesh
 from scipy.spatial import cKDTree
 from scipy.interpolate import LinearNDInterpolator as LI
 from matplotlib.path import Path
-D='/home/user/w/';z=np.load(D+'car.npz');v=z['v'];f=z['f'];c=z['c'];n=trimesh.Trimesh(v,f,process=False).vertex_normals
+D='project/w/';z=np.load(D+'car.npz');v=z['v'];f=z['f'];c=z['c'];n=trimesh.Trimesh(v,f,process=False).vertex_normals
 S=lambda q,k=80000:cKDTree(trimesh.sample.sample_surface(trimesh.load(D+f'mstl/{q}.stl'),k,seed=1)[0])
 H=S('headlight_left');B=S('front_bumper');F=S('front_fender_left')
 hm=trimesh.load(D+'mstl/hood.stl');hv=hm.vertices[hm.vertex_normals[:,2]<-.1];HI=LI(hv[:,:2],hv[:,2])

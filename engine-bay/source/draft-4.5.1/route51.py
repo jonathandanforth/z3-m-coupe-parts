@@ -1,5 +1,5 @@
 """shortest way through free room between given points: A* on a grid of distances to every neighbour, then smoothed"""
-import sys;sys.path.insert(0,'/tmp')
+import sys;sys.path.insert(0,'work')
 import numpy as np,heapq
 from clr51 import cloud
 def field(lo,hi,h,skip):

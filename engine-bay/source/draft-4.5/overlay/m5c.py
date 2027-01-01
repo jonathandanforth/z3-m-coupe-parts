@@ -1,4 +1,4 @@
-import sys;sys.argv=['x'];sys.path.insert(0,'/tmp')
+import sys;sys.argv=['x'];sys.path.insert(0,'work')
 from ov5 import *
 h0=-60.3
 def P(n,pts,ax_='h',v=h0):print(n,ax_,v,[tuple(on5(p,ax_,v).round(0).astype(int).tolist()) for p in pts])

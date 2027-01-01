@@ -1,7 +1,7 @@
 import numpy as np
 from scipy.spatial import cKDTree
 for n in 'RW':
-    d=np.load(f'/root/w/scan/{n}e.npz');P,C=d['P'].astype(float),d['C'].astype(int)
+    d=np.load(f'project/w/scan/{n}e.npz');P,C=d['P'].astype(float),d['C'].astype(int)
     k=(P[:,2]<70)&(np.abs(P[:,0])<650)&(P[:,1]>2950);p=P[k];h=np.histogram(p[:,2],60);
     A=np.c_[p[:,0],p[:,1]-3100,np.ones(len(p))];c=np.array([0,0,np.median(p[:,2])])
     for _ in range(20):
@@ -14,4 +14,4 @@ for n in 'RW':
         i=np.where(a)[0];i=i[np.argsort(Z[i])][:40];j=np.where(k)[0];j=j[np.argsort(Z[j])][:40]
         f=lambda q:f'{Z[q].mean():6.0f} @{P[q,1].mean():5.0f}' if len(q) else '-'
         print(f'{x:5d} {f(i)} | {f(j)} | {P[k,1].max():.0f}')
-    np.savez(f'/root/w/scan/{n}g.npz',P=np.c_[P[:,:2],Z].astype('f4'),C=d['C'])
+    np.savez(f'project/w/scan/{n}g.npz',P=np.c_[P[:,:2],Z].astype('f4'),C=d['C'])

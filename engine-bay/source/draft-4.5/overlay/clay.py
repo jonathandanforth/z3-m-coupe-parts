@@ -1,5 +1,5 @@
 """clay.py out mesh:color[,..] dir up cx,cy,cz halfw halfh scale  -- plain view of new parts"""
-import sys;sys.path.insert(0,'/tmp')
+import sys;sys.path.insert(0,'work')
 from ortho import *
 def clay(out,ms,views,s=6,bg='#e9e9ec'):
     I=[]

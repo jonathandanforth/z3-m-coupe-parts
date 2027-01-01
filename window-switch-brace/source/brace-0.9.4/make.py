@@ -25,7 +25,7 @@ walls='''  // Walls to build in where the factory wall has torn away. Each has a
   // Room for the switch's spring clips.
   sketch notch_plan on xy({nz}) { b = polygon([[-3.6 mm, 1 mm - in_y], [{nx} mm, 1 mm - in_y], [3.6 mm, -in_y - 2.6 mm], [-3.6 mm, -in_y - 2.6 mm]]) }
   notch = cut(notch_plan, depth: {nd})
-  sketch front_notch_plan on xy({fz}) { b = polygon([[-3.6 mm, in_y - 1 mm], [6 mm, in_y - 1 mm], [4.4 mm, in_y + 1.75 mm], [-3.6 mm, in_y + 1.75 mm]]) }
+  sketch front_notch_plan on xy({fz}) { b = polygon([[-3.6 mm, in_y - 1 mm], [6 mm, in_y - 1 mm], [4.4 mm, in_y + 1.6 mm], [-3.6 mm, in_y + 1.6 mm]]) }
   front_notch = cut(front_notch_plan, depth: {fd})
 '''
 n=n[:k]+walls+n[e:]

@@ -1,4 +1,4 @@
-import sys;sys.path.insert(0,'/tmp')
+import sys;sys.path.insert(0,'work')
 from tri2 import *
 A=lambda X,Y:(190+X*1.08/1.6,480+Y*1.08/1.6)
 def at(v,px,X):

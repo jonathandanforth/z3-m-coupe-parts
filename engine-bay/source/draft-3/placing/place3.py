@@ -1,10 +1,10 @@
 """draft 3 parts in the car's axes: new parts copied, kept draft 2.1 parts moved.  -> d3/{stl,step,light}"""
 import os,sys,shutil,json,numpy as np,trimesh
-sys.path.insert(0,'/home/user/w/s2')
+sys.path.insert(0,'project/w/s2')
 from moves3 import *
 import reg3
 from cmp import reg_new
-N3='/home/user/w/cad3/';D3='/home/user/w/d3/'
+N3='project/w/cad3/';D3='project/w/d3/'
 R=reg();N=reg_new();KEEP=[n for n in R if n not in N and n not in reg3.DROP]
 CUTS=('engine-block','expansion-tank');CAP=(-293.0,-310.5,694.0)
 AIR=np.array([13,1,19.])
@@ -20,7 +20,7 @@ def one(n):
     A=mat(n);L=A[:,:3];rig=abs(L@L.T-np.eye(3)).max()<1e-6
     if np.linalg.det(L)<.5 or np.linalg.det(L)>1.6:return n,'odd matrix %.2f'%np.linalg.det(L)
     for i,o in(('car','stl'),('carlight','light')):
-        m=trimesh.load(f'/home/user/w/cad/{i}/{n}.stl');m.vertices=m.vertices@L.T+A[:,3]
+        m=trimesh.load(f'project/w/cad/{i}/{n}.stl');m.vertices=m.vertices@L.T+A[:,3]
         if n=='cowl-seal':
             import manifold3d as M;q=M.Mesh(np.asarray(m.vertices,'f4'),np.asarray(m.faces,'u4'));q.merge();g=M.Manifold(q).trim_by_plane((1,0,0),-322).to_mesh();m=trimesh.Trimesh(g.vert_properties[:,:3],g.tri_verts)
         if n in CUTS:
@@ -31,7 +31,7 @@ def one(n):
         m.export(D3+f'{o}/{n}.stl');m=trimesh.load(D3+f'{o}/{n}.stl')
         if not m.is_watertight or (o=='stl' and len(m.faces)>=20000):return n,'mesh not closed in '+o
         if o=='stl':V=m.volume;B=m.bounds
-    s=cq.importers.importStep(f'/home/user/w/cad/car/{n}.step').val()
+    s=cq.importers.importStep(f'project/w/cad/car/{n}.step').val()
     if rig:
         t=gp_Trsf();t.SetValues(*[float(v) for v in A.ravel()]);q=BT(s.wrapped,t,True).Shape()
     else:

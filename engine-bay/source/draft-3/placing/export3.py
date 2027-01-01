@@ -1,8 +1,8 @@
 """write the hand-over folder for draft 3: STL, STEP and light STL per part in car position, and parts.csv.  No 3MF."""
 import sys,csv,os,re,json,shutil,numpy as np,trimesh
-sys.path.insert(0,'/home/user/w/s2')
+sys.path.insert(0,'project/w/s2')
 from reg_all import allparts
-D3='/home/user/w/d3/';D=sys.argv[1].rstrip('/')+'/';s=open('/home/user/w/cad/export.py').read();ns={'np':np,'trimesh':trimesh};exec(s[s.index('CAT={'):s.index('rows=[]')],ns)
+D3='project/w/d3/';D=sys.argv[1].rstrip('/')+'/';s=open('project/w/cad/export.py').read();ns={'np':np,'trimesh':trimesh};exec(s[s.index('CAT={'):s.index('rows=[]')],ns)
 R=allparts();K=json.load(open(D3+'pieces.json'));rows=[]
 for k in('stl','step','light-stl'):os.makedirs(D+k,exist_ok=True)
 for n,p in R.items():

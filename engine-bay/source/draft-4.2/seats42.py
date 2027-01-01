@@ -1,7 +1,7 @@
 """draft 4.2: cut the seat of a new part into an older part whose own script is in another folder, STL and STEP alike.
 Hosts come from d3 (their first copy is kept in d3keep42), tools from out/. Result goes to out/."""
 import sys,os,shutil,numpy as np,trimesh,manifold3d as M,cadquery as cq
-D='/home/user/w/d3/';K='/home/user/w/d3keep42/';O='/home/user/w/cad3/out/'
+D='project/w/d3/';K='project/w/d3keep42/';O='project/w/cad3/out/'
 CUT={'oil-filter-housing':['oil-pressure-switch','oil-temperature-sensor'],'cylinder-head':['_thbore'],'thermostat-housing':['_threc']}
 def man(f):
     m=trimesh.load(f);q=M.Mesh(np.asarray(m.vertices,'f4'),np.asarray(m.faces,'u4'));q.merge();return M.Manifold(q)
