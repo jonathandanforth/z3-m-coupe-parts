@@ -10,6 +10,6 @@ JO={'7812':[('BL',(1001,355.7),3),('BM',(1035.7,354),3),('BR',(1069,355),3),('TL
 if __name__=='__main__':
     use=sys.argv[1] if len(sys.argv)>1 else 'red'
     if use=='red': p=Prob(OBS,C0,fs=.3,sg=(15,15,15,.1)); p.solve(); pickle.dump(({v:p.cam(p.x,v) for v in OBS},p.off(p.x)),open('o/red1.pkl','wb'))
-    if use=='jon': p=Prob(JO,J,fixed=tuple(J),groups='C',sg=(15,15,15,.1)); p.solve(); print(p.terms(p.x))
+    if use=='owner': p=Prob(JO,J,fixed=tuple(J),groups='C',sg=(15,15,15,.1)); p.solve(); print(p.terms(p.x))
     if use=='both': 
         C0.update(J); p=Prob({**OBS,**JO},C0,fixed=tuple(J),fs=.3,sg=(15,15,15,.1)); p.solve(); pickle.dump(({v:p.cam(p.x,v) for v in OBS},p.off(p.x)),open('o/red1.pkl','wb'))

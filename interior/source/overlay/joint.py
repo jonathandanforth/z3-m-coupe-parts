@@ -14,5 +14,5 @@ if __name__=='__main__':
     o={}
     if 'bat' in which: o.update(OB2)
     if 'red' in which: o.update(OBS)
-    if 'jon' in which: o.update(JO); CA.update(J)
-    p=Prob(o,CA,fixed=tuple(J) if 'jon' in which else (),groups='CDWP',tip=tip,fs=.3,sg=(1.0,15,15,.05)); p.solve(); pickle.dump(({v:p.cam(p.x,v) for v in o},p.off(p.x)),open(f'o/j_{which}.pkl','wb'))
+    if 'owner' in which: o.update(JO); CA.update(J)
+    p=Prob(o,CA,fixed=tuple(J) if 'owner' in which else (),groups='CDWP',tip=tip,fs=.3,sg=(1.0,15,15,.05)); p.solve(); pickle.dump(({v:p.cam(p.x,v) for v in o},p.off(p.x)),open(f'o/j_{which}.pkl','wb'))
