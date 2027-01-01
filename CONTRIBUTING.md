@@ -15,7 +15,7 @@ Parts with evidence that they break come first:
 | [Window switch trim](shifter-surround/) | switches push through the console | [brace](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/window-switch-brace) and [one-piece trim](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/shifter-trim) in progress |
 | [Inner door handle](door-handle-inner/) | the pull handle's mount breaks. [Several](https://zroadster.org/threads/48891/) [owners](https://zroadster.org/threads/60829/) report it | [bracket draft](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/door-handle-bracket) needs real sizes |
 | [Luggage cover end cover](roller-blind-end-cover/) and [support](roller-blind-support/) | cracks, and the screw disc breaks off | [end cover](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/cargo-cover-case) and [holder](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/cargo-cover-holder) in progress |
-| [Heater control lever](heater-control-lever/) | the plastic pin snaps off | draft, sizes known to be wrong |
+| [Heater control lever](heater-control-lever/) | the plastic pin snaps off | [draft 2.1](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/climate-lever/heater-control-lever) with a steel pin, needs its bore, thickness and cable end measured |
 
 After those, any "Good" part in the [catalog](catalog/) that is not started.
 
