@@ -2,7 +2,7 @@
 
 Lower dash trim on the right.
 
-**Status:** not started. No model, not measured.
+**Status:** rough stand-in, not measured. The shape is [dash_lower_trim_right.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/dashboard/cad/step/dash_lower_trim_right.step) in the dashboard model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -46,5 +46,5 @@ Cosmetic cover only. Keep the knee protector and its brackets.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [rough stand-in](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/dashboard/cad/step/dash_lower_trim_right.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

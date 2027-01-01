@@ -17,7 +17,7 @@ Parts with evidence that they break come first:
 | [Luggage cover end cover](roller-blind-end-cover/) and [support](roller-blind-support/) | cracks, and the screw disc breaks off | both are ready for a first test fit |
 | [Heater control lever](heater-control-lever/) | the plastic pin snaps off | 0.2.1 with a steel pin is ready for a first test fit, and needs its bore, thickness and cable end measured |
 
-After those, any "Good" part in the [catalog](catalog/) that is not started.
+After those, any "Good" part in the [catalog](catalog/). Most have a draft model but no measurements, so a few caliper sizes with photos help more than a new drawing.
 
 ## Get only what you need
 
@@ -59,6 +59,8 @@ part-name/
 - **Versions:** see [Revisions](README.md#revisions). Every changed print file gets a new number.
 
 **Update the READMEs in the same pull request.** When a part is added, changed, printed or tried in a car, change its own README, its status in `catalog/README.md` and `catalog/parts.csv`, and its row in the main [README](README.md). Nobody should have to ask for that.
+
+If a new part is printed and used, or a file shown in [START-HERE.md](START-HERE.md) moves, update that page too. It is written for people who have never used GitHub, so keep it in plain words.
 
 ## What must stay out
 

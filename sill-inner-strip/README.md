@@ -2,7 +2,7 @@
 
 Long strip along the inside of the door sill.
 
-**Status:** not started. No model, not measured.
+**Status:** draft 2, resized after the scale of the photos was corrected. Sizes are estimates from photos, about 4 percent either way, and depths and hidden sides are guesses. Not measured with calipers, not printed. There is no print file for this size yet. The files are on the [`dev/drafts` branch](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/sill-inner-strip).
 
 ## BMW part numbers
 
@@ -47,5 +47,5 @@ Order from: BMW repair instruction 51 47 000 ([M Coupe repair instructions](http
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/sill-inner-strip) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

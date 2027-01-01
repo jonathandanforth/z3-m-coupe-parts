@@ -12,7 +12,7 @@ You are helping with printable parts for the 1999 BMW M Coupe and Z3. This file 
 
 ## The order of work
 
-1. **Look for what exists.** Read the part's folder README, its row in `catalog/parts.csv`, `catalog/existing-models.md`, and the same folder on the `dev/drafts` branch. Many parts marked "Not started" on `main` have a draft there. Check open pull requests too.
+1. **Look for what exists.** Read the part's folder README, its row in `catalog/parts.csv`, `catalog/existing-models.md`, and the same folder on the `dev/drafts` branch. Most parts already have a draft there, and the `draft_model` column in `parts.csv` gives its path. Check open pull requests too.
 2. **Collect the evidence** already in the repo: photos in `reference/`, scans in `scans/` on `dev/drafts`, neighboring parts. Do this before searching the web and before asking anyone to measure.
 3. **Show a short plan and wait for a yes** from the person you work for: what you will draw, which sizes are known, which are guesses, what it will be checked against. Reading and measuring need no approval.
 4. **Model it**, in the car's axes if it touches other parts.

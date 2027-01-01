@@ -2,7 +2,7 @@
 
 Lower trim behind the door, listed by BMW as "column-centre lower".
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is [side_trim_rear_lower.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/side_trim_rear_lower.step) in the interior model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -47,5 +47,5 @@ Order from: BMW repair instruction 51 47 000, 51 47 154 ([M Coupe repair instruc
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/side_trim_rear_lower.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

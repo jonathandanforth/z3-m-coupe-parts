@@ -2,7 +2,7 @@
 
 Trim molding on the door panel.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is [door_molding.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/door_molding.step) in the interior model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -51,5 +51,5 @@ The door airbag is close by (cars from 4/1998). Do not add stiffness or adhesive
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/door_molding.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

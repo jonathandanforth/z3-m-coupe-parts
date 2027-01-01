@@ -18,7 +18,8 @@ PRIVATE = [
     (r"[A-Za-z]:\\+(?:Users|Documents)\\+[\w.-]+", "a path on somebody's computer"),
     (r"(?<![\w.+-])[\w.+-]{1,64}@(?!users\.noreply\.github\.com|example\.|anthropic\.com)(?:[\w-]{1,63}\.){1,4}"
      r"(?:com|org|net|edu|gov|io|me|info|co|us|uk|ca|de|fr|nl|it|es|eu|au)\b(?![\w(.\[])", "an email address"),
-    (r"claude\.ai/(?:code/|chat/|project/|artifact/)[\w/-]+", "a private Claude link"),
+    # The 3D car page is public and linked on purpose.
+    (r"claude\.ai/(?!artifact/SVAQA4KYfgMKqn2wbD2Y2a\b)(?:code/|chat/|project/|artifact/)[\w/-]+", "a private Claude link"),
     (r"\bWBS[A-HJ-NPR-Z0-9]{14}\b", "a VIN"),
 ]
 TEXT = (".md", ".txt", ".csv", ".json", ".py", ".scad", ".xml", ".svg", ".step", ".stp", ".dxf",

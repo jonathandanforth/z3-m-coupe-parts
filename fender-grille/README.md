@@ -2,7 +2,7 @@
 
 M side vent in the front fender: a painted body, a dark insert, a chrome strip with six fins, and an M badge.
 
-**Status:** not started. No model. Outline estimated from a photo, not measured by hand.
+**Status:** draft 1. The outline comes from a photo with a steel rule, about 2 percent either way. Every depth is a guess and there are no clips yet. Not printed. The files are on the [`dev/drafts` branch](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/fender-grille).
 
 ## BMW part numbers
 
@@ -62,7 +62,7 @@ The sizes above come from the left vent. The rule lay on top, nearer the camera 
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/fender-grille) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |
 
 ### Already published elsewhere

@@ -2,7 +2,7 @@
 
 Roof housing and microphone cover for cars with the hands-free option.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is [trim_hands_free_housing.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/trim-parts/cad/car/trim_hands_free_housing.step) in the trim parts model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -45,5 +45,5 @@ Option part. Many cars do not have it.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/trim-parts/cad/car/trim_hands_free_housing.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

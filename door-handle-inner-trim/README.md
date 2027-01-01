@@ -2,7 +2,7 @@
 
 Trim ring around the inner door handle.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is [door_handle_bezel.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/door_handle_bezel.step) in the interior model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -41,5 +41,5 @@ Order from: worked out from the parts diagram, not from a BMW procedure. Confirm
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/door_handle_bezel.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

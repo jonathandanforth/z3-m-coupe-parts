@@ -2,7 +2,7 @@
 
 Ribbed lid over the battery box in the trunk.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is in the [car model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) on the `dev/drafts` branch, as `fill_cargo.step: f_battery_cover`. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -46,5 +46,5 @@ Carries the weight of the tools, and sits over battery terminals.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

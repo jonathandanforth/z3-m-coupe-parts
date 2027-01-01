@@ -2,7 +2,7 @@
 
 Cap over the wires at the back of the ABS plug.
 
-**Status:** not started. No model, not measured.
+**Status:** rough stand-in, not measured. The shape is [abs-plug-cap.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/step/abs-plug-cap.step) in the engine bay model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -44,5 +44,5 @@ Covers wiring for a safety system. It must not pull on or pinch a wire.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [rough stand-in](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/step/abs-plug-cap.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

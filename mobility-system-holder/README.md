@@ -2,7 +2,7 @@
 
 Later holder for the M Mobility tire kit.
 
-**Status:** not started. No model, not measured.
+**Status:** rough stand-in, not measured. The shape is [trim_tire_kit_holder_late.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/trim-parts/cad/car/trim_tire_kit_holder_late.step) in the trim parts model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -44,5 +44,5 @@ The earlier holder is the [mobility kit holder](../mobility-kit-holder/).
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [rough stand-in](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/trim-parts/cad/car/trim_tire_kit_holder_late.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

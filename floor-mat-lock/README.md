@@ -2,7 +2,7 @@
 
 Button that keeps a floor mat from sliding.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is [floor_mat_locks.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/floor_mat_locks.step) in the interior model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -47,5 +47,5 @@ A loose mat can jam the pedals. Test that it holds on the driver side.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/floor_mat_locks.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

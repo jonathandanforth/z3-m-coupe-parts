@@ -2,7 +2,7 @@
 
 Cap over the child seat anchor point. Canada cars only.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is [trim_child_seat_cap.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/trim-parts/cad/car/trim_child_seat_cap.step) in the trim parts model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -44,5 +44,5 @@ Print only the cap. The anchor under it is a safety part.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/trim-parts/cad/car/trim_child_seat_cap.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

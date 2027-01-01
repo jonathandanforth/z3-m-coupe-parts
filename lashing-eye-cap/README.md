@@ -2,7 +2,7 @@
 
 Trim cap around the trunk tie-down loop.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is in the [car model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) on the `dev/drafts` branch, as `tie_down_left`. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -47,5 +47,5 @@ The photos of the car show three: one on each side and one at the rear edge.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

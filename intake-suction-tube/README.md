@@ -2,7 +2,7 @@
 
 Tube that feeds outside air to the original air box.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is [intake-boot.stl](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/stl/intake-boot.stl) in the engine bay model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -45,5 +45,5 @@ Upstream of the filter, so it is lower risk than the box. No loose supports or s
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/stl/intake-boot.stl) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

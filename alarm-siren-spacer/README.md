@@ -2,7 +2,7 @@
 
 Spacer in the alarm parts.
 
-**Status:** not started. No model, not measured.
+**Status:** rough stand-in, not measured. The shape is [siren-spacer.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/step/siren-spacer.step) in the engine bay model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -39,5 +39,5 @@ Order from: no procedure was found.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [rough stand-in](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/step/siren-spacer.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

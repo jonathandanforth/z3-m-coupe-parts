@@ -2,7 +2,7 @@
 
 BMW accessory spoiler for the Z3 coupe and M Coupe. A center piece sits on the tailgate, and a left and right piece carry the line around onto the fenders.
 
-**Status:** being modeled now in the 3D Printable Models project. Not printed or test fitted. No files in this repository yet.
+**Status:** draft, fitted to a phone scan of the car. The scan's scale has not been checked with a tape measure, so it can be about 1.5 percent off. Not printed or test fitted. The files are on the [`dev/drafts` branch](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/ducktail-spoiler).
 
 ## BMW part numbers
 
@@ -56,5 +56,5 @@ Wide exterior part held on by adhesive. If a piece comes off at speed it is dang
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy, plain | in progress, 9 printed sections: 5 for the center, 2 for each side | not here yet | not here yet |
-| Alternative, with rear wiper cutout | in progress, same sections with a pocket in the center piece | not here yet | not here yet |
+| OEM copy, plain | [draft](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/ducktail-spoiler), 9 printed sections: 5 for the center, 2 for each side | on `dev/drafts` | none yet |
+| Alternative, with rear wiper cutout | [draft](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/ducktail-spoiler), same sections with a pocket in the center piece | on `dev/drafts` | none yet |

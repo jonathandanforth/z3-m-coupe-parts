@@ -2,7 +2,7 @@
 
 Double speaker box behind the seats. Harman Kardon cars only.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is in the [car model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) on the `dev/drafts` branch, as `trunk_trim.step: f_subwoofer_box`. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -54,5 +54,5 @@ The ledge is shared with the amplifier, so 88 cm is not the size of this box. Th
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

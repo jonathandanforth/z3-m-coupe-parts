@@ -2,7 +2,7 @@
 
 Plastic strip at the headliner, for the lifting roof.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is [sunroof_opening_strip.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/sunroof_opening_strip.step) in the interior model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -46,5 +46,5 @@ Only for cars with the lifting glass roof.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/sunroof_opening_strip.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |
