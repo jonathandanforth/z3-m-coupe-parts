@@ -2,7 +2,7 @@
 
 Guard in front of the electric fan ahead of the radiator.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is [aux-fan-grille.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/step/aux-fan-grille.step) in the engine bay model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -45,5 +45,5 @@ Keeps fingers and stones out of a fan that can start by itself. Same strength as
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/step/aux-fan-grille.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

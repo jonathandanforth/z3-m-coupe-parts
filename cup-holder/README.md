@@ -1,8 +1,10 @@
 # Cup holder
 
-Drink holder in the center console.
+Drink holder in the center console, with a hinged lid.
 
-**Status:** not started. No model, not measured.
+**Status:** the lid is ready for a first test fit (0.13.1, not printed yet). The cup holder under it is drawn, but the depth of its cups is a guess, so it has no print file.
+
+![Inside and outside of the lid](images/cup-holder-lid.png)
 
 ## BMW part numbers
 
@@ -17,26 +19,48 @@ Drink holder in the center console.
 
 ## Dimensions
 
-No published sizes were found. To measure:
+| Size of the lid | Value | From |
+|---|---|---|
+| Length x width | 166 x 83.6 mm | `measured` from five photos and two caliper sizes, 1 to 1.5 mm |
+| Height | 26 mm in front, 29 mm at the hinge | `measured` the same way |
+| Hinge line, place of the latch, grip lines | | `measured` the same way |
+| Slot for the hinge rod | 3.5 mm | `estimated`, for a rod of 3.0 to 3.3 mm |
+| Hinge plates and pegs for the rubber rings | | `estimated` |
+| Latch hook | | `estimated` |
+| Wall | 2.2 mm | `estimated` |
 
-- [ ] Overall length, width and depth
-- [ ] Wall thickness
-- [ ] Opening it drops into, and the flange around it
-- [ ] Fixing holes and tabs: position and size
+The lid was drawn from a 1999 M Coupe with a coin dish molded into the same piece. Which of the three numbers above that is has not been checked, so compare yours with the picture.
 
-Label every size `measured`, `scanned`, `catalog` or `estimated`.
+The storage box, both cup holders and the coin dish are one molded piece, about 180 x 399 x 112 mm. It is longer than a 256 mm bed.
+
+Still to measure:
+
+- [ ] Length of the lid, with a ruler, and diameter of its hinge rod
+- [ ] Depth of the cups and thickness of their walls
+
+## Different from the original
+
+The lid has a shallow hollow inside one front corner, 0.3 mm clear of the small upright tab on the cup holder. Without it the drawing touched the tab. The original may have more room there.
 
 ## Installation
 
-1. Fits after the console is in and before the tray frame.
+1. The cup holder fits after the console is in and before the tray frame.
+2. The lid sits on its own hinge rod. Two rubber rings, not springs, pull it open. Reuse the car's rod and rings.
 
-Order from: worked out from the parts diagram, not from a BMW procedure. Confirm at the car.
+Order from: worked out from the parts diagram and photos, not from a BMW procedure. Confirm at the car.
 
 ## Printing
 
-- **Suitability:** good candidate (judgment, before measuring)
-- **Material:** ASA. PETG for test fits only, no PLA.
-- **Printer:** 256 mm bed. Split the part if it is longer.
+One plate: 5 h 41 min, 75 g with supports.
+
+1. **Measure your old lid and its hinge rod first.** The lid should be 166 mm long. Earlier readings from one photo and one phone scan gave 160 and 174 mm, so check this before a print of almost six hours. The slot takes a rod of 3.0 to 3.3 mm. The storage box lid next to it has a 3.11 mm rod.
+2. Print the lid. Try it on the rod without the rubber rings, then close it gently to see if the latch meets its slot.
+
+- **Settings in the print file:** black ASA, 0.16 mm layers, 4 walls, 40% gyroid, outer wall at 60 mm/s, tree supports on, 8 mm outer brim. Preheat the closed printer with the bed at 100 °C for an hour or more.
+- **Direction:** standing on the long side without the latch. The layers then run along the latch and the hinge plates, and don't pull apart when they bend.
+- `check_print.py` reports floating or overhanging spots, because the upper long side, the latch and one hinge plate hang over. The print file has supports for them. In the sliced file, every spot that starts over air sits on a support or spans only a few millimeters.
+- The STL file is turned for printing. The STEP file sits where the lid sits in the car.
+- **Strength:** not tested.
 
 ## Watch for
 
@@ -46,8 +70,8 @@ Two versions by build date. Check the date on the door jamb.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
-| Alternative | none yet | | |
+| Lid 0.13.1 | drawn for the [interior model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/interior), then [relieved](source/relief.py) | [STEP](cad/cup-holder-lid.step), [STL](cad/cup-holder-lid.stl) | [3MF](print/cup-holder-lid-0.13.1-test-fit-asa.3mf) |
+| Cup holder | drawn, cup depth is a guess | none yet | none yet |
 
 ### Already published elsewhere
 

@@ -2,7 +2,7 @@
 
 Open box the battery stands in.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is in the [car model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) on the `dev/drafts` branch, as `fill_cargo.step: f_battery_box`. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -44,5 +44,5 @@ The metal clamp must still hold the battery. A printed box is a liner, not the t
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

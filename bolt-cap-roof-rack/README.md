@@ -2,7 +2,7 @@
 
 End cap on the BMW roof rack bars. Accessory.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is [trim_roof_rack_end_caps.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/trim-parts/cad/car/trim_roof_rack_end_caps.step) in the trim parts model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -44,5 +44,5 @@ Cosmetic. The rest of the rack carries load and stays original.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/trim-parts/cad/car/trim_roof_rack_end_caps.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

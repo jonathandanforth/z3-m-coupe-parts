@@ -2,7 +2,7 @@
 
 Air duct shown with the underbody and wheel housing covers.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is [underbody_air_duct.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/underbody/cad/step/underbody_air_duct.step) in the underbody model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -42,5 +42,5 @@ Order from: no procedure was found.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/underbody/cad/step/underbody_air_duct.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

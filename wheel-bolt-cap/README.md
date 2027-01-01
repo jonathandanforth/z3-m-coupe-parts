@@ -2,7 +2,7 @@
 
 Cap over a locking wheel bolt.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is [wheel_bolt_caps_front.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/underbody/cad/step/wheel_bolt_caps_front.step) in the underbody model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -48,5 +48,5 @@ Can fly off if loose.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/underbody/cad/step/wheel_bolt_caps_front.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

@@ -2,7 +2,7 @@
 
 Rear storage tray in the console.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, measured in photos to 1 to 3 mm. The shape is [console_insert.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/console_insert.step) in the interior model on the `dev/drafts` branch. In the car that was measured, the storage box, both cup holders and the coin dish are one piece. Which BMW number that piece has is to be confirmed. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -40,5 +40,5 @@ Order from: no procedure was found.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/console_insert.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

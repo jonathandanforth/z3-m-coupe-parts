@@ -2,7 +2,7 @@
 
 Cover on the side of the heater housing, over the evaporator.
 
-**Status:** not started. No model, not measured.
+**Status:** rough stand-in, not measured. The shape is [dash_evaporator_cover.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/dashboard/cad/step/dash_evaporator_cover.step) in the dashboard model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 **Seen in the car:** at the passenger end of the heater housing, with its seal (H05 in the [photographed interior list](../catalog/photographed-interior.md)).
 
@@ -47,5 +47,5 @@ Warm on one side and wet on the other. Must seal, or water drips into the footwe
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [rough stand-in](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/dashboard/cad/step/dash_evaporator_cover.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

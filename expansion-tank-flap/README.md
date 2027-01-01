@@ -2,7 +2,7 @@
 
 Small clip-on piece at the neck of the coolant tank. It is not the pressure cap.
 
-**Status:** not started. No model, not measured.
+**Status:** rough stand-in, not measured. The shape is [expansion-tank-clip-cap.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/step/expansion-tank-clip-cap.step) in the engine bay model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -44,5 +44,5 @@ Not the pressure cap, which must stay original.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [rough stand-in](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/step/expansion-tank-clip-cap.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

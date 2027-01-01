@@ -2,7 +2,7 @@
 
 Large ring that holds the electric fan.
 
-**Status:** not started. No model, not measured.
+**Status:** rough stand-in, not measured. The shape is [aux-fan-frame-ring.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/step/aux-fan-frame-ring.step) in the engine bay model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -44,5 +44,5 @@ Carries a spinning fan. Use thick walls and check clearance all the way around.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [rough stand-in](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/step/aux-fan-frame-ring.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

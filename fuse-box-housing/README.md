@@ -2,7 +2,7 @@
 
 Lower wiring box and the fuse carrier of the engine bay fuse box.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is [fuse-box.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/step/fuse-box.step) in the engine bay model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -46,5 +46,5 @@ The carrier holds live fuse contacts, so only the lower box is a sensible print.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/step/fuse-box.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

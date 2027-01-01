@@ -2,7 +2,7 @@
 
 Speaker cover at the rear of the headliner.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is [rear_speaker_cover.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/rear_speaker_cover.step) in the interior model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -47,7 +47,7 @@ The rear speakers in the [reference car](../catalog/reference-car.md) are not or
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/rear_speaker_cover.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |
 
 A [speaker adapter](../speaker-adapter/) sits behind this cover when a non-BMW speaker is fitted.

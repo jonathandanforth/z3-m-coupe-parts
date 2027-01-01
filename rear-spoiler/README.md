@@ -2,7 +2,7 @@
 
 Primed spoiler on the tailgate.
 
-**Status:** not started. No model, not measured.
+**Status:** outer surface only, not measured. The shape is in the [car model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) on the `dev/drafts` branch, as `roof_lip`. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -46,7 +46,7 @@ Wide exterior part. If it comes off at speed it is dangerous to others. Use the 
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [outer surface only](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |
 
-The [three-piece ducktail](../ducktail-spoiler/) is BMW's accessory spoiler for the same car. It is being modeled now.
+The [three-piece ducktail](../ducktail-spoiler/) is BMW's accessory spoiler for the same car. It has a draft model.

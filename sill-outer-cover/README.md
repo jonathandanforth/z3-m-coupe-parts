@@ -2,7 +2,7 @@
 
 M door sill cover.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is [door_sill_tread.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/door_sill_tread.step) in the interior model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -53,5 +53,5 @@ People step on it. A print needs full support underneath.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/door_sill_tread.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

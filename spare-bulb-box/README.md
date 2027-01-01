@@ -2,7 +2,7 @@
 
 Small case for spare bulbs.
 
-**Status:** not started. No model, not measured.
+**Status:** rough stand-in, not measured. The shape is [trim_spare_bulb_box.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/trim-parts/cad/car/trim_spare_bulb_box.step) in the trim parts model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -40,5 +40,5 @@ Order from: worked out from the parts diagram, not from a BMW procedure. Confirm
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [rough stand-in](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/trim-parts/cad/car/trim_spare_bulb_box.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

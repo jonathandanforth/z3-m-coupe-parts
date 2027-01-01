@@ -2,7 +2,7 @@
 
 Fresh air vent at each end of the dash.
 
-**Status:** not started. No model. Outline estimated from a photo, not measured by hand.
+**Status:** draft model, not measured. The shape is [dash_side_vent_left.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/dashboard/cad/step/dash_side_vent_left.step) in the dashboard model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -18,8 +18,8 @@ Fresh air vent at each end of the dash.
 
 | Size | Value | From |
 |---|---|---|
-| Face width | about 130 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
-| Face height | about 95 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
+| Face width | about 120 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
+| Face height | about 85 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
 
 Still to measure:
 
@@ -48,7 +48,7 @@ Order from: no procedure was found.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/dashboard/cad/step/dash_side_vent_left.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |
 
 ### Already published elsewhere

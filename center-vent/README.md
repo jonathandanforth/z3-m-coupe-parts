@@ -2,7 +2,7 @@
 
 Center fresh air vent with moving vanes.
 
-**Status:** not started. No model. Outline estimated from a photo, not measured by hand.
+**Status:** draft model, not measured. The shape is [dash_center_vent.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/dashboard/cad/step/dash_center_vent.step) in the dashboard model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -22,8 +22,8 @@ Center fresh air vent with moving vanes.
 
 | Size | Value | From |
 |---|---|---|
-| Face width | about 260 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
-| Face height | about 95 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
+| Face width | about 235 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
+| Face height | about 85 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
 
 Still to measure:
 
@@ -57,5 +57,5 @@ A mechanism with moving parts. Printing a broken vane or wheel may be more usefu
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/dashboard/cad/step/dash_center_vent.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

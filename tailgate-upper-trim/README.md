@@ -2,7 +2,7 @@
 
 Top strip of the trim around the tailgate glass.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is in the [car model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) on the `dev/drafts` branch, as `tailgate_trim.step: f_gate_upper_trim`. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -48,5 +48,5 @@ A third brake lamp may share this area. Check its opening and wiring before mode
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

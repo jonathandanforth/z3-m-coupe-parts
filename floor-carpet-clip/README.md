@@ -2,7 +2,7 @@
 
 Round clip that holds the carpet.
 
-**Status:** not started. No model, not measured.
+**Status:** rough stand-in, not measured. The shape is [floor_carpet_clip.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/underbody/cad/step/floor_carpet_clip.step) in the underbody model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -45,5 +45,5 @@ Order from: worked out from the parts diagram, not from a BMW procedure. Confirm
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [rough stand-in](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/underbody/cad/step/floor_carpet_clip.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

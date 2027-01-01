@@ -2,7 +2,7 @@
 
 Two frames that hold the filter in the air box.
 
-**Status:** not started. No model, not measured.
+**Status:** rough stand-in, not measured. The shape is [stock-airbox-filter-frame-1.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/step/stock-airbox-filter-frame-1.step) in the engine bay model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -49,5 +49,5 @@ It must seal all round. A gap lets dirt into the engine.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [rough stand-in](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/step/stock-airbox-filter-frame-1.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

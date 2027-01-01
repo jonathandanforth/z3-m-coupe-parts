@@ -2,7 +2,7 @@
 
 Plugs that close holes in the body. Sizes are the hole in the body.
 
-**Status:** not started. No model, not measured.
+**Status:** rough stand-in, not measured. The shape is [blind_plug_51711872829.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/underbody/cad/step/blind_plug_51711872829.step) in the underbody model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -61,7 +61,7 @@ One adjustable model can cover all the round sizes.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [rough stand-in](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/underbody/cad/step/blind_plug_51711872829.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |
 
 ### Already published elsewhere

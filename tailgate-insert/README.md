@@ -2,7 +2,7 @@
 
 Insert that covers fixings in the lower tailgate panel.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is in the [car model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) on the `dev/drafts` branch, as `tailgate_trim.step: f_gate_insert`. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -41,5 +41,5 @@ Order from: BMW repair instruction 51 49 512 ([M Coupe repair instructions](http
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |
