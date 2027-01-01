@@ -2,7 +2,7 @@
 
 Upper side trim of the trunk, just behind the B-pillar and below the rear side window.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is [quarter_trim.stl](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/stl/quarter_trim.stl) in the interior model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -55,5 +55,5 @@ The seat belt passes close to this panel. Keep every edge near it smooth.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/stl/quarter_trim.stl) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

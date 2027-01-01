@@ -2,7 +2,7 @@
 
 Two holders for the tire sealant and compressor kit.
 
-**Status:** not started. No model, not measured.
+**Status:** rough stand-in, not measured. The shape is [trim_tire_kit_holder_cup.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/trim-parts/cad/car/trim_tire_kit_holder_cup.step) in the trim parts model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -46,5 +46,5 @@ The kit is heavy. It must stay put in a crash, so keep the original fixing point
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [rough stand-in](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/trim-parts/cad/car/trim_tire_kit_holder_cup.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

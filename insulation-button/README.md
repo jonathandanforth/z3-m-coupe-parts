@@ -2,7 +2,7 @@
 
 Buttons and a rivet that hold the sound and heat insulation.
 
-**Status:** not started. No model, not measured.
+**Status:** rough stand-in, not measured. The shape is [insulation-button-30.stl](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/stl/insulation-button-30.stl) in the engine bay model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -53,5 +53,5 @@ Some sit near the exhaust or engine. Use metal ones there.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [rough stand-in](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/stl/insulation-button-30.stl) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

@@ -2,7 +2,7 @@
 
 Pin the glove box swings on.
 
-**Status:** not started. No model, not measured.
+**Status:** rough stand-in, not measured. The shape is [dash_glove_box_pins.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/dashboard/cad/step/dash_glove_box_pins.step) in the dashboard model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -43,5 +43,5 @@ Print lying down so the layers run along the pin.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [rough stand-in](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/dashboard/cad/step/dash_glove_box_pins.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

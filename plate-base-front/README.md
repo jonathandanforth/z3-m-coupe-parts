@@ -2,7 +2,7 @@
 
 Mounting base for the front license plate.
 
-**Status:** not started. No model. Outline estimated from a photo, not measured by hand.
+**Status:** draft 2, resized after the scale of the photos was corrected. Sizes are estimates from photos, about 4 percent either way, and depths and hidden sides are guesses. Not measured with calipers, not printed. There is no print file for this size yet. The files are on the [`dev/drafts` branch](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/plate-base-front).
 
 ## BMW part numbers
 
@@ -17,8 +17,8 @@ Mounting base for the front license plate.
 
 | Size | Value | From |
 |---|---|---|
-| Overall width | about 560 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
-| Overall height | about 165 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
+| Overall width | about 512 mm | estimated from a photo, scaled from the floor tiles, about 4 percent either way |
+| Overall height | about 147 mm | estimated from a photo, scaled from the floor tiles, about 4 percent either way |
 
 Still to measure:
 
@@ -47,5 +47,5 @@ Order from: worked out from the parts diagram, not from a BMW procedure. Confirm
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/plate-base-front) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

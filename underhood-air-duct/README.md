@@ -2,7 +2,7 @@
 
 Front air duct at each side of the radiator.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is [air-duct.stl](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/stl/air-duct.stl) in the engine bay model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -48,5 +48,5 @@ The parts catalog says the left one may need changes to fit.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/stl/air-duct.stl) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

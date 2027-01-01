@@ -2,7 +2,7 @@
 
 Rear storage tray in the console.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured, and it needs redrawing: it splits one long tray in two. The shape is [rear_end_tray.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/rear_end_tray.step) in the interior model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -40,5 +40,5 @@ Order from: no procedure was found.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/rear_end_tray.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

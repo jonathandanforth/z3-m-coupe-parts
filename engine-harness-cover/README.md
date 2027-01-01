@@ -2,7 +2,7 @@
 
 Channels that carry the engine and injector wiring. The third number is the injector strip.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is [coil-loom-channel.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/step/coil-loom-channel.step) in the engine bay model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -47,5 +47,5 @@ Sits close to the engine. ASA softens at about 100 C, so check the temperature t
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/step/coil-loom-channel.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

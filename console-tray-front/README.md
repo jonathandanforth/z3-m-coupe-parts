@@ -2,7 +2,7 @@
 
 Front storage tray, listed by BMW as "storing partition".
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured, and it needs redrawing: it splits one long tray in two. The shape is [storage_box.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/storage_box.step) in the interior model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -40,5 +40,5 @@ Order from: BMW repair instruction 51 16 200 ([M Coupe repair instructions](http
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/storage_box.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

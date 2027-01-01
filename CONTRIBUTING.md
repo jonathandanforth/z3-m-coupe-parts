@@ -17,7 +17,7 @@ Parts with evidence that they break come first:
 | [Luggage cover end cover](roller-blind-end-cover/) and [support](roller-blind-support/) | cracks, and the screw disc breaks off | [end cover](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/cargo-cover-case) and [holder](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/cargo-cover-holder) in progress |
 | [Heater control lever](heater-control-lever/) | the plastic pin snaps off | draft, sizes known to be wrong |
 
-After those, any "Good" part in the [catalog](catalog/) that is not started.
+After those, any "Good" part in the [catalog](catalog/). Most have a draft model but no measurements, so a few caliper sizes with photos help more than a new drawing.
 
 ## Get only what you need
 

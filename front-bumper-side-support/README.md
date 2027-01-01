@@ -2,7 +2,7 @@
 
 Ribbed plastic support behind the corner of the front bumper.
 
-**Status:** not started. No model. Outline estimated from a photo, not measured by hand.
+**Status:** draft 2, resized after the scale of the photos was corrected. Sizes are estimates from photos, about 4 percent either way, and depths and hidden sides are guesses. Not measured with calipers, not printed. There is no print file for this size yet. The files are on the [`dev/drafts` branch](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/front-bumper-side-support).
 
 ## BMW part numbers
 
@@ -18,8 +18,8 @@ Ribbed plastic support behind the corner of the front bumper.
 
 | Size | Value | From |
 |---|---|---|
-| Long edge | about 110 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
-| Overall height | about 110 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
+| Long edge | about 107 mm | estimated from a photo, scaled from the floor tiles, about 4 percent either way |
+| Overall height | about 104 mm | estimated from a photo, scaled from the floor tiles, about 4 percent either way |
 
 Still to measure:
 
@@ -50,5 +50,5 @@ Locates the bumper cover. It is not the crash support, which is metal.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/front-bumper-side-support) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

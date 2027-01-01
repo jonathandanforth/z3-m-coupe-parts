@@ -2,7 +2,7 @@
 
 Long trim along the lower side of the center console. The first two are leather covered.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured, and it needs redrawing: it is cut up wrongly and too shallow. The shape is [console_side_panel.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/console_side_panel.step) in the interior model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 **Seen in the car:** the left one is a leather-covered insert marked ABS+PC. Three posts take its screws from inside the console, and all three are broken on the reference car (C56 to C61 in the [photographed interior list](../catalog/photographed-interior.md)).
 
@@ -53,5 +53,5 @@ A print would be the hard core. The original is covered in leather or imitation 
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/console_side_panel.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

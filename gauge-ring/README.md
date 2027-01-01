@@ -2,7 +2,7 @@
 
 Thin chrome rings. The first goes around a gauge, the second around the shifter.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is [gauge_rings.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/gauge_rings.step) in the interior model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -45,5 +45,5 @@ Chrome finish. Print, then paint or plate.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/gauge_rings.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

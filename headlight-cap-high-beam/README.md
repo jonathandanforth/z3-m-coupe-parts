@@ -2,7 +2,7 @@
 
 Cap over the back of the high beam bulb.
 
-**Status:** not started. No model, not measured.
+**Status:** rough stand-in, not measured. The shape is [headlight-cap-high.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/step/headlight-cap-high.step) in the engine bay model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -45,5 +45,5 @@ Must keep water out. The bulb runs hot.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [rough stand-in](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/step/headlight-cap-high.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

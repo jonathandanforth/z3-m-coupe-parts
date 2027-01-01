@@ -2,7 +2,7 @@
 
 Lid of the engine bay fuse box.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is [fuse-box-lid.stl](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/stl/fuse-box-lid.stl) in the engine bay model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -45,7 +45,7 @@ Must keep water off the fuses. Reuse the original gasket.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/stl/fuse-box-lid.stl) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |
 
 ### Already published elsewhere

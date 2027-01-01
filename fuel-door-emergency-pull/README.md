@@ -2,7 +2,7 @@
 
 Pull that opens the fuel door by hand if the actuator fails.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is in the [car model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) on the `dev/drafts` branch, as `fill_cargo.step: f_fuel_pull`. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -40,5 +40,5 @@ Order from: worked out from the parts diagram, not from a BMW procedure. Confirm
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

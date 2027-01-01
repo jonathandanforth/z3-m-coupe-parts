@@ -2,7 +2,7 @@
 
 Cover over the positive battery terminal.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is in the [car model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) on the `dev/drafts` branch, as `fill_cargo.step: f_battery_terminal_cover`. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -44,7 +44,7 @@ It stops a short circuit. It must cover all bare metal and stay on by itself. Us
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |
 
 ### Already published elsewhere

@@ -2,7 +2,7 @@
 
 Vent behind the rear bumper that lets cabin air out. It has light flaps.
 
-**Status:** not started. No model. Outline estimated from a photo, not measured by hand.
+**Status:** draft 2, resized after the scale of the photos was corrected. Sizes are estimates from photos, about 4 percent either way, and depths and hidden sides are guesses. Not measured with calipers, not printed. There is no print file for this size yet. The files are on the [`dev/drafts` branch](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/cabin-air-outlet).
 
 ## BMW part numbers
 
@@ -17,8 +17,8 @@ Vent behind the rear bumper that lets cabin air out. It has light flaps.
 
 | Size | Value | From |
 |---|---|---|
-| Overall width | about 130 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
-| Overall height | about 120 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
+| Overall width | about 118 mm | estimated from a photo, scaled from the floor tiles, about 4 percent either way |
+| Overall height | about 109 mm | estimated from a photo, scaled from the floor tiles, about 4 percent either way |
 
 Still to measure:
 
@@ -52,5 +52,5 @@ The flaps have to close by themselves, or water and exhaust fumes can get in. Ke
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/cabin-air-outlet) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

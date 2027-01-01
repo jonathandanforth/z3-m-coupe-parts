@@ -2,7 +2,7 @@
 
 BMW accessory mud flaps for the front wheels, sold as a pair. Not in the parts diagrams for this car.
 
-**Status:** not started. No model, not measured.
+**Status:** draft 1, from photos, about 10 mm either way. **Not measured,** not printed, not fitted. Have someone qualified check the design before it is used on the road. The files are on the [`dev/drafts` branch](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/mud-flaps-front).
 
 ## BMW part numbers
 
@@ -60,7 +60,7 @@ The flap sits close to a spinning tire. Check that it is tight and clears the ti
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/mud-flaps-front) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |
 
 Can be bought: the [Echo Tech replica set](https://echo-tech.co/products/replica-mud-guards-for-bmw-z3-models), injection molded, front pair only. It was sold out at $165 on December 25, 2026.

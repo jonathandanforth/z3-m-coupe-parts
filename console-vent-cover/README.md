@@ -2,7 +2,7 @@
 
 Small slotted cover on the side of the center console.
 
-**Status:** not started. No model, not measured.
+**Status:** rough stand-in, not measured, and it needs redrawing: it has the wrong slot pattern. The shape is [console_vent_grille.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/console_vent_grille.step) in the interior model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 **Seen in the car:** in front of the warning chime on the driver side (C10 in the [photographed interior list](../catalog/photographed-interior.md)).
 
@@ -44,5 +44,5 @@ Order from: worked out from the parts diagram, not from a BMW procedure. Confirm
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [rough stand-in](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/console_vent_grille.step) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

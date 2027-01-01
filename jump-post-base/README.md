@@ -2,7 +2,7 @@
 
 Base that holds the jump start terminal.
 
-**Status:** not started. No model, not measured.
+**Status:** draft model, not measured. The shape is [jump-start-base.stl](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/stl/jump-start-base.stl) in the engine bay model on the `dev/drafts` branch. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -44,5 +44,5 @@ Covers a live terminal wired straight to the battery. The print must cover the m
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/engine-bay/cad/stl/jump-start-base.stl) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |

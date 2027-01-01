@@ -2,7 +2,7 @@
 
 Molded tray that holds the car's tools.
 
-**Status:** not started. No model, not measured.
+**Status:** draft 3 for the M Coupe's own tray, about 1 to 2 cm by photos. Not measured with calipers, not printed. There is no print file yet. The files are on the [`dev/drafts` branch](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/tool-tray).
 
 ## BMW part numbers
 
@@ -45,5 +45,5 @@ A printed tray could be redrawn around the tools you own.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/tool-tray) | on `dev/drafts` | none yet |
 | Alternative | none yet | | |
