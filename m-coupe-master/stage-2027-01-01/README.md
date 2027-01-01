@@ -1,6 +1,6 @@
 # Master model, stage of 1 January 2027: open tailgate, cargo area, rear corner, door opening
 
-**Status:** in progress, **modeled from photos and scans, not printed and not test fitted.** 105 parts. STEP files follow with the finished stage.
+**Status:** in progress, **modeled from photos and scans, not printed and not test fitted.** 100 parts. STEP files follow with the finished stage.
 
 Stock parts in `stl/`, car coordinates in mm (zero on the ground under the front axle, +Y rearward, +Z up, +X the car's left). `parts.csv` lists them.
 

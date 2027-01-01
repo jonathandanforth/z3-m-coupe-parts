@@ -2,7 +2,7 @@
 
 58 parts of the left door behind its trim: inner steel, hinges, check strap, latch, window lifter, wiring and moisture barrier. The right door is its mirror image.
 
-**Status:** draft 2.0, **not measured.** Do not print this to fit a car without checking the sizes first. Reference only. Do not make hinges, latch, striker, check strap, beam or airbag mounts from it for a car.
+**Status:** draft 2.1, **not measured.** Do not print this to fit a car without checking the sizes first. Reference only. Do not make hinges, latch, striker, check strap, beam or airbag mounts from it for a car.
 
 Axes are the [car model](../m-coupe-master/)'s: millimeters, zero on the ground at the centerline under the front axle, +Y to the rear, +Z up, +X to the car's left. Every file is already in its place on the car.
 

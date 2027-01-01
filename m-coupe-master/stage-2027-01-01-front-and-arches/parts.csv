@@ -46,7 +46,6 @@ f_hinge_plate_pins,"Hood hinge, pins on the plate",Steel,,0.06
 f_hood_ground_strap,Hood ground strap,Copper,braided wire from the hood to the body by the left hinge,0.21
 f_hood_ground_strap_nut,Hood ground strap nut,Steel,M6 per BMW,0.03
 f_hood_labels,"Hood labels, right side",Vinyl,"emission label in the middle pocket and the small label on the rib, as on a raised hood of a like US car",0.43
-f_hood_mat,Hood insulation mat,Foam,molded mat with a pressed edge and the raised round field in its middle,10.31
 f_hood_mat_clips,Hood insulation push buttons (13),Nylon,"30 mm head, 13 mm stem per BMW; places read off a raised hood seen from below",0.93
 f_hood_plugs,"Hood, plugs in the inner panel (6)",Nylon,"four slotted plugs and two flat caps, seen on a raised hood",0.24
 f_hood_side_seal,Hood side seal,EPDM,"410 mm strip along the rear part of the hood side, per BMW; section approximate",0.63
@@ -58,5 +57,4 @@ f_strut_end_rod,"Hood gas strut, lower ball socket",Nylon,,0.12
 f_strut_end_tube,"Hood gas strut, upper ball socket",Nylon,,0.12
 f_strut_rod,"Hood gas strut, rod",Steel,,0.17
 f_strut_tube,"Hood gas strut, tube",Steel,"770 N per BMW; tube on the hood end, as in the photo",0.32
-f_washer_nozzle,Windshield washer nozzle,ABS,"two on the hood, places read off the photo",0.03
 f_wheel_house_outer,"Rear wheel housing, outer half",Steel,"closes the space between the inner housing and the lip of the wheel opening; follows both, undercoated",0.1

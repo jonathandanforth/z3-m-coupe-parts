@@ -1,6 +1,6 @@
 # Master model, stage of 1 January 2027: hood, fender sides and wheel arches from photos
 
-**Status:** in progress, **modeled from photos, not printed and not test fitted.** 61 parts. STEP files follow with the finished stage.
+**Status:** in progress, **modeled from photos, not printed and not test fitted.** 59 parts. STEP files follow with the finished stage.
 
 Stock parts in `stl/`, car coordinates in mm (zero on the ground under the front axle, +Y rearward, +Z up, +X the car's left). `parts.csv` lists them. They replace the parts of the same name in earlier stages.
 

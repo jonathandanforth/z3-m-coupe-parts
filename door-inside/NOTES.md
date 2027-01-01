@@ -15,6 +15,17 @@ Left door; the right one is its mirror image. Axes as in the master car.
 - Most marks agree within 5 pixels; Y and Z of the main steel about 1 cm. Depth (X) is weaker, give or take 8 mm: see draft 1.4.
 - Reference model only. Don't make hinges, latch, striker, check strap, beam or airbag mounts from it for a car.
 
+## New in draft 2.1: hinge line moved outward, door opens to 68 degrees
+- Lower pin X 769, Y 851.5 at Z 441 (was 755, 846). Measured on the close-up of the bare lower hinge: camera fitted again to plate, studs and nuts, then the 17 mm bore put on the height where the leaf's edge meets the barrel. Six runs with different assumptions give X 767 to 773, Y 848 to 853, and two chords of the bore agree within 0.5 mm, as a true circle must. Scripts: source/bar.py, bar2.py, bar3.py.
+- Both photos of a yellow M Coupe with its door open (0428, 0459) agree: the old place would show the knuckle where the photos show a flat tongue.
+- Upper pin X 759.5, Y 851.5 at Z 680. NOT measured: its barrel is hidden in every photo. It is the furthest out that clears the steel seat at X 769. So the hinge line leans 9.5 mm inward over 239 mm, 2.3 degrees. The photos hint at a lean in this direction of about 1 degree. The door's rear end rises about 35 mm when open.
+- Axis for the swing: through (769, 851.5, 441), direction (-0.03972, 0, 0.99921). The strap turns about a parallel line through 724, 879, 625.
+- The line (747, 870) suggested by the car model model does not fit: on the close-up it misses the bore by 12 pixels at best, whatever height or bore size is tried, and it would put the pin 4 mm from the nut line, where the photo shows about 22 mm.
+- Construction corrected: the door's barrel (Z 428 to 454, upper 667 to 692) STANDS ON one knuckle of the post half (Z 409 to 427, upper 647 to 666). It was a fork around the barrel. Bushes in the bore added; pin 12 mm assumed.
+- Lower plate shifted 1 to 3 mm rearward relative to its nuts, as the close-up shows.
+- Wiring connector 28 mm wide, X 743.4 to 771: clears the car model's newest post and the swinging door.
+- Checked with source/sw21.py against side_panel, hood and gill of stage-2027-01-01-doors-and-gill-flank: no contact from 2 to 68 degrees, 11 mm or more to the fender when open. Shut, skin to side panel reads 1.0 mm at its closest: that is this folder's older skin.
+
 ## New in draft 2.0: door steel 1.5 percent longer, as agreed with the car model and the interior
 - LOAD THE WHOLE SET AS IT IS. No offsets on top: the car model's places of 2027-01-01 are in these files.
 - Why: the steel between the skin's lower corners came out 1008 mm long, the car's skin is 1023 mm. At the front the owner's scan confirms the old place, so the door is stretched, not shifted.
@@ -27,6 +38,7 @@ Left door; the right one is its mirror image. Axes as in the master car.
 - Side airbag's lead follows the steel's lower edge of the opening.
 - Checked with source/check20.py and sw2.py: opens 0 to 67 degrees. Left over: striker in the latch 0.48 cc when shut (X 676 to 715, Y 1895 to 1901, Z 564 to 582), rubber boot against the steel 0.09 cc. Against car model parts: post hinge half 6.35 cc in its hinge post, door seal squeezed 10.2 cc.
 - OPEN: 25 mm doubt in depth at the latch end; gap between pull handle nut (1286.5/673.6) and the handle's lug; height of the handle frame.
+- Car model only, 2027-01-01: the latch has a slot where the striker enters; panel, insulation, sealant and shell are cut clear of the latch, hinge post and new window seal. Fitted files: m-coupe-master/stage-2027-01-01-doors-and-gill-flank/stl/. Start the next draft from these.
 - The next change of fender or skin needs a new swing check and a new folded edge.
 
 ## New in draft 1.9: checked against the door cards of interior draft 12
