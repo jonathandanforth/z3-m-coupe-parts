@@ -150,7 +150,7 @@ This is the reverse of the removal order in the [BMW repair instructions](https:
 | [Dash air duct set](../dash-air-ducts/) | 51458398109 | 1 | Possible | Not started |
 | [Evaporator cover](../evaporator-cover/) | 64111376851 | 1 | Possible | Not started |
 | [Heater blower housing](../blower-housing/) | 64111370934 | 1 | Possible | Not started |
-| [Heater control lever](../heater-control-lever/) | none found | to be confirmed | Good | Draft 1, sizes estimated |
+| [Heater control lever](../heater-control-lever/) | none found | to be confirmed | Good | Draft 2.1, outline scanned, rest estimated |
 
 ### Center console
 
