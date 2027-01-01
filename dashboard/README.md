@@ -10,6 +10,8 @@ The dashboard as 150 parts, front, back and behind: covers, vents, ducts, gauges
 
 Axes are the [car model](../m-coupe-master/)'s: millimeters, zero on the ground at the centerline under the front axle, +Y to the rear, +Z up, +X to the car's left. Every file is already in its place on the car.
 
+A cleaner version is growing in [draft-8](draft-8/). Its skin is done.
+
 ## Files
 
 - `parts.csv`: every part, with side, color, material, source and whether it is detailed or approximate

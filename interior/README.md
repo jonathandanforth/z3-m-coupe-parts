@@ -9,6 +9,8 @@ The cabin as 349 parts: console, seats, door trim, steering wheel, pedals, carpe
 
 Axes are the [car model](../m-coupe-master/)'s: millimeters, zero on the ground at the centerline under the front axle, +Y to the rear, +Z up, +X to the car's left. Every file is already in its place on the car.
 
+A new center console, measured from one taken out of the car, is growing in [draft-13](draft-13/). Use it instead of the console parts here.
+
 ## Files
 
 - `parts.csv`: every part, with side, color, material, source and whether it is detailed or approximate
