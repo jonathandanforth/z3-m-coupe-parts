@@ -1,6 +1,6 @@
 # Dashboard draft 8: Steel behind and under the dash
 
-72 parts in `stl/`, 71 of them also in `step/`. Shared car axes: mm, zero on the ground, centerline, under the front axle; +Y rearward, +Z up, +X the car's left.
+72 parts in `stl/`, 70 of them also in `step/`. Shared car axes: mm, zero on the ground, centerline, under the front axle; +Y rearward, +Z up, +X the car's left.
 
 `parts.csv` lists every part with its title, the id in the catalog of photographed parts, how it is held, how sure its place is, color and size.
 
