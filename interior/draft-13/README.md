@@ -1,12 +1,17 @@
-# Center console, draft 13.7
+# Center console, draft 13.8
 
-The center console, drawn from one taken out of the car. `parts.csv` lists 238 parts: the console with its gauges, switches, plugs, 62 wires, screws, handbrake and shifter, and the neighbors that were fitted to it. **The STL and STEP files are in [interior/cad](../cad/)**, with the same names.
+The center console, drawn from one taken out of the car. `parts.csv` lists 242 parts: the console with its gauges, switches, plugs, 62 wires, screws, handbrake and shifter, and the neighbors that were fitted to it. **The STL and STEP files are in [interior/cad](../cad/)**, with the same names.
 
 **For show only, never print or use a copy:** the pedals, handbrake, shifter, steering and lock parts.
 
 **Status:** **not printed and not tested for strength.** Most outlines are measured to 1 to 2 mm in photos of a console taken out of the car. Do not print a part to fit a car without checking its row in `parts.csv` first.
 
 The owner's photos and scans of 31 December 2026 were matched with cameras, then every outline was drawn with true lines and arcs and laid back over the photos. At the end the whole model was laid over all nine photos and corrected.
+
+## What changed in 13.8
+
+- The seat's backrest runs down behind the cushion and closes there with a rounded edge; before it ended in a ragged cut. That lower end is hidden in every photo, so it is estimated. Its lowest seam, the rear panel's edge and the release cable follow.
+- Smaller STEP files of the door parts, now also one of the lower door panel.
 
 ## What changed in 13.7
 
