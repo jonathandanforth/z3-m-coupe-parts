@@ -184,7 +184,7 @@ This is the reverse of the removal order in the [BMW repair instructions](https:
 | [Door coin box](../door-coin-box/) | 51418397813 | 1 | Good | Rough stand-in, not measured |
 | [Door molding](../door-molding/) | 51418398737, 51418398738 +4 more | 1 per side | Possible | Draft model, not measured |
 | [Door covering](../door-covering/) | 51418407767, 51418407768 | 1 per side | Good | Not started |
-| [Door screw cover](../door-screw-cover/) | 51411903734, 51418398921 | to be confirmed | Good | Not started |
+| [Door screw cover](../door-screw-cover/) | 51411903734, 51418398921 | to be confirmed | Good | Draft model, not measured |
 | [Door trim bush](../door-bush/) | 51418144139 | 2 | Good | Rough stand-in, not measured |
 | [Inner sill strip](../sill-inner-strip/) | 51478399867, 51478399868 | 2 | Possible | Draft model, not measured |
 | [Outer sill cover](../sill-outer-cover/) | 51472493807, 51472493808 +2 more | 1 per side | Possible | Draft model, not measured |
