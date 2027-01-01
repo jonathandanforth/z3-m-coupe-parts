@@ -8,7 +8,9 @@ Axes in mm: zero on the ground at the centerline under the front axle, +Y rearwa
 
 ## What changed in 4.6.7
 
-**The firewall is redrawn as one clean sheet, and the steering column now has its hole where the column really runs.** 22 parts changed: the firewall, 13 clips and plug holders, the sound mat, four seals, pads and trims on its edge, the strut in front of it, the control loom and the cable of the heater valve (`changed-in-4.6.7.csv`). Picture: `pictures/firewall-4.6.6-to-4.6.7.png`.
+**The firewall is redrawn as one clean sheet, and the steering column now has its hole where the column really runs.** 22 parts changed: the firewall, 13 clips and plug holders, the sound mat, four seals, pads and trims on its edge, the strut in front of it, the control loom and the cable of the heater valve. Above 4.6.6, below 4.6.7:
+
+![Firewall before and after](images/firewall-before-after.jpg)
 
 What was wrong: the column's hole had only been placed by eye. No scan and no photo shows that spot. The stretch of draft 4.6 then moved it up by about 15 mm and made it oval, like all the other round holes in the sheet. The interior's older column had been turned onto this hole, so the two seemed to agree. The sheet also had ragged cuts where clips and the cowl cover ran into it.
 
