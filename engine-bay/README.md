@@ -33,7 +33,7 @@ Axes are the [car model](../m-coupe-master/)'s: millimeters, zero on the ground 
 - Exhaust ports, flanges and studs: about 1 mm, from photos of bare heads and of the manifolds. Manifold tubes: 1 to 2 mm. How far the front outlet stands from the block: about 8 mm either way. Wall thicknesses are estimates.
 - Cylinder head: bolt places and deck about 1 mm, its sides and top about 2 mm. Valve cover: 2 to 3 mm. Both from photos of bare parts with matched cameras. Water passages and the inside of the valve cover are estimates.
 - Inner fenders and front panel: about 4 mm on the left, from two photos with the fender off. The right side is the left one mirrored, without a photo. Sheet thickness is drawn as 3 mm, an estimate.
-- The whole engine seems to stand about 12 mm too low and 10 mm too far forward in the car. Not corrected yet.
+- Where the whole engine sits in the car is open: photos from above put it about 12 mm higher and 10 mm further back than here, a photo from below disagrees. It was checked again and not moved. The gap between fan blades and shroud would settle it.
 - No photo or scan shows the back of the engine, the undersides of the intake and engine covers, or the inside of the relay box. They come from BMW's parts drawings and what they mount to.
 - Nothing has been printed or strength tested.
 

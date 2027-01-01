@@ -70,7 +70,8 @@ Checked: none of the changed parts runs into another, apart from threads, press 
 
 **Found, not changed:**
 
-- **The whole engine seems to stand about 12 mm too low and 10 mm too far forward in the car,** and to be rolled 1 to 2 degrees too little. `source/engine-place-in-car.txt` has the numbers. Moving it touches most of the engine bay, so it waits for its own plan.
+- **Place of the engine in the car: checked again after 4.6.4, evidence mixed, not moved.** The valve cover lies about 12 mm too low and 10 mm too far forward in four photos, and the oil pan seen from below points the same way. The crankshaft pulley in that same photo points the other way, and after such a move the fan would touch its shroud. Settles it: the gap between fan blades and shroud at the top and at one side, or a scan from below. Numbers: `source/engine-place-in-car.txt`.
+- BMW gives the head 140 mm in height; here it is 138.6.
 - The deck of the head ends 4 to 5 mm behind block and gasket.
 - The fuel damper and a fuel line press up to 8 mm into the top of two intake tubes.
 - The engine's heater hose still touches the heater valve and one cable clip (0.3 cm3 each), as in 4.6.2.
