@@ -28,3 +28,23 @@ def surf(G,nu,nv,say=True):
     ku=nu if np.ndim(nu) else knots(nu); kv=nv if np.ndim(nv) else knots(nv); c=fit(G,ku,kv); n,m=np.asarray(G).shape[:2]; E=np.linalg.norm(ev(c,ku,kv,np.linspace(0,1,n),np.linspace(0,1,m))-G,axis=2)
     if say: print('  fit: mean',E.mean().round(3),'max',E.max().round(2),'at',np.asarray(G)[np.unravel_index(E.argmax(),E.shape)].round().tolist(),c.shape,flush=True)
     return face(c,ku,kv)
+def smoothgrid(A,du=3,dv=5):      # denser grid on the cubic surface through the given points
+    from scipy.interpolate import CubicSpline as CS
+    A=np.asarray(A,float); n,m=A.shape[:2]; f=lambda L:np.r_[0,np.cumsum(np.maximum(L,1e-3))]/np.maximum(L,1e-3).sum()
+    u=f(np.linalg.norm(np.diff(A,axis=0),axis=2).mean(1)); v=f(np.linalg.norm(np.diff(A,axis=1),axis=2).mean(0)); x=lambda t,k:np.interp(np.arange((len(t)-1)*k+1)/k,np.arange(len(t)),t)
+    U,V=x(u,du),x(v,dv); q=CS(u,A.reshape(n,-1))(U).reshape(len(U),m,3); return CS(v,q.transpose(1,0,2).reshape(m,-1))(V).reshape(len(V),len(U),3).transpose(1,0,2),n,m
+def smoothsolid(A,B,rev_=False):
+    """closed solid between two point grids: one smooth face on each, straight sides. Falls back to flat facets if it does not close."""
+    from build123d import Solid,Shell
+    import sill
+    try:
+        f=[]; 
+        for G in(A,B):
+            g,n,m=smoothgrid(G); f.append(surf(g,max(4,n-1),max(3,(m-1)*2)))
+        S=list(f)
+        for e in f[0].edges():
+            k=min(f[1].edges(),key=lambda q:min((q@0-e@0).length+(q@1-e@1).length,(q@0-e@1).length+(q@1-e@0).length)+((q@.5)-(e@.5)).length); S.append(Face.make_surface_from_curves(e,k if (k@0-e@0).length<(k@0-e@1).length else k.reversed()))
+        s=Solid(Shell(S)); s=s if s.volume>0 else -s; v=s.is_valid; v=v if isinstance(v,bool) else v(); w=abs(sill._grid0(A,B).volume); print('  smooth solid',v,round(s.volume/1e3,1),'facets',round(w/1e3,1),flush=True)
+        if v and abs(s.volume-w)<.12*w: return s
+    except Exception as x: print('  smooth failed',type(x).__name__,str(x)[:120],flush=True)
+    return sill._grid0(A,B,rev_)

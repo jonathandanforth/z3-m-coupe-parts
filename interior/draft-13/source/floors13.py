@@ -52,7 +52,7 @@ if __name__=='__main__':
         SL=[(147.5,196.5,1301,1770,150,215),(564.4,612.4,1295.8,1770,150,215),(166,178,1748,1766,150,215)]      # slots for the seat rails and their feet
         SL+=[(645.4,660,1955,2110,425,640)]
         cut=[bx(*((-b[1],-b[0],*b[2:]) if r else b)) for b in SL]
-        if not r: cut+=[bx(232,294,729,769,150,262),foot_rest_hole()]       # gas pedal hinge, foot rest
+        if not r: cut+=[bx(269,335,738,780,150,262),foot_rest_hole()]       # gas pedal hinge, foot rest
         def sub(q,k):
             L=sorted((q-k).solids(),key=lambda x:-x.volume); return L[0]
         for k in cut: s=sub(s,k)

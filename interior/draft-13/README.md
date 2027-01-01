@@ -1,12 +1,17 @@
-# Center console, draft 13.1
+# Center console, draft 13.2
 
-The center console, drawn from one taken out of the car. `parts.csv` lists 199 parts: the console with its gauges, switches, plugs, 62 wires, screws, handbrake and shifter, and the neighbors that were fitted to it. **The STL and STEP files are in [interior/cad](../cad/)**, with the same names.
+The center console, drawn from one taken out of the car. `parts.csv` lists 207 parts: the console with its gauges, switches, plugs, 62 wires, screws, handbrake and shifter, and the neighbors that were fitted to it. **The STL and STEP files are in [interior/cad](../cad/)**, with the same names.
 
-**For show only, never print or use a copy:** the handbrake, shifter, steering and lock parts.
+**For show only, never print or use a copy:** the pedals, handbrake, shifter, steering and lock parts.
 
 **Status:** **not printed and not tested for strength.** Most outlines are measured to 1 to 2 mm in photos of a console taken out of the car. Do not print a part to fit a car without checking its row in `parts.csv` first.
 
 The owner's photos and scans of 31 December 2026 were matched with cameras, then every outline was drawn with true lines and arcs and laid back over the photos. At the end the whole model was laid over all nine photos and corrected.
+
+## What changed in 13.2
+
+- Gas pedal with its hinge, stop and lever, both floor mats and the footwell net were traced again. The cameras used for 13.1 were wrong: the front ends of the mats were 2 to 4 cm off. Now about 10 mm, the pedal's foot 10 to 15 mm.
+- One clean opening for the steering column in the knee panel; seat side covers smooth instead of faceted.
 
 ## What changed in 13.1
 

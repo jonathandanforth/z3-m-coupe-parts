@@ -1,4 +1,4 @@
-"""Floor mats of draft 13.2 as smooth surfaces. Outlines from two photos with matched cameras (b02 driver, b17 passenger; points traced on the edge tape, 5 to 10 mm);
+"""Floor mats of draft 13.2 as smooth surfaces. Outlines from two photos with matched cameras (b02t driver, solved again on the pedals, foot rest and mat edges of the car's own scan, b17t passenger, solved again on the console alone; points traced on the edge tape, 5 to 10 mm);
 rear edge, outer side and lock of the driver's mat from the car's own scan. Mat 5 mm thick, edge tape 8.5 mm wide, both cut square to the surface."""
 import sys,os,time; sys.path.insert(0,'work/w/build')
 import numpy as np,trimesh,bspl
@@ -7,9 +7,9 @@ from carpet13 import rp
 from scipy.ndimage import gaussian_filter,maximum_filter
 from scipy.interpolate import RectBivariateSpline as RB
 ok=lambda q:q.is_valid if isinstance(q.is_valid,bool) else q.is_valid(); D='work/w/c13/new/'; AL='work/w/c13/all/'
-MD=([(313,629),(506,629),(508,705),(517,751.5),(598,754),(630.7,757),(630.7,1214.8),(313,1214.8),(298.5,1012),(267,1000),(251,791),(341,791),(339,760)],
-    [14,18,60,14,60,16,47,47,13,12,16,20,60])
-MP=([(-190,650.5),(-192,735),(-245,860),(-258,975),(-226,1078),(-216,1242),(-551,1242),(-566,1229),(-630.7,1205),(-630.7,745),(-612,646.5)],[47,120,120,120,250,47,9,9,14,200,24])
+MD=([(315,602.5),(526,602.5),(521.5,700),(526.5,738),(630.7,763.5),(630.7,1214.8),(283,1214.8),(266.5,1034),(237.5,1014),(231.5,776.5),(336,776.5),(334,668)],
+    [14,18,60,14,14,47,47,12,12,16,14,60])
+MP=([(-213,616),(-217,664),(-267,790),(-276,930),(-236,1072),(-224,1254),(-553,1254),(-568,1242),(-630.7,1217),(-630.7,715),(-612,616)],[30,90,150,160,200,47,9,9,14,200,24])
 def carpet_top(r):
     f=D+'floor_carpet'+('_right' if r else '')+'.stl'; ms=[trimesh.load(f),trimesh.load(AL+'tunnel_carpet.stl')]; h=4.; sx=-1 if r else 1
     X=np.arange(150 if r else 226,656,h); Y=np.arange(596,1276,h); g=np.array([(sx*x,y) for x in X for y in Y]); Z=np.full(len(g),-1e3)
@@ -73,10 +73,10 @@ def save(n,S):
     c=S[0] if len(S)==1 else Compound(S); export_step(c,D+n+'.step',write_pcurves=False); m=fmesh(c,.05,.45); m.export(D+n+'.stl'); print(n,[ok(q) for q in S],len(c.faces()),'faces',round(m.volume/1e3,1),'cm3 closed',m.is_watertight,len(m.faces),os.path.getsize(D+n+'.step')//1000,'kB',flush=True)
 if __name__=='__main__':
     r=int(sys.argv[1]); t0=time.time(); s=Srf(r); tg='_right' if r else ''; pts,rad=(MP if r else MD); P=dens(rp(pts,rad)); print(len(P),round(time.time()-t0,1))
-    x0,x1=(-646,-160) if r else (240,646); f=s.face(.5,x0,x1,604,1256); print('surface',round(time.time()-t0,1),flush=True)
+    x0,x1=(-646,-160) if r else (226,646); f=s.face(.5,x0,x1,604,1256); print('surface',round(time.time()-t0,1),flush=True)
     Q=inset(s,P,8.6); wi=loop(Q,.15); c=Wire([Edge.make_circle(13.2,Plane((589.6*s.sx,1176,0)))]); hz=lambda x,y:float(s.z(x,y))
     a=trim(f,wi); a=sorted((a-prism(c)).faces(),key=lambda q:-q.area)[0]; m=thick(a,5.); print('mat',ok(m),round(time.time()-t0,1),flush=True); save('floor_mat'+tg,[m])
     b=tape(s,P); print('tape',ok(b),len(b.faces()),round(time.time()-t0,1),flush=True); save('floor_mat_binding'+tg,[b])
     if not r:
-        h=rp([(288,829),(495.5,813),(510,955.5),(308,977.5)],[11]*4).faces()[0].outer_wire(); f2=s.face(5.7,270,530,795,997); q=thick(trim(f2,h),2.3); save('floor_mat_heel_pad',[q])
+        h=rp([(254,806),(499.5,799),(512.5,977.5),(275.5,988.5)],[11]*4).faces()[0].outer_wire(); f2=s.face(5.7,240,530,785,1003); q=thick(trim(f2,h),2.3); save('floor_mat_heel_pad',[q])
     np.savez(f'work/w/c13/mat{r}.npz',P=P,Q=Q,z=s.p(*P.T))
