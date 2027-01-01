@@ -4,7 +4,7 @@ from base import *
 import numpy as np, math, pickle, time
 T0=time.time()
 def say(*a): print(f'[{time.time()-T0:5.1f}]',*a,flush=True)
-PD,PP=[list(map(float,pickle.load(open('work/w/c13/fair.pkl','rb'))[s,6])) for s in(1,-1)] if __import__('os').path.exists('work/w/c13/fair.pkl') else (None,None)
+PD,PP=[[28.801929800639716, 1.7958868052051329, -48.39702988267585, -13.964244140902336, 69.75177449616962, -25.11708814477725, 88.94729392001828], [2.1910687578638206, 18.208029889941994, -11.23120258149818, -47.67273673900664, 66.45625431880364, -29.78003293826774, 90.46890087806769]]      # side walls: fitted curves, driver and passenger
 def sm(t): t=np.clip(t,0,1); return t*t*t*(10-15*t+6*t*t)
 twist=lambda y:-.02+.245*sm((1165-np.asarray(y,float))/215)
 tuck=lambda y:7.0e-4*np.clip(np.asarray(y,float)-1870,0,None)**2      # the last 10 cm draw in a little, photo from above

@@ -32,7 +32,7 @@ def ringscrews():
     for x,y in RSC:
         h=co(1.55,3.1,2.36,3.76)+Pos(0,0,3.76-7.4)*Sphere(8.02)&cy(3.1,2.3,5.); h=one(h); h=one(h-cross(3.2,4.3,1.6,.8)); s=[q.moved(Location((0,0,2.37))) for q in thread(1.45,8.6,1.1,2.)]; put('shift_ring_screws',CAR*Pos(x,y,0)*one(h+s))
 def bolsterscrews():
-    for o,d,z in(((120.4,1100.1,641.1),(.911,.418,-.01),115.8),((100.9,1198.4,490.3),(.99,.14,.02),89.7),((83.4,1391.4,458.8),(.998,.06,.02),76.5),((-126.8,1111.1,641.),(-.911,.418,.0),-122.1),((-105.5,1206.2,490.3),(-.983,.18,.02),-93.4),((-85.3,1391.3,458.8),(-.997,.07,.02),-78.1)):
+    for o,d,z in(((120.4,1100.1,641.1),(.911,.418,-.01),115.8),((100.9,1198.4,490.3),(.99,.14,.02),87.5),((83.4,1391.4,458.8),(.998,.06,.02),76.5),((-126.8,1111.1,641.),(-.911,.418,.0),-122.1),((-105.5,1206.2,490.3),(-.983,.18,.02),-93.4),((-85.3,1391.3,458.8),(-.997,.07,.02),-78.1)):
         d=np.array(d); d/=np.linalg.norm(d); o=np.array(o); k=(z-o[0])/d[0]; s=o+d*k; gap=-k; put('bolster_screws',along(s-d*.15,-d)*flange(2.1,gap+11.))
 def footscrews():
     for o,d,r,L,R in(((171.8,1007.2,594.4),(.911,.38,-.17),2.4,20.,6.2),((183.,902.1,514.3),(.94,.26,-.21),2.4,18.,6.2),((-179.5,1030.2,595.3),(-.85,.51,-.13),2.4,20.,6.2),((-202.7,935.4,518.4),(-.93,.3,-.21),2.4,18.,6.2)): d=np.array(d); d/=np.linalg.norm(d); put('footwell_screws',along(np.array(o)+d*.02,d)*flange(r,L,R,4.,3.,1.2,4.8,p=1.8))
@@ -55,23 +55,23 @@ def rearbracket():      # gray collar under the rear opening: two side walls wit
     import trimesh; m=trimesh.load('work/w/c13/out/console_shell.stl')
     def under(x,y):       # underside of the console above a point
         z=[q[2] for q in m.ray.intersects_location([[x,y,470.]],[[0,0,1.]])[0]]; return min(z) if z else None
-    YW,T=1942.4,1.5; low=lambda y:467.+(y-1913.)*.55; ext=lambda P,v:Solid.extrude(Face(Wire.make_polygon([Vector(*map(float,p)) for p in P],close=True)),Vector(*v)); L=[]
+    YW,T=1944.3,1.5; low=lambda y:467.+(y-1913.)*.55; ext=lambda P,v:Solid.extrude(Face(Wire.make_polygon([Vector(*map(float,p)) for p in P],close=True)),Vector(*v)); L=[]
     for xi,s in((-41.2,-1),(48.2,1)):          # xi: inner edge of the ledge
         xo=xi+s*6.4; ys=(1911.5,YW+T); top=[min(u for u in(under(xo-s*.3,y),under(xo-s*1.8,y)) if u)-.35 for y in ys]
         L.append(ext([(xo,ys[0],low(ys[0])),(xo,ys[1],low(ys[1])),(xo,ys[1],top[1]),(xo,ys[0],top[0])],(-s*T,0,0))); L.append(ext([(xi,ys[0],low(ys[0])),(xi,ys[1],low(ys[1])),(xi,ys[1],low(ys[1])+T),(xi,ys[0],low(ys[0])+T)],(s*6.,0,0)))
     x0,x1=-47.6,54.6; zt=min(under(x,y) for x in np.linspace(x0+.5,x1-.5,9) for y in(YW+.2,YW+T-.2))-.35; z0=low(YW)
-    w=ext([(x0,YW,z0),(-31.5,YW,z0),(-22.,YW,494.5),(26.3,YW,494.5),(36.3,YW,z0),(x1,YW,z0),(x1,YW,zt),(x0,YW,zt)],(0,T,0)); b=one([w]+L); H=[(-37.3,500.6),(43.9,498.4)]
-    b=one(b-[Plane(origin=(x,YW-5,z),x_dir=(1,0,0),z_dir=(0,1,0)).location*cy(r,0,20) for x,z,r in[(*h,3.3) for h in H]+[(-30.3,500.5,1.7)]]); say('bracket top',round(zt,1),b.is_valid); put('rear_bracket',b)
-    for x,z in H:
-        q=Plane(origin=(x,YW-.03,z),x_dir=(1,0,0),z_dir=(0,-1,0)).location; put('rear_bracket_washers',q*one(cy(5.6,0,1.)-cy(3.2,-1,3)),q*one(one(cy(4.9,1.02,2.5)-cy(3.2,0,4))-Pos(4,0,1.8)*Rot(28,0,0)*Box(4,.5,6)))
-        h=cy(5.,2.53,6.4); h=fil(h,[e for e in h.edges() if abs(e.center().Z-6.4)<.01],1.8); h=one(h-cross(5.,6.4,2.6,1.2)); put('rear_bracket_screws',q*one([h,cy(2.55,-13.,2.6)]+[one(co(2.5,3.,k,k+.45)+co(3.,2.5,k+.45,k+.9)) for k in np.arange(-12.6,-.4,1.)]))
+    w=ext([(x0,YW,z0),(-31.5,YW,z0),(-22.,YW,494.5),(26.3,YW,494.5),(36.3,YW,z0),(x1,YW,z0),(x1,YW,zt),(x0,YW,zt)],(0,T,0)); b=one([w]+L); H=[(-36.9,500.5),(44.3,500.)]
+    b=one(b-[Plane(origin=(x,YW-5,z),x_dir=(1,0,0),z_dir=(0,1,0)).location*cy(r,0,20) for x,z,r in[(*h,3.9) for h in H]+[(-30.3,500.5,1.7)]]); say('bracket top',round(zt,1),b.is_valid); put('rear_bracket',b)
+    for x,z in H:       # threaded ends with a plain tip point forward through the wall; their heads behind it are hidden and estimated
+        q=Plane(origin=(x,YW,z),x_dir=(1,0,0),z_dir=(0,-1,0)).location; put('rear_bracket_screws',q*one([cy(3.1,-2.,5.2),cy(2.5,5.,7.9),co(2.5,2.1,7.9,8.3),cy(7.,-T-2.6,-T-.03),one(cy(5.,-T-6.,-T-2.5)-cross(4.6,-T-6.,-2.4,1.1)) if 0 else cy(5.,-T-6.,-T-2.5)]+[one(co(3.,3.7,k,k+.5)+co(3.7,3.,k+.5,k+1.)) for k in np.arange(-1.2,4.2,1.)]))
 def prism(P,v): return Solid.extrude(Face(Wire.make_polygon([Vector(*map(float,p)) for p in P],close=True)),Vector(*map(float,v)))
 def wallz(m,y,z,s=-1,x0=-45.):      # inside face of a tray wall at one point
     h=np.array(m.ray.intersects_location([[x0,y,z]],[[s,0,0]])[0]).reshape(-1,3); return float(h[np.argmin(abs(h[:,0]-x0)),0])
 def small():
     import trimesh; m=trimesh.load('work/w/c13/out/console_shell.stl')
     # blue-gray felt in the tray: one strip on the floor along the driver's wall, one on the floor and up the passenger's wall (edges from IMG_0985, surfaces from the console). The torn front ends are drawn whole
-    Z=421.52; w1=min(wallz(m,y,Z+.5,1,-20) for y in(1603,1640,1679)); put('tray_felt',prism([(w1-.25,1601.6,Z),(w1-.25,1680.5,Z),(-24.,1680.5,Z),(-23.7,1601.6,Z)],(0,0,.9)))
+    Z=421.52; w1=min(wallz(m,y,Z+.5,1,-20) for y in(1603,1640,1679)); G=prism([(w1-.6,1601.6,Z),(w1-.6,1680.5,Z),(-24.,1680.5,Z),(-23.7,1601.6,Z)],(0,0,.9)); g_=lambda y,z:wallz(m,y,z,1,-30.)
+    B=[(g_(y,Z+1)-.22,y) for y in(1601.6,1682.)]; U=[(g_(y,470.)-.22,y) for y in(1601.6,1684.)]; say('felt wall, driver',B,U); q=Solid.loft([Wire.make_polygon([Vector(b[0]-o,b[1],Z),Vector(u[0]-o,u[1],470.),Vector(u[0]-o-.9,u[1],470.),Vector(b[0]-o-.9,b[1],Z)],close=True) for b,u,o in zip(B,U,(0,0))],True); put('tray_felt',one([q,G]))
     Y0,Y1=1603.,1666.2; f=lambda y,z:wallz(m,y,z); zt=470.; L=[]
     B=[(f(y,Z+1)+.22,y) for y in(Y0,Y1)]; U=[(f(y,zt)+.22,y) for y in(Y0,Y1)]; say('felt wall',B,U,[round(f(1635,z),2) for z in(423,435,450,465,470)])
     def sheet(o): return [Wire.make_polygon([Vector(b[0]+o,b[1],Z),Vector(u[0]+o,u[1],zt),Vector(u[0]+o+.9,u[1],zt),Vector(b[0]+o+.9,b[1],Z)],close=True) for b,u in zip(B,U)]
@@ -86,7 +86,7 @@ def small():
     o=np.array([166.,983.9,515.0]); n=np.array([-.95,-.24,.21]); n/=np.linalg.norm(n); o=np.array([x(984.9,515.4),984.9,515.4]); gap=max((float(np.dot(np.array([x(984.9+dy,515.4+dz),984.9+dy,515.4+dz])-o,n))) for dy,dz in((10,0),(-10,0),(0,10),(0,-10),(7,7),(-7,-7),(7,-7),(-7,7))); say('sticker gap',round(gap,2)); put("wall_sticker",along(o+n*(max(gap,0)+.04),n)*cy(12.,0,.15))
     # foam block behind the rear end of each leather side: driver's seen on bench-IMG_1013, the passenger's is its mirror image
     for s in(1,-1):
-        w=max(abs(float(h[0])) for y in(1412,1421,1430) for z in(452,458,467) for h in np.array(m.ray.intersects_location([[s*97.,y,z]],[[-s,0,0]])[0]).reshape(-1,3)[:1]); say('block wall',s,round(w,1)); x0=w+.15; b=prism([(x0,1410.8,450.9),(x0,1411.6,468.8),(x0,1429.,468.8),(x0,1429.,450.9)],(11.6,0,0)); b=fil(b,b.edges().filter_by(Axis.X),2.); put('bolster_foam_blocks',b if s>0 else b.mirror(Plane.YZ))
+        w=max(abs(float(h[0])) for y in(1412,1421,1430) for z in(452,458,467) for h in np.array(m.ray.intersects_location([[s*97.,y,z]],[[-s,0,0]])[0]).reshape(-1,3)); say('block wall',s,round(w,1)); x0=w+.15; b=prism([(x0,1410.8,450.9),(x0,1411.6,468.8),(x0,1429.,468.8),(x0,1429.,450.9)],(5.4,0,0)); b=fil(b,b.edges().filter_by(Axis.X),2.); put('bolster_foam_blocks',b if s>0 else b.mirror(Plane.YZ))
     # yellow tab on the tunnel under the gold screw, with a nut welded below (only its edge shows through the carpet; size estimated)
     t=one(prism([(-38.5,1529.,389.),(-38.5,1559.,389.),(-16.5,1559.,389.),(-16.5,1529.,389.)],(0,0,1.8))-cy(3.3,380,395,-27.9,1543.9)); t=fil(t,t.edges().filter_by(Axis.Z).filter_by(lambda e:e.center().X<-38 or e.center().X>-17),3.); nut=Pos(-27.9,1543.9,383.9)*Solid.extrude(Face(Wire.make_polygon([Vector(5.77*math.cos(a),5.77*math.sin(a),0) for a in np.arange(6)*math.pi/3],close=True)),Vector(0,0,5.05)); put('tunnel_screw_tab',one([t,one(nut-cy(3.02,380,395,-27.9,1543.9))]))
 ALL=dict(small=small,trim=trimscrews,ring=ringscrews,bolster=bolsterscrews,foot=footscrews,tray=trayscrews,clips=clips,rear=rearbracket)

@@ -107,7 +107,13 @@ S=soft(S,lambda e:e.length>4 and near(e,lambda p:abs(p.X-float(wx(1,p.Y,p.Z))),.
 # ================= front walls: outer skin, and above the ridge a seat 7 mm deeper for the leather bolster
 RG={1:Path([(1066.,660.9),(1166.9,461.6),(1441.,445.)],[88]),-1:Path([(1076.5,655.),(1168.8,463.5),(1441.,445.2)],[88])}
 FR={1:[(884.3,float(low(1,884.3))),(884.3,524.5),(1066.,660.9)],-1:[(919.5,float(low(-1,919.5))),(919.5,525.),(1076.5,655.)]}
-TP={1:Path([(1114.4,668.),(1177.9,494.6),(1441.,467.)],[70]),-1:Path([(1126.,668.),(1189.5,495.),(1441.,467.)],[70])}
+ysh=lambda s,y:y+(0 if s>0 else 11*max(0,min(1,(1290-y)/120)))
+# upper edge of the seat, its front edge and two flanges turned inward: bench-IMG_1013, driver's side; the passenger's side lies under its leather and is the same, moved as its screw pockets are
+TPD=[(1111.,666.),(1113.2,656.5),(1122.5,638.5),(1131.6,615.),(1133.4,591.),(1180.,517.3),(1197.,509.5),(1210.,498.3),(1223.,491.9),(1441.,467.)]; TRD=[12.,12.,18.,14.,4.,6.,6.,12.]
+TP={s:Path([(ysh(s,y) if y<1400 else y,z) for y,z in TPD],TRD) for s in(1,-1)}
+FE={1:[(1071.,651.6),(1108.2,665.5)],-1:[(1081.3,645.9),(1119.2,665.5)]}
+def flange_(s,pts,L):      # strip 2 mm thick along the edge, turned into the car's middle by L
+    P=Path([(ysh(s,y),z) for y,z in pts],[12.]*(len(pts)-2)); Q=P.off(2.); return slab(s,7.5,7+L,[P,[tuple(P.P[-1]),tuple(Q.P[-1])],rev(Q),[tuple(Q.P[0]),tuple(P.P[0])]])
 def slab(s,o0,o1,paths): return one(Solid.extrude(wall(s,o0,862,1500),Vector(-s*(o1-o0),0,0))&closed_x(paths,55*s,275*s))
 def cutpath(P,y):      # path ends at y
     Q=[P.P[0],P.P[1],np.array([y,np.interp(y,[P.P[1][0],P.P[2][0]],[P.P[1][1],P.P[2][1]])])]; return Path(Q,P.R[1:-1])
@@ -118,10 +124,14 @@ def front(s):
     L=slab(s,0,W_,[Path([m,e,tuple(F[1]),tuple(F[2])],[4,8]),Rc,[(YE,ze),(YE,zl)],lowcurve(s,m[0],YE)])
     Ri=R.off(-3); k=1/math.hypot(*(R.P[1]-R.P[0])); a=tuple(Ri.P[0]); 
     st=slab(s,0,10,[R,[tuple(R.P[-1]),tuple(Ri.P[-1])],rev(Ri),[a,tuple(R.P[0])]])
-    T=TP[s]; seat=slab(s,7,10,[R.off(-.5),[tuple(R.off(-.5).P[-1]),tuple(T.P[-1])],rev(T),[tuple(T.P[0]),tuple(R.off(-.5).P[0])]])
+    T=TP[s]; Ro=R.off(-.5); r0,r1=Ro.P[0],Ro.P[1]; r2=r0+(r1-r0)*(FE[s][0][1]-r0[1])/(r1[1]-r0[1]); Ro=Path([tuple(r2)]+[tuple(q) for q in Ro.P[1:]],Ro.R[1:-1]); seat=slab(s,7,10,[Ro,[tuple(Ro.P[-1]),tuple(T.P[-1])],rev(T),[tuple(T.P[0]),FE[s][1]],[FE[s][1],tuple(r2)]])
     f=Solid.extrude(wall(s,-2,1380,1500),Vector(-s*9,0,0))&closed_x([[(1400.,float(np.interp(1400,[1166.9,1441],[461.6,445]))),(1441.,445.)],[(1441.,445.),(1441.,500.)],[(1441.,500.),(1400.,500.)],[(1400.,500.),(1400.,float(np.interp(1400,[1166.9,1441],[461.6,445])))]],55*s,275*s)
     end=slab(s,0,11,[[(1441.,444.),(1441.,470.)],[(1441.,470.),(1444.,470.)],[(1444.,470.),(1444.,444.)],[(1444.,444.),(1441.,444.)]])
-    return L,st,seat,one(f),end
+    f1=flange_(s,[(1113.,691.6),(1110.8,678.),(1111.3,666.),(1113.5,656.3),(1122.6,638.3),(1129.,622.)],9. if s>0 else 5.4)
+    A_,B_2=np.array(F[1]),np.array(F[2]); u=(B_2-A_)/np.linalg.norm(B_2-A_); n_=np.array([u[1],-u[0]]); tabs=[]      # two tabs on the front edge, turned inward (bench-IMG_1016, both sides)
+    for a0,a1 in((.185,.389),(.802,.967)):
+        p,q=A_+(B_2-A_)*a0,A_+(B_2-A_)*a1; p2,q2=p+n_*2.4,q+n_*2.4; p,q=p+n_*.15,q+n_*.15; tabs.append(slab(s,W_-.6,W_+8.,[[tuple(p),tuple(q)],[tuple(q),tuple(q2)],[tuple(q2),tuple(p2)],[tuple(p2),tuple(p)]]))
+    return L,st,seat,one(f),end,f1,*tabs
 P_={s:front(s) for s in(1,-1)}
 for s in(1,-1): say('front',s,[round(q.volume/1e3,1) for q in P_[s]],[q.is_valid for q in P_[s]])
 S=one(S-[P_[1][3],P_[-1][3]]); S=one(S+[q for s in(1,-1) for k,q in enumerate(P_[s]) if k!=3]); say('with front walls',S.is_valid,round(S.volume/1e3),len(S.faces()))
@@ -143,12 +153,13 @@ for s in(1,-1):
 OBD=[(1073.5,531),(1107.5,477),(1143,489),(1109,555.5)]; VQ=[(1073,452),(1045,498),(1073,515),(1101,469)]
 def inset(Q,d): c=np.mean(Q,0); return [tuple(c+(np.array(q)-c)*(1-d/np.linalg.norm(np.array(q)-c))) for q in Q]
 import obd13,chime13; CUT+=[obd13.opening(),chime13.opening()]
-ysh=lambda s,y:y+(0 if s>0 else 11*max(0,min(1,(1290-y)/120)))
-CUPS=[(1200,490.5,11,12),(1392,459.,11,11.5),(1105,641,11,14)]; WIN=[(1097,622,6,6.5,-30,1.),(1117,602.5,6,6.5,0,1.),(1318,466.5,5.2,5.8,0,2.5)]
+CUPS=[(1200,490.5,11,12),(1392,459.,11,11.5),(1105,641,11,14)]; WIN=[(1098.8,622.3,7.,3.8,53.6,1.),(1117,602.9,6,6.5,0,[5.9,.8,.8,5.9]),(1318,466.5,5.2,5.8,0,2.5)]
 CUPP={}
 for s in(1,-1):
     for k,(y,z,a,b) in enumerate(CUPS):
         y=ysh(s,y); CUPP[s,k]=(y,z); r=rect(y-a,y+a,z-b,z+b); g=rect(y-a-2.2,y+a+2.2,z-b-2.2,z+b+2.2)
+        if k==0:      # the lower front pocket is open toward the edge of the wall
+            f=lambda d,o:[(y-16.-d,478.6-d),(y+10.+d,478.6-d),(y+10.+d,497.5+o),(y-2.,508.+o),(y-16.-d,514.5+o)]; ADD.append(wshape(s,(y,z),f(2.2,0),[14.5,14.5,1.,2.,1.],-14.2,-8.5)); CUT+=[wshape(s,(y,z),f(0,25),[12.4,12.4,0,0,0],-12.2,-4.5),wcyl(s,y,z,2.6,-22,-5)]; continue
         ADD.append(wshape(s,(y,z),g,min(a,b)+2.,-14.2+1.7*(k==1),-8.5)); CUT+=[wshape(s,(y,z),r,min(a,b)-.05,-12.2+1.7*(k==1),-4.5),wcyl(s,y,z,2.6,-22,-5)]
     for y,z,a,b,w,r in WIN:
         y=ysh(s,y); c,q=math.cos(math.radians(w)),math.sin(math.radians(w)); CUT.append(wshape(s,(y,z),[(y+u*c-v*q,z+u*q+v*c) for u,v in((-a,-b),(a,-b),(a,b),(-a,b))],r,-14,-5))
@@ -166,7 +177,7 @@ ADD+=[hz(2.2,457,474.,5.7)-hz(0,455,480,3.5),hz(.5,457,459,3.9)-hz(-2.4,456,460,
 R_=lambda x0,x1,y0,y1,z0,z1,r=.8:ROT*rz(rect(x0,x1,y0,y1),r,z0,z1)
 hole=lambda x,y,r,z0,z1:cyl((x,y,z0),(0,0,1),r,z1-z0)
 CUT+=[R_(-44.5,-30.8,1505.4,1521.8,416.1,440),R_(-45.,-31.2,1566.4,1583,416.1,440),hole(-39,1511,3.4,400,430),hole(-39,1577.6,3.4,400,430),R_(-44.6,-30.8,1499.4,1505.3,405,440),R_(-44.8,-30.9,1582.9,1596.4,405,440),hole(-26.3,1585,9.2,405,440)]
-CUT+=[R_(-28.6,-16.6,1470,1486.3,405,447,2.5),R_(-65.5,-56.5,1470,1480,452,455.5,1.),hole(-27.9,1544.,5.4,380,420),R_(-49.4,-35.2,1603.4,1612.6,405,440),R_(-47.2,-37.,1622,1633.6,420.2,440,1.5),hole(-42.2,1626.8,3.2,405,435)]
+CUT+=[R_(-32.8,-14.8,1474.,1483.,405,436,1.),Solid.extrude(Face(rwire([(-32.8,429.),(-14.8,429.),(-15.4,457.),(-16.4,471.3),(-30.1,471.3)],[0,0,2.,5.,1.5],lambda x,z:(x,1470.8,z))),Vector(0,9.,0)),Solid.extrude(Face(rwire([(-65.7,449.5),(-57.6,449.5),(-57.6,471.5),(-65.7,471.5)],[2.,2.,2.,2.],lambda x,z:(x,1470.8,z))),Vector(0,9.,0)),hole(-27.9,1544.,5.4,380,420),R_(-49.4,-35.2,1603.4,1612.6,405,440),R_(-47.2,-37.,1622,1633.6,420.2,440,1.5),hole(-42.2,1626.8,3.2,405,435)]
 CUT+=[R_(-47.6,-37.2,1633.4,1649,405,440),R_(-59.6,-26.4,1646.8,1678.8,405,440),R_(-66.,-22.6,1787.8,1823.8,405,440,1.5),hole(-42.8,1828.4,3.3,405,445)]
 ADD+=[hole(-42.8,1828.4,5.6,412.5,419.5),hole(-27.9,1544.,9.5,391,395.5)]
 # ---- screw behind the handbrake, crease line, rear opening

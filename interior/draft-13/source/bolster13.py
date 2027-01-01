@@ -8,7 +8,8 @@ from console13_sizes import CUPS
 from scipy.interpolate import PchipInterpolator as PC
 TC,TL=2.7,1.5
 def arcl(P): return np.r_[0,np.cumsum(np.hypot(*np.diff(P,axis=0).T))]
-BUL=[4.6]*8      # fullness of the padding along the bolster, from bench-IMG_1013
+BUL=[1.6,1.6,1.8,2.2,2.6,3.,3.4,3.6]      # fullness of the padding along the bolster, rear to front: outer edge of the passenger one on bench-IMG_1011 and 1012
+DVO=[7.8,7.8,8.,7.6,6.8]      # how far outward the top of the roll sits, same two photos
 def dense(P): l=arcl(P); q=np.linspace(0,l[-1],int(l[-1]*5)); return np.c_[np.interp(q,l,P[:,0]),np.interp(q,l,P[:,1])]
 def inter(a,d,b,e): t=np.linalg.solve(np.c_[d,-np.array(e)],np.array(b)-np.array(a)); return tuple(np.array(a)+np.array(d)*t[0])
 def paths(s):     # crest: beside the trim, beside the gauges, beside the radio (fitted to the stitched edge on bench-IMG_1014); driver side moved with the turned gauge panel
@@ -25,7 +26,7 @@ def stations(s,N=15):
     a=[near(cr,lc,p) for p,_ in pair]; b=[near(lo,ll,q) for _,q in pair]; f=PC(a,b); R=[]
     kn,vv=((0,1,4,6,8,10,12,14),(79.8,80.8,86.8,94.,104.9,111.8,114.7,115.7)) if s<0 else ((0,1,4,6,8,10,12,14),(80.6,82.3,92.3,98.7,101.,104.7,107.1,108.))      # lip face = side of the trim / gauge panel + 0.6 to 0.8 mm
     qs=np.linspace(a[0],a[-1],15); V0=PC(qs[list(kn)],vv)
-    bl=PC(np.linspace(a[0],a[-1],len(BUL)),BUL); pr=PC([a[0],a[2],a[3],a[7]],[4.8,5.2,6.2,6.8]); dv=PC([a[0],a[1],a[3],a[4],a[7]],[9.5,9.5,9.3,8.,6.8])      # how far outward the top of the roll sits
+    bl=PC(np.linspace(a[0],a[-1],len(BUL)),BUL); pr=PC([a[0],a[2],a[3],a[7]],[4.8,5.2,6.2,6.8]); dv=PC([a[0],a[1],a[3],a[4],a[7]],DVO)      # how far outward the top of the roll sits
     for q in np.linspace(a[0],a[-1],N):
         U=at(cr,lc,q); L=at(lo,ll,float(f(q))); c=L-U; uE=np.linalg.norm(c)-.8; c/=np.linalg.norm(c); E_=U+c*uE; vw=abs(float(wx(s,*E_)))
         R.append(dict(U=U,c=c,uE=uE,v0=float(V0(q)),vw=vw,b=float(bl(q)),dv=float(dv(q)),pr=float(pr(q))))

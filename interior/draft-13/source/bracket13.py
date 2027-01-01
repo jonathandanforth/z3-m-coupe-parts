@@ -15,7 +15,7 @@ def plate(C,a,l,pts,rad,t):       # flat piece: outline in (along a, along l) ro
 def bracket(s):
     # part beside the ledge: straight, round the ledge in a U, straight to the rear screw. Foot line and top line differ a little: the sheet leans in
     bot=[(-103.5,1186),(-88.2,1296.5),(-71.5,1299.5),(-69.5,1332.5),(-84.2,1336.5),(-79.6,1402.)]; top=[(-97.6,1186),(-84.,1296.5),(-71.5,1299.5),(-70.5,1332.5),(-81.,1336.5),(-77.,1402.)]; R=[5.,5.,5.,5.]
-    nar=lambda y:0 if s<0 else float(np.interp(y,[1186,1300,1400],[5.,2.9,1.5])); bot=[(x+nar(y),y) for x,y in bot]; top=[(x+nar(y),y) for x,y in top]      # the driver side of the shell is a little narrower
+    nar=lambda y:0 if s<0 else float(np.interp(y,[1186,1215,1300,1400],[7.9,6.2,2.9,1.5])); bot=[(x+nar(y),y) for x,y in bot]; top=[(x+nar(y),y) for x,y in top]      # the driver side of the shell is a little narrower
     wb=outline_w(*ribbon(bot,R,-T_ if 1 else T_),446.8,-.118); wt=outline_w(*ribbon(top,R,-T_),446.8+H,-.118); b=Solid.loft([wb,wt],True); b=one(b); b=one(b-Pos(-90,1087.5,460)*Box(80,200,200)); strip0=b      # flat front end at Y 1187.5
     
     hy=(CUPS[1][0],CUPS[0][0]) if s>0 else (CUPS[1][0],CUPS[0][0]+11*max(0,min(1,(1290-CUPS[0][0])/120)))
@@ -25,7 +25,7 @@ def bracket(s):
     w0=lambda y,z,o:np.array([-(abs(float(wx(s,y,z)))-o),y,z])
     def nrm(y,z): gy=(w0(y+2,z,0)-w0(y-2,z,0))/4; gz=(w0(y,z+2,0)-w0(y,z-2,0))/4; n=np.cross(gy,gz); n/=np.linalg.norm(n); return n*np.sign(n[0])      # into the car's middle
     dy=SCF[s][1][0]-SCF[-1][1][0]; Yj=1188. if s<0 else YJ; zb=446.8-.118*(Yj-1300); cb=np.array([-103.2+nar(1186),Yj,zb]); ct=np.array([-97.4+nar(1186),Yj,zb+H]); up=(ct-cb)/H
-    C=[(*SCF[s][1],11.2+(.5 if s<0 else 0),20.,0),(1052+.9*dy,598.5,12.,22.,0),(1075+.7*dy,600.5,13.2,24.,0),(1101+.45*dy,590.,13.2,24.,0),(1122+.3*dy,567.,12.5,22.,0),(1140+.15*dy,539.,12.8,21.,0),(1157,513.,13.5,26.,0)]
+    C=[(*SCF[s][1],11.2+(.5 if s<0 else 0),20.,0),(1052+.9*dy,598.5,12.,22.,0),(1075+.7*dy,600.5,13.2,24.,0),(1101+.45*dy,590.,13.2,24.,0),(1122+.3*dy,567.,12.5,22.,0),(1140+.15*dy,539.,12.8,21.,0),(1157,513.,13.5+(1.8 if s>0 else 0),26.,0)]
     K=[w0(y,z,o) for y,z,o,_,_ in C]; q_=SCF[s][1]; K[0]=w0(*q_,0)+nrm(*q_)*(9.2+T_/2); K[1]=w0(C[1][0],C[1][1],0)+nrm(C[1][0],C[1][1])*(9.3+T_/2); print('screw',K[0]); K=K+[(cb+ct)/2+np.array([OX,0,0])]; sec=[]; 
     for k,p in enumerate(K):
         if k==len(K)-1: l,m,wd=up,np.array([1.,0,0]),H-SW
