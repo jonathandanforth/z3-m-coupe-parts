@@ -1,0 +1,69 @@
+{
+ "units": "mm, car axes, 25 mm below the real height like all interior files",
+ "made_from": "nine photos solved together: covers, steering wheel (interior draft 13.11) and cameras",
+ "move_ignition_lock": [
+  [
+   0.999091,
+   -0.02054,
+   0.037344,
+   -1.748806
+  ],
+  [
+   0.021396,
+   0.999514,
+   -0.022682,
+   5.102697
+  ],
+  [
+   -0.03686,
+   0.023461,
+   0.999045,
+   -7.675476
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "move_ignition_lock_use": "apply to ignition_lock, its cylinder, ring antenna, switch and lock housing of interior draft 13.11",
+ "lock_rim_centre": [
+  253.76,
+  1143.08,
+  678.36
+ ],
+ "lock_axis": [
+  -0.6785,
+  0.69,
+  0.254
+ ],
+ "move_covers_from_5_7": [
+  [
+   0.999091,
+   -0.02054,
+   0.037344,
+   3.120826
+  ],
+  [
+   0.021396,
+   0.999514,
+   -0.022682,
+   6.013591
+  ],
+  [
+   -0.03686,
+   0.023461,
+   0.999045,
+   -14.200398
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "move_covers_use": "the stalks clear both covers if they get this move",
+ "accuracy": "about 3 mm, 0.7 degree against the wheel"
+}

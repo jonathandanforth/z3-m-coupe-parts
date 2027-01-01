@@ -10,13 +10,11 @@ New since 5.0: the cargo area and the tailgate, drawn from the owner's photos. P
 
 ![Side fender gill, front and back](images/side-gill.jpg)
 
-The steering column covers were solved again in 5.8 from photos of two cars: edges, windows and lock hole within about 2 mm. Inside, wall thickness and catches are estimated. The ignition lock in [interior](../interior/) 13.11 does not fit them yet: it has to go up 9 mm and forward 5 mm.
-
 The side fender gills were solved again in 5.6 from two photos with a ruler and six photos of a car: edges within about 1 to 2 mm, blade feet and the floor of the hollow about 4 to 6 mm, wall thickness estimated. The [car model](../m-coupe-master/stage-2027-01-01-tunnel-and-gills/) still holds the 5.4 shape.
 
 ![Steering column covers](images/steering-column-covers.jpg)
 
-The steering column covers are redrawn in 5.5 from six photos, about 1 to 2 mm. The [interior](../interior/) has the same pair. In the car the whole column sits about 25 mm higher than in these files, see [cabin height](../m-coupe-master/stage-2027-01-01-cabin-height/).
+The steering column covers were redrawn and placed again in 5.8 from photos of two cars: edges, windows and lock hole within about 2 mm. Wall thickness, catches and the inside are estimated. The [interior](../interior/) still has the older pair, and its ignition lock has to go up 9 mm and forward 5 mm to fit these. In the car the whole column sits about 25 mm higher than in these files, see [cabin height](../m-coupe-master/stage-2027-01-01-cabin-height/).
 
 Axes are the [car model](../m-coupe-master/)'s: millimeters, zero on the ground at the centerline under the front axle, +Y to the rear, +Z up, +X to the car's left. Every file is already in its place on the car.
 
