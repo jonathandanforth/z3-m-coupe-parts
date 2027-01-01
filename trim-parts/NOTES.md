@@ -2,6 +2,19 @@
 
 Written while the parts were drawn, newest first. Folders and pictures named here that are not in this repository hold other people's photos and are not shared.
 
+**Draft 5.8, 2027-01-01 (afternoon):** both steering column covers redrawn and placed again. The key follows the lock hole.
+
+![Both covers, draft 5.8](images/steering-column-covers.jpg)
+
+- **How it was sized:** the covers, the steering wheel and all cameras were solved together, now with the open-door photos of a yellow stock 1999 M Coupe from both sides. Laid over those photos, the edges, folds, windows and lock hole land within about 2 mm. On the owner's car (IMG_1007) too.
+- **What changed:** the top line runs straight to the wheel (it was humped by up to 10 mm). 155 mm long (was 159), front 159 wide (was 163). The lock hole sits 6 mm higher, the turn signal window 5 mm further forward and 4 mm lower at its top. A second fold runs from the wiper stalk's window over the passenger side. The lower cover has a flat plate beside the stalk windows.
+- **Place:** parallel to the wheel within 0.7 degree, about 3 mm. Matrices are in [lock-and-stalks-move.json](source/draft-5/covers-5.8/lock-and-stalks-move.json).
+- **Needs these neighbours moved:** the ignition lock of interior draft 13.11 has to go up 9 mm and forward 5 mm with the hole (rim then at 253.8, 1143.1, 678.4). Until then it cuts into the lower cover. With that move, lock, switch, key and all three stalks clear both covers.
+- **Still touching:** the estimated lock housing under the upper cover's front (about 760 mm3) and the edge of the estimated knee panel at the driver's side front corner (330 mm3, up to 4 mm deep). Both should give way, because the covers were measured and they were not.
+- **Largest miss:** the loose pair's left rear corner, up to 6 mm. Both cars' photos disagree with the loose pair there, so the cars were followed.
+- **Estimated, in no photo:** wall thickness, catches and pins, the inside.
+- Checked: closed, valid, one solid each, no overlap between the two. Waves in the outer surface are under 0.1 mm. The group is still 25 mm lower than in the real car, like all interior files.
+
 **Draft 5.7, 2027-01-01 (midday):** both steering column covers, ignition key, blade and battery cover moved, shapes unchanged.
 
 - Two open-door photos of a stock 1999 M Coupe put the column about 1 cm further forward. It leans 20.3 degrees and points 3.0 degrees to the left going rearward. The matrix is in [covers-move.json](../interior/draft-13/source/steering-wheel/covers-move.json), accuracy about 5 mm and 1 degree.
@@ -27,8 +40,6 @@ Written while the parts were drawn, newest first. Folders and pictures named her
 - **Height in the car:** photos and the owner's scan of 29 December show that the whole steering column with wheel, covers and key sits about 25 mm higher than in all these files. The master model adds 25 mm in Z when it loads them. The files keep the older place so that they still fit each other.
 
 **Draft 5.5, 2027-01-01 (morning):** both steering column covers redrawn again. The passenger side of 5.3 was wrong.
-
-![Both covers, draft 5.5](images/steering-column-covers.jpg)
 
 - There is only one version in the car: BMW lists one upper (32311091698) and one lower cover (32311093274) for every Z3. The owner's photo IMG_1007 and a photo of a black 1999 M Coupe from the passenger seat show the same windows, seam and lock hole within 2 mm. Drafts 4.8 and 5.3 each used only one of them.
 - On the passenger side the upper cover reaches much lower. The joint runs straight from 38.6 mm below the driver's side joint at the stalks to 51 mm at the front, through the middle of a round lock hole of 49 mm. Behind it a straight seam, the wiper stalk's window (20.5 x 27 mm) and the cruise stalk's window in the lower cover (19 x 30 mm, round at the bottom). Below the lock hole the lower cover has a notch.
