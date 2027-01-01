@@ -22,7 +22,7 @@ Everything in this table is unmeasured or only partly measured, and almost none 
 |---|---|
 | [Master model](m-coupe-master/) | the whole stock car, 2,609 parts, in shared axes |
 | [Interior](interior/) | 349 parts: console, seats, door trim, wheel, carpets, headliner. New console in progress: [draft 13](interior/draft-13/) |
-| [Dashboard](dashboard/) | 150 parts, front, back and behind. New skin: [draft 8](dashboard/draft-8/) |
+| [Dashboard](dashboard/) | 150 parts, front, back and behind. New skin, and what is behind it: [draft 8](dashboard/draft-8/) |
 | [Engine bay](engine-bay/) | 832 parts, with the stock or the growl airbox and the inside of the engine |
 | [Underbody and wheels](underbody/) | 296 parts, for display, with a printable 1:5 wheel set |
 | [Lights](lights/) | 177 parts, all six kinds of lamp, inside and out |
