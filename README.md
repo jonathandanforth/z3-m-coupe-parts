@@ -50,6 +50,31 @@ These show where everything sits. They are not for printing parts that fit.
 | [Dashboard](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/dashboard) | 150 |
 | [Inside of the doors](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/door-inside) | 58 |
 
+## Files you can edit
+
+**Use the STEP files.** They open as solid parts in Fusion, FreeCAD, SolidWorks and Onshape, one file per part. Blender needs the STL files instead. Most are on the `dev/drafts` branch, not on `main`, so use these links or pick the branch from the list at the top left of the GitHub page.
+
+**Wheels** are in the underbody folder:
+
+- Front: [left](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/underbody/cad/step/wheel_front.step), [right](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/underbody/cad/step/wheel_front_right.step), [tire](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/underbody/cad/step/tyre_front.step)
+- Rear: [left](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/underbody/cad/step/wheel_rear.step), [right](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/underbody/cad/step/wheel_rear_right.step), [tire](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/underbody/cad/step/tyre_rear.step)
+- Bolts, bearings and valves: [same folder](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/underbody/cad/step)
+- [Finer STL files](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/underbody/cad/stl-fine) for Blender
+
+| STEP files | How many |
+|---|---|
+| [Engine bay](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/engine-bay/cad/step) | 563 |
+| [Interior](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/interior/cad/step) | 343 |
+| [Underbody, wheels and suspension](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/underbody/cad/step) | 295 |
+| [Lights](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/lights/cad) | 213 |
+| [Dashboard](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/dashboard/cad/step) | 145 |
+| [Trim parts](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/trim-parts/cad) | 92 |
+| [Inside of the doors](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/door-inside/cad/step) | 54 |
+| [Whole stock car](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master/cad) | seven zip files |
+| [Console lid](console-lid/cad/) | 4, on `main` |
+
+Smaller parts keep theirs in their own `cad/` folder. Counts are from December 31, 2026.
+
 ## Research
 
 - [Printing lessons](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/printing-lessons/LESSONS.md): what test prints in ASA taught, and how sure each lesson is
@@ -73,7 +98,7 @@ Parts that have not been started yet have the same folders, empty, and a README 
 
 ## Badges and names
 
-BMW's roundels, M badges and label texts are left out of the models. The owner's photos and scans show the real parts, so small maker's marks on them can be seen. Blank badges mark their places. BMW, M and Z3 are trademarks of BMW AG, used here only to say which car a part fits. Other people's photos are linked, not copied.
+BMW's roundels, M badges and label texts are left out of the models. Blank badges mark their places. The owner's photos and scans show the real parts, so small maker's marks on them can be seen. BMW, M and Z3 are trademarks of BMW AG, used here only to say which car a part fits. Other people's photos are linked, not copied.
 
 ## Revisions
 
