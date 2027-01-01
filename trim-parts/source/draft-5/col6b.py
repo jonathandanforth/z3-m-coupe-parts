@@ -69,8 +69,8 @@ def lower():
     w=w.cut(side([(CRU[0]+g,CRU[2]),(CRU[1],CRU[2]),(CRU[1],CRU[3]),(CRU[0]+g,CRU[3])]).edges('|X and <Z').fillet(6.5).edges('|X and >Z').fillet(1.2)) if 0 else w.cut(side([(CRU[0]+g,CRU[2]),(CRU[1],CRU[2]),(CRU[1],CRU[3]),(CRU[0]+g,CRU[3])]).edges('|X and <Z').fillet(6.5)); log('cruise')
     col=holecut(HOL[2]+1.7,-120,-69.).cut(holecut(HOL[2],-120,-69.)).intersect(i_).intersect(box((-100,-72),(-60,160),(-90,jl_(HOL[0])-g-1.))).cut(side([(-60,jl_(-60)-g),(140,jl_(140)-g),(140,20),(-60,20)])); w=w.union(col); w=w.cut(holecut(HOL[2],-120,-69.))
     w=one(w.cut(cq.Workplane('XY',origin=(0,0,-92)).polyline([(-100.,68.5),(-80.,62.8),(-52.,54.5),(-52.,36.),(-100.,36.)]).close().extrude(41.).edges('|Z').edges('>X').fillet(1.5))); log('lock hole and the notch below it',w.solids().size())
-    # room for the lock's barrel behind the hole: round channel along the lock's axis, rim middle and axis from interior draft 13.1
-    R_=np.load(next(p for p in ('covers55_place.npy','place.npy') if os.path.exists(p))); q_=R_[:3,:3].T@(np.array((250.2,1166.,669.5))-R_[:3,3]); e_=R_[:3,:3].T@np.array((-.649,.729,.220)); e_/=np.linalg.norm(e_)
+    # room for the lock's barrel behind the hole: round channel along the lock's axis, rim middle and axis from interior draft 13.11
+    R_=np.load(next(p for p in ('covers55_place.npy','place.npy') if os.path.exists(p))); q_=R_[:3,:3].T@(np.array((254.3389,1148.2753,669.1128))-R_[:3,3]); e_=R_[:3,:3].T@np.array((-0.6725,0.7096,0.2128)); e_/=np.linalg.norm(e_)
     w=one(w.cut(cq.Workplane(obj=cq.Solid.makeCylinder(12.3,24.,cq.Vector(*map(float,q_-31.*e_)),cq.Vector(*map(float,e_)))))); log('room for the lock barrel',w.solids().size())
     # front slot with a wall round it
     x0,x1,ue=-17.,8.,42.; fr=S.uF-15

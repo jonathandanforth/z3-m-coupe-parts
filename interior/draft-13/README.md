@@ -1,12 +1,18 @@
-# Center console, draft 13.10
+# Center console, draft 13.11
 
-The center console, drawn from one taken out of the car. `parts.csv` lists 247 parts: the console with its gauges, switches, plugs, 62 wires, screws, handbrake and shifter, and the neighbors that were fitted to it. **The STL and STEP files are in [interior/cad](../cad/)**, with the same names.
+The center console, drawn from one taken out of the car. `parts.csv` lists 264 parts: the console with its gauges, switches, plugs, 62 wires, screws, handbrake and shifter, and the neighbors that were fitted to it. **The STL and STEP files are in [interior/cad](../cad/)**, with the same names.
 
 **For show only, never print or use a copy:** the pedals, handbrake, shifter, steering and lock parts.
 
 **Status:** **not printed and not tested for strength.** Most outlines are measured to 1 to 2 mm in photos of a console taken out of the car. Do not print a part to fit a car without checking its row in `parts.csv` first.
 
 The owner's photos and scans of 31 December 2026 were matched with cameras, then every outline was drawn with true lines and arcs and laid back over the photos. At the end the whole model was laid over all nine photos and corrected.
+
+## What changed in 13.11
+
+- **Steering wheel redrawn** and laid over three photos: leather rim with both side arms and the lower spoke, airbag cover, inserts, stitching, hub, and the cover behind the wheel, which is new. Outlines within 1 to 2 mm from the front, 2 to 4 mm from the side. For show only: never print or use it.
+- The steering column leans 20.3 degrees, before it was 23, and points 3 degrees outward toward the rear. Tube, covers, stalks, lock and switches are set on that line. Open: at the firewall it passes 19 mm beside the hole in the car model.
+- The headliner side edge is one smooth sweep. Over the rear side window its lower edge was 7 to 30 mm too high. Coat hook, grab handle and caps are redrawn from two photos through the open doors, which agree within 6 mm.
 
 ## What changed in 13.10
 

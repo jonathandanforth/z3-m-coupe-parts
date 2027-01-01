@@ -2,7 +2,7 @@
 
 110 current parts: cargo area and tailgate trim, tire repair kit, tool and jack trays with tools, clips, caps, column covers, cabin air outlet, side gills, sill strip and more.
 
-**Status:** draft 5.6, **modeled from photos, not printed and not test fitted.** Do not print a part to fit a car without checking the sizes first.
+**Status:** draft 5.7, **modeled from photos, not printed and not test fitted.** Do not print a part to fit a car without checking the sizes first.
 
 **For show only, never print or use a copy:** the tow eye (`tool_tow_eye`), the tie-down eyes (`tie_down_*`) and the other tools.
 

@@ -2,6 +2,12 @@
 
 Written while the parts were drawn, newest first. Folders and pictures named here that are not in this repository hold other people's photos and are not shared.
 
+**Draft 5.7, 2027-01-01 (midday):** both steering column covers, ignition key, blade and battery cover moved, shapes unchanged.
+
+- Two open-door photos of a stock 1999 M Coupe put the column about 1 cm further forward. It leans 20.3 degrees and points 3.0 degrees to the left going rearward. The matrix is in [covers-move.json](../interior/draft-13/source/steering-wheel/covers-move.json), accuracy about 5 mm and 1 degree.
+- The middle of the lock's rim is now at (254.3, 1148.3, 669.1).
+- The group is still 25 mm lower than in the real car, like all interior files.
+
 **Draft 5.6, 2027-01-01 (morning):** side fender gills solved again. 5.4 was tilted: one of the two ruler photos was taken at a different zoom than assumed.
 
 ![Side gill, front and back](images/side-gill.jpg)
