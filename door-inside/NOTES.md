@@ -6,7 +6,7 @@ Left door; the right one is its mirror image. Axes as in the master car.
 
 - parts.csv, stl/, step/: 58 parts in the master's hand-in format. `replaces` names the master's parts they take over.
 - identified-parts.csv: everything made out in the door photos, with BMW numbers where found.
-- source/: scripts. Order: shell.py, export.py (runs hw.py, more.py), soft.py, seams.py, shstep.py, check.py, swing.py, page.py, pack.py.
+- source/: scripts. Order: shell.py, export.py (runs hw.py, more.py), soft.py, seams.py, move20.py, shstep.py, check.py, swing.py, page.py, pack.py.
 
 ## Sources and accuracy
 - Four photos solved together (source/ba4.py, marks in source/marks-four-photos.csv, cameras in source/cams4.npz): a bare black left Z3 door, a whole bare yellow M Coupe door, and the left and right doors of a yellow 1999 M Coupe (https://bringatrailer.com/listing/1999-bmw-m-coupe-97/).
@@ -15,8 +15,22 @@ Left door; the right one is its mirror image. Axes as in the master car.
 - Most marks agree within 5 pixels; Y and Z of the main steel about 1 cm. Depth (X) is weaker, give or take 8 mm: see draft 1.4.
 - Reference model only. Don't make hinges, latch, striker, check strap, beam or airbag mounts from it for a car.
 
+## New in draft 2.0: door steel 1.5 percent longer, as agreed with the car model and the interior
+- LOAD THE WHOLE SET AS IT IS. No offsets on top: the car model's places of 2027-01-01 are in these files.
+- Why: the steel between the skin's lower corners came out 1008 mm long, the car's skin is 1023 mm. At the front the owner's scan confirms the old place, so the door is stretched, not shifted.
+- Steel, sealant, insulation and loom: rearward 14 x (Y - 900) / 975, nothing ahead of Y 900, easing to nothing at Y 1903 to 1949. Up 4 x (Y - 900) / 975, fading out at the lower edge below Z 345 to 300. The height is the weakest number.
+- Latch, its screws, lock motor, rod and handle rod end: 14 back, 9.5 up. Latch opening now about Y 1879 to 1904, Z 552 to 584. Other small parts moved by their own place.
+- Unchanged: folded edge, hinges, strap box, gasket and screws, impact beam, glass guides, front cap.
+- Check strap pivot X 724, Y 879, Z 625 (was 716, 866); strap 114 mm behind the pivot; bracket on the post's rear face from Y 865.4; cover X 696 to 752, Y 865.6 to 886, with clearance for strap and pin. Bracket and pin in the car model stood at Z 633: 625 is right.
+- Wiring connector 32 mm wide (was wider), at X 742 to 775, Y 844 to 853, Z 503 to 616, so that it clears the shut door. Boot redrawn to it.
+- door_striker is the car model's f_striker shape, turned 7 degrees and moved 5, 2.6, 12 mm. The car model keeps its own, so don't load both.
+- Side airbag's lead follows the steel's lower edge of the opening.
+- Checked with source/check20.py and sw2.py: opens 0 to 67 degrees. Left over: striker in the latch 0.48 cc when shut (X 676 to 715, Y 1895 to 1901, Z 564 to 582), rubber boot against the steel 0.09 cc. Against car model parts: post hinge half 6.35 cc in its hinge post, door seal squeezed 10.2 cc.
+- OPEN: 25 mm doubt in depth at the latch end; gap between pull handle nut (1286.5/673.6) and the handle's lug; height of the handle frame.
+- The next change of fender or skin needs a new swing check and a new folded edge.
+
 ## New in draft 1.9: checked against the door cards of interior draft 12
-- door_front_cap redrawn, front end moved from Y 862 to 880: now Y 880 to 938, Z 757 to 808. It fits both yellow doors within about 3 mm. The owner's scan reads its top 5 to 10 mm higher. Depth and back side assumed. No other part changed.
+- door_front_cap redrawn, front end moved from Y 862 to 880: now Y 880 to 938, Z 757 to 808. It fits both yellow doors within about 3 mm. the owner's scan reads its top 5 to 10 mm higher. Depth and back side assumed. No other part changed.
 - The two front clip holes stay at 924/554 and 937/412: black door 929/552 and 938/409, red door 925 and 937. Interior then stretched its card by 1.5%: clips 924/554 and 936/412 sit in the holes, front edge Y 904.
 - Overlaps with the new interior parts: tweeter carrier (fixed by interior), door wiring 0.2 cc in the steel, OPEN: sill tread 0.6 cc in the shut door at Y 1760 to 1809, Z 300 to 390. Interior was told.
 

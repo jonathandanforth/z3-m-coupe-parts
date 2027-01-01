@@ -71,8 +71,8 @@ def sab():
     # arched cross bracket under the tunnel roof, two feet on the tunnel sides, opening for the arm's rubber bush
     import tunnel
     y0,y1=1364,1410; T=lambda g:tunnel.body(g,1356,1418,260.)
-    s=T(9.1).cut(T(24)).intersect(box(-300,y0,302,300,y1,600)); s=s.cut(T(11.1).intersect(box(-300,y0+1.8,200,300,y1-1.8,600)).cut(box(-24,y0,370,24,y1,600)))
-    s=fuse(s,box(-24,y0,369.5,24,y1,400,4,'|Y')).cut(cyl((0,y0-5,388),(0,y1+5,388),15.4))
+    s=T(9.1).cut(T(24)).intersect(box(-300,y0,302,300,y1,600)); s=s.cut(T(11.1).intersect(box(-300,y0+1.8,200,300,y1-1.8,600)).cut(box(-24,y0,366,24,y1,600)))
+    s=fuse(s,box(-24,y0,365.5,24,y1,tunnel.rise([(0.,1387.,402.)])[0]+400,4,'|Y')).cut(box(-20,y0-1,402,20,y1-2,tunnel.rise([(0.,1387.,402.)])[0]+397.5),cyl((0,y0-5,384),(0,y1+5,384),15.4))
     return max(s.Solids(),key=lambda q:q.Volume())
 # ---- small welded brackets of the rear floor: shapes from the parts drawing, places not given anywhere
 NP='; its exact place is not given in any drawing, so it is set where its shape and neighbors fit'

@@ -33,12 +33,48 @@ def mesh(s,limit=19500):
         m=tri(s,t,a)
         if len(m.faces)<limit and m.is_watertight: break
     return m
+class Mh:
+    """meshes with the same cut, fuse and intersect as the solids: safe where the kernel leaves cracks along many-pointed surfaces"""
+    def __init__(s,x,t=.12,a=.15):
+        import manifold3d as m3
+        if isinstance(x,m3.Manifold): s.m=x; return
+        m=x if isinstance(x,trimesh.Trimesh) else tri(x,t,a)
+        if not m.is_watertight:
+            import pymeshfix; f=pymeshfix.PyTMesh(); f.load_array(m.vertices.astype(float),m.faces.astype(np.int32)); f.fill_small_boundaries(0,True); v,g=f.return_arrays(); q=trimesh.Trimesh(v,g,process=False); print('closed cracks',m.volume/1e3,q.volume/1e3,x.Volume()/1e3,flush=True); m=q
+        s.m=m3.Manifold(m3.Mesh(m.vertices.astype('f4'),m.faces.astype('u4')))
+        assert s.m.status()==m3.Error.NoError
+    @staticmethod
+    def body(*a): import tunnel; return Mh(tunnel.grid(*a))
+    def _(s,x): return x.m if isinstance(x,Mh) else Mh(x).m
+    def cut(s,*q):
+        r=s.m
+        for x in q: r=r-s._(x)
+        return Mh(r)
+    def fuse(s,*q):
+        r=s.m
+        for x in q: r=r+s._(x)
+        return Mh(r)
+    def intersect(s,x): return Mh(s.m^s._(x))
+    def Solids(s): return [Mh(c) for c in s.m.decompose()]
+    def Volume(s): return s.m.volume()
+def union(s,limit=19500):
+    import body; o,t,C,A=body.FLOOR; G=Mh.body(7,559,1870,160.); r=G.cut(Mh.body(9,555,1874,160.),*C).fuse(*[G.intersect(x) if k else x for x,k in A]); print('bare tunnel',r.Volume()/1e3,'kernel',t.Volume()/1e3); r=body.under_console(r,Mh); print('tunnel mesh',r.Volume()/1e3,flush=True)
+    for x in o.Solids(): r=r.fuse(x)
+    print('joined into',[round(c.Volume()/1e3,1) for c in r.Solids()],flush=True); q=max(r.Solids(),key=lambda c:c.Volume()).m
+    for e in(.01,.02,.03,.05,.07,.1):
+        z=q.simplify(e).to_mesh(); m=trimesh.Trimesh(z.vert_properties[:,:3].astype(float),z.tri_verts,process=False); n=len(m.faces); print('triangles',e,n,flush=True)
+        if n>40000 and e<.1: continue
+        for d in(0,.01,.02,.03):      # points that share a place without belonging together are pulled apart a little
+            r=np.round(m.vertices,4); _,inv,c=np.unique(r,axis=0,return_inverse=True,return_counts=True); k=c[inv.ravel()]>1; v=m.vertices.copy(); v[k]-=m.vertex_normals[k]*d; w=trimesh.Trimesh(v,m.faces,process=False); w.merge_vertices(digits_vertex=4)
+            if w.is_watertight: print('closed, pulled apart',k.sum() if d else 0,d,flush=True); return w
+    print('left open'); return m
+UNION={'floor_pan'}
 def one(n):
     t=time.time()
     try:
         s=PARTS[n]['fn'](); s=s.val() if isinstance(s,W) else s; S=s.Solids(); s=S[0] if len(S)==1 else s
         BRepTools.Clean_s(s.wrapped); E=NSET.get(n,1); note='' if len(S)==E else f' !! {len(S)} solids '+str([round(x.Volume()) for x in S])
-        m=mesh(s)
+        m=union(s) if n in UNION else mesh(s)
         m.export(f'out/{n}.stl'); s.exportBrep(f'out/{n}.brep')
         m2=trimesh.load(f'out/{n}.stl')
         return n,dict(ok=bool(s.isValid() and m2.is_watertight and len(S)==E),tri=len(m2.faces),vol=round(m2.volume/1e3,1),b=m2.bounds.round().astype(int).tolist()),f'{n:28s} valid={s.isValid()} tight={m2.is_watertight} tri={len(m2.faces)} vol={m2.volume/1e3:.0f}cm3 {m2.bounds.round().astype(int).tolist()} {time.time()-t:.0f}s{note}'

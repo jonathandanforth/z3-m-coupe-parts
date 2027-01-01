@@ -1,0 +1,1 @@
+cd work/w; (python3 src/shell.py && python3 src/export.py && cp out/door_shell.stl out/stl/ && python3 src/soft.py && python3 src/seams.py && python3 src/move20.py && python3 src/shstep.py) > r20.txt 2>&1; grep "BAD \|Error\|pieces" r20.txt; tail -3 r20.txt

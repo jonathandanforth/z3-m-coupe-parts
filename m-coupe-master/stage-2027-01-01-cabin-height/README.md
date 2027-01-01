@@ -31,7 +31,7 @@ The wheel, the steering column, the gauge hood and the left end of the dash also
 - `col` column tube and spindle: zero at the firewall (Y 620), full from Y 1000
 - `f` carpets and steel tunnel: like the console, zero at the floor, full from Z 430, fading out between X 230 and 320
 
-`moved-parts.csv` lists every part with its rise. The folders [interior](../../interior/), [dashboard](../../dashboard/) and [door-inside](../../door-inside/) still hold the parts at their old height. To place them in the car, add the values of `moved-parts.csv`, or bend long parts with `cabin_height.py`. `stl/` holds 29 large parts already moved.
+`moved-parts.csv` lists every part with its rise. The folders [interior](../../interior/) and [dashboard](../../dashboard/) still hold the parts at their old height. To place them in the car, add the values of `moved-parts.csv`, or bend long parts with `cabin_height.py`. **Already moved, load as they are:** [door-inside](../../door-inside/) since draft 2.0 and the floor and tunnel in [underbody](../../underbody/). Skip the rows marked `doors` and `underbody` in the table for those. `stl/` holds 29 large parts already moved.
 
 ## Doors
 - Inner steel, welds, insulation, loom, lifter, side airbag parts: rearward 14 x (Y - 900) / 975 and up 4 x (Y - 900) / 975, zero ahead of Y 900, easing back to zero at the rear hem (Y 1903 to 1949)

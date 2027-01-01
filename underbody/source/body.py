@@ -7,7 +7,7 @@ SM='zinc-coated steel sheet'
 def hump(d):
     """hollow space under the pan: centre tunnel and the pocket for the front pipes; d grows it by the sheet thickness"""
     import tunnel
-    t=tunnel.body(9-d,559-(0 if d else 4),1870+(0 if d else 4),160.)          # sloped sides from two scans of the console, d=2 is the outside of the steel
+    t=tunnel.body(9-d,559-(0 if d else 4),1870+(0 if d else 4),160. if d else 150.)          # sloped sides from two scans of the console, d=2 is the outside of the steel
     p=loft([rrect(-262,558-(0 if d else 4),180,190+2*d,150+2*d,30),rrect(-262,985,180,190+2*d,150+2*d,30),rrect(-250,1158,146,170+2*d,103+2*d,30)])      # over the outer front pipe; the floor is flat again from Y 1160
     f=loft([rrect(291,y,172,80+2*d,70+2*d,24) for y in(845-(0 if d else 4),1000,1195-(d-2 if d else 0))])      # recess for the fuel filter, driver's side
     p2=p.fuse(f); return [t,p2]
@@ -21,17 +21,18 @@ def fl():
     s+=[poly([(1824,z),(1826,z),(1838,z+24),(1844,436),(1842,436),(1836,z+24.4)],-690,690,0,'YZ').intersect(box(-560,1800,100,560,1900,500)),box(-560,1842,434,560,2400,436),box(-545,2399,434,545,3000,436),box(-470,2998,434,470,3102,436),poly([(3100,434),(3152,448),(3164,538),(3162,538),(3150.2,449.6),(3100,436)],-440,440,0,'YZ')]
     t0,p0=hump(0); t2,p2=hump(k); low=box(-900,0,0,900,3100,z+h+.6)
     front=box(-335,300,100,335,560.5,600); back=box(-320,1845.5,100,320,1890,433.6)
+    import tunnel; t2s=tunnel.body(8,1290,1780,160.); tm=tunnel.body(8,555,1874,160.);      # middle of the sheet: pieces that join the tunnel end inside it, never on one of its faces
     sh=[t2.cut(t0).cut(p0).cut(low).cut(front).cut(box(-320,1845.5,100,320,1890,600)),p2.cut(p0).cut(t0).cut(low).cut(front)]
     flat=[q.cut(t0).cut(p0).cut(back) if q.BoundingBox().ymin<1850 and q.BoundingBox().zmin<430 else q for q in s]
     o=flat[0]
+    tun=sh.pop(0); TC[:]=[p0,low,front,box(-320,1845.5,100,320,1890,600)]; TA[:]=[]      # the tunnel's own sheet joins at the end: its many-pointed surface makes every step slow
     for q in flat[1:]+sh: o=o.fuse(q)
     # floor beside the tank halves: the left half of the tank is narrower (lift photos)
     for q in(box(470,1824,z,690,1912,z+k),box(470,1826,z,472,1912,435),box(470,1910,z,690,1912,435),box(-690,1824,z,-556,1912,z+k),box(-558,1826,z,-556,1912,435),box(-690,1910,z,-556,1912,435)): o=o.fuse(q)
     o=o.cut(box(472.01,1820,z+k,560,1909.9,433.9),box(-556,1820,z+k,-558.01,1909.9,433.9) if 0 else box(-560.1,1820,z+k,-558.01,1909.9,433.9),box(472.01,1820,z+k,690,1900,z+40),box(-690,1820,z+k,-558.01,1900,z+40))
-    o=o.cut(box(-252,1826.1,100,252,1845,212))   # room for the exhaust shields where they flare at the tank
+    c_=[box(-252,1826.1,100,252,1845,212)]; o=o.cut(*c_); tun=tun.cut(*c_); TC.extend(c_)   # room for the exhaust shields where they flare at the tank
     # recess in the cargo floor so the console's storage box clears it: top at Z 411 back to Y 1960 (box depth from the phone scan)
-    o=o.cut(box(-131,1815,407,131,1960,440))
-    o=o.fuse(box(-133,1838,405,133,1962,407)).fuse(box(131,1840,405,133,1962,436)).fuse(box(-133,1840,405,-131,1962,436)).fuse(box(-133,1960,405,133,1962,436))
+    c_=[box(-131,1815,407,131,1960,440)]; o=o.cut(*c_); tun=tun.cut(*c_); TC.extend(c_)
     # behind the seats one sloped wall runs from the floor up to the front edge of the cargo shelf (Z 622, Y 2090 in photos of this car); the tank stands behind it
     KW=.6477; YW=lambda z:1842+(z-232)*KW; TOPW=604.
     ws=lambda x0,x1,z0=232:poly([(YW(z0),z0),(YW(z0)+2.4,z0),(YW(TOPW)+2.4,TOPW),(YW(TOPW),TOPW)] if z0>232 else [(1836.4,230),(1844.4,230),(1845,232),(YW(TOPW)+2.4,TOPW),(YW(TOPW),TOPW),(1842,232.6),(1836.4,232.6)],x0,x1,0,'YZ')
@@ -41,23 +42,23 @@ def fl():
     keep=box(-560,2010,400,-540,2160,437).fuse(box(540,2010,400,560,2160,437))
     out=o.intersect(box(-560,1825,433,560,2160,437)).intersect(keep)
     o=o.cut(poly([(1780,330),(1840.05,322),(2012,436),(2012,520),(1780,520)],560,700,0,'YZ'),poly([(1780,330),(1840.05,322),(2012,436),(2012,520),(1780,520)],-700,-560,0,'YZ'))
-    o=o.cut(box(-558,1830,233,-131,2160,700),box(131,1830,233,472.5,2160,700),box(472,1830,335.5,558,2160,700),box(-134,1962,234,134,2160,700))
+    c_=[box(-558,1830,233,-131,2160,700),box(131,1830,233,472.5,2160,700),box(472,1830,335.5,558,2160,700),box(-134,1962,234,134,2160,700)]; o=o.cut(*c_); tun=tun.cut(*c_); TC.extend(c_)
     xz=lambda P,y0,y1:poly(P,y0,y1,0,'XZ'); fr=poly([(1700,100),(YW(100)+1.2,100),(YW(700)+1.2,700),(1700,700)],-300,300,0,'YZ')      # end of the tunnel: roof at Z 407, shoulders slanted so the seat backs clear them
-    o=o.cut(box(-133.5,1836,407.01,133.5,2160,700),*[xz([(q*134.5,350),(q*134.5,409),(q*108,409)],1836,2160) for q in(1,-1)])
+    c_=[box(-133.5,1836,407.01,133.5,2160,700),*[xz([(q*134.5,350),(q*134.5,409),(q*108,409)],1836,2160) for q in(1,-1)]]; o=o.cut(*c_); tun=tun.cut(*c_); TC.extend(c_)
     end=xz([(-133,231),(-133,351),(-108,407),(108,407),(133,351),(133,231)],1838,2060).cut(xz([(-131,200),(-131,350.6),(-106.7,405),(106.7,405),(131,350.6),(131,200)],1800,2100)).intersect(fr)
     o=o.fuse(ws(-560,-131)).fuse(ws(131,472)).fuse(ws(471,560,334)).fuse(ws(-133.5,133.5,340).cut(xz([(-132,300),(-132,350.8),(-107.4,406),(107.4,406),(132,350.8),(132,300)],1800,2100))).fuse(poly([(1840,220),(1910.6,220),(1910.6,336),(1908.4,336),(1842.5,232)],470,472,0,'YZ')).fuse(poly([(1840,220),(1910.6,220),(1910.6,336),(1908.4,336),(1842.5,232)],-558,-556,0,'YZ'))
-    o=o.fuse(end)
+    tun=tun.fuse(end); TA.append((end,0))
     for q in((558,690),(-690,-558)): o=o.fuse(old(*q))
     for q in(558.9,-560.9): o=o.fuse(poly([(1910.7,336.4),(1910.7,366.7),(1944.2,388.7)],q,q+2,0,'YZ')).fuse(poly([(1943.2,388),(2012.3,433.9),(2012.4,434.9),(2159.3,434.9),(2159.3,480),(2209.3,480),(2209.3,603.2),(2083.6,603.2)],q,q+2,0,'YZ'))
     o=o.fuse(poly([(-544,435),(544,435),(544,475),(560.2,475),(560.2,602.6),(-560.2,602.6),(-560.2,475),(-544,475)],2207.2,2209.2,0,'XZ'))      # upright sheet behind the tank, up to the shelf (estimated)
     n=(0,-1/math.hypot(1,KW),KW/math.hypot(1,KW)); zc=425.; hole=W(cq.Plane((-300,YW(zc),zc),(1,0,0),n)).ellipse(88,104).extrude(20,both=True).val()
     o=o.cut(hole)      # oval opening to the fuel pump behind the passenger seat (BMW repair manual, group 16)
-    for k in(1,-1): o=o.fuse(box(min(k*160,k*240),1000,245.3,max(k*160,k*240),1040,247.8).intersect(t2).cut(cyl((k*182,1022,240),(k*182,1022,250),5)))       # welded ears the gearbox crossmember bolts to
+    for k in(1,-1): e_=box(min(k*160,k*240),1000,245.3,max(k*160,k*240),1040,247.8).cut(cyl((k*182,1022,240),(k*182,1022,250),5)); tun=tun.fuse(e_.intersect(t2)); TA.append((e_,1))       # welded ears the gearbox crossmember bolts to
     # pressed step in the foot of the tunnel for the seat's inner rail and its front foot (rail X 149 to 195, Y 1302 to 1766 in the interior set; shape estimated)
     for q in(1,-1):
         X=lambda u,w:(min(q*u,q*w),max(q*u,q*w)); bx=lambda u,w,y0,y1,z0,z1:box(X(u,w)[0],y0,z0,X(u,w)[1],y1,z1)
-        o=o.cut(bx(146.5,206,1296,1772,184.35,250)).fuse(bx(144.3,206.7,1293.8,1774.2,181.4,251).cut(bx(146.6,215,1296.1,1771.9,184.3,260)).intersect(t2))
-    o=o.cut(cyl((-1,1308,380),(-1,1308,450),62.5))   # round opening for the shifter, 125 mm in the console scan
+        c_=bx(146.5,206,1296,1772,184.35,250); o=o.cut(c_); tun=tun.cut(c_); TC.append(c_); e_=bx(144.3,206.7,1293.8,1774.2,181.4,251).cut(bx(146.6,215,1296.1,1771.9,184.3,260)); tun=tun.fuse(e_.intersect(t2s)); TA.append((e_,1))
+    c_=[cyl((-1,1308,380),(-1,1308,490),62.5)]; o=o.cut(*c_); tun=tun.cut(*c_); TC.extend(c_)   # round opening for the shifter, 125 mm in the console scan
     # pressed panels and beads as in the lift photos, plug holes, seam flange under the sills
     r=[]
     for q in(1,-1):
@@ -74,12 +75,40 @@ def fl():
     for x,y in((-304,1742),(-312,1662)): r.append(cyl((x,y,z+h-3),(x,y,z+h+1),17,19))                                                 # two dimples on the right
     for q in(1,-1): r+=[box(min(q*540,q*668),1956,433,max(q*540,q*668),2062,436),ring((q*612,2009,335),(q*612,2009,435),38,14)]   # rear axle carrier mounts
     r+=[box(-560,2160,429.3,560,2190,435,2),box(-440,3026,398,440,3092,435,6,'|X')]   # cross member at the tail, underside at Z 398 in both scans
-    o=o.cut(box(-97,2717,425,97,3007,445))   # opening for the battery well
+    o=o.cut(box(-104,2669,425,108,3008,445))   # opening for the battery well; size from the cargo area redrawn in the car model, 31 December
     for q in r: o=o.fuse(q)
     for q in(1,-1): o=o.cut(*[cyl((q*x,y,z-12),(q*x,y,z+14),d/2) for x,y,d in HOLES],*[cyl((q*x,y,430),(q*x,y,440),r) if a==1 else cq.Solid.extrudeLinear(Wire.makeEllipse(max(r,r*a),min(r,r*a),V(q*x,y,430),V(0,0,1),V(1,0,0) if a<1 else V(0,1,0)),[],V(0,0,10)) for x,y,r,a in TOPH])
     o=o.cut(cyl((-230,2440,430),(-230,2440,440),53))
     for q in(1,-1): o=o.cut(cyl((q*531.3,2488.3,400),(q*531.3,2488.3,470),36),box(min(q*545,q*620),2110,400,max(q*545,q*620),2399,470))
-    return o
+    o=o.cut(box(-64.5,1650,345,64.5,1850,420))      # a strip of the old end wall that would cross the handbrake's tray
+    FLOOR[:]=[o,tun,list(TC),list(TA)]; return group(*sorted(o.Solids(),key=lambda q:-q.Volume()),(lambda q:q if q.isValid() else q.fix())(under_console(tun)))      # floor and tunnel are two sheets welded together; the mesh file joins them
+many('floor_pan',2)
+FLOOR=[]; TC=[]; TA=[]      # floor and bare tunnel, kept for the mesh
+def rpoly(P,r,d,z0,z1):
+    w=cq.Wire.makePolygon([V(x,y,0) for x,y in P],close=True); w=w.fillet2D(r,w.Vertices())
+    return (w.offset2D(d,'intersection')[0] if d else w).translate(V(0,0,z0))
+def under_console(o,A=lambda s:s):
+    """airbag unit's pad, sunk tray of the handbrake, pockets for the console's side walls: shapes taken over from the car model (tunnelsteel.py, 1 January)"""
+    import tunnel
+    B_=getattr(A,'body',tunnel.body); t7,t9=B_(6.8,960,1846.,200.),B_(9.2,958,1848.,198.)      # 0.2 mm proud of the sheet, so no two faces coincide
+   
+    # level pad for the airbag unit, top at Z 457.5
+    a,b,c,d=-87.4,85.4,1011.6,1147.4; w=A(box(a,c,420,b,d,505)).cut(box(a+1.4,c+1.4,410,b-1.4,d-1.4,510))
+    o=o.cut(box(a+.7,c+.7,440,b-.7,d-.7,505)).fuse(box(a,c,456,b,d,457.5),w.intersect(t7).cut(box(-300,900,300,300,1200,456.01)),w.cut(t9).cut(box(-300,900,457.49,300,1200,520)))
+    # sunk tray: floor falls from Z 359 to 340, walls lean 7 mm
+    T=[(-66,1655),(66,1655),(69,1760),(69,1800),(62,1874),(-58,1874),(-66,1800)]; from scipy.interpolate import PchipInterpolator as P_; f_=P_([1600,1670,1690,1740,1790,1870,1900],[358.6,358.6,357.5,345,340,340,340]); F=[(float(y),float(f_(y)+tunnel.rise([(0.,y,f_(y))])[0])) for y in(1600,1640,1670,1680,1690,1700,1710,1720,1730,1740,1750,1760,1775,1790,1810,1840,1870,1900)]
+    def well(g):
+        k=7/95.; lo=rpoly(T,22,g-7-15*k,330,0); hi=rpoly(T,22,g+25*k,465,0)
+        q=cq.Solid.makeLoft([lo,hi],True); q=q if q.Volume()>0 else Solid(q.wrapped.Reversed())
+        e=[cq.Edge.makeSpline([V(-100,y,z-g) for y,z in F],tangents=[V(0,1,0),V(0,1,0)]),cq.Edge.makeLine(V(-100,1900,340-g),V(-100,1900,300)),cq.Edge.makeLine(V(-100,1900,300),V(-100,1600,300)),cq.Edge.makeLine(V(-100,1600,300),V(-100,1600,358.6-g))]
+        return q.cut(cq.Solid.extrudeLinear(cq.Wire.assembleEdges(e),[],V(200,0,0)))
+    cav,tub,mid=well(0),well(1.5),well(.75); roof=poly([(-120,231),(-120,350),(-107,407.2),(107,407.2),(120,350),(120,231)],1845.5,1890,0,'XZ')
+    bowl=A(tub).cut(cav); o=o.cut(mid).fuse(bowl.intersect(t7),bowl.intersect(roof))
+    # narrow pockets where the lower edges of the console's side walls pass the crossmember behind the seats (estimated)
+    for x0,x1 in((-94.,-80.),(91.,102.)): o=o.cut(box(x0-1.3,1834.7,361,x1+1.3,1954.3,420)).fuse(A(box(x0-1.3,1834.7,361,x1+1.3,1954.3,407)).cut(box(x0,1836,362.3,x1,1953,420)))
+    for h in TRAYH: o=o.cut(h)
+    return max(o.Solids(),key=lambda q:q.Volume())
+TRAYH=[cyl((-4,1686,345),(-4,1686,372),7),cyl((-15,1849,330),(-15,1849,350),7.4)]      # drain and cable holes of the tray
 RC=[(377.5,-530),(377.5,-500),(395,-100),(395,200),(404,600),(408,1000),(400,1534)]   # rail centre: BMW points A, O and P, then the photos
 def plan(w,w2=None): return poly([(x-w,y) for x,y in RC]+[(x+(w2 or w),y) for x,y in RC[::-1]],100,360)
 @part('frame_rail_front','Front frame rail, part under the floor',B,True,'#b3a552',SM+', painted, dusty','detailed','widths from '+CP+'; '+OV)
@@ -219,7 +248,7 @@ def ht():
     st=[(y,[(x+(8 if y>600 and i>1 else 0),z) for i,(x,z) in enumerate(L)]) for y,L in st]
     return shield(st,17,[(322,1008,146.2)],e=-1)
 def ST_(y):      # follows the tunnel's sloped side, 8 to 11 mm inside the steel
-    from tunnel import W as TW
+    from tunnel import WS as TW
     c=lambda x,m:min(x,m) if y>1280 else x      # beside the step for the seat rail
     return [(c(TW(y,182)-9-10,150),170),(c(TW(y,190)-9-10,140),184),(c(TW(y,214)-9-11,140),214),(TW(y,300)-9-10,300),(TW(y,322)-9-10,322)]
 def rear(k,xf,xt,xe): return [(1500,[(xf,170),*ST_(1500)]),(1790,[(xf-2,170),*ST_(1790)]),(1840,[(xf+2,168),*ST_(1800)]),(1880,[(xt-22,166),(xt-46,172),(xe+34,214),(xe+4,300),(xe-10,336)]),(1960,[(xt-4,160),(xt-30,168),(xe+32,214),(xe,300),(xe-12,340)]),(2048,[(xt,158),(xt-26,166),(xe+30,214),(xe,300),(xe-14,344)])]
@@ -255,5 +284,5 @@ def ln():
 @part('tunnel_insulation','Insulation mat in the tunnel beside the gearbox',B,False,'#17181a','felt','detailed','black mat on the tunnel walls in the photos from below; thickness estimated')
 def tin():
     import tunnel
-    s=tunnel.body(11.2,600,1100,170.).cut(tunnel.body(17.,590,1110,160.)).cut(box(-300,500,100,300,1200,238),box(-300,500,300,300,700,310) if 0 else box(-400,590,100,-150,700,262))
+    s=tunnel.shell(11.2,17.,559,1100,200.).cut(box(-400,500,100,400,600,500)).cut(box(-92,1007,455.4,90,1152,520)).cut(box(-300,500,100,300,1200,238),box(-300,500,300,300,700,310) if 0 else box(-400,590,100,-150,700,262))
     return max(s.Solids(),key=lambda q:q.Volume()).cut(*[cyl((k*120,y,300),(k*260,y,300-0),5) for k in(1,-1) for y in(700,960)])

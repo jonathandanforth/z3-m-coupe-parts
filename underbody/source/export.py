@@ -22,6 +22,6 @@ if __name__=='__main__':
     with open(D+'parts.csv','w',newline='') as f:
         w=csv.writer(f); w.writerow('name title area side color material detail source replaces'.split())
         for n,p in PARTS.items(): w.writerow([n,p['title'],p['area'],p['side'],p['color'],p['material'],p['level'],p['source'],p['replaces']])
-    for f in('lib','wheels','wheels2','wheel3','brakes','chassis','kw','susp','drive','drive2','body','lines','small','steel','trans','fuel2','hardw','line','tunnel','nk','quilt','build','export'): shutil.copyfile(f+'.py',D+f'source/{f}.py')
+    for f in('lib','wheels','wheels2','wheel3','brakes','chassis','kw','susp','drive','drive2','body','lines','small','steel','trans','fuel2','hardw','line','tunnel','tunnel3d13','cabin_height','nk','quilt','build','export'): shutil.copyfile(f+'.py',D+f'source/{f}.py')
     shutil.copyfile('spoke_relief.npz',D+'source/spoke_relief.npz'); shutil.copyfile('arch_edge_rear.csv',D+'arch_edge_rear.csv')
     shutil.copyfile('bumper_underside_rear.csv',D+'bumper_underside_rear.csv')
