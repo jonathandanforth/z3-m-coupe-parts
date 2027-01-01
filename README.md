@@ -31,7 +31,8 @@ The console lid's newest version, [0.8.0](console-lid/), has the same size, hing
 | [Ducktail spoiler](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/ducktail-spoiler) | plain, and with a rear wiper cutout | Not printed |
 | [Armrest with cupholder](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/armrest) | custom, replaces the cup holder and console lid | Concept, not printed |
 | [Shifter surround](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/shifter-surround) | trim around the shifter and window switches | Not printed |
-| [Trim parts](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/trim-parts) | 74 parts: trunk trim, clips, caps, covers and more | Not printed |
+| [Trim parts](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/trim-parts) | 110 parts: cargo area and tailgate trim, clips, caps, covers and more | Not printed |
+| [Loose hardware](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/loose-hardware) | 15 screws, clips, nuts and caps | Draft 1, sized from photos, not printed |
 | [Growl air box](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/growl-airbox/growl-airbox) | custom, louder | Not printed, paused |
 | [Stock air box copy](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/oem-airbox/oem-airbox) | copy of the original | Not printed, not a drop-in yet |
 | [Trim clip 51138399231](trim-clips/) | one of eleven clips | No record of a print |
@@ -42,12 +43,12 @@ These show where everything sits. They are not for printing parts that fit.
 
 | Model | Parts |
 |---|---|
-| [Whole stock car](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) | 2,609 |
-| [Engine bay](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/engine-bay), inside of the engine included | 830 |
-| [Interior](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/interior) | 349 |
-| [Underbody and wheels](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/underbody) | 295 |
+| [Whole stock car](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) | 2,609, with newer parts in its `stage-2027-01-01` folders |
+| [Engine bay](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/engine-bay), inside of the engine included | 847 |
+| [Interior](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/interior), with a [redrawn console](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/interior/draft-13) | 414 |
+| [Underbody and wheels](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/underbody) | 296 |
 | [Lights](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/lights) | 177 |
-| [Dashboard](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/dashboard) | 150 |
+| [Dashboard](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/dashboard) | 150, and 518 in the [newer draft 8](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/dashboard/draft-8) |
 | [Inside of the doors](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/door-inside) | 58 |
 
 ## Files you can edit
@@ -63,13 +64,14 @@ These show where everything sits. They are not for printing parts that fit.
 
 | STEP files | How many |
 |---|---|
-| [Engine bay](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/engine-bay/cad/step) | 563 |
-| [Interior](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/interior/cad/step) | 343 |
-| [Underbody, wheels and suspension](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/underbody/cad/step) | 295 |
-| [Lights](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/lights/cad) | 213 |
-| [Dashboard](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/dashboard/cad/step) | 145 |
-| [Trim parts](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/trim-parts/cad) | 92 |
-| [Inside of the doors](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/door-inside/cad/step) | 54 |
+| [Engine bay](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/engine-bay/cad/step) | 533 |
+| [Interior](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/interior/cad/step) | 413 |
+| [Underbody, wheels and suspension](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/underbody/cad/step) | 296 |
+| [Lights](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/lights/cad) | 201 |
+| [Dashboard](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/dashboard/cad/step) | 145, and 425 in [draft 8](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/dashboard/draft-8) |
+| [Trim parts](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/trim-parts/cad) | 152 |
+| [Inside of the doors](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/door-inside/cad/step) | 53 |
+| [Loose hardware](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/loose-hardware/cad/step) | 15 |
 | [Whole stock car](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master/cad) | seven zip files |
 | [Console lid](console-lid/cad/) | 4, on `main` |
 
