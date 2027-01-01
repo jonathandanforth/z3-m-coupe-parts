@@ -1,6 +1,6 @@
 """Puts every part in the car's shared axes: one closed STL and one STEP solid each, plus parts.csv."""
 import cadquery as cq,math,csv,os,trimesh,sys,parts as p,parts2 as q
-O='/home/user/w/deliver2/car/'; os.makedirs(O,exist_ok=True)
+O='project/w/deliver2/car/'; os.makedirs(O,exist_ok=True)
 def mat(xd,yd,zd,o): # local x,y,z directions and origin, in car axes
     return cq.Location(cq.Plane(origin=o,xDir=xd,normal=zd))
 c,s=math.cos(math.radians(22)),math.sin(math.radians(22))

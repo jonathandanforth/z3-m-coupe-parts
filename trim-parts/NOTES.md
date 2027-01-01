@@ -2,6 +2,18 @@
 
 Written while the parts were drawn, newest first. Folders and pictures named here that are not in this repository hold other people's photos and are not shared.
 
+**Draft 5.1, 2027-01-01 (night):** 28 parts redrawn or fitted again, two new, five old hardware rows now made from the real pieces.
+
+- **Soundproofing:** redrawn from 0949 and 0951. The upper edge now runs in and out as in the photo (two flutes, rear wing turning outboard to X -643), edges within about 2 mm. In the photo the upper tab is broken off along a Y-shaped crack and leans inboard; it is drawn unbroken. Front of Y 2690 is estimated and led between the side carpet and the damper tower of the car model.
+- **Left corner well, floor flap, strap, screw:** outlines on the lines of 0948 and 0946. The flap lies flush with the floor carpet and 1.5 mm inside the side carpet. Heights of the well are estimated.
+- **Jack tray, tool tray, tow eye, pliers:** redrawn with the settled camera of 0948 (the older one was 3 to 7 mm off). `jack_tray_clip` is now part of `jack_tray`. New: `tray_nuts` and `tool_small_sleeve` (purpose unknown). Depths are estimated.
+- **Tie-down eyes:** shape and place solved from 60 edge points in two photos (cupfit.py), 1 to 3 mm. The photos would like the two side cups 10 to 15 mm further outboard and about 10 mm lower; they are held at the side carpets of the car model.
+- **Side flap:** the carpet no longer shares space with the molded back.
+- **Hardware:** trim_cover_rivets, trim_storage_box_caps, trim_tailgate_screw_caps, trim_console_screw_caps and trim_floor_mat_lock_button are the real pieces from `../loose-hardware/` in the old places.
+- Same shape otherwise.
+
+Overlaps among these parts are below 25 mm3 each, except soundproofing skin and foam, which touch (about 0.01 mm on average).
+
 **Draft 5.0, 2027-01-01:** 58 new rows for the cargo area and the tailgate, drawn from the owner's photos of 30 December 2026. They replace the older estimates (see "replaces" and the rows marked superseded in parts.csv).
 
 - **Tire repair kit** (22 parts): case, lid, screws, gauge, labels with print, strap, buckle, base plate. Front, lid and plate lie on the lines of four photos to 1 to 2 mm. Estimated: the bottom of the case and the cup below the plate, the far side.

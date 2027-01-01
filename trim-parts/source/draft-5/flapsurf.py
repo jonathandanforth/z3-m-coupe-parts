@@ -49,8 +49,8 @@ def nrm(v,w):
     v,w=np.broadcast_arrays(np.asarray(v,float),np.asarray(w,float)); k=np.clip(np.floor(v),-1,5); f=v-k; h=1e-4; s=np.where(f<.5,h,-h); a=(pt(v+s,w)-pt(v,w))/s[...,None]; b=(pt(v,w+h)-pt(v,w-h))/(2*h); n=np.cross(a,b); n/=np.linalg.norm(n,axis=-1,keepdims=True); return n
 def P(v,t,d):
     w=Wt(v,t); d=np.asarray(d,float); a=pt(v,w)+nrm(v,w)*d[...,None]
-    if not (d>TP+.1).any(): return a
-    SO[0]=1.; b=pt(v,w)+nrm(v,w)*d[...,None]; SO[0]=0.; return np.where((d>TP+.1)[...,None],b,a)
+    if not (d>TP+1.).any(): return a
+    SO[0]=1.; b=pt(v,w)+nrm(v,w)*d[...,None]; SO[0]=0.; return np.where((d>TP+1.)[...,None],b,a)
 if __name__=='__main__':
     print('WS',WS); w=np.array([40,80,130,183,230,270,300,320,340,352,360]); 
     for a in zip(w,*[np.round(q,2) for q in roll(w*1.)]): print(a)

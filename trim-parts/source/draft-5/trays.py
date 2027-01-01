@@ -1,13 +1,21 @@
 """Tool tray with its tools and the jack tray, traced in the owner's straight-down photo 0948 with its solved camera.
 Every outline is a list of picture points; straight edges are snapped to true straight lines, corners are true arcs."""
 from lib import *
-from mc import ray
 import numpy as np
+import json as _j
+_C=_j.load(open('overlay-check/cameras/right-rear-corner-3.json'))['cameras']
+def ray(v,p):
+    """sight line of a picture point (1400 pixel wide picture) with the settled camera, lens terms taken out"""
+    c=_C[v]; k=2576/1400; a0,b0=(p[0]*k-c['cx'])/c['f'],(p[1]*k-c['cy'])/c['f']; a,b=a0,b0
+    for _ in range(30): r=a*a+b*b; s=1+c['k']*r+c.get('k4',0)*r*r+c.get('k6',0)*r**3; a,b=a0/s,b0/s
+    d=np.array([a,b,1.])@np.array(c['R']); return np.array(c['C']),d/np.linalg.norm(d)
 SW='stock trunk pieces'; AR='cargo'; D=457.; FZ=436.6; WL=2.4; DM=18.  # deck and foot: between the trunk floor (436) and the floor panel; DM = deepest pocket that fits
 SRC="Photo of the owner's car, 30 December 2026 (0948), seen straight from above, solved camera; outlines about 2 mm. Depths estimated"
 def q(u,v,z=D,o=(1510,440)):
     a,d=ray('0948',((o[0]+u/1.8)*1400/2576,(o[1]+v/1.8)*1400/2576)); p=a+d*((z-a[2])/d[2]); return p[0],p[1]
-OT,OJ=(1510,440),(560,440)
+OT,OJ=(1510,440),(560,440); SNAP=.016
+def tx(pts): return [((x-1510)*1.8,(y-440)*1.8) for x,y in pts]   # the same for the tool tray
+def jx(pts): return [((x-560)*1.8,(y-440)*1.8) for x,y in pts]   # full-size picture points of 0948 for the jack tray
 def poly(pts,o,z=D):
     P=[list(q(u,v,z,o)) for u,v in pts]; n=len(P)
     # snap nearly axis-parallel edges
@@ -15,12 +23,16 @@ def poly(pts,o,z=D):
         for i in range(n):
             a,b=P[i],P[(i+1)%n]
             for k in(0,1):
-                if abs(a[k]-b[k])<.045*abs(a[1-k]-b[1-k]): m=(a[k]+b[k])/2; a[k]=b[k]=m
+                if abs(a[k]-b[k])<SNAP*abs(a[1-k]-b[1-k]): m=(a[k]+b[k])/2; a[k]=b[k]=m
     return [tuple(np.round(p,2)) for p in P]
 def grow(p,e):
     from shapely.geometry import Polygon
     if not e: return p
     return list(Polygon(p).buffer(e,join_style=2).exterior.coords)[:-1]
+def growN(p,e): # like grow, for narrow shapes that fall apart or vanish when they shrink
+    from shapely.geometry import Polygon
+    if not e: return [p]
+    g=Polygon(p).buffer(e,join_style=2); g=[g] if g.geom_type=='Polygon' else list(g.geoms); return [list(q.simplify(.01).exterior.coords)[:-1] for q in g if q.area>4]
 def prism(p,z0,z1,r=0):
     s=xy(p,z0,z1)
     for k in((r,r*.7,r*.4) if r else ()):
@@ -29,93 +41,170 @@ def prism(p,z0,z1,r=0):
             if w.val().isValid(): return w
         except Exception: pass
     return s
+def clean(P): # drop corners that do not turn
+    o=[]; n=len(P)
+    for i in range(n):
+        a,b=np.subtract(P[i],P[i-1]),np.subtract(P[(i+1)%n],P[i]); c=abs(a[0]*b[1]-a[1]*b[0])/(np.linalg.norm(a)*np.linalg.norm(b))
+        if c>.012: o.append(P[i])
+    return o
+def off(P,e,r): # outline moved e outward along its edges, and the corner radii that keep the arcs concentric
+    n=len(P); P=[np.array(p,float) for p in P]; A=sum(P[i][0]*P[(i+1)%n][1]-P[(i+1)%n][0]*P[i][1] for i in range(n)); g=1 if A>0 else -1; o=[]; R_=[]
+    for i in range(n):
+        a,b=P[i]-P[i-1],P[(i+1)%n]-P[i]; a/=np.linalg.norm(a); b/=np.linalg.norm(b); na,nb=g*np.array([a[1],-a[0]]),g*np.array([b[1],-b[0]]); o.append(P[i]+(na+nb)*e/(1+na@nb)); cx=g*(a[0]*b[1]-a[1]*b[0])>0; R_.append(max(r+(e if cx else -e),.15))
+    return o,R_
+def rwire(P,r,z):
+    n=len(P); T=[]
+    for i in range(n):
+        a,b=P[i-1]-P[i],P[(i+1)%n]-P[i]; la,lb=np.linalg.norm(a),np.linalg.norm(b); a/=la; b/=lb; th=math.acos(max(-1,min(1,a@b))); t=min(r[i]/math.tan(th/2),.45*la,.45*lb); R=t*math.tan(th/2); bi=(a+b)/np.linalg.norm(a+b); c=P[i]+bi*(R/math.sin(th/2)); T.append((P[i]+a*t,c-bi*R,P[i]+b*t))
+    v=lambda p:V(p[0],p[1],z); E=[]
+    for i in range(n): E+=[cq.Edge.makeThreePointArc(v(T[i][0]),v(T[i][1]),v(T[i][2])),cq.Edge.makeLine(v(T[i][2]),v(T[(i+1)%n][0]))]
+    return cq.Wire.assembleEdges(E)
+RIM=((0.,-1.5),(.45,-.45),(1.5,0.))          # rounded rim, 1.5 mm, in two steps
+def stack(p,r,lv): # upright body through outlines at several heights
+    P=clean(p); w=[]
+    try:
+        for e,z in lv: o,R_=off(P,e,r); w.append(rwire(o,R_,z))
+    except Exception: return None
+    try: k=cq.Solid.makeLoft(w,True); return cq.Workplane(k) if k.isValid() and k.Volume()>0 else None
+    except Exception as x: return None
+def rimpit(p,r,z0,zt,m): # pocket that widens at its rim zt
+    return stack(p,r,[(0.,z0)]+[(e*m,zt+z*m) for e,z in RIM]+[(1.5*m,zt+.01)])
+def rimdeck(p,r,z0,zt,m): # raised block with a rounded top edge
+    return stack(p,r,[(0.,z0)]+[(-e*m,zt+z*m) for e,z in RIM])
+MS=(1.,.8,.5)
+def sub(b,*c): # first tool of the list that leaves a sound solid
+    for k in c:
+        k=k() if callable(k) else k
+        if k is None: continue
+        w=b.cut(k,clean=False)
+        if w.val().isValid(): return w
+    print('unsound cut'); return w
+def add(b,*c):
+    for k in c:
+        k=k() if callable(k) else k
+        if k is None: continue
+        w=b.union(k,clean=False)
+        if w.val().isValid(): return w
+    print('unsound union'); return w
 class Tray:
     def __init__(s,o): s.o=o; s.decks=[]; s.pits=[]; s.isles=[]; s.holes=[]
-    def deck(s,pts,h=0,r=3): s.decks.append((poly(pts,s.o),h,r)); return s
-    def pit(s,pts,d,r=3): s.pits.append((poly(pts,s.o),min(d,DM),r)); return s
+    def deck(s,pts,h=0,r=3): s.decks.append((poly(pts,s.o,D+h),h,r)); return s
+    def pit(s,pts,d,r=3,z=0.): s.pits.append((poly(pts,s.o,D+z),min(d,DM),r,z)); return s   # z: height of its rim
     def rect(s,u0,u1,v0,v1,d,r=3): return s.pit([(u0,v0),(u1,v0),(u1,v1),(u0,v1)],d,r)
     def bowl(s,u,v,r,d,r2=None): x,y=q(u,v,D,s.o); s.pits.append(((x,y,r,r2 or r),min(d,DM),0)); return s
     def isle(s,pts,h,r=2): s.isles.append((poly(pts,s.o),h,r)); return s
     def body(s,e):
         z0=FZ-(6 if e else 0); b=None
         for p,h,r in s.decks:
-            w=prism(grow(p,-e),z0,D+h-e,max(r-e,0)); b=w if b is None else b.union(w)
-        for p,d,r in s.pits:
-            if len(p)==4 and not isinstance(p[0],tuple):
+            for g in growN(p,-e):
+                if D+h-e<z0+.3: continue
+                w=[prism(g,z0,D+h-e,max(r-e,0))] if e or D+h-z0<4 else [(lambda m=m:rimdeck(p,max(r,.5),z0,D+h,m)) for m in MS]+[lambda:prism(p,z0,D+h,r)]; b=(w[0]() if callable(w[0]) else w[0]) if b is None else add(b,*w)
+        for q_ in s.pits:
+            p,d,r=q_[:3]; zt=D+(q_[3] if len(q_)>3 else 0.)
+            if len(p)==4 and isinstance(p[0],float):
                 x,y,R,R2=p; c=cyl((x,y,D-d-e),(0,0,1),R2+e,d+e+.01,R+e).union(cyl((x,y,D),(0,0,1),R+e,30)) if R!=R2 else cyl((x,y,D-d-e),(0,0,1),R+e,d+40)
-            else: c=prism(grow(p,e),D-d-e,D+30,r+e)
-            b=b.cut(c)
+                if not e: c=c.union(cq.Workplane('XZ',origin=(x,y,D)).moveTo(0,.01).lineTo(R+1.5,.01).lineTo(R+1.5,0).lineTo(R+.68,-.24).lineTo(R+.18,-.82).lineTo(R,-1.5).lineTo(0,-1.5).close().revolve(360,(0,0,0),(0,1,0)))
+                b=sub(b,c); continue
+            for g in growN(p,e): b=sub(b,prism(g,D-d-e,D+30,r+e))
+            if not e: b=sub(b,*[(lambda m=m:rimpit(p,max(r,.5),zt-1.6,zt,m)) for m in MS],lambda:prism(p,zt-1,zt,r))
         for p,h,r in s.isles:
-            w=prism(grow(p,-e),z0,D+h-e,max(r-e,0)); b=b.union(w)
+            for g in growN(p,-e): b=add(b,*([prism(g,z0,D+h-e,max(r-e,0))] if e else [(lambda m=m:rimdeck(p,max(r,.5),z0,D+h,m)) for m in MS]+[lambda:prism(p,z0,D+h,r)]))
         return b
     def make(s):
-        b=s.body(0)
-        for k in(.9,.5):
-            try:
-                w=b.faces('>Z').edges().chamfer(k) if 0 else b.edges(cq.selectors.BoxSelector((-999,0,D-.01),(999,9999,D+.01))).chamfer(k)
-                if w.val().isValid(): b=w; print('rim rounded',k); break
-            except Exception as x: pass
-        b=b.cut(s.body(WL))
-        for h in s.holes: b=b.cut(h)
+        b=sub(s.body(0),s.body(WL))
+        for h in s.holes: b=sub(b,h)
         return cq.Workplane(max(b.solids().vals(),key=lambda t:t.Volume()))
 def part_(n,t,c,m,d,rep,bmw,pos): return part(n,t,AR,'one',c,m,d,rep,SRC,pos,'tool-tray' if 'jack' not in n else 'jack-tray',SW,bmw)
 T=Tray(OT)
-T.deck([(68,30),(890,30),(882,288),(893,290),(891,484),(856,486),(846,860),(852,862),(849,955),(836,958),(826,1262),(492,1262),(492,1158),(106,1158),(48,1095),(48,915),(57,905),(57,765),(118,602),(68,452)],0,4)
-T.deck([(68,38),(262,38),(250,905),(57,905),(57,765),(118,602),(68,452)],2.0,3)                 # raised block round the plug wrench
-T.rect(163,249,50,906,21.,3)                                                                       # plug wrench
-T.rect(154,258,346,372,12.,2).rect(154,258,728,752,12.,2)                                          # finger notches
-T.rect(345,437,62,385,20.,9).bowl(378,450,33.,20.)                                                  # tow eye
-T.rect(508,556,44,345,16.,4).rect(503,538,300,704,14.,4)                                            # pin
-T.pit([(566,94),(690,94),(690,345),(566,345)],12.,4)                                                # field with the two fingers
-T.rect(676,763,94,350,19.,6).rect(688,742,330,622,15.,4)                                            # screwdriver
-T.pit([(542,536),(700,552),(700,614),(542,614)],8.,4)
-T.pit([(548,614),(618,614),(618,706),(690,700),(722,748),(722,850),(640,934),(616,1034),(528,1034),(496,1000),(452,980),(415,905),(470,842),(548,796)],19.,5) # pliers
-T.pit([(742,486),(846,486),(842,860),(786,860),(742,830)],6.,4)                                     # field under the spanner
-T.pit([(770,62),(884,62),(880,300),(770,300)],11.,3)   # lower field with the spanner's head
-T.rect(752,892,290,484,12.,4)                                                                       # spanner frame
-T.pit([(742,866),(850,866),(848,954),(748,954),(744,1172),(716,1214),(552,1214),(552,1166),(694,1166),(700,904)],16.,4)   # hexagon key
-T.pit([(252,908),(300,960),(336,1046),(392,1072),(440,1160),(140,1160),(56,1080),(56,912)],9.,4)     # lower field at the front
-T.bowl(350,655,18.5,22.,13.5).bowl(355,812,16.5,20.,12.5)                                           # two cups with sockets in them
-X0,Y0=q(545,478); T.holes.append(cyl((X0,Y0,FZ-9),(0,0,1),5.2,60))
-T.isle([(566,204),(596,204),(600,345),(560,345)],-1.).isle([(646,202),(686,202),(688,345),(640,345)],-1.)
-T.isle([(604,122),(654,130),(646,164),(600,156)],-5.)
+T.deck(tx([(1548,457),(2004,457),(2000,600),(2006,601),(2005,709),(1985.5,710),(1980,917),(1983.5,919),(1982,970),(1973.5,973),(1968.5,1140),(1768,1140),(1768,1097),(1569,1097),(1537,1048),(1537,949),(1542,940),(1542,865),(1575.5,774),(1548,691)]),0,3)
+T.pit(tx([(1520,949),(1640,949),(1648,946),(1676,985),(1690,1020),(1708,1055),(1742,1098),(1744,1130),(1520,1130)]),9.,3)     # lower field at the front
+T.pit(tx([(1601,466),(1655,466),(1652,700),(1646,946),(1597,946),(1598,700)]),DM,4)                       # plug wrench
+T.pit(tx([(1700,472),(1752,472),(1752,593),(1769,612),(1776,650),(1776,700),(1766,730),(1745,748),(1720,753),(1695,748),(1674,730),(1664,700),(1666,650),(1680,611),(1701,590)]),DM,7)   # tow eye
+T.pit(tx([(1770,692),(1800,692),(1800,722),(1772,717)]),10.,2)
+T.pit(tx([(1796,464),(1825,464),(1823,530),(1820,632),(1806,700),(1804,790),(1804,838),(1791,833),(1790,600),(1791,540)]),16.,3.5)   # pin
+T.pit(tx([(1820,487),(1934,487),(1932,632),(1820,632)]),9.,3)                                             # field behind the strap
+T.pit(tx([(1821,554),(1841,554),(1842,632),(1818,632)]),16.,4)
+T.pit(tx([(1868,552),(1893,552),(1893,632),(1866,632)]),16.,4)                                            # two finger slots
+T.pit(tx([(1886,489),(1933,489),(1931,640),(1926,700),(1925,764),(1920,766),(1919,790),(1896,790),(1896,700),(1888,640)]),DM,3)      # screwdriver
+T.pit(tx([(1806,696),(1896,696),(1893,746),(1804,725)]),8.,2.5)
+T.pit(tx([(1804,723),(1893,744),(1893,755),(1819,737),(1804,733)]),12.,1.5)
+T.pit(tx([(1806,738),(1817,738),(1817,782),(1806,782)]),10.,1.5)
+T.pit(tx([(1800,787),(1822,787),(1822,881),(1805,881),(1804,842),(1800,838)]),4.5,1.5)
+T.pit(tx([(1814,782),(1853,782),(1853,838),(1882,834),(1900,842),(1911,875),(1912,912),(1903,927),(1857,962),(1854,1015),(1803,1015),(1796,998),(1761,984),(1740,943),(1771,908),(1814,882)]),12.,4)   # pliers
+T.pit(tx([(1820,783),(1853,783),(1853,850),(1838,858),(1838,884),(1820,884)]),DM,2)
+T.pit(tx([(1797,985),(1853,985),(1852,1014),(1803,1014)]),DM,2)
+T.pit(tx([(1938,474),(2001,474),(1998,607),(1936,607)]),12.,3)                                            # spanner, rear
+T.pit(tx([(1932,602),(1992,602),(1990,705),(1930,705)]),12.,3)                                            # frame round the strap
+T.pit(tx([(1948,702),(1984,702),(1978.5,912),(1947,912)]),12.,2.5)                                        # spanner, front
+T.pit(tx([(1922,706),(1949,706),(1948,912),(1922,912)]),4.,1.2)
+T.pit(tx([(1922,914),(1982,912),(1982,922),(1922,924)]),10.,2)
+T.pit(tx([(1904,930),(1984,930),(1984,957),(1932,957),(1930,1085),(1922,1105),(1905,1118),(1813,1118),(1813,1092),(1893,1090),(1901,1080),(1903,945)]),16.,4)   # hexagon key
+T.pit(tx([(1737,1043),(1781,1006),(1796,1019),(1750,1061)]),14.,2)                                        # second strap
+BOSS=(((1707.5,805.5),21.1,15.9,(1697.5,802)),((1708,891),17.8,13.3,(1698.,887.5)))
+for c,R1_,R2_,c2 in BOSS: x,y=q(*tx([c])[0],D); T.pits.append(((x,y,R1_,R1_-2.5),DM,0))
+T.isle(tx([(1712,636),(1728,636),(1738,665),(1740,695),(1733,711),(1720,715.5),(1707,711),(1700,695),(1702,665)]),-2.,5)   # post inside the tow eye
+T.isle(tx([(1853,508),(1874,514),(1871,529),(1860,533),(1850,527)]),-4.,1.5)
+T.isle(tx([(1843,580),(1866,580),(1865,632),(1843,632)]),-8.3,1.)
+for k in([(1596,627),(1602.5,631),(1602.5,641),(1596,645)],[(1656,626),(1646.5,631),(1646.5,640),(1656,645)],[(1698,570),(1703.5,574),(1703.5,580),(1698,584)],[(1754,570),(1746,574),(1746,580),(1754,584)]): T.isle(tx(k),-4.,1.)   # small snap noses
+X0,Y0=q(*tx([(1809.3,705)])[0],D-8); T.holes.append(cyl((X0,Y0,FZ-9),(0,0,1),4.2,60)); T.pits.append(((X0,Y0,9.3,9.1),13.2,0))      # the nut sits under the wheel pin
 @part_('tool_tray','Tool tray','#202124','ABS','photo','trim_m_coupe_tool_tray','71111096022','left side of the trunk floor, beside the battery')
 def ttray():
     b=T.make()
-    for (u,v),r,af in(((340,650),12.2,17.),((345,805),11.2,14.)):   # the hexagon plugs standing in the two cups
-        x,y=q(u,v); b=b.union(cyl((x,y,D-DM),(0,0,1),r,13).cut(cq.Workplane('XY',origin=(x,y,D-13.5)).polygon(6,af/.866).extrude(30)))
+    for (c,_,r,_c),af in zip(BOSS,(19.5,15.5)):                       # two round posts with a hexagon socket, their tops 9 mm under the deck
+        x,y=q(*tx([c])[0],D); w=cyl((x,y,D-DM-.5),(0,0,1),r,DM-8.5,r-.8).faces('>Z').edges().fillet(1.)
+        w=w.cut(cq.Workplane('XY',origin=(x,y,D-DM+1.)).transformed(rotate=(0,0,30)).polygon(6,af/.866).extrude(30)); b=add(b,w)
     return b
-J=Tray(OJ)
-J.deck([(30,62),(744,62),(744,1132),(560,1146),(300,1146),(172,1092),(72,1040),(62,1000)],0,5)
-J.pit([(104,66),(150,66),(182,1056),(300,1118),(498,1136),(498,1160),(296,1160),(160,1102),(128,1050)],13.,3)       # groove along the rail
-J.pit([(346,72),(418,110),(430,178),(386,250),(322,330),(290,362),(236,386),(176,346)],26.,4)                       # three-cornered pit for the jack's foot
-J.pit([(418,180),(434,178),(490,300),(498,396),(452,404),(440,480),(418,270)],9.,3)
-J.rect(504,533,82,398,16.,5)
-J.pit([(196,366),(234,392),(246,492),(212,478)],8.,3)
-J.pit([(240,392),(268,392),(300,756),(352,940),(384,960),(384,972),(334,972),(262,820),(246,500)],12.,3)             # first long groove
-J.pit([(300,366),(330,352),(374,742),(384,796),(404,1110),(366,1116),(356,800),(322,790),(322,756),(336,742)],22.,3) # jack body
-J.pit([(386,262),(404,254),(440,480),(470,668),(502,1120),(414,1112),(392,796),(376,560),(350,352)],24.,4)
-J.rect(484,549,676,1138,14.,5)
-for c,a in(((603,222),-19.),((622,597),72.),((638,1014),-12.)):
-    x,y=q(*c,D,OJ); k=[(-17,-12.5),(17,-12.5),(17,12.5),(-17,12.5)]; t=math.radians(a); J.pits.append(([(x+m*math.cos(t)-n_*math.sin(t),y+m*math.sin(t)+n_*math.cos(t)) for m,n_ in k],DM,3)); 
-SOCK=[(q(*c,D,OJ),a) for c,a in(((603,222),-19.),((622,597),72.),((638,1014),-12.))]
-def slit(a,b,w=1.1):
-    a,b=np.array(q(*a,D,OJ)),np.array(q(*b,D,OJ)); c=(a+b)/2; L=np.linalg.norm(b-a); g=math.degrees(math.atan2(*(b-a)[::-1])); return box(-L/2,L/2,-w/2,w/2,FZ-9,D+9).rotate((0,0,0),(0,0,1),g).translate((c[0],c[1],0))
-J.holes+=[slit((558,517),(530,612)),slit((710,572),(681,662)),slit((208,514),(220,610))]
-SX,SY=q(523,935,D,OJ); J.holes+=[cyl((SX,SY,FZ-9),(0,0,1),5.5,30)]
+@part_('tray_nuts','Tool tray and jack tray, two flange nuts','#141416','Plastic','photo','','','on the two body-colored studs that hold the trays')
+def tnuts():
+    l=[]
+    for x,y,z,r,rb,af,h in((X0,Y0,D-13.2+.1,8.4,4.2,6.3,8.5),(SX,SY,D-14+.1,8.4,7.2,10.,6.)):     # flange, body, hexagon socket; heights estimated
+        w=cyl((x,y,z),(0,0,1),r,1.8).faces('>Z').edges().fillet(.6).union(cyl((x,y,z),(0,0,1),rb,h).faces('>Z').edges().fillet(.5)); w=w.cut(cq.Workplane('XY',origin=(x,y,z+3.)).polygon(6,af/.866).extrude(20)).cut(cyl((x,y,z-3),(0,0,1),3.1,20)); l.append(w)
+    return many(l)
+@part_('tool_small_sleeve','Small steel sleeve in the front cup of the tool tray','#c9ccd0','Steel','photo; what it is for is not known','','','in the hexagon socket of the front post')
+def sleeve():
+    x,y=q(*tx([(1710,892.5)])[0],D-3); z=D-DM+1.1; return cyl((x,y,z),(0,0,1),6.6,D-3-z).faces('>Z').edges().fillet(.5).cut(cyl((x,y,z+2),(0,0,1),3.9,40))
+J=Tray(OJ); LD=-5.                                                                                 # LD: the right-hand deck lies lower than the jack's area
+J.deck(jx([(577,466),(975,466),(992,1097),(860,1106),(800,1105),(736,1087),(654,1059),(634,1049),(606,1026),(600,1000),(591,800),(584,690),(578,540)]),LD-.01,4)
+J.deck(jx([(577,466),(975,466),(972,508),(850,485),(790,474),(786,490),(793,507),(799,530),(790,545),(796,595),(808,665),(816,740),(822,812),(827,870),(837,945),(843,1010),(846,1064),(860,1091),(985,1091),(990,1097),(860,1106),(800,1105),(736,1087),(654,1059),(634,1049),(606,1026),(600,1000),(591,800),(584,690),(578,540)]),0.,1.5)
+J.deck(jx([(803,535),(828,605),(833,661),(812,664),(798,600),(792,548)]),-2.6,1.5)                       # middle step beside the jack's foot
+J.deck(jx([(866,489),(957,509),(971,1066),(882,1066),(878,900),(872,700)]),LD+.8,1.5)                    # right field, a little prouder
+J.deck(jx([(541,470),(541,492),(545,540),(553,700),(560,860),(567,1001),(600,992),(606,1026),(634,1049),(620,1000),(606,700),(600,470)]),-15.5,1.5)   # outer flange on the sheet
+J.deck(jx([(960,466),(976,466),(992,1092),(968,1092)]),-16.,1.5)                                          # foot along the battery
+J.deck(jx([(608,1030),(607,1110),(613,1119),(659,1119),(661,1087),(692,1087),(694,1111),(701,1118),(788,1114),(800,1098),(736,1080),(660,1052)]),-15.5,2.)     # front lip with its notch
+J.deck(jx([(561,1016),(602,1008),(640,1008),(650,1046),(612,1057),(570,1064),(561,1053)]),-12.5,2.5)        # tab with a lens-shaped opening
+J.pit(jx([(617,462),(619,560),(621,640),(628,790),(637,880),(644,1010),(650,1030),(662,1043),(740,1072),(800,1088),(860,1091),(987,1090),(987,1067),(875,1067),(790,1067),(765,1061),(677,1031),(669,1020),(665,1000),(658,860),(655,790),(648,640),(645,560),(643,462)]),14.,2.2)     # channel round the outside
+J.pit(jx([(746,480),(655,635),(675,648),(698,656),(714,652),(717,644),(697,632),(773,496),(764,481)]),DM,2.)        # slanting groove for the jack's foot
+J.pit(jx([(690,654),(692,700),(694,790),(700,850),(706,880),(718,915),(742,972),(757,968),(737,915),(726,880),(722,850),(718,790),(713,720),(708,654)]),12.,2.)   # long groove
+J.pit(jx([(743,974),(752,968),(768,969),(776,975),(768,981),(750,981)]),DM,2.)
+J.pit(jx([(757,984),(762,1010),(768,1040),(771,1064),(786,1066),(783,1040),(778,1000),(775,984)]),14.,2.)
+J.pit(jx([(728,642),(735,700),(740,740),(749,800),(755,850),(768,850),(760,790),(753,735),(747,640),(738,632)]),3.5,1.2)    # ledge beside the jack's channel
+J.pit(jx([(762,885),(769,930),(777,982),(788,982),(781,930),(774,885)]),3.5,1.2)
+J.pit(jx([(747,630),(753,735),(760,800),(768,848),(772,886),(779,950),(786,1010),(790,1068),(838,1068),(834,1010),(826,940),(814,860),(803,800),(791,735),(781,650),(775,592),(768,588),(760,596)]),DM,3.)   # the jack's channel
+J.pit(jx([(783,594),(791,650),(800,735),(812,800),(818,808),(811,735),(798,650),(790,598)]),2.,1.)
+J.pit(jx([(737,848),(767,848),(771,886),(741,886)]),10.,2.)                                                # snap hook that holds the jack
+J.pit(jx([(840,481),(838,640),(841,658),(849,662),(857,655),(857,600),(854,484)]),14.,3.,LD)               # short upright groove
+J.pit(jx([(823,812),(860,811),(865,818),(867,935),(869,1070),(846,1070),(841,1000),(835,930),(828,870)]),14.,3.,LD)
+for (x,y),a,l,w in(((894.5,564.),-19.,39.,27.),((907.8,771.5),69.,44.,28.),((920.,1007.5),-27.,39.,26.)): # pockets
+    (x,y),t=q((x-560)*1.8,(y-440)*1.8,D+LD,OJ),math.radians(a); J.pits.append(([(x+m*l*math.cos(t)-n_*w*math.sin(t),y+m*l*math.sin(t)+n_*w*math.cos(t)) for m,n_ in((-.5,-.5),(.5,-.5),(.5,.5),(-.5,.5))],DM,3,LD))
+SOCKJ=[(q((x-560)*1.8,(y-440)*1.8,D+1.,OJ),a) for (x,y),a in(((888.1,562.2),-20.5),((893.1,776.9),66.),((903.2,1015.6),-12.))]   # the rubber blocks, seen by their ribs
+SOCK=SOCKJ
+J.isle(jx([(741,860),(752,860),(754,879),(743,879)]),-1.,1.)
+def slit(a,b,z,w=1.1):
+    a,b=np.array(q(*a,z,OJ)),np.array(q(*b,z,OJ)); c=(a+b)/2; L=np.linalg.norm(b-a); g=math.degrees(math.atan2(*(b-a)[::-1])); return box(-L/2,L/2,-w/2,w/2,FZ-9,D+9).rotate((0,0,0),(0,0,1),g).translate((c[0],c[1],0))
+J.holes+=[slit((558,517),(530,612),D+LD),slit((710,572),(681,662),D+LD),slit((208,514),(220,610),D)]
+SX,SY=q(*jx([(853,956)])[0],D+LD-9,OJ); J.pits.append(((SX,SY,9.,8.9),14.,0)); J.holes+=[cyl((SX,SY,FZ-9),(0,0,1),4.2,30)]
+J.holes+=[prism(poly(jx([(564,1040),(642,1037),(626,1050),(592,1059),(567,1058)]),OJ,D-12.5),FZ-9,D,1.5),prism(poly(jx([(793,1068),(830,1061),(832,1073),(806,1073)]),OJ,FZ+2),FZ-9,FZ+6,0)]
+for c_ in((919,525),(889.4,604),(920,716)):   # round marks of the ejector pins
+    x_,y_=q(*jx([c_])[0],D+LD+.8,OJ); J.holes.append(cyl((x_,y_,D+LD+.45),(0,0,1),5.4,2).cut(cyl((x_,y_,D+LD),(0,0,1),4.9,5)))
 @part_('jack_tray','Jack tray','#202124','ABS','photo','trim_jack_tray','71111096023','right side of the trunk floor, beside the battery')
 def jtray():
-    b=J.make(); b=b.union(cyl((SX,SY,FZ+6),(0,0,1),9.5,10).cut(cyl((SX,SY,FZ),(0,0,1),5.5,40)))
-    return b
+    b=J.make(); return b
 @part_('jack_tray_pads','Jack tray, three rubber pads','#17181a','Rubber','photo','trim_jack_tray_pads','','in the three sockets of the jack tray')
 def pads():
     p=box(-16.6,16.6,-12,12,0,17).edges('|Z').fillet(2.4)
     p=p.cut(cyl((-20,0,17.5),(1,0,0),7.2,40)).cut(box(-14,14,-9.6,9.6,-1,3))
     p=p.union(box(-16.6,16.6,-12,-8.6,10,19).edges('>Z and |X').fillet(1.5)).union(box(-16.6,16.6,8.6,12,10,19).edges('>Z and |X').fillet(1.5))
     return many([p.rotate((0,0,0),(0,0,1),a).translate((x,y,D-DM+.1)) for (x,y),a in SOCK])
-@part_('jack_tray_clip','Jack tray, black clip at the front corner','#141416','Plastic','photo; what it holds is not seen','','','front outer corner of the jack tray')
-def jclip():
-    p=poly([(82,1130),(246,1134),(244,1206),(190,1206),(188,1226),(92,1222)],OJ); return prism(p,D-16,D-1,2).cut(box(*[v for a in zip(*[q(182,1160,D,OJ),q(212,1206,D,OJ)]) for v in sorted(a)],D-8,D+5))
 # ---------------------------------------------------------------- tools, each lying in its pocket
 def dirv(a,b,o=OT,z=D): a,b=np.array(q(*a,z,o)),np.array(q(*b,z,o)); L=float(np.linalg.norm(b-a)); return a,(b-a)/L,L
 def along(w,a,b,z): # w drawn along +X from 0
@@ -128,12 +217,18 @@ def wrench():
     return along(w,(201,64),(201,885),z)
 @part_('tool_tow_eye','Tow eye, for show only','#b0aa97','Steel, zinc plated','photo; never print or use a copy, the real one carries the car','trim_tool_tow_eye','72157203519','tool tray')
 def toweye():
-    z=D-DM+8.3; a,d_,L=dirv((380,492+52),(378,78),z=z); R0,w=21.5,6.6   # start at the far end of the loop
-    c=w+R0; s=cq.Workplane(cq.Solid.makeTorus(R0,w,V(c,0,0),V(0,0,1)))
-    sh=cyl((c+R0-1,0,0),(1,0,0),8.2,30,7.2).union(cyl((c+R0+28,0,0),(1,0,0),7.6,L-c-R0-28-34)).union(cyl((L-35,0,0),(1,0,0),6.9,35))
-    for i in range(8): sh=sh.union(cyl((L-32+i*3.8,0,0),(1,0,0),6.9,1.5,8.1).union(cyl((L-30.5+i*3.8,0,0),(1,0,0),8.1,1.5,6.9)))
-    nb=cyl((c+R0-4,0,0),(1,0,0),10.5,10,8.2); s=s.union(sh).union(nb)
-    return along(s,(380,544),(378,78),z)
+    z=D-DM+7.; w=5.6; c=1719.5; k=lambda px_,py_:V(*q(*tx([(px_,py_)])[0],z),z)
+    def half(g): return cq.Edge.makeSpline([k(c+g*a,b) for a,b in((0,732.3),(18.5,727),(31.2,714),(36.3,696),(35.,672),(26.,636),(13.,618),(0,612.5))],tangents=[k(c+g*10,732.3)-k(c,732.3),k(c,612.5)-k(c+g*10,612.5)])
+    h=half(1); m=[(0,732.3),(18.5,727),(31.2,714),(36.3,696),(35.,672),(26.,636),(13.,618),(0,612.5)]; ring=cq.Edge.makeSpline([k(c+a,b) for a,b in m]+[k(c-a,b) for a,b in m[-2:0:-1]],periodic=True)
+    s=cq.Workplane(cq.Plane(origin=ring.positionAt(0).toTuple(),xDir=(0,0,1),normal=ring.tangentAt(0).toTuple())).circle(w).sweep(cq.Workplane(cq.Wire.assembleEdges([ring])),isFrenet=False); print('ring',s.val().isValid(),round(s.val().Volume()/1000,1))
+    a,b=k(c,613),k(c+1,482); d=(b-a).normalized(); L=(b-a).Length; A=a.toTuple(); at=lambda t:(a+d*t).toTuple(); D_=d.toTuple()
+    t1=(613-590)/1.93; s=s.union(cyl(at(-1),D_,8.6,t1+1.,7.6),clean=False).union(cyl(at(t1-.01),D_,7.6,L-t1-27.,7.5),clean=False)
+    n=int(27/3.); r0,r1=6.7,8.2                                                                      # trapezoid thread, pitch 3
+    p=[(0,L-27.5),(7.5,L-27.5),(r0,L-26.5)]
+    for i in range(n-1): y=L-26.5+i*3.; p+=[(r0,y+.5),(r1,y+1.),(r1,y+1.9),(r0,y+2.4)]
+    p+=[(r0,L-1.),(r0-1.,L),(0,L)]
+    th=cq.Workplane(cq.Plane(origin=A,xDir=(0,0,1),normal=V(0,0,1).cross(d).toTuple() if 0 else d.cross(V(0,0,1)).toTuple())); yd=th.plane.yDir; sg=1 if yd.dot(d)>0 else -1
+    th=th.polyline([(x,sg*y) for x,y in p]).close().revolve(360,(0,0,0),(0,1,0)); return s.union(th,clean=False)
 @part_('tool_wheel_pin','Wheel centering pin','#a4a69a','Plastic grip on a steel rod','photo','trim_tool_pin','71111093774','tool tray')
 def wpin():
     A,B=(529,58),(515,684); z=D-14+6.; _,_,L=dirv(A,B,z=z); f=L/626.
@@ -167,26 +262,35 @@ def hexkey():
     w=round_(P,10.); d_=(P[1]-P[0]).normalized(); return cq.Workplane(cq.Plane(origin=P[0].toTuple(),xDir=(0,0,1),normal=d_.toTuple())).polygon(6,6.0/.866).sweep(cq.Workplane(w),transition='round')
 @part_('tool_pliers','Water pump pliers','#bfc1c3','Steel, chrome plated','photo','','71111093713','strapped across the front of the tool tray')
 def pliers():
-    z=D-19+3; f=lambda p:[q(u,v,D-8) for u,v in p]
-    def blade(p,t0,t1,r=1.2):
-        s=xy(f(p),t0,t1)
-        for k in(r,r*.5):
+    zb,zf=D-4.1,D+1.1; T_=5.2
+    def outline(segs,z): # each run of points is one smooth curve, runs meet in corners
+        E=[]; n=len(segs); P=[[V(*q(*a,z),z) for a in tx(g)] for g in segs]
+        for g in P: E.append(cq.Edge.makeLine(g[0],g[1]) if len(g)==2 else cq.Edge.makeSpline(g))
+        return cq.Wire.assembleEdges(E)
+    def plate(segs,z0,zr):
+        w=outline(segs,zr); o=cq.Workplane(cq.Solid.extrudeLinear(w.translate(V(0,0,z0-zr)),[],V(0,0,T_)))
+        for k in(1.1,.7,.4):
             try:
-                w=s.edges('#Z').fillet(k)
-                if w.val().isValid(): return w
+                c=o.faces('<Z or >Z').edges().fillet(k)
+                if c.val().isValid(): return c
             except Exception: pass
-        return s
-    a=blade([(655,724),(678,728),(694,764),(694,824),(676,866),(640,882),(606,922),(560,972),(470,1046),(378,1096),(212,1192),(204,1180),(290,1118),(380,1060),(462,988),(540,918),(584,858),(600,796),(622,746)],D+.2,D+5.2)
-    b=blade([(694,800),(694,838),(668,866),(618,870),(560,872),(510,876),(462,886),(410,920),(330,990),(230,1062),(136,1112),(128,1100),(214,1046),(310,972),(392,900),(440,846),(486,812),(540,804),(600,806),(650,812)],D-5.,D)
-    x,y=q(620,842,D-8); sl=prism(poly([(502,834),(592,834),(592,858),(502,858)],OT,D-8),D-20,D+.1,3.)
-    b=b.cut(sl)
-    for i in range(5):
-        xx,yy=q(516+i*17,832,D-8); b=b.cut(cyl((xx,yy,D-20),(0,0,1),2.1,20))
-    pv=cyl((x,y,D-5.8),(0,0,1),4.4,11.9).faces('>Z').edges().chamfer(.8)
-    w=a.union(b).union(pv)
-    for i in range(6): # teeth in the jaw
-        xx,yy=q(655+i*1.5,742+i*9,D-8); w=w.cut(box(-2.2,2.2,-.45,.45,-.5+D,9+D).rotate((0,0,0),(0,0,1),-20).translate((xx,yy,0)))
-    return w.translate((0,0,.9))                     # the handle's tip rests on the yellow bracket (458)
+        for k in(.7,.4):
+            try:
+                c=o.faces('<Z or >Z').edges().chamfer(k)
+                if c.val().isValid(): return c
+            except Exception: pass
+        print('pliers: sharp edge'); return o
+    f=plate([[(1876.5,839.5),(1876.8,845),(1876,852)],[(1876,852),(1874.5,872),(1870,884)],[(1870,884),(1872.5,900),(1873.5,913),(1866,926),(1847,946),(1815,968),(1783,991),(1727,1037),(1690,1062),(1631,1102)],[(1631,1102),(1624,1095)],[(1624,1095),(1680,1054),(1719,1029),(1768,986),(1804,951),(1825,925),(1837,901),(1844,884),(1851,866),(1858,854),(1868,844.5),(1876.5,839.5)]],zf,zf+T_)
+    b=plate([[(1877.5,839.5),(1886.5,850),(1894.5,870),(1897,889),(1891.5,906),(1880,917),(1867,922)],[(1867,922),(1850,925)],[(1850,925),(1826,925.5),(1800,926),(1780,930),(1756,942),(1692,990),(1650,1018),(1605,1046),(1585,1059.5)],[(1585,1059.5),(1579,1051.5)],[(1579,1051.5),(1620,1029),(1660,1004),(1687,984),(1728,940),(1745,922),(1765,903),(1784,892),(1801,888),(1838,888)],[(1838,888),(1868,884)],[(1868,884),(1873.5,868),(1876.5,852),(1877.5,839.5)]],zb,zb+T_)
+    sl=[q(*a,zb+T_) for a in tx([(1795,909.5),(1836,909)])]; (ax,ay),(bx,by)=sl; L_=math.hypot(bx-ax,by-ay); g=math.degrees(math.atan2(by-ay,bx-ax)); k=cq.Workplane('XY').slot2D(L_+8.4,7.4).extrude(40)
+    for i_ in range(7): k=k.cut(cyl((-L_/2+2.+i_*3.1,-4.6,0),(0,0,1),1.35,40))                         # adjusting notches
+    b=b.cut(k.rotate((0,0,0),(0,0,1),g).translate(((ax+bx)/2,(ay+by)/2,zb-9)))
+    c0=cq.Workplane('XY').slot2D(L_+12.,11.).extrude(3); b=b.cut(c0.rotate((0,0,0),(0,0,1),g).translate(((ax+bx)/2,(ay+by)/2,zb+T_-.35)))
+    x,y=q(*tx([(1853.5,907)])[0],zf+T_+1.); pv=cq.Workplane('XY',origin=(x,y,zf+T_-.3)).polygon(6,10.2).extrude(1.7).faces('>Z').edges().chamfer(.35).union(cyl((x,y,zf+T_),(0,0,1),2.6,2.2).faces('>Z').edges().fillet(.5)).union(cyl((x,y,zb-.6),(0,0,1),3.1,T_*2+1.5))
+    for i_ in range(6): # teeth of the jaws
+        xx,yy=q(*tx([(1873.,853.+i_*3.6)])[0],zf+T_); f=f.cut(box(-1.9,1.9,-.5,.5,zf-1,zf+9).rotate((0,0,0),(0,0,1),8).translate((xx,yy,0)))
+    (gx,gy),(hx,hy)=[q(*a,zb+T_) for a in tx([(1871,884),(1894,905)])]; L_=math.hypot(hx-gx,hy-gy); b=b.cut(box(-.5,L_+2,-1.,1.,0,5).rotate((0,0,0),(0,0,1),math.degrees(math.atan2(hy-gy,hx-gx))).translate((gx,gy,zb+T_-.8)))
+    w=f.union(b,clean=False).union(pv,clean=False); return cq.Workplane(max(w.solids().vals(),key=lambda t:t.Volume())) if len(w.solids().vals())==1 else w
 def band(p,z0,z1): return prism(p,z0,z1,0)
 STR=(((266,412),(880,402),30.5,2.75,.835,0.),((330,930),(470,1040),33.,6.35,.93,14.))   # from, to, width, height over the tray, place of the ring, extra length behind it
 def strapset(a,b,wid,z,ex=0.):

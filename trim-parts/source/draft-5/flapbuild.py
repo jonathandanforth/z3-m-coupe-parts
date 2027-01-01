@@ -12,7 +12,8 @@ def cellset(which):
                 if i==0 or (i<=2 and j==3): o.add((i,j,1))
                 if i<=1 or (i==2 and j>=2): o.add((i,j,0))
     return o
-def make(which): return cells.build(P,cellset(which),V,T,D,NV,NT)
+DC=[-4.,-.15,F.TP+.3,F.TB]     # the carpet's glue faces stand .15 to .3 mm off the molding, so the two never share space
+def make(which): return cells.build(P,cellset(which),V,T,DC if which=='carpet' else D,NV,NT)
 if __name__=='__main__':
     import time,cadquery as cq,trimesh
     # does any offset layer fold over itself?

@@ -37,7 +37,7 @@ def export1(n,x):
         if not m.is_watertight: # drop stray zero-area triangles the mesher leaves at a tangent edge
             p=[q for q in m.split(only_watertight=False) if len(q.faces)>3]
             if p and all(q.is_watertight for q in p): m=trimesh.util.concatenate(p); m.export(OUT+n+'.stl')
-        if len(m.faces)<20000 or tol>1: break
+        if len(m.faces)<(65000 if n.startswith(('side_flap','soundproofing')) else 20000) or tol>1: break
         tol*=1.4; ang*=1.35
 
     return s,m
@@ -51,4 +51,4 @@ def save(only=None):
         for sd in (['left','right'] if r['side']=='left with a mirrored right' else ['one']):
             x=w if sd!='right' else mir(w); n=r['name']+('' if sd=='one' else '_'+sd)
             s,m=export1(n,x)
-            print(f'{n}: solids {len(s)} valid {all(i.isValid() for i in s)} tri {len(m.faces)} wt {m.is_watertight} vol {m.volume/1000:.1f} box {m.bounds.round(0).tolist()} {time.time()-t:.0f}s',flush=True)
+            print(f'{n}: solids {len(s)} valid {all(i.isValid() for i in cq.importers.importStep(OUT+n+'.step').solids().vals())} tri {len(m.faces)} wt {m.is_watertight} vol {m.volume/1000:.1f} box {m.bounds.round(0).tolist()} {time.time()-t:.0f}s',flush=True)

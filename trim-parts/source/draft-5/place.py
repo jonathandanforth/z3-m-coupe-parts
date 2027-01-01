@@ -27,6 +27,6 @@ _lo=(0.,36.8*_F.SC,(117.-_F.W0)*_F.SC); _mid=(0.,37.9*_F.SC,(193.05-_F.W0)*_F.SC
 FLAP_CAR=L(V(-472.,2740.,540.6))*RZ(.25)*RY(-.4)*RX(2.3)*L(V(*[-c for c in _lo]))
 GAP=9.                                                        # from the molded back to the bracket; the ribbed buttons reach 15.8 mm
 BR_=L(V(5.*BS-_F.TB-GAP,_mid[1]+80.*BS+1.2,_mid[2]-9.75*BS-.5))     # bracket is drawn with its face at x -5, hole line y -80, middle z 9.75
-CUPCAR=[cup(445.5,2635.,490.5,180-20),cup(-445.5,2635.,490.5,20),cup(0,3000,496.,-90)]
+CUPCAR=[cup(451.4,2632.5,483.2,180-19.5)*RX(-1.8),cup(-451.4,2632.,482.7,19.3)*RX(1.8),cup(1.5,3000.3,502.5,-90)*RY(-3.7)]   # solved from 60 edge points in 0946 and 0948 (cupfit.py), held near the car model's carpets
 if os.environ.get('CAR'): KIT=KIT_CAR; FLAP=FLAP_CAR; CUPS=CUPCAR
 BRACKET=FLAP*BR_
