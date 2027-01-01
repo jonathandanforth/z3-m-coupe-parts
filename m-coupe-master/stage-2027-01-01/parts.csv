@@ -2,7 +2,6 @@ name,title,material,note,stl_MB
 cargo_floor_carpet,Floor carpet of the cargo area,,"open-hatch photo of a silver 1999 M Coupe with matched camera, about 1 cm; lies on the rims of tool tray and jack tray, about 4.5 cm over the steel floor, and runs over the battery cover; fold line where it lifts",0.22
 cargo_side_carpet_left,"Molded side carpet of the cargo area, left",,"open-hatch photo of a silver 1999 M Coupe with matched camera, about 1 cm; front end against the cover behind the seats, rear part to the sill trim from the owner's measured points",1.63
 cargo_side_carpet_right,"Molded side carpet of the cargo area, right",,"open-hatch photo of a silver 1999 M Coupe with matched camera, about 1 cm; runs behind the tool flap",0.76
-cowl_seal,Rubber seal along the base of the windshield,,"nine photos of a like 1999 car with its hood open, one matched camera for each, checked against the scan of this car",0.9
 door_check_bracket,"Door check, bracket on the post",,fork seen from the front on a yellow M Coupe; size taken from the pin,0.03
 door_check_cover,Rubber cover around the bracket of the door check,,"collar 32 mm tall around the bracket on the post, from two photos of a yellow M Coupe; its depth is a guess",0.03
 door_check_pin,Pin of the door check strap,,"27 mm tall; its place on the post from two photos of a white Z3 with open doors, about 1 cm either way",0.01
@@ -22,7 +21,6 @@ headliner_rear_edge,Headliner rear edge at the hatch,,"BMW repair manual photos 
 interior_mirror,Interior mirror and stem,,"oval mirror traced from a photo of a loose one lying beside a 375 mm steering wheel, about 5 mm; place about 2 cm",0.52
 kidney,Kidney grille,,photos,4.06
 quarter_trim,"Padded side trim along the side glass, front piece",,"open-hatch photo of a silver 1999 M Coupe with matched camera, about 1 cm; one soft roll down to the side carpet, pocket for the luggage cover's case, seam to the rear piece",1.43
-rear_side_panel_inner,Inner side panel behind the wheel housing,,shape from the BMW parts drawing https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/bodywork/floor_panel_trunk_wheel_housing_rear.html; size and place fitted between the parts around it,0.26
 roof_lip,Rear spoiler,,photos,5.38
 side_airbag_sensor,"Side airbag sensor, outside housing",,"BMW's parts list has one each side (electric parts airbag, item 5) with two screws. Made the way such a part is normally made, sized to the free space around it; a closed plastic housing on the inside of the sill, behind the carpet. Outside shape only. Safety part: never print",0.29
 sunroof_seal,Sunroof seal,,"the owner's side photos of the car, about 1 cm",0.7
@@ -30,12 +28,10 @@ trunk_side_panel,Side floor panel behind the wheel,,shape from the BMW parts dra
 trunk_well,"Battery well under the cargo floor, between the mufflers",,"bottom, width and rear end from two phone scans of this car, good to about 1 cm; plate, ribs and drain from lift photos of two 1999 M Coupes",0.06
 f_antenna_cable,Antenna cable,PVC,"4.5 m per BMW; drawn from the roof to the foot of the windshield post, the rest behind the dashboard is left out",3.29
 f_battery,Battery,Polypropylene,175 x 315 x 190 mm with flush folding handles and a raised lid over two thirds of its width; brand and warnings left off,0.23
-f_battery_box,Battery box,ABS,"BMW 51712268653; liner with ribs, its flange held by two studs",0.24
 f_battery_cable_negative,Ground cable,"Copper, PVC jacket","BMW 12421737755, 380 mm; from the negative post to the stud beside the box",0.19
 f_battery_cable_positive,Positive cables in their sleeves,Copper in corrugated polyamide sleeves,BMW 12421406562; run forward under the carpet,0.52
 f_battery_clamp_bolts,Bolts of the battery clamps,"Steel, zinc plated",M6,0.04
 f_battery_clamps,Battery positive clamp,Lead,lead-tin clamps with split ring,0.14
-f_battery_cover,Battery cover,ABS,"flat lid in 49 mm squares over the opening in the cargo floor, under the carpet, with a stepped, ribbed tab at the rear",0.28
 f_battery_ground_stud,Studs and nuts of the battery box,Steel,M8; the left one also takes the ground cable,0.06
 f_battery_terminal_cover,Battery positive terminal cover,Polypropylene,"square cap with a cable cut-out, one leg and a ribbed corner to grip",0.1
 f_cargo_cover_holder,Cargo cover holder,ABS+PC,"BMW 51478400115 / 51478401697 left, 51478400116 / 51478401698 right; on the crest of the side rail, turned to the outline in the owner's photo",4.87
@@ -44,9 +40,6 @@ f_cargo_floor_panel,Loose floor panel,Fiber board with needle felt,"lies over ba
 f_cargo_rear_panel_left,Panel behind the left wheel arch,Needle felt on fiber board,fixed; the right side has the loose flap with the tire kit behind it,1.41
 f_cargo_side_carpet_front_left,"Side carpet over the wheel arch, left",Needle felt on fleece,front flap of the side carpet,0.13
 f_cargo_side_carpet_front_right,"Side carpet over the wheel arch, right",Needle felt on fleece,front flap of the side carpet,0.13
-f_floor_bracket_cap_nuts,Plastic cap nuts on the brackets,Polyamide,"BMW 51161943122, 18 mm washer (by shape)",0.06
-f_floor_brackets,Front brackets of the loose floor panel,Steel,two boxes of painted steel in front of the trays; the bolts under the black nuts hold the panel's front edge,0.07
-f_floor_foam_strip,Foam strip at the front edge of the floor,Polyurethane foam,"BMW 51712493811 (by length); cracked and crumbling on this car, drawn whole",0.07
 f_front_carrier,Front bumper carrier,Aluminum,"curved hollow beam close behind the bumper, higher in the middle, ends cut off at an angle; square opening for the towing eye on the right side",2.97
 f_fuel_actuator,Fuel flap lock motor,PA66,locks the flap with the doors,0.08
 f_gate_drain_plugs,Tailgate drain plugs (2),EPDM,small rubber plugs near the lower edge,0.03
@@ -86,5 +79,4 @@ f_roof_frame_front,Inner side frame: windshield post and roof edge,Steel,"presse
 f_roof_rear_frame,"Rear window frame, upper part",Steel,panel under the rear of the roof with the two round loudspeaker openings and one in the middle,1.52
 f_sill_box,"Door sill, inner steel box",Steel,"outer plate with twelve 36 mm holes in raised rims, shelf 80 mm above it, upright wall up to the door seal",1.22
 f_trunk_floor_pad,Cargo floor insulation,Felt,BMW 51488399040; fills the height between steel floor and carpet,0.95
-f_trunk_side_floor,Trunk floor beside the pan,Steel,"closes the floor between the pan and the inner side panel; the yellow strip beside the trays in the photo from above, its outer part is under the corner well and the tire kit",0.1
 f_water_channel_rear,"Water channel cover, rear",ABS,"smooth black corner cover beside the tail light, its edges and bends measured in two open-tailgate photos",1.36

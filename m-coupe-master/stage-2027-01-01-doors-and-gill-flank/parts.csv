@@ -19,9 +19,7 @@ f_window_post,Body post between door window and side window,Steel,"steel upright
 gill,Side fender grille,,"ruler photo of the real part, depth not measured",4.41
 gill_backing,"Side fender grille, black painted hollow",,two ruler photos of the real part,3.14
 gill_chrome,"Side fender grille, chrome bar and blades (one piece)",,two ruler photos of the real part,2.71
-headliner_side_edge,Headliner side edge over the door and side glass,fabric over fiberboard,"BMW repair manual photos of the coupe trims (R51 0700, R51 1292 to 1294); one piece with the headliner in the car, separate here",1.75
 hood,Hood,,photos,57.99
-ignition_switch,Ignition switch at the back of the lock,nylon,"BMW repair manual picture 31 61 129: round switch with a ring of plug contacts, pushed onto the end of the lock; size from the lock; draft 13: moved 30 mm toward the wheel with the covers; draft 13.1: moved with the lock, 26 mm across now, because the column cover leaves no more room",0.07
 knee_panel,Trim under the steering column,ABS,"bulged one-piece panel seen in photos of the footwell of a 1999 M Coupe, top edge under the lip of dashboard draft 7, curve and lower end from the owner's scan of the driver's footwell, about 1 cm; toward the tunnel estimated; draft 13: cut clear of the console and its steel bracket; draft 13.2: one clean opening for the steering column, 4 mm clear of the column covers; the round notch at the old place of the ignition lock is filled again; the part toward the tunnel stays estimated",0.67
 side_panel,Front fender,,photos,14.36
 side_trim_rear_lower,"Side trim behind the door, lower part",ABS,"BMW repair manual picture R51 1350: one molded piece that sweeps from the window shelf down to the sill, bulged in the middle; fitted to the door seal of the body model of 28 December, about 1.5 cm. It was a flat carpet panel before",0.13

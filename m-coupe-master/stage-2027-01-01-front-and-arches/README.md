@@ -1,6 +1,6 @@
 # Master model, stage of 1 January 2027: hood, fender sides and wheel arches from photos
 
-**Status:** in progress, **modeled from photos, not printed and not test fitted.** 43 parts. STEP files follow with the finished stage.
+**Status:** in progress, **modeled from photos, not printed and not test fitted.** 41 parts. STEP files follow with the finished stage.
 
 Stock parts in `stl/`, car coordinates in mm (zero on the ground under the front axle, +Y rearward, +Z up, +X the car's left). `parts.csv` lists them. They replace the parts of the same name in earlier stages.
 
@@ -25,3 +25,5 @@ Parts that were redrawn after that, such as the hood, side panel, gill, door sea
 Parts that were redrawn last, such as the hood hinge, firewall, inner fenders, door hinges, door shell, floor, carpets and mats, are in [hood hinge and side walls](../stage-2027-01-01-hood-hinge-and-side-walls/) and no longer here.
 
 Parts that were redrawn after this, such as the tailgate sill trim, door post, striker, door insides, dashboard, seats and floor, are in [tailgate, door post and cabin](../stage-2027-01-01-tailgate-doorpost-cabin/) and no longer here.
+
+Parts that were redrawn in the next stage, such as the rear wheel housings, firewall, dashboard, steering column and wheel, and cargo trays, are in [wheel housings and firewall](../stage-2027-01-01-wheel-housings-firewall/) and no longer here.

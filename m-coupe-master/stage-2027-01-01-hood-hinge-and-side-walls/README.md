@@ -1,6 +1,6 @@
 # Hood hinge, side walls, floor trim and doors, 1 January 2027
 
-**Status:** in progress, **measured in photos and scans, not printed and not test fitted.** 62 parts as STL. STEP files follow as one set with the other stages.
+**Status:** in progress, **measured in photos and scans, not printed and not test fitted.** 60 parts as STL. STEP files follow as one set with the other stages.
 
 Axes as always: mm, zero on the ground at the center line under the front axle, +Y rearward, +Z up, +X the car's left. Parts that exist on both sides are drawn for the left unless the name ends in `_right`.
 
@@ -37,3 +37,5 @@ Hinge pivots about 5 mm, side walls about 5 mm, flank edge about 5 mm, arm lengt
 Hinges, gas strut, door check, latch and seat rail parts are for show only: never print or use a copy. Every part here already stands in its final place: don't add the values of [moved-parts.csv](../stage-2027-01-01-cabin-height/moved-parts.csv) to it.
 
 Parts that were redrawn after this, such as the tailgate sill trim, door post, striker, door insides, dashboard, seats and floor, are in [tailgate, door post and cabin](../stage-2027-01-01-tailgate-doorpost-cabin/) and no longer here.
+
+Parts that were redrawn in the next stage, such as the rear wheel housings, firewall, dashboard, steering column and wheel, and cargo trays, are in [wheel housings and firewall](../stage-2027-01-01-wheel-housings-firewall/) and no longer here.

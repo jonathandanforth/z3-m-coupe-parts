@@ -16,7 +16,7 @@ The pictures themselves are left out: they show other people's photos or private
 | [trim.csv](views/trim.csv) | 44 |
 | [underbody.csv](views/underbody.csv) | 85 |
 
-[outside-edges.csv](measurements/outside-edges.csv) holds 354 measured points on the edges of the hood, doors, side panels and wheel arches.
+[outside-edges.csv](measurements/outside-edges.csv) holds 368 measured points on the edges of the hood, doors, side panels and wheel arches.
 
 | Column | What goes in |
 |---|---|

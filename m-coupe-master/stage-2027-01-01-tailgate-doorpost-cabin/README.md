@@ -1,10 +1,10 @@
 # Tailgate area, door post, dashboard and cabin parts, 1 January 2027
 
-**Status:** in progress, **measured in photos and scans, not printed and not test fitted.** 110 parts as STL. STEP files follow as one set with the other stages.
+**Status:** in progress, **measured in photos and scans, not printed and not test fitted.** 93 parts as STL. STEP files follow as one set with the other stages.
 
 Axes as always: mm, zero on the ground at the center line under the front axle, +Y rearward, +Z up, +X the car's left. Parts that exist on both sides are drawn for the left unless the name ends in `_right` or covers both sides.
 
-110 parts in `stl/`, listed with title, material and note in `parts.csv`. They replace the same names in the earlier stage folders. Exact CAD files (STEP) for all stages follow as one set.
+The parts in `stl/` are listed with title, material and note in `parts.csv`. They replace the same names in the earlier stage folders. Exact CAD files (STEP) for all stages follow as one set.
 
 ## Tailgate opening and its trim
 - `hatch_sill_trim`: the side wings of the black sill trim stood about 40 mm too far inboard. Redrawn from three photos of three cars with matched cameras, edges within about 2 mm. Six ribs on each side, 13.2 mm wide, 21.1 mm apart. `f_sill_caps` are the square screw caps, 26.3 x 23 mm.
@@ -33,3 +33,5 @@ Axes as always: mm, zero on the ground at the center line under the front axle, 
 Tailgate edges 1 to 2 mm, door post 1 mm, sill cover 3 mm, dashboard about 5 mm, seats about 10 mm, underbody about 20 mm. Nothing here was measured on the car with calipers. Latch, striker, seat belt, mounts and steering parts are for reference only: don't make them for a car.
 
 Every part here already stands in its final place: don't add the values of [moved-parts.csv](../stage-2027-01-01-cabin-height/moved-parts.csv) to it.
+
+Parts that were redrawn in the next stage, such as the rear wheel housings, firewall, dashboard, steering column and wheel, and cargo trays, are in [wheel housings and firewall](../stage-2027-01-01-wheel-housings-firewall/) and no longer here.

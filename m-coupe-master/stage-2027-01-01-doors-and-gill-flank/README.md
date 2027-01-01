@@ -1,6 +1,6 @@
 # Doors, door seal and the hood flank above the side gill, 1 January 2027
 
-**Status:** in progress, **measured in photos and scans, not printed and not test fitted.** 27 parts as STL. STEP files follow as one set with the other stages.
+**Status:** in progress, **measured in photos and scans, not printed and not test fitted.** 25 parts as STL. STEP files follow as one set with the other stages.
 
 Axes as always: mm, zero on the ground at the center line under the front axle, +Y rearward, +Z up, +X the car's left. Parts that exist on both sides are drawn for the left unless the name ends in `_right`.
 
@@ -44,3 +44,5 @@ Hinge post, latch, latch post, striker and seat belt parts are for show only: ne
 Parts that were redrawn last, such as the hood hinge, firewall, inner fenders, door hinges, door shell, floor, carpets and mats, are in [hood hinge and side walls](../stage-2027-01-01-hood-hinge-and-side-walls/) and no longer here.
 
 Parts that were redrawn after this, such as the tailgate sill trim, door post, striker, door insides, dashboard, seats and floor, are in [tailgate, door post and cabin](../stage-2027-01-01-tailgate-doorpost-cabin/) and no longer here.
+
+Parts that were redrawn in the next stage, such as the rear wheel housings, firewall, dashboard, steering column and wheel, and cargo trays, are in [wheel housings and firewall](../stage-2027-01-01-wheel-housings-firewall/) and no longer here.
