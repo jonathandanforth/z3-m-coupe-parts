@@ -159,7 +159,7 @@ This is the reverse of the removal order in the [BMW repair instructions](https:
 | Part | BMW number | Per car | Suitability | Status |
 |---|---|---|---|---|
 | [Console lid](../console-lid/) | not confirmed | 1 | Good | Model v0.8.0 (satin), not printed; v0.5.0 printed and in use |
-| [Cup holder](../cup-holder/) | 51168398250, 51168413622 +1 more | 1 | Good | Draft model, needs redrawing |
+| [Cup holder](../cup-holder/) | 51168398250, 51168413622 +1 more | 1 | Good | Not started |
 | [Diagnostic socket cover](../phone-connection-cover/) | 51162497214, 51168412639 | 1 | Good | Not started |
 | [Rear switch panel](../rear-switch-cover/) | 51168407211 | 1 | Good | Rough stand-in, needs redrawing |
 | [Front console tray](../console-tray-front/) | 51168119624 | 1 | Good | Draft model, needs redrawing |
@@ -169,7 +169,7 @@ This is the reverse of the removal order in the [BMW repair instructions](https:
 | [Shifter surround](../shifter-surround/) | 51162491396, 51168411423 +5 more | 1 | Good | Not started |
 | [Shifter covering insert](../shifter-insert/) | 25112491560 | 1 | Good | Draft model, not measured |
 | [Console switch blank, large](../console-cover/) | 51162492136 | 1 | Good | Not started |
-| [Console side grille](../console-vent-cover/) | 51168398996, 51168398997 | 1 | Good | Rough stand-in, needs redrawing |
+| [Console side grille](../console-vent-cover/) | 51168398996, 51168398997 | 1 | Good | Not started |
 | [Console rear cover](../console-rear-cover/) | 51168399268, 51168399269 | 1 | Good | Rough stand-in, needs redrawing |
 | [Console side trim](../console-side-trim/) | 51162491375, 51162491376 +4 more | 1 per side | Possible | Draft model, needs redrawing |
 | [Center gauge and radio panel](../center-gauge-panel/) | 51162491388, 51162491389 +5 more | 1 | Possible | Draft model, not measured |

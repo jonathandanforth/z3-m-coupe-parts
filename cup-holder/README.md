@@ -2,7 +2,7 @@
 
 Drink holder in the center console.
 
-**Status:** draft model, not measured, and it needs redrawing: it is about 20 mm too long. The shape is [cupholder_base.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/cupholder_base.step) in the interior model on the `dev/drafts` branch. Not checked with calipers, not printed.
+**Status:** not started. No model, not measured.
 
 ## BMW part numbers
 
@@ -46,7 +46,7 @@ Two versions by build date. Check the date on the door jamb.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/cupholder_base.step) | on `dev/drafts` | none yet |
+| OEM copy | not started | `cad/` | `print/` |
 | Alternative | none yet | | |
 
 ### Already published elsewhere
