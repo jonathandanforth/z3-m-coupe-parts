@@ -31,18 +31,12 @@ f_hood_lock_spring,"Hood lock, spring",Steel,cone spring that lifts the hood whe
 f_pillar_b_upper,"Door post reinforcement, upper",Steel,"hat section behind the belt guide, from the shoulder up to the roof",0.18
 f_rear_glass_glue,"Rear glass, glue bead",Rubber,"hidden part, size assumed; fills the dark gap round the glass",0.6
 f_roof_frame_rear,Inner side frame: roof edge over the side window,Steel,"rear piece, reaches the post beside the tailgate",0.91
-f_seal_corner,Molded rubber corner of the door seal,Rubber,joins the seal along the door post to the seal around the window,0.31
 f_sill_cover,Door sill cover,ABS,"one piece: flat step, upright wall behind the door seal, and the sweep up to the door post with its raised edge",1.78
-f_striker,Door striker,Steel,"long eight-sided plate with the pin that the latch grips and a plastic block that steadies the door. Look only, never a real striker",0.1
 f_trim_gill_clips,"Clips, side fender grille (6 a side)",nylon,"51132495559, no picture found; drawn as a usual push-in clip",0.58
-f_tunnel_collar,Steel between firewall and transmission tunnel,Steel,"flat sheet that closes the firewall's arch round the front of the tunnel, spot-welded to both",0.02
 f_washer_wires,Wires of the heated washer nozzles,PVC,"thin pair beside the hose, held by the same clips; read off a raised hood",1.34
 f_water_channel_side,"Water channel cover, side",ABS,"thick black cover above the tail light, outline from the open-tailgate photo",0.47
 f_wheel_shield,Dirt shield ahead of the right rear wheel,PP,"BMW 51718400421, right side only, below the fuel filler",0.13
 f_wiper_nut_caps,Wiper axle covers (2),ABS,over the arm nuts,0.19
-floor_carpet,"Floor carpet, driver side",carpet,"two photos of a black 1999 M Coupe (driver's and passenger's footwell) with matched cameras, about 1.5 cm; lies on the underbody model's floor pan of 29 December, foam under the outer part, soft cove up to the tunnel; draft 13: edge cut along the tunnel carpet",0.49
-floor_carpet_right,"Floor carpet, passenger side",carpet,"two photos of a black 1999 M Coupe (driver's and passenger's footwell) with matched cameras, about 1.5 cm; lies on the underbody model's floor pan of 29 December, foam under the outer part, soft cove up to the tunnel; draft 13: edge cut along the tunnel carpet",0.46
-floor_pan,Floor pan with transmission tunnel,zinc-coated steel sheet,"traced from underside photos of a 1999 M roadster, same chassis; position good to about 2 cm for the outline; tunnel height at the shifter from a phone scan of this car; jack points and rear axle mounts from BMW's body alignment sheet for the Z3 roadster and coupe (repair manual, R41 0793 and 0798); plan position from the photos, heights and thickness estimated",6.32
 front_apron,"Strut tower and inner fender panel, left",sheet steel,"two photos of other cars of this type with the front fender off, one matched camera each (reference only, not shared); tower and place in the car from nine photos of a like 1999 car with its hood open and the scan of this car",1.03
 front_apron_right,"Strut tower and inner fender panel, right",sheet steel,"two photos of other cars of this type with the front fender off, one matched camera each (reference only, not shared); tower and place in the car from nine photos of a like 1999 car with its hood open and the scan of this car",1.04
 front_brake_funnel,Front brake air funnel,,"the owner's photos of the loose part on floor tiles, about 10 percent on size; position behind the bumper opening, direction of the bend is a guess",1.46
@@ -59,6 +53,3 @@ rear_pillar_trim,Trim strip at the base of the rear pillar,,scan of the real car
 shift_arm_bracket,Tunnel bracket for the shifting arm,zinc-coated steel sheet,shape from the BMW parts drawing https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/bodywork/floor_panel_trunk_wheel_housing_rear.html; size and place fitted between the parts around it,0.34
 shift_lever_foot,Ball and foot of the shift lever,steel,"shape from the BMW parts drawing and photos https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/gearshift/gearshift_mechanical_transmission.html; ends set by the gearbox, the shift lever and the tunnel bracket",0.23
 trim_front_bumper_side_support,Front bumper side support,,"detailed model from the owner's photos of the loose part, scaled from the floor tiles. Position approximate, 5 cm or more",0.37
-tunnel_carpet,Carpet of the transmission tunnel with its openings,carpet,scans of 27 and 31 December,4.59
-tunnel_carpet_shifter_panel,Loose carpet piece round the shifter,carpet,scan of 31 December,0.08
-tunnel_insulation,Insulation mat in the tunnel beside the gearbox,felt,black mat on the tunnel walls in the photos from below; thickness estimated,0.71

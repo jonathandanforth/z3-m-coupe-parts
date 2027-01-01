@@ -90,7 +90,6 @@ f_hatch_striker_bolts,Tailgate lock striker bolts (2),"Steel, zinc plated","hexa
 f_hatch_striker_guides,"Tailgate lock striker, side guides (2)",POM,light plastic blocks that center the lock,0.02
 f_hatch_strut_studs,"Tailgate strut ball stud, body","Steel, painted with the body","round flange, hexagon and ball on the painted wall",0.06
 f_hinge_post,Door hinge post,Steel,"painted steel the door hinges bolt to: wide rear face with its step, rounded outer corner, flange for the door seal, flare into the sill, side wall with the pocket for the hinges",0.72
-f_latch_post,Door latch post,Steel,"painted face behind the door: raised pad for the striker, bend toward the cabin, flange that carries the rubber seal, folded edge at the fender",1.01
 f_opening_plugs,Body plugs beside the tailgate seal (2),Steel,"small round plugs, from the open-tailgate photo",0.08
 f_partition_beam,"Partition behind the seats, crossmember over the tank",Steel,"closes the fuel tank space at the top and carries the cargo shelf; openings over the tank's lids. Place from the floor pan, tank and shelf; openings and holes estimated",1.51
 f_pillar_a_inner,"Windshield post, inner panel",Steel,"closes the hinge post toward the footwell, with the access holes of the drawing; round opening for the woofer in the footwell, per interior draft 11",0.5
@@ -109,5 +108,4 @@ f_sill_top_panel,"Door sill, painted top panel",Steel,"wall and shelf over the i
 f_tail_panel,Rear body panel behind the tail lights,Steel,"pressed sheet with the five bulb openings, the window, two lamp studs and ribs as on the car; a shelf that slopes out below the bumper's top edge; the middle under the lock from BMW's parts drawing",7.56
 f_trunk_floor_pad,Cargo floor insulation,Felt,BMW 51488399040; fills the height between steel floor and carpet,0.95
 f_trunk_side_floor,Trunk floor beside the pan,Steel,"closes the floor between the pan and the inner side panel; the yellow strip beside the trays in the photo from above, its outer part is under the corner well and the tire kit",0.1
-f_tunnel_pad,"Tunnel insulation, front",Felt,between the tunnel and the heater box,0.37
 f_water_channel_rear,"Water channel cover, rear",ABS,"smooth black corner cover beside the tail light, its edges and bends measured in two open-tailgate photos",1.36

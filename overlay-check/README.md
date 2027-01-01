@@ -11,7 +11,7 @@ The pictures themselves are left out: they show other people's photos or private
 | [engine-bay.csv](views/engine-bay.csv) | 121 |
 | [interior.csv](views/interior.csv) | 62 |
 | [lights.csv](views/lights.csv) | 35 |
-| [outside.csv](views/outside.csv) | 60 |
+| [outside.csv](views/outside.csv) | 67 |
 | [tonneau.csv](views/tonneau.csv) | 25 |
 | [trim.csv](views/trim.csv) | 39 |
 | [underbody.csv](views/underbody.csv) | 85 |

@@ -1,0 +1,621 @@
+part,set,group,how_moved,up_mm,rearward_mm,sideways_mm
+added_adapter_lead_black,dash_added,d,whole part,25.0,0,0
+added_adapter_lead_green,dash_added,d,whole part,25.0,0,0
+added_adapter_lead_grey,dash_added,d,whole part,25.0,0,0
+added_adapter_lead_orange,dash_added,d,whole part,25.0,0,0
+added_adapter_lead_pink,dash_added,d,whole part,25.0,0,0
+added_adapter_lead_red,dash_added,d,whole part,25.0,0,0
+added_adapter_lead_violet,dash_added,d,whole part,25.0,0,0
+added_adapter_lead_white,dash_added,d,whole part,25.0,0,0
+added_adapter_lead_yellow,dash_added,d,whole part,25.0,0,0
+added_adapter_plug,dash_added,d,whole part,25.0,0,0
+added_adapter_wire_black,dash_added,d,whole part,25.0,0,0
+added_adapter_wire_green,dash_added,d,whole part,25.0,0,0
+added_adapter_wire_grey,dash_added,d,whole part,25.0,0,0
+added_adapter_wire_orange,dash_added,d,whole part,25.0,0,0
+added_adapter_wire_pink,dash_added,d,whole part,25.0,0,0
+added_adapter_wire_red,dash_added,d,whole part,25.0,0,0
+added_adapter_wire_violet,dash_added,d,whole part,25.0,0,0
+added_adapter_wire_white,dash_added,d,whole part,25.0,0,0
+added_adapter_wire_yellow,dash_added,d,whole part,25.0,0,0
+added_code_reader,dash_added,d,whole part,25.0,0,0
+added_code_reader_contacts,dash_added,d,whole part,25.0,0,0
+added_code_reader_label,dash_added,d,whole part,25.0,0,0
+added_earth_lead,dash_added,d,whole part,25.0,0,0
+added_earth_ring,dash_added,d,whole part,25.0,0,0
+added_lead_power,dash_added,d,whole part,25.0,0,0
+added_lead_power_tag,dash_added,d,whole part,25.0,0,0
+added_lead_remote,dash_added,d,whole part,25.0,0,0
+added_lead_remote_tag,dash_added,d,whole part,25.0,0,0
+added_lever_splices,dash_added,d,whole part,25.0,0,0
+added_lever_splices_levers,dash_added,d,whole part,25.0,0,0
+added_lever_splices_metal,dash_added,d,whole part,25.0,0,0
+added_module,dash_added,d,whole part,25.0,0,0
+added_module_holder,dash_added,d,whole part,25.0,0,0
+added_module_wire_brown,dash_added,d,whole part,25.0,0,0
+added_module_wire_orange,dash_added,d,whole part,25.0,0,0
+added_module_wire_yellow,dash_added,d,whole part,25.0,0,0
+added_radio_antenna_socket,under_dash,d,whole part,25.0,0,0
+added_radio_case,under_dash,d,whole part,25.0,0,0
+added_radio_fuse,under_dash,d,whole part,25.0,0,0
+added_radio_heat_sink,under_dash,d,whole part,25.0,0,0
+added_radio_line_sockets,under_dash,d,whole part,25.0,0,0
+added_radio_socket,under_dash,d,whole part,25.0,0,0
+added_radio_stud,under_dash,d,whole part,25.0,0,0
+added_wire_blue,dash_added,d,follows the field (largest value),24.77,0,0
+added_wire_brown,dash_added,d,follows the field (largest value),24.72,0,0
+added_wire_green,dash_added,d,follows the field (largest value),25.0,0,0
+added_wire_green_loop,dash_added,d,follows the field (largest value),0.35,0,0
+added_wire_lime,dash_added,d,follows the field (largest value),25.0,0,0
+added_wire_sky,dash_added,d,follows the field (largest value),25.0,0,0
+added_wire_sleeve,dash_added,d,follows the field (largest value),18.52,0,0
+added_wire_sleeve_braid,dash_added,d,follows the field (largest value),18.59,0,0
+armrest_cupholder,interior,c,follows the field (largest value),5.61,0,0
+armrest_front_base,interior,c,follows the field (largest value),15.92,0,0
+armrest_front_pad,interior,c,follows the field (largest value),15.86,0,0
+armrest_hinge,interior,c,whole part,5.3,0,0
+armrest_rear_pad,interior,c,follows the field (largest value),5.05,0,0
+audio_wiring,interior,c,follows the field (largest value),25.0,0,0
+bolster_carrier_driver,interior,c,follows the field (largest value),25.0,0,0
+bolster_carrier_passenger,interior,c,follows the field (largest value),25.0,0,0
+bolster_cover_driver,interior,c,follows the field (largest value),25.0,0,0
+bolster_cover_passenger,interior,c,follows the field (largest value),25.0,0,0
+bolster_foam_blocks,interior,c,follows the field (largest value),18.76,0,0
+bolster_screws,interior,c,follows the field (largest value),25.0,0,0
+bolster_sticker,interior,c,whole part,25.0,0,0
+bolster_stitches_driver,interior,c,follows the field (largest value),25.0,0,0
+bolster_stitches_passenger,interior,c,follows the field (largest value),25.0,0,0
+bracket_driver,interior,c,follows the field (largest value),25.0,0,0
+bracket_passenger,interior,c,follows the field (largest value),25.0,0,0
+bulkhead_carpet_center,interior,f,follows the field (largest value),0.5,0,0
+chime_back,interior,c,whole part,25.0,0,0
+chime_housing,interior,c,whole part,25.0,0,0
+chime_pins,interior,c,whole part,25.0,0,0
+coin_dish_plug,interior,c,whole part,1.12,0,0
+column_cover_clips,interior,w,whole part,25.0,0,-10.8
+column_switch_carrier,interior,w,whole part,25.0,0,-10.8
+column_switches,interior,w,whole part,25.0,0,-10.8
+console_grille,interior,c,whole part,25.0,0,0
+console_insert,interior,c,follows the field (largest value),15.89,0,0
+console_lid,interior,c,follows the field (largest value),15.89,0,0
+console_rear_box,interior,c,whole part,0.19,0,0
+console_rear_screw,interior,c,whole part,1.12,0,0
+console_shell,interior,c,follows the field (largest value),25.0,0,0
+cruise_control_stalk,interior,w,whole part,25.0,0,-10.8
+cupholder_hinge_rod,interior,c,whole part,0.76,0,0
+cupholder_lid,interior,c,follows the field (largest value),5.5,0,0
+dash_abs_plug,under_dash,d,follows the field (largest value),1.17,0,0
+dash_ac_control_unit,under_dash,d,follows the field (largest value),6.13,0,0
+dash_ac_control_unit_tray,under_dash,d,follows the field (largest value),7.57,0,0
+dash_aim_control_cover,dashboard,d,whole part,25.0,0,-10.8
+dash_air_flap,under_dash,d,follows the field (largest value),25.0,0,0
+dash_air_flap_seal,under_dash,d,follows the field (largest value),25.0,0,0
+dash_airbag_box,dashboard,d,follows the field (largest value),25.55,0,0
+dash_airbag_box_brackets,dashboard,d,whole part,25.0,0,0
+dash_airbag_display_plug,under_dash,d,follows the field (largest value),23.76,0,0
+dash_airbag_display_wires_blue,under_dash,d,follows the field (largest value),23.04,0,0
+dash_airbag_lid,dashboard,d,follows the field (largest value),33.23,0,0
+dash_airbag_lid_frame,dashboard,d,follows the field (largest value),33.36,0,0
+dash_airbag_sensor,under_dash,d,whole part,25.0,0,0
+dash_airbag_sensor_cable,under_dash,d,whole part,25.0,0,0
+dash_airbag_sensor_cable_twist,under_dash,d,whole part,25.0,0,0
+dash_airbag_sensor_label_orange,under_dash,d,whole part,25.0,0,0
+dash_airbag_sensor_label_white,under_dash,d,whole part,25.0,0,0
+dash_airbag_sensor_plate,under_dash,d,whole part,25.0,0,0
+dash_airbag_sensor_plug,under_dash,d,whole part,25.0,0,0
+dash_airbag_sensor_screw_a,under_dash,d,whole part,25.0,0,0
+dash_airbag_sensor_screw_b,under_dash,d,whole part,25.0,0,0
+dash_airbag_sensor_screw_c,under_dash,d,whole part,25.0,0,0
+dash_blower_switch,under_dash,d,whole part,25.0,0,0
+dash_blower_switch_plug,under_dash,d,whole part,25.0,0,0
+dash_blower_wire_blue,under_dash,d,whole part,25.0,0,0
+dash_blower_wire_brown,under_dash,d,whole part,25.0,0,0
+dash_blower_wire_green_a,under_dash,d,whole part,25.0,0,0
+dash_blower_wire_green_b,under_dash,d,whole part,25.0,0,0
+dash_blower_wire_orange,under_dash,d,whole part,25.0,0,0
+dash_body,dashboard,d,follows the field (largest value),34.0,0,-10.8
+dash_body_shelf,under_dash,d,follows the field (largest value),1.42,0,0
+dash_center_duct,under_dash,d,follows the field (largest value),30.22,0,0
+dash_center_vent,dashboard,d,follows the field (largest value),29.84,0,0
+dash_center_vent_box,dashboard,d,follows the field (largest value),27.83,0,0
+dash_center_vent_seal,dashboard,d,follows the field (largest value),29.15,0,0
+dash_clip_legs,dashboard,d,whole part,25.0,0,-10.65
+dash_clip_sockets,dashboard,d,whole part,25.0,0,0
+dash_cluster_back_cover,dashboard,d,whole part,29.06,0,-10.8
+dash_cluster_back_screws,dashboard,d,whole part,29.06,0,-10.8
+dash_cluster_blue_marks,dashboard,d,whole part,29.06,0,-10.8
+dash_cluster_bulb_holders,dashboard,d,whole part,29.06,0,-10.8
+dash_cluster_circuit_board,dashboard,d,whole part,29.06,0,-10.8
+dash_cluster_coding_plug,dashboard,d,whole part,29.06,0,-10.8
+dash_cluster_contacts,dashboard,d,whole part,29.06,0,-10.8
+dash_cluster_display,dashboard,d,whole part,29.06,0,-10.8
+dash_cluster_display_digits,dashboard,d,whole part,29.06,0,-10.8
+dash_cluster_display_marks,dashboard,d,whole part,29.06,0,-10.8
+dash_cluster_face,dashboard,d,whole part,29.06,0,-10.8
+dash_cluster_lens,dashboard,d,whole part,29.06,0,-10.8
+dash_cluster_markings,dashboard,d,whole part,29.06,0,-10.8
+dash_cluster_needles,dashboard,d,whole part,29.06,0,-10.8
+dash_cluster_plug_black,dashboard,d,whole part,29.06,0,-10.8
+dash_cluster_plug_blue,dashboard,d,whole part,29.06,0,-10.8
+dash_cluster_plug_pins,dashboard,d,whole part,29.06,0,-10.8
+dash_cluster_plug_white,dashboard,d,whole part,29.06,0,-10.8
+dash_cluster_reset_collar,dashboard,d,whole part,29.06,0,-10.8
+dash_cluster_reset_knob,dashboard,d,whole part,29.06,0,-10.8
+dash_cluster_rings,dashboard,d,whole part,29.06,0,-10.8
+dash_cluster_screws,dashboard,d,whole part,29.06,0,-10.8
+dash_condensation_hoses,under_dash,d,follows the field (largest value),21.61,0,0
+dash_corner_plate,under_dash,d,whole part,25.0,0,0
+dash_corner_screw,under_dash,d,whole part,25.0,0,0
+dash_corner_screw_washer,under_dash,d,whole part,25.0,0,0
+dash_cover_brackets,dashboard,d,follows the field (largest value),33.29,0,-10.8
+dash_cover_flange,dashboard,d,follows the field (largest value),33.47,0,-10.8
+dash_defrost_strip_center,dashboard,d,follows the field (largest value),2.65,0,-0.51
+dash_defrost_strip_left,dashboard,d,follows the field (largest value),0.97,0,-0.31
+dash_defrost_strip_right,dashboard,d,follows the field (largest value),0.97,0,0
+dash_door_post_strip,under_dash,d,follows the field (largest value),20.7,0,0
+dash_door_post_wire_clip,under_dash,d,whole part,8.18,0,0
+dash_driver_cover,dashboard,d,follows the field (largest value),34.0,0,-10.8
+dash_driver_cross_plate,under_dash,d,whole part,25.0,0,-10.8
+dash_driver_cross_plate_bolt,under_dash,d,whole part,25.0,0,-10.8
+dash_edge_clip_left,under_dash,d,whole part,25.0,0,0
+dash_edge_clip_middle,under_dash,d,whole part,25.0,0,0
+dash_edge_clip_right,under_dash,d,follows the field (largest value),22.74,0,0
+dash_evaporator_cable_clip,under_dash,d,whole part,25.0,0,0
+dash_evaporator_cable_end,under_dash,d,whole part,25.0,0,0
+dash_evaporator_cable_wire,under_dash,d,whole part,25.0,0,0
+dash_evaporator_case,under_dash,d,follows the field (largest value),25.0,0,0
+dash_evaporator_core,under_dash,d,follows the field (largest value),6.96,0,0
+dash_evaporator_cover,under_dash,d,follows the field (largest value),25.0,0,0
+dash_evaporator_cover_seal,under_dash,d,whole part,25.0,0,0
+dash_evaporator_flap_cable,under_dash,d,whole part,25.0,0,0
+dash_evaporator_flap_lever,under_dash,d,follows the field (largest value),24.38,0,0
+dash_evaporator_flap_shaft,under_dash,d,follows the field (largest value),15.19,0,0
+dash_evaporator_sensor,under_dash,d,follows the field (largest value),25.0,0,0
+dash_evaporator_sensor_cable,dashboard,d,follows the field (largest value),25.0,0,0
+dash_evaporator_sensor_grommet,under_dash,d,whole part,24.99,0,0
+dash_flap_linkage_arm,under_dash,d,follows the field (largest value),3.54,0,0
+dash_flap_motor_lever,under_dash,d,follows the field (largest value),6.3,0,0
+dash_flap_motor_outer,under_dash,d,follows the field (largest value),14.74,0,0
+dash_fleece_wire,under_dash,d,follows the field (largest value),23.62,0,0
+dash_fleece_wire_lower,under_dash,d,follows the field (largest value),21.0,0,0
+dash_fleece_wire_tape_end,under_dash,d,follows the field (largest value),21.25,0,0
+dash_fog_switch_cover,dashboard,d,whole part,25.0,0,-10.65
+dash_footwell_outlet_left,under_dash,d,follows the field (largest value),25.0,0,-3.44
+dash_footwell_outlet_right,under_dash,d,follows the field (largest value),25.0,0,0
+dash_frame_angle_left,under_dash,d,whole part,25.0,0,0
+dash_front_panel,dashboard,d,follows the field (largest value),16.85,0,-3.24
+dash_gauge_faces,car model,d,whole part,25.0,0,0
+dash_glove_box_buffers,dashboard,d,whole part,25.0,0,0
+dash_glove_box_catch,dashboard,d,whole part,25.0,0,0
+dash_glove_box_cover,dashboard,d,whole part,25.0,0,0
+dash_glove_box_pins,dashboard,d,follows the field (largest value),25.0,0,0
+dash_harness_console_black,under_dash,d,whole part,25.0,0,0
+dash_harness_console_blue,under_dash,d,whole part,25.0,0,0
+dash_harness_console_brown,under_dash,d,whole part,25.0,0,0
+dash_harness_console_green,under_dash,d,whole part,25.0,0,0
+dash_harness_console_grey,under_dash,d,whole part,25.0,0,0
+dash_harness_console_red,under_dash,d,whole part,25.0,0,0
+dash_harness_console_stripe_black,under_dash,d,whole part,25.0,0,0
+dash_harness_console_stripe_blue,under_dash,d,whole part,25.0,0,0
+dash_harness_console_stripe_brown,under_dash,d,whole part,25.0,0,0
+dash_harness_console_stripe_green,under_dash,d,whole part,25.0,0,0
+dash_harness_console_stripe_red,under_dash,d,whole part,25.0,0,0
+dash_harness_console_stripe_violet,under_dash,d,whole part,25.0,0,0
+dash_harness_console_stripe_white,under_dash,d,whole part,25.0,0,0
+dash_harness_console_stripe_yellow,under_dash,d,whole part,25.0,0,0
+dash_harness_console_tape,under_dash,d,whole part,25.0,0,0
+dash_harness_console_violet,under_dash,d,whole part,25.0,0,0
+dash_harness_console_white,under_dash,d,whole part,25.0,0,0
+dash_harness_console_yellow,under_dash,d,whole part,25.0,0,0
+dash_harness_dash_left_bands,under_dash,d,whole part,25.0,0,0
+dash_harness_dash_left_beige,under_dash,d,whole part,25.0,0,0
+dash_harness_dash_left_blue,under_dash,d,whole part,25.0,0,0
+dash_harness_dash_left_brown,under_dash,d,whole part,25.0,0,0
+dash_harness_dash_left_orange,under_dash,d,whole part,25.0,0,0
+dash_harness_dash_left_tape,under_dash,d,whole part,25.0,0,0
+dash_harness_dash_left_violet,under_dash,d,whole part,25.0,0,0
+dash_harness_dash_left_white,under_dash,d,whole part,25.0,0,0
+dash_heater_bulb_lead_a,under_dash,d,whole part,25.0,0,0
+dash_heater_bulb_lead_b,under_dash,d,whole part,25.0,0,0
+dash_heater_cable_clamp,under_dash,d,whole part,25.0,0,0
+dash_heater_cable_clip_black,under_dash,d,whole part,25.0,0,0
+dash_heater_cable_clip_green,under_dash,d,whole part,25.0,0,0
+dash_heater_cable_clip_red,under_dash,d,whole part,25.0,0,0
+dash_heater_cable_defroster,under_dash,d,follows the field (largest value),25.0,0,0
+dash_heater_cable_footwell,under_dash,d,follows the field (largest value),25.0,0,0
+dash_heater_cable_temperature,under_dash,d,whole part,25.0,0,0
+dash_heater_cable_wire_defroster,under_dash,d,whole part,25.0,0,0
+dash_heater_cable_wire_footwell,under_dash,d,whole part,25.0,0,0
+dash_heater_cable_wire_temperature,under_dash,d,whole part,25.0,0,0
+dash_heater_clip_a,under_dash,d,whole part,25.0,0,0
+dash_heater_clip_b,under_dash,d,whole part,25.0,0,0
+dash_heater_clip_c,under_dash,d,whole part,25.0,0,0
+dash_heater_clip_d,under_dash,d,whole part,25.0,0,0
+dash_heater_control_base,under_dash,d,whole part,25.0,0,0
+dash_heater_control_bulb,dashboard,d,whole part,25.0,0,0
+dash_heater_control_bulb_socket,under_dash,d,whole part,25.0,0,0
+dash_heater_control_filament,dashboard,d,whole part,25.0,0,0
+dash_heater_control_microswitch,under_dash,d,whole part,25.0,0,0
+dash_heater_control_microswitch_lever,under_dash,d,whole part,25.0,0,0
+dash_heater_control_panel,under_dash,d,whole part,25.0,0,0
+dash_heater_core,under_dash,d,follows the field (largest value),5.46,0,0
+dash_heater_core_cover,under_dash,d,follows the field (largest value),6.75,0,0
+dash_heater_core_gasket,under_dash,d,follows the field (largest value),6.58,0,0
+dash_heater_dial_air,under_dash,d,whole part,25.0,0,0
+dash_heater_dial_temperature,under_dash,d,whole part,25.0,0,0
+dash_heater_flap_levers,under_dash,d,follows the field (largest value),25.0,0,-0.04
+dash_heater_front_case,under_dash,d,whole part,25.0,0,0
+dash_heater_housing,under_dash,d,follows the field (largest value),25.0,0,-3.8
+dash_heater_label_behr,under_dash,d,whole part,25.0,0,0
+dash_heater_label_yellow,under_dash,d,whole part,25.0,0,0
+dash_heater_lever_green,under_dash,d,whole part,25.0,0,0
+dash_heater_lever_pale,under_dash,d,whole part,25.0,0,0
+dash_heater_lever_red,under_dash,d,whole part,25.0,0,0
+dash_heater_panel_arm_left,under_dash,d,whole part,25.0,0,0
+dash_heater_panel_arm_nut_left,under_dash,d,whole part,25.0,0,0
+dash_heater_panel_arm_nut_right,under_dash,d,whole part,25.0,0,0
+dash_heater_panel_arm_right,under_dash,d,whole part,25.0,0,0
+dash_heater_plug_rubber,under_dash,d,whole part,25.0,0,0
+dash_heater_seam_clip,under_dash,d,whole part,25.0,0,0
+dash_heater_seam_flange,under_dash,d,whole part,25.0,0,0
+dash_heater_switch_lead_a,under_dash,d,whole part,25.0,0,0
+dash_heater_switch_lead_b,under_dash,d,whole part,25.0,0,0
+dash_instrument_cluster,dashboard,d,whole part,29.06,0,-10.8
+dash_instrument_plate,dashboard,d,whole part,25.0,0,-10.8
+dash_instrument_tunnel,dashboard,d,follows the field (largest value),34.0,0,-10.8
+dash_left_step_bracket,under_dash,d,follows the field (largest value),3.0,0,0
+dash_left_step_bracket_screw_a,under_dash,d,follows the field (largest value),0.68,0,0
+dash_left_support_foot_bolt,under_dash,d,follows the field (largest value),0.77,0,0
+dash_left_support_foot_nut,under_dash,d,follows the field (largest value),0.56,0,0
+dash_left_support_foot_plate,under_dash,d,follows the field (largest value),6.64,0,0
+dash_lid_strap,under_dash,d,follows the field (largest value),31.18,0,0
+dash_lid_strap_plate,under_dash,d,follows the field (largest value),25.0,0,0
+dash_lid_strap_screw_a,under_dash,d,follows the field (largest value),13.07,0,0
+dash_lid_strap_screw_b,under_dash,d,follows the field (largest value),22.64,0,0
+dash_light_switch,dashboard,d,whole part,25.26,0,-10.8
+dash_light_switch_body,dashboard,d,whole part,25.0,0,-10.8
+dash_light_switch_rim,dashboard,d,whole part,25.57,0,-10.8
+dash_light_switch_symbols,dashboard,d,whole part,25.0,0,-10.8
+dash_lower_edge,under_dash,d,follows the field (largest value),25.0,0,0
+dash_lower_edge_foam,under_dash,d,follows the field (largest value),25.0,0,0
+dash_lower_end,dashboard,d,whole part,25.0,0,0
+dash_lower_end_button,dashboard,d,whole part,25.0,0,0
+dash_lower_end_outer,dashboard,d,follows the field (largest value),25.0,0,0
+dash_lower_trim_right,under_dash,d,follows the field (largest value),25.0,0,0
+dash_panel_turn_lock_inserts,dashboard,d,follows the field (largest value),25.0,0,-9.77
+dash_panel_turn_locks,dashboard,d,follows the field (largest value),25.0,0,-9.93
+dash_passenger_cover,dashboard,d,follows the field (largest value),34.0,0,0
+dash_pedal_area_trim,dashboard,d,follows the field (largest value),25.0,0,-10.8
+dash_pipe_peg_white,under_dash,d,follows the field (largest value),1.97,0,0
+dash_radio_arm_right,under_dash,d,whole part,25.0,0,0
+dash_radio_blank_cover,dashboard,d,whole part,25.0,0,0
+dash_radio_cable_a,under_dash,d,whole part,25.0,0,0
+dash_radio_cable_b,under_dash,d,whole part,25.0,0,0
+dash_radio_cable_c,under_dash,d,whole part,25.0,0,0
+dash_radio_cable_d,under_dash,d,whole part,25.0,0,0
+dash_radio_clip_nut_left,under_dash,d,whole part,25.0,0,0
+dash_radio_clip_nut_right,under_dash,d,whole part,25.0,0,0
+dash_radio_frame,dashboard,d,whole part,25.0,0,0
+dash_radio_shelf_lip,under_dash,d,whole part,25.0,0,0
+dash_radio_support_bracket,under_dash,d,whole part,25.0,0,0
+dash_radio_support_pin,dashboard,d,whole part,25.0,0,0
+dash_screw_cap,dashboard,d,follows the field (largest value),1.1,0,0
+dash_sensor_plug_clip,under_dash,d,follows the field (largest value),10.18,0,0
+dash_side_duct_left,under_dash,d,follows the field (largest value),30.36,0,-10.8
+dash_side_duct_right,dashboard,d,follows the field (largest value),28.14,0,0
+dash_side_vent_left,dashboard,d,whole part,25.0,0,-10.8
+dash_side_vent_right,dashboard,d,whole part,25.0,0,0
+dash_side_vent_seal,dashboard,d,follows the field (largest value),27.97,0,-10.8
+dash_small_cover,under_dash,d,whole part,25.0,0,0
+dash_spring_nuts,dashboard,d,follows the field (largest value),34.0,0,-10.8
+dash_steering_column_body_holder,dashboard,d,follows the field (largest value),25.0,0,-10.8
+dash_steering_column_holder,under_dash,d,whole part,25.0,0,-10.8
+dash_support_bolt_front_left,under_dash,d,follows the field (largest value),23.95,0,0
+dash_support_bolt_front_right,under_dash,d,follows the field (largest value),4.05,0,0
+dash_support_bolt_left,under_dash,d,whole part,25.0,0,0
+dash_support_bolt_right,under_dash,d,follows the field (largest value),24.44,0,0
+dash_support_center,under_dash,d,whole part,25.0,0,0
+dash_support_center_cable_clip,under_dash,d,whole part,25.0,0,0
+dash_support_center_screw_lower,under_dash,d,whole part,25.0,0,0
+dash_support_center_screw_upper,under_dash,d,whole part,25.0,0,0
+dash_support_left,under_dash,d,follows the field (largest value),25.0,0,0
+dash_support_left_welds,under_dash,d,follows the field (largest value),25.0,0,0
+dash_support_nut_front_left,under_dash,d,follows the field (largest value),23.92,0,0
+dash_support_nut_front_right,under_dash,d,follows the field (largest value),3.95,0,0
+dash_support_nut_left,under_dash,d,whole part,25.0,0,0
+dash_support_nut_right,under_dash,d,follows the field (largest value),24.57,0,0
+dash_support_right,under_dash,d,follows the field (largest value),25.0,0,0
+dash_support_right_welds,under_dash,d,follows the field (largest value),21.77,0,0
+dash_support_tube,under_dash,d,follows the field (largest value),25.0,0,0
+dash_support_tube_clip_front_left,under_dash,d,follows the field (largest value),23.81,0,0
+dash_support_tube_clip_front_right,under_dash,d,follows the field (largest value),9.06,0,0
+dash_support_tube_clip_left,under_dash,d,whole part,25.0,0,0
+dash_support_tube_clip_right,under_dash,d,follows the field (largest value),24.62,0,0
+dash_support_tube_front_flange_left,under_dash,d,follows the field (largest value),24.12,0,0
+dash_support_tube_front_flange_right,under_dash,d,follows the field (largest value),11.7,0,0
+dash_support_tube_gusset,under_dash,d,whole part,25.0,0,0
+dash_support_tube_lug_left,under_dash,d,whole part,25.0,0,0
+dash_support_tube_lug_right,under_dash,d,follows the field (largest value),25.0,0,0
+dash_support_tube_welds,under_dash,d,follows the field (largest value),25.0,0,0
+dash_switch_panel_left,dashboard,d,follows the field (largest value),25.0,0,-10.8
+dash_switch_pocket_1,dashboard,d,whole part,25.0,0,-10.8
+dash_switch_pocket_2,dashboard,d,whole part,25.0,0,-10.8
+dash_trim_screw_caps,dashboard,d,whole part,25.0,0,-10.8
+dash_tube_cable_tie_left,under_dash,d,follows the field (largest value),25.0,0,0
+dash_tube_cable_tie_right,under_dash,d,follows the field (largest value),25.0,0,0
+dash_underside,under_dash,d,follows the field (largest value),25.0,0,0
+dash_vent_marks,dashboard,d,follows the field (largest value),28.98,0,-10.8
+dash_vent_tabs,dashboard,d,follows the field (largest value),25.47,0,-10.8
+dash_vent_wheels,dashboard,d,follows the field (largest value),29.23,0,-10.8
+dash_window_duct_left,dashboard,d,follows the field (largest value),30.11,0,-10.8
+dash_window_duct_right,dashboard,d,follows the field (largest value),29.5,0,0
+dash_window_outlet_left,dashboard,d,follows the field (largest value),28.13,0,-10.79
+dash_window_outlet_right,dashboard,d,follows the field (largest value),28.15,0,0
+f_trim_console_screw_caps,car model,c,whole part,25.0,0,0
+f_trim_ignition_key,car model,w,whole part,25.0,0,-10.8
+f_trim_ignition_key_blade,car model,w,whole part,25.0,0,-10.8
+f_trim_key_battery_cover,car model,w,whole part,25.0,0,-10.8
+f_tunnel_pad,car model,f,follows the field (largest value),25.0,0,0
+floor_carpet,interior,f,follows the field (largest value),8.14,0,0
+floor_carpet_right,interior,f,follows the field (largest value),8.14,0,0
+floor_mat,interior,f,follows the field (largest value),0.29,0,0
+floor_mat_binding,interior,f,follows the field (largest value),0.7,0,0
+floor_mat_binding_right,interior,f,follows the field (largest value),4.46,0,0
+floor_mat_right,interior,f,follows the field (largest value),4.05,0,0
+floor_pan,underbody,f,follows the field (largest value),25.0,0,0
+footwell_net,interior,f,follows the field (largest value),19.8,0,0
+footwell_net_frame,interior,f,follows the field (largest value),21.65,0,0
+footwell_screws,interior,c,whole part,25.0,0,0
+gauge_backs,interior,c,whole part,24.99,0,0
+gauge_bulb_sockets,interior,c,whole part,25.0,0,0
+gauge_bulbs,interior,c,whole part,25.0,0,0
+gauge_clamp,interior,c,whole part,24.94,0,0
+gauge_clamp_screws,interior,c,whole part,24.93,0,0
+gauge_faces,interior,c,whole part,24.94,0,0
+gauge_hubs,interior,c,whole part,24.92,0,0
+gauge_lenses,interior,c,whole part,24.93,0,0
+gauge_markings,interior,c,whole part,24.95,0,0
+gauge_needles,interior,c,whole part,24.95,0,0
+gauge_panel,interior,c,follows the field (largest value),25.0,0,0
+gauge_rings,interior,c,whole part,24.96,0,0
+gauge_terminals,interior,c,whole part,25.0,0,0
+glove_box,under_dash,d,follows the field (largest value),25.0,0,0
+glove_box_catch,under_dash,d,whole part,25.0,0,0
+glove_box_cover,under_dash,d,whole part,25.0,0,0
+glove_box_frame,under_dash,d,whole part,25.0,0,0
+glove_box_handle,under_dash,d,whole part,25.0,0,0
+glove_box_lock,under_dash,d,whole part,25.0,0,0
+glove_box_pins,under_dash,d,follows the field (largest value),25.0,0,0
+glove_box_screws,dashboard,d,whole part,25.0,0,0
+glove_box_strap_left,under_dash,d,whole part,25.0,0,0
+glove_box_strap_right,under_dash,d,whole part,25.0,0,0
+handbrake_base,interior,c,follows the field (largest value),6.81,0,0
+handbrake_base_bolts,interior,c,follows the field (largest value),6.72,0,0
+handbrake_boot,interior,c,follows the field (largest value),15.88,0,0
+handbrake_boot_cuff,interior,c,follows the field (largest value),8.25,0,0
+handbrake_boot_frame,interior,c,follows the field (largest value),15.6,0,0
+handbrake_button,interior,c,follows the field (largest value),12.96,0,0
+handbrake_cable_ends,interior,c,follows the field (largest value),6.98,0,0
+handbrake_cable_nuts,interior,c,whole part,6.91,0,0
+handbrake_cable_plate,interior,c,whole part,6.7,0,0
+handbrake_cable_tubes,interior,f,follows the field (largest value),6.8,0,0
+handbrake_grip,interior,c,follows the field (largest value),10.66,0,0
+handbrake_lever,interior,c,follows the field (largest value),12.37,0,0
+handbrake_pins,interior,c,follows the field (largest value),5.17,0,0
+handbrake_stitching,interior,c,follows the field (largest value),13.39,0,0
+handbrake_switch,interior,c,whole part,1.78,0,0
+handbrake_switch_contacts,interior,c,whole part,1.72,0,0
+hazard_switch_body,interior,c,whole part,16.87,0,0
+hazard_switch_cap,interior,c,whole part,16.87,0,0
+hazard_switch_pins,interior,c,whole part,16.87,0,0
+hazard_switch_symbol,interior,c,whole part,16.88,0,0
+heater_dials,interior,c,whole part,25.0,0,0
+heater_knobs,interior,c,whole part,25.0,0,0
+heater_markings,interior,c,whole part,25.0,0,0
+heater_markings_blue,interior,c,whole part,25.0,0,0
+heater_markings_red,interior,c,whole part,25.0,0,0
+ignition_coils,car model,w,whole part,25.0,0,-10.8
+ignition_lock,interior,w,whole part,25.0,0,-10.8
+ignition_lock_cylinder,interior,w,whole part,25.0,0,-10.8
+ignition_ring_antenna,interior,w,whole part,25.0,0,-10.8
+ignition_switch,interior,w,whole part,25.0,0,-10.8
+insert_screws,interior,c,follows the field (largest value),12.77,0,0
+knee_panel,interior,d,follows the field (largest value),25.0,0,-10.8
+lid_bumpers,interior,c,follows the field (largest value),14.44,0,0
+lid_rubber_rings,interior,c,follows the field (largest value),14.91,0,0
+lighter_contact_ground,interior,c,whole part,24.89,0,0
+lighter_contact_plus,interior,c,whole part,24.89,0,0
+lighter_insulator,interior,c,whole part,24.88,0,0
+lighter_lamp_bulb,interior,c,whole part,24.54,0,0
+lighter_light_ring,interior,c,whole part,24.7,0,0
+lighter_socket,interior,c,whole part,24.74,0,0
+lighter_spring,interior,c,whole part,24.83,0,0
+obd_cover,interior,c,whole part,25.0,0,0
+obd_cover_strap,interior,c,whole part,25.0,0,0
+obd_holder,interior,c,whole part,25.0,0,0
+obd_holder_screw,interior,c,whole part,25.0,0,0
+obd_socket,interior,c,whole part,25.0,0,0
+obd_socket_pins,interior,c,whole part,25.0,0,0
+panel_felt,interior,c,whole part,25.0,0,0
+panel_top_screws,interior,c,whole part,25.0,0,0
+plug_ac_switch,interior,c,whole part,24.86,0,0
+plug_asc_switch,interior,c,whole part,24.75,0,0
+plug_chime,interior,c,whole part,25.0,0,0
+plug_clear_sleeves,interior,c,whole part,25.0,0,0
+plug_clock,interior,c,whole part,25.0,0,0
+plug_gauge_lamp_natural,interior,c,whole part,25.0,0,0
+plug_gauge_lamps,interior,c,whole part,25.0,0,0
+plug_handbrake_switch,interior,c,whole part,1.82,0,0
+plug_hazard_switch,interior,c,whole part,16.87,0,0
+plug_lighter_lamp,interior,c,whole part,24.62,0,0
+plug_lighter_plus,interior,c,whole part,24.95,0,0
+plug_oil_gauge,interior,c,whole part,25.0,0,0
+plug_rear_window_switch,interior,c,whole part,24.77,0,0
+plug_seat_heater,interior,c,whole part,24.82,0,0
+plug_seat_heater_carriers,interior,c,whole part,24.76,0,0
+plug_seat_heater_frames,interior,c,whole part,24.76,0,0
+plug_terminals,interior,c,follows the field (largest value),25.0,0,0
+plug_window_switches,interior,c,follows the field (largest value),20.34,0,0
+plug_wire_tape,interior,c,follows the field (largest value),25.0,0,0
+plug_wires_black,interior,c,follows the field (largest value),25.0,0,0
+plug_wires_blue,interior,c,follows the field (largest value),25.0,0,0
+plug_wires_brown,interior,c,follows the field (largest value),25.0,0,0
+plug_wires_copper,interior,c,follows the field (largest value),25.0,0,0
+plug_wires_green,interior,c,follows the field (largest value),25.0,0,0
+plug_wires_grey,interior,c,follows the field (largest value),25.0,0,0
+plug_wires_red,interior,c,follows the field (largest value),25.0,0,0
+plug_wires_violet,interior,c,follows the field (largest value),25.0,0,0
+plug_wires_white,interior,c,follows the field (largest value),25.0,0,0
+plug_wires_yellow,interior,c,whole part,24.96,0,0
+radio,interior,c,whole part,25.0,0,0
+radio_display,interior,c,whole part,25.0,0,0
+radio_knob,interior,c,whole part,25.0,0,0
+rear_side_screws,interior,c,whole part,0.17,0,0
+shift_dust_boot,interior,lev,follows the field (largest value),21.68,0,0
+shift_knob,interior,c,follows the field (largest value),21.75,0,0
+shift_knob_cap,interior,c,whole part,21.7,0,0
+shift_knob_collar,interior,c,whole part,21.98,0,0
+shift_knob_grip,interior,c,whole part,21.96,0,0
+shift_knob_pattern,interior,c,whole part,21.67,0,0
+shift_knob_ring,interior,c,whole part,21.99,0,0
+shift_lever,interior,lev,follows the field (largest value),22.56,0,0
+shift_ring,interior,c,follows the field (largest value),24.16,0,0
+shift_ring_clips,interior,c,follows the field (largest value),24.13,0,0
+shift_ring_screws,interior,c,follows the field (largest value),24.11,0,0
+shifter_boot,interior,c,follows the field (largest value),23.92,0,0
+shifter_boot_stitching,interior,c,whole part,23.1,0,0
+shifter_foam,interior,c,follows the field (largest value),22.03,0,0
+stalk_markings,interior,w,whole part,25.0,0,-10.8
+stalk_window_plates,interior,w,whole part,25.0,0,-10.8
+steering_column_bracket,interior,d,whole part,25.0,0,-10.8
+steering_column_spring,interior,col,whole part,25.0,0,-10.8
+steering_column_tube,interior,col,follows the field (largest value),25.0,0,-10.8
+steering_contact_ring,interior,w,whole part,25.0,0,-10.8
+steering_lock_housing,interior,w,whole part,25.0,0,-10.8
+steering_spindle,interior,col,follows the field (largest value),25.0,0,-10.8
+steering_spindle_bearings,interior,col,follows the field (largest value),25.0,0,-10.8
+steering_spindle_rings,interior,col,follows the field (largest value),25.0,0,-10.8
+steering_wheel_airbag,interior,w,whole part,25.0,0,-10.8
+steering_wheel_badge,interior,w,whole part,25.0,0,-10.8
+steering_wheel_badge_black,interior,w,whole part,25.0,0,-10.8
+steering_wheel_rim,interior,w,whole part,25.0,0,-10.8
+steering_wheel_spoke_inserts,interior,w,whole part,25.0,0,-10.8
+steering_wheel_spokes,interior,w,whole part,25.0,0,-10.8
+steering_wheel_stitching,interior,w,whole part,25.0,0,-10.8
+steering_wheel_stitching_blue,interior,w,whole part,25.0,0,-10.8
+steering_wheel_stitching_red,interior,w,whole part,25.0,0,-10.8
+storage_fleece,interior,c,follows the field (largest value),15.38,0,0
+storage_hinge_rod,interior,c,follows the field (largest value),15.56,0,0
+storage_hinge_sleeve,interior,c,follows the field (largest value),14.32,0,0
+storage_loose_tray,interior,c,follows the field (largest value),14.56,0,0
+strap,interior,c,whole part,9.25,0,0
+strap_clip_nut,interior,c,whole part,8.94,0,0
+strap_screw,interior,c,whole part,8.96,0,0
+strap_screw_washer,interior,c,whole part,8.96,0,0
+switch_bodies,interior,c,whole part,24.68,0,0
+switch_label,interior,c,whole part,24.64,0,0
+switch_pads,interior,c,whole part,24.56,0,0
+switch_springs,interior,c,whole part,24.69,0,0
+switch_symbols,interior,c,whole part,24.53,0,0
+tray_felt,interior,c,follows the field (largest value),8.23,0,0
+tray_screw,interior,c,whole part,12.79,0,0
+tray_screw_washer,interior,c,whole part,12.79,0,0
+tray_spring,interior,c,whole part,10.45,0,0
+trim,interior,c,follows the field (largest value),24.88,0,0
+trim_screws,interior,c,follows the field (largest value),24.85,0,0
+trim_steering_column_cover_lower,car model,w,whole part,25.0,0,-10.8
+trim_steering_column_cover_upper,car model,w,whole part,25.0,0,-10.8
+tunnel_carpet,interior,f,follows the field (largest value),25.0,0,0
+tunnel_carpet_shifter_panel,interior,f,follows the field (largest value),24.55,0,0
+tunnel_insulation,underbody,f,follows the field (largest value),25.0,0,0
+tunnel_screw_tab,interior,c,follows the field (largest value),12.78,0,0
+turn_signal_stalk,interior,w,whole part,25.0,0,-10.8
+wall_patch,interior,c,follows the field (largest value),2.45,0,0
+wall_sticker,interior,c,whole part,25.0,0,0
+window_switch_bodies,interior,c,follows the field (largest value),20.68,0,0
+window_switch_caps,interior,c,follows the field (largest value),20.63,0,0
+window_switch_feet,interior,c,follows the field (largest value),20.69,0,0
+window_switch_pins,interior,c,follows the field (largest value),20.21,0,0
+window_switch_symbols,interior,c,follows the field (largest value),20.35,0,0
+wiper_stalk,interior,w,whole part,25.0,0,-10.8
+door_airbag_bolts,doors,door,whole part,3.0,10.5,0
+door_airbag_brackets,doors,door,whole part,3.0,10.5,0
+door_airbag_lead,doors,door,stretched: rearward grows from front to rear,see README,see README,0
+door_airbag_nuts,doors,door,whole part,3.0,10.5,0
+door_airbag_plug,doors,door,whole part,2.4,8.3,0
+door_airbag_tag,interior,door,whole part,4.0,19.6,0
+door_clip_brackets,interior,door,stretched: rearward grows from front to rear,see README,see README,0
+door_coin_box,interior,door,whole part,4.0,12.3,0
+door_coin_box_lid,interior,door,whole part,4.0,12.3,0
+door_coin_box_spring,interior,door,whole part,4.0,12.5,0
+door_corner_cap,interior,door,whole part,4.0,20.5,0
+door_grab_handle,interior,door,stretched: rearward grows from front to rear,see README,see README,0
+door_handle_bezel,interior,door,whole part,4.0,15.8,0
+door_handle_bracket,interior,door,whole part,4.0,14.0,0
+door_handle_core,interior,door,whole part,4.0,14.3,0
+door_handle_foam,interior,door,stretched: rearward grows from front to rear,see README,see README,0
+door_handle_inner,interior,door,whole part,4.0,15.8,0
+door_handle_insert,interior,door,whole part,4.0,15.7,0
+door_handle_nut,doors,door,whole part,2.3,8.2,0
+door_handle_screws,interior,door,whole part,4.0,15.7,0
+door_handle_staples,interior,door,whole part,4.0,15.7,0
+door_handle_wrap,interior,door,whole part,4.0,15.7,0
+door_insert_front,interior,door,stretched: rearward grows from front to rear,see README,see README,0
+door_insert_rear,interior,door,stretched: rearward grows from front to rear,see README,see README,0
+door_insulation,doors,door,stretched: rearward grows from front to rear,see README,see README,0
+door_latch,doors,door,whole part,9.5,14.0,0
+door_latch_screws,doors,door,whole part,9.5,14.0,0
+door_lock_button,interior,door,whole part,4.0,19.4,0
+door_loom,doors,door,stretched: rearward grows from front to rear,see README,see README,0
+door_loom_plug,doors,door,whole part,1.9,6.7,0
+door_lower_clips,doors,door,stretched: rearward grows from front to rear,see README,see README,0
+door_map_pocket,interior,door,stretched: rearward grows from front to rear,see README,see README,0
+door_midrange,interior,door,whole part,4.0,12.9,0
+door_midrange_cone,interior,door,whole part,4.0,12.9,0
+door_midrange_magnet,interior,door,whole part,4.0,12.9,0
+door_molding,interior,door,stretched: rearward grows from front to rear,see README,see README,0
+door_panel_clips,interior,door,stretched: rearward grows from front to rear,see README,see README,0
+door_panel_dots,interior,door,stretched: rearward grows from front to rear,see README,see README,0
+door_panel_main,interior,door,stretched: rearward grows from front to rear,see README,see README,0
+door_panel_mesh,interior,door,stretched: rearward grows from front to rear,see README,see README,0
+door_panel_seam,interior,door,stretched: rearward grows from front to rear,see README,see README,0
+door_panel_studs,interior,door,stretched: rearward grows from front to rear,see README,see README,0
+door_panel_upper,interior,door,stretched: rearward grows from front to rear,see README,see README,0
+door_pull_nut,doors,door,whole part,1.6,5.5,0
+door_rod_clips,interior,door,whole part,3.4,12.0,0
+door_sealant,doors,door,stretched: rearward grows from front to rear,see README,see README,0
+door_shell,doors,door,stretched: rearward grows from front to rear,see README,see README,0
+door_side_airbag_case,doors,door,whole part,3.0,10.4,0
+door_spot_welds,doors,door,stretched: rearward grows from front to rear,see README,see README,0
+door_trim_bush,interior,door,whole part,4.0,14.5,0
+door_trim_insert,doors,door,whole part,1.1,3.7,0
+door_tweeter,interior,door,whole part,4.0,13.5,0
+door_tweeter_capacitor,interior,door,whole part,4.0,13.6,0
+door_tweeter_carrier,interior,door,stretched: rearward grows from front to rear,see README,see README,0
+door_tweeter_dome,interior,door,whole part,4.0,13.5,0
+door_tweeter_grille,interior,door,whole part,4.0,13.2,0
+door_window_channel_cover,interior,door,stretched: rearward grows from front to rear,see README,see README,0
+door_window_triangle,interior,door,whole part,4.0,12.6,0
+door_window_triangle_right,interior,door,whole part,4.0,12.6,0
+door_wiring,interior,door,stretched: rearward grows from front to rear,see README,see README,0
+door_wiring_plugs,interior,door,stretched: rearward grows from front to rear,see README,see README,0
+f_latch_post,car model,door,turned 7 degrees and moved,12,2.6,5 outward
+f_striker,car model,door,turned 7 degrees and moved,12,2.6,5 outward
+f_striker_gasket18,car model,door,turned 7 degrees and moved,12,2.6,5 outward
+f_striker_pin,car model,door,turned 7 degrees and moved,12,2.6,5 outward
+f_striker_plate18,car model,door,turned 7 degrees and moved,12,2.6,5 outward
+f_striker_screws,car model,door,turned 7 degrees and moved,12,2.6,5 outward
+handle_rod_end,doors,door,whole part,9.5,14.0,0
+lifter_arm,doors,door,whole part,2.2,7.8,0
+lifter_arm_short,doors,door,whole part,2.4,8.3,0
+lifter_channel,doors,door,whole part,2.2,7.7,0
+lifter_leg,doors,door,whole part,1.0,3.3,0
+lifter_motor,doors,door,whole part,1.0,3.5,0
+lifter_nuts,doors,door,whole part,0.9,3.1,0
+lifter_plate,doors,door,whole part,1.3,4.7,0
+lifter_rivets,doors,door,whole part,2.3,7.9,0
+lifter_rollers,doors,door,whole part,2.5,8.8,0
+lock_motor,doors,door,whole part,9.5,14.0,0
+lock_motor_rod,doors,door,whole part,9.5,14.0,0
+mirror_switch,interior,door,whole part,4.0,14.4,0
+mirror_switch_cap,interior,door,whole part,4.0,14.5,0

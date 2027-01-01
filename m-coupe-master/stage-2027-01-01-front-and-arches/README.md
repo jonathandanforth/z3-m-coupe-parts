@@ -1,6 +1,6 @@
 # Master model, stage of 1 January 2027: hood, fender sides and wheel arches from photos
 
-**Status:** in progress, **modeled from photos, not printed and not test fitted.** 66 parts. STEP files follow with the finished stage.
+**Status:** in progress, **modeled from photos, not printed and not test fitted.** 65 parts. STEP files follow with the finished stage.
 
 Stock parts in `stl/`, car coordinates in mm (zero on the ground under the front axle, +Y rearward, +Z up, +X the car's left). `parts.csv` lists them. They replace the parts of the same name in earlier stages.
 
@@ -17,3 +17,5 @@ Estimates: the inner hood panel and everything behind the painted surfaces; meta
 Badges and the print of the hood labels are left off. Struts, hinges and bumper supports are for show only: never print or use a copy.
 
 Parts that were redrawn later the same night, such as the tunnel, carpets, side vents, cowl and tailgate opening, are in [tunnel and gills](../stage-2027-01-01-tunnel-and-gills/) and no longer here.
+
+Parts that were redrawn later the same night, such as the floor and tunnel, carpets, door shell, latch post and striker, are in [cabin height](../stage-2027-01-01-cabin-height/) and no longer here.

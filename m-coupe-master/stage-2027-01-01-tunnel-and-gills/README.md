@@ -1,6 +1,6 @@
 # Master model, stage of 1 January 2027 (morning): steel tunnel, side vents, small corrections
 
-**Status:** in progress, **modeled from photos and scans, not printed and not test fitted.** 63 parts. STEP files follow as one set with the other stages.
+**Status:** in progress, **modeled from photos and scans, not printed and not test fitted.** 54 parts. STEP files follow as one set with the other stages.
 
 Stock parts in `stl/`, car coordinates in mm (zero on the ground under the front axle, +Y rearward, +Z up, +X the car's left). `parts.csv` lists them. They replace the parts of the same name in earlier stages.
 
@@ -18,3 +18,5 @@ Left and right: a part listed once as a left part is mirrored at X = 0 for the r
 No badges, lettering or emblems are in this folder.
 
 The door striker, hood lock parts, hand brake cables, driveshaft bolts and wiper arms are for show only: never print or use a copy. The gills here are fitted to the car model; the clean CAD with STEP is in the [trim parts](../../trim-parts/).
+
+Parts that were redrawn later the same night, such as the floor and tunnel, carpets, door shell, latch post and striker, are in [cabin height](../stage-2027-01-01-cabin-height/) and no longer here.
