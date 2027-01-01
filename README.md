@@ -27,7 +27,7 @@ The console lid's newest version, [0.8.0](console-lid/), has the same size, hing
 | [Window switch brace](shifter-surround/) | 0.9.4 | the whole plate, **dry fit only, no glue** | calipers for the switch, photos for the room around it |
 | [Diagnostic socket cover](phone-connection-cover/) | 0.13.0 | the cover | a photo of its back, and a scan. Some heights are guesses |
 | [Console side grille](console-vent-cover/) | 0.13.0 | the grille, **test fit** | a photo. The clips behind it are guesses |
-| [Cup holder lid](cup-holder/) | 0.13.1 | the lid, **test fit**, after measuring the hinge rod | five photos and two caliper sizes. Hinge plates and latch hook are guesses |
+| [Cup holder lid](cup-holder/) | 0.13.1 | the lid, **test fit**, after measuring the old lid and its hinge rod | five photos and two caliper sizes. Hinge plates and latch hook are guesses |
 
 If you print one, please [open an issue](https://github.com/jonathandanforth/z3-m-coupe-parts/issues) and say what fit and what didn't.
 

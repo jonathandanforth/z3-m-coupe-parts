@@ -35,7 +35,7 @@ The storage box, both cup holders and the coin dish are one molded piece, about 
 
 Still to measure:
 
-- [ ] Diameter of the lid's hinge rod
+- [ ] Length of the lid, with a ruler, and diameter of its hinge rod
 - [ ] Depth of the cups and thickness of their walls
 
 ## Different from the original
@@ -53,7 +53,7 @@ Order from: worked out from the parts diagram and photos, not from a BMW procedu
 
 One plate: 5 h 41 min, 75 g with supports.
 
-1. **Measure the hinge rod first.** The slot takes a rod of 3.0 to 3.3 mm. The storage box lid next to it has a 3.11 mm rod.
+1. **Measure your old lid and its hinge rod first.** The lid should be 166 mm long. Earlier readings from one photo and one phone scan gave 160 and 174 mm, so check this before a print of almost six hours. The slot takes a rod of 3.0 to 3.3 mm. The storage box lid next to it has a 3.11 mm rod.
 2. Print the lid. Try it on the rod without the rubber rings, then close it gently to see if the latch meets its slot.
 
 - **Settings in the print file:** black ASA, 0.16 mm layers, 4 walls, 40% gyroid, outer wall at 60 mm/s, tree supports on, 8 mm outer brim. Preheat the closed printer with the bed at 100 °C for an hour or more.
