@@ -100,7 +100,37 @@ shifter_foam|Foam under the leather shifter boot|#3c3d40|foam|estimated: named b
 shifter_boot|Leather shifter boot, two panels (wrinkles left out)|#2b2c2e|leather|outline 1 mm, hang 5 mm|first scan of 27 December
 shifter_boot_stitching|Leather shifter boot: two double seams|#3a3b3e|thread|seam lines 5 mm|first scan of 27 December
 tunnel_carpet|Carpet of the transmission tunnel with its openings|#26272b|carpet|openings 3 to 5 mm, flanks 2 mm|scans of 27 and 31 December
-tunnel_carpet_shifter_panel|Loose carpet piece round the shifter|#26272b|carpet|cut line 3 mm; its rear edge lies under wires and is estimated|scan of 31 December'''.split('\n')]
+tunnel_carpet_shifter_panel|Loose carpet piece round the shifter|#26272b|carpet|cut line 3 mm; its rear edge lies under wires and is estimated|scan of 31 December
+plug_clock|Plug of the clock, two flat contacts (X1155)|#2b2c2f|plastic|outside 2 mm, inside estimated|IMG_0999, 1003, 1006; BMW Z3 wiring manual 1999
+plug_gauge_lamps|Lamp plugs of the clock and the oil gauge (X9003, X9002)|#1b1b1d|plastic|outside 2 mm, inside estimated|IMG_1002, 1003; BMW Z3 wiring manual 1999
+plug_gauge_lamp_natural|Lamp plug of the voltmeter|#ece8da|plastic|outside 2 to 3 mm|IMG_0998, 1009
+plug_oil_gauge|Plug of the oil temperature gauge, three contacts (X10059)|#1b1b1d|plastic|contact places 1 mm, outside 2 to 3 mm|IMG_1002, 1015, 1016; BMW Z3 wiring manual 1999
+plug_clear_sleeves|Clear sleeves over single contacts: voltmeter (2), lighter ground (1)|#d8e0e2|clear plastic|measured 1 to 2 mm|IMG_0998, 1004, 1005
+plug_lighter_plus|Plug on the lighter's plus contact (X531)|#ece8da|plastic|measured 1 to 2 mm|IMG_0998, 1009; BMW Z3 wiring manual 1999
+plug_lighter_lamp|Lamp holder of the lighter's light ring (X532)|#1b1b1d|plastic|fits the trim's tube, rest estimated|IMG_0998; BMW Z3 wiring manual 1999
+lighter_lamp_bulb|Bulb of the lighter's light ring|#e8e4d0|glass|estimated|none
+plug_terminals|Flat female contacts inside the plugs (16)|#c9c8c0|tinned brass|standard 6.3 mm type, shape estimated|IMG_1004, 1009
+plug_seat_heater_frames|Yellow frames in the backs of the seat heater switches (2)|#f0c814|plastic|outside 1 to 2 mm|IMG_0991, 0996
+plug_seat_heater_carriers|White contact carriers inside them (2)|#ece9df|plastic|estimated, only seen through the slots|IMG_0991
+plug_seat_heater|Dark red seat heater plugs, six contacts (X651, X658)|#7c1f35|plastic|outside 2 mm, inside estimated|IMG_0991, 0996, 0998; BMW Z3 wiring manual 1999
+plug_ac_switch|Plug of the air conditioning and recirculation switch, eight contacts (X18349)|#1b1b1d|plastic|length 2 mm, rest estimated|IMG_0990, 0998; BMW Z3 wiring manual 1999
+plug_rear_window_switch|Plug of the rear window heater switch, eight places, five used (X898)|#1b1b1d|plastic|estimated|BMW Z3 wiring manual 1999
+plug_asc_switch|Blue plug of the ASC switch, four contacts (X2227)|#2f6fc4|plastic|outside 2 mm|IMG_0993, 0998; BMW Z3 wiring manual 1999
+plug_window_switches|Yellow plugs of the window switches, four contacts (X316, X324)|#f0c814|plastic|fits the measured well in the switch, rest estimated|scan of 27 December; BMW Z3 wiring manual 1999
+plug_hazard_switch|Red plug of the hazard switch, five round contacts (X516)|#b8202a|plastic|estimated|IMG_0985, 0986; BMW Z3 wiring manual 1999
+plug_chime|Cream plug of the warning chime, three contacts (X522)|#e9e2c4|plastic|outside 2 mm|IMG_1001, 1009; BMW Z3 wiring manual 1999
+plug_handbrake_switch|Sleeve on the contact of the handbrake warning switch|#ece8da|plastic|estimated|IMG_0985, 0987
+plug_wires_brown|Wires: brown sleeves (ground)|#6b4226|PVC|colors and sizes from the wiring manual; the way they lie is free|BMW Z3 wiring manual 1999, photos
+plug_wires_red|Wires: red sleeves and stripes|#c8161d|PVC|as above|BMW Z3 wiring manual 1999, photos
+plug_wires_green|Wires: green sleeves and stripes|#1f8a4c|PVC|as above|BMW Z3 wiring manual 1999, photos
+plug_wires_grey|Wires: grey sleeves (lighting)|#8b8d90|PVC|as above|BMW Z3 wiring manual 1999, photos
+plug_wires_violet|Wires: violet sleeves and stripes|#6d3f97|PVC|as above|BMW Z3 wiring manual 1999, photos
+plug_wires_yellow|Wires: yellow sleeves, stripes and bands|#e8c21a|PVC|as above|BMW Z3 wiring manual 1999, photos
+plug_wires_black|Wires: black sleeves and stripes|#161616|PVC|as above|BMW Z3 wiring manual 1999, photos
+plug_wires_white|Wires: white sleeves, stripes and bands|#f2f1ec|PVC|as above|BMW Z3 wiring manual 1999, photos
+plug_wires_blue|Wires: blue sleeves and stripes|#2357b8|PVC|as above|BMW Z3 wiring manual 1999, photos
+plug_wires_copper|Wires: copper cores (62)|#c77b45|copper|thin-wall car wire, standard sizes|BMW Z3 wiring manual 1999
+plug_wire_tape|Cloth tape round each wire bundle (16)|#222226|cloth tape|estimated|IMG_1002 to 1006'''.split('\n')]
 if __name__=='__main__':
     import csv,os
     D='interior/draft13/'; h=set(f[:-5] for f in os.listdir(D+'step'))|{'console_lid'}; n=[p[0] for p in P]

@@ -97,14 +97,17 @@ def blade(x,y,z0,l,w=6.3,t=.8,a=0.): # flat plug blade with its small hole
     b=one(b-Pos(x,y,z0-l+3.)*Rot(0,0,a)*Rot(90,0,0)*Cylinder(.9,4)); return b
 def cup(rim=True):
     c=one(flute(RB_,20,.55,WB,-3.2)+disc(25.3,-3.4,1.2)-disc(24.,WB+2.4+1.6,40)); c=one(c-disc(25.6,WB-1,1.+2.4)); return c           # wall, back plate 1.6 mm thick, plate lies 2.4 mm inside the rim
+UB,RBX,LBX,LBL=-16.2,5.4,-7.2,12.5
 def small_gauge(i,stud,tip):
     w=cup(); zb=WB+2.4; w=one(w-Pos(0,13.8,zb-2)*Cylinder(8.,6,align=UPM))
     w=one(w+[one(Pos(x,5.6,zb-1.7)*Cylinder(3.3,1.8,align=UPM)-Pos(x,5.6,zb-2)*Cylinder(1.2,4,align=UPM)) for x in(-19.,19.)]+[one(Pos(9.9,-10.8,zb-1.1)*Cylinder(3.,1.2,align=UPM)-Pos(9.9,-10.8,zb-2)*Cylinder(.9,5,align=UPM)),
         one(Pos(0,-17.9,zb-1.9)*Box(9.4,1.5,3.9)),one(Pos(-4.9,-11.5,zb-1.9)*Box(1.2,12.5,3.9)),one(Pos(4.9,-11.5,zb-1.9)*Box(1.2,12.5,3.9)),Pos(-6.2,3.2,zb-.7)*Box(2.6,2.6,1.5),Pos(7.2,2.,zb-.7)*Box(2.6,2.6,1.5)])
     w=one(w-Pos(-7.4,-10.6,zb)*Box(.9,10,8)); x,y=stud; l=zb-tip; C2=lambda r,z,h:Pos(x,y,z)*Cylinder(r,h,align=UPM)
     bolt=one(C2(2.,tip,l)); bolt=fil(bolt,[e for e in bolt.edges() if abs(e.center().Z-tip)<.05],.5)            # M4 stud, hexagon nut over a washer, flat plate under both
-    nut=one(Pos(x,y,zb-4.)*extrude(RegularPolygon(3.5,6,major_radius=False),3.)-C2(2.02,zb-9,12)); wash=one(C2(4.4,zb-1.,.5)-C2(2.1,zb-3,9)); pl=one(Pos(x,y-4.2,zb-.25)*Box(7.4,10.,.5)-C2(2.05,zb-4,9))
-    return w,[bolt,nut,wash,pl,blade(-4.2,-10.5,zb-.5,7.4,6.,.8,90),blade(6.4,-8.6,zb,6.6,6.3,.8,90)]
+    nut=one(Pos(x,y,zb-4.)*extrude(RegularPolygon(3.5,6,major_radius=False),3.)-C2(2.02,zb-9,12)); wash=one(C2(4.4,zb-1.,.5)-C2(2.1,zb-3,9)); pl=one(Pos(x,y-3.,zb-.25)*Box(7.4,8.4,.5)-C2(2.05,zb-4,9)); pl=one(pl+blade(x,UB,zb+.1,8.7,6.3,.8))     # plate under the nut, bent up into an upright blade (contact 2)
+    L=[bolt,nut,wash,pl,blade(RBX,-9.3,zb,7.4,6.3,.8,90)]
+    if i==2: L.append(blade(LBX,-10.6,zb,LBL,6.3,.8,90))      # only the oil gauge has the third contact; the voltmeter's slot is empty
+    return w,L
 def bulb(zb,back=-47.8,tip=-55.,ri=7.6):        # black bulb socket, a quarter turn locks it; two blades for the plug sit 3.8 mm above its middle
     k=one(Pos(0,0,zb-1.9)*Cylinder(9.9,1.8,align=UPM)+Pos(0,1.5,back)*extrude(RectangleRounded(13.3,10.5,1.2),zb-1.-back)+Pos(0,0,zb-.2)*Cylinder(ri,8,align=UPM)+[Pos(s*(ri+.3),0,zb+2.6)*Box(2.,4,1.6) for s in(-1,1)])
     k=one(k-Pos(0,-1.5,back-1)*Box(5.,1.6,5)); return k,[blade(s*5.3,3.8,back+.3,back+.3-tip,4.8,.8,90) for s in(-1,1)],one(Pos(0,0,zb+7.6)*Cylinder(2.4,7.6,align=UPM)+Pos(0,0,zb+15.2)*Sphere(2.4))

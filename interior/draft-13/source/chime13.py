@@ -42,7 +42,8 @@ def grille():              # BMW 51 16 8 398 996: clipped in from outside. Face 
     for s in(-1,1):
         x=s*(OL/2-.3); q=Solid.extrude(Face(Wire.make_polygon([Vector(x,-6.,-3.3),Vector(x+s*1.3,-6.,-3.3),Vector(x+s*1.3,-6.,-3.7),Vector(x,-6.,-5.6)],close=True)),Vector(0,12.,0)); H.append(q)
     return one(p+H)
-PINS=[(-11.8,y) for y in(-9.5,-3.4,2.7,8.8)]+[(1.2,-14.),(1.2,12.)]+[(13.,y) for y in(-7.,-1.,5.)]
+P3=(-6.5,-.4,5.7)      # three contacts under the cream plug (BMW's connector view 04-3); the other groups are seen on the photo
+PINS=[(-11.8,y) for y in P3]+[(1.2,-14.),(1.2,12.)]+[(13.,y) for y in(-7.,-1.,5.)]
 def back():
     z=BK+.8; b=cy(R-2.,z,z+2.2); b=b+[Pos(x,y,z)*extrude(Rectangle(l,w),7.5) for x,y,l,w in((-11.8,-.3,11.5,37.),(1.2,-15.,11.,18.),(1.2,10.5,11.,19.),(13.,-1.,12.,26.))]; b=one(one(b)&cy(R-2.,z-1,z+40)); C=[]
     C+=[rr(9.,25.,1.5,z-1,z+5.5,-11.8,-.4),Pos(-12.4,-15.7,z)*Box(8.,2.5,9),Pos(-12.4,16.,z)*Box(8.,2.5,9)]

@@ -9,6 +9,7 @@ def out(n,parts):
     for q in parts: L+=[t for t in(q.solids() if not isinstance(q,Solid) else [q])]
     c=L[0] if len(L)==1 else Compound(children=L); export_step(c,f'work/w/c13/out/{n}.step'); fmesh(c,.04,.2).export(f'work/w/c13/out/{n}.stl'); say(n,all(t.is_valid for t in L),len(L),'solids',round(sum(t.volume for t in L)/1e3,2),'cm3')
 CX,CY,ZC=-42.8,1454.9,474.4
+HP={1:(-9.2,3.5),2:(-9.2,0.),3:(-9.2,-3.5),5:(9.2,0.),4:(9.2,-3.5)}
 def rb(w,d,z0,z1,r,x=CX,y=CY): return rz(rect(x-w/2,x+w/2,y-d/2,y+d/2),r,z0,z1)
 def hazard():
     c=rb(56.6,24.6,ZC-7.5,ZC,3.2); f=[e for e in c.edges() if abs(e.center().Z-ZC)<.01 and abs(e.center().Y-(CY-12.3))<.05]; c=fil(c,f,3.6)
@@ -21,7 +22,7 @@ def hazard():
     b=one(b-rb(26.,12.,ZC-37,ZC-26,1.)); b=one(b+one(rb(28.6,14.6,ZC-41,ZC-25.9,1.5)-rb(26.,12.,ZC-42,ZC-25.8,1.)))
     for s in(-1,1):
         g=Solid.extrude(Face(Wire.make_polygon([Vector(CX+s*x,CY-4,z) for x,z in((25.1,ZC-30),(25.1,ZC-17.6),(28.2,ZC-17.9),(28.,ZC-20.),(25.1,ZC-27))],close=True)),Vector(0,8,0)); b=one(b+g)
-    pins=[bx(CX+x-1.4,CX+x+1.4,CY+y-.4,CY+y+.4,ZC-38.5,ZC-22.5) for x in(-9.4,-4.7,0,4.7,9.4) for y in(-2.8,2.8)][:9]
+    pins=[Pos(CX+x,CY+y,ZC-38.5)*Cylinder(.75,16.,align=UP) for x,y in HP.values()]      # five round contacts, order from BMW's connector view 02-6; spacing estimated
     b=one(b-pins)
     # printed triangle, .12 mm proud
     from shapely.geometry import Polygon
