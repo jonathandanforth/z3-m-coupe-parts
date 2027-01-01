@@ -2,6 +2,18 @@
 
 Written while the parts were drawn, newest first. Folders and pictures named here that are not in this repository hold other people's photos and are not shared.
 
+**Draft 5.4, 2027-01-01 (night):** side fender gills redrawn as clean CAD, wheel pin and ignition key moved.
+
+![Side gill, front and back](images/side-gill.jpg)
+
+- **What the real part is:** one painted body whose hollow is painted satin black, one chrome insert (bar, six blades, tabs on the back), a small badge, six clips a side. The older model had a separate backing and three clips.
+- **How it was sized:** two of the owner's photos with a steel ruler, one shape and both cameras solved in one fit. Outline, paint line, bar and blades land within about 1 mm, blade feet about 2.5 mm. The back (flanges, six posts, slots) was read from two shop photos, about 1.5 mm; those are linked in parts.csv, not copied.
+- **Size:** body 501 long, 97.6 high; chrome bar 428 long. The part is drawn on the left, the right is its mirror image.
+- **Files:** `cad/car/trim_side_gill_{body,chrome,black,badge_plate,clips}_{left,right}`. `black` is a paint area 0.2 mm thick, only to show the color. The badge plate has no lettering.
+- **Estimated:** wall 2.5 mm, depth of the hollow about 3 mm, underside of the chrome bar (drawn solid), the blades' own tabs, clip size. The fender needs a pocket behind it: post tops lie about 24 mm in at the top, 42 mm at the rear top post, 15 mm at the bottom.
+- `tool_wheel_pin` moved 1.7 mm so it clears the tray nut. `trim_ignition_key`, its blade and battery cover follow the ignition lock's new place. Shapes unchanged.
+- `source/draft-5/side-gill/`: readings, cameras, fits, CAD, checks.
+
 **Draft 5.3, 2027-01-01 (night):** both steering column covers redrawn, now the version in the owner's own car.
 
 - The owner's photo IMG_1007 settles which version the car has: the joint runs about 10 to 15 mm below the column axis, as on the loose pair, not 44 mm as on the black 1999 car. One shape was solved against five photos together (`source/draft-5/cf.py`, readings and cameras inside), then drawn as clean surfaces (`col5.py`, `col5b.py`) and laid over the photos again.

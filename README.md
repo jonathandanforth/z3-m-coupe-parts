@@ -30,7 +30,7 @@ Everything in this table is unmeasured or only partly measured, and almost none 
 | [Ducktail spoiler](ducktail-spoiler/) | plain, and with a rear wiper cutout |
 | [Front mud flaps](mud-flaps-front/) | one piece a side |
 | [Rear mud flaps](mud-flaps-rear/) | curved and flat versions |
-| [Trim parts](trim-parts/) | 106 parts: cargo area and tailgate, tire repair kit, tools for show, clips, caps, column covers, cabin air outlet, sill strip and more |
+| [Trim parts](trim-parts/) | 110 parts: cargo area and tailgate, tire repair kit, tools for show, clips, caps, column covers, cabin air outlet, sill strip and more |
 | [Shifter surround](shifter-surround/) | the trim around the shifter and window switches |
 | [Shifter and switch trim, one piece](shifter-trim/) | custom replacement that carries the window switches |
 | [Window switch brace](window-switch-brace/) | custom repairs for switches that push through. Brace 0.9.4 is ready for a dry fit, not for glue |
