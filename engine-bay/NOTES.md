@@ -2,11 +2,41 @@
 
 Written while the parts were drawn, newest first. Folders and pictures named here that are not in this repository hold other people's photos and are not shared.
 
-865 parts of the 1999 BMW M Coupe engine bay (US S52), 2027-01-01. Each part is one closed STL and one STEP file, already in place on the car's shared axes. 551 are modeled in detail, 314 are approximate.
+865 parts of the 1999 BMW M Coupe engine bay (US S52), 2027-01-01. Each part is one closed STL and one STEP file, already in place on the car's shared axes. 552 are modeled in detail, 313 are approximate.
 
 Axes in mm: zero on the ground at the centerline under the front axle, +Y rearward, +Z up, +X the car's left. **The master model moves this whole set down 10 mm, as before.**
 
+## What changed in 4.6.6
+
+**The engine mounts stood in the wrong place in 4.6.5. Now they stand on the holes of the real crossmember, 6 cm further out and 9 cm further back, and both arms are 10 to 15 percent bigger.** 7 parts changed (`changed-in-4.6.6.csv`). Don't use the arms, the mounts or the engine block of 4.6.5.
+
+What was wrong: the left arm was bolted to a pad that carries the oil filter housing. The real four pads are one bay further back. The arm's photos have no scale of their own, so the wrong pads also made it too small. The right arm had been fitted to that wrong place.
+
+How it was found: [shop photos of the bare front crossmember](https://www.bmwpartsdeal.com/oem-bmw-z3_m-front_cross_member.html) for this car (31112229040). Four of them were matched with a camera each. With the frame bolts on BMW's own points, the two holes for each mount lie at X 327, Y 100 and X 312, Y 70.
+
+| Part | Place and size in 4.6.6 (master heights; 10 more in this folder) | How it is known | Error |
+|---|---|---|---|
+| Hole for the mount's lower bolt | X 323, Y 100, Z 239 | four shop photos; moved 3 mm inward so that the mount clears the frame rail | 4 mm |
+| Hole for the mount's locating pin | X 309, Y 70, Z 237 | the same | 4 mm |
+| Mount (11812283798) | 104 mm wide at the rim, 72 mm high, leans inward 17 degrees | [two shop photos](https://www.fcpeuro.com/products/bmw-engine-mount-11812283798), sized from the M10 threads and the two holes | 3 percent |
+| Left arm (11811141137) | four bolts 102.5 x 44.5 mm apart, seat at X 299, Y 97, Z 307.5 | [three product photos](https://www.fcpeuro.com/products/bmw-engine-support-left-e36-z3-11811141137); pads from [a photo of a bare S52](https://brentfordracing.com/2019/10/10/bmw-e36-s52-engine-swap-long-block-strip-and-planning/) | 2 to 5 mm on the photos |
+| Right arm (11811138249) | four bolts 86 x 61 mm apart, seat mirrored | [two photos of a used one](https://www.ebay.com/itm/174390790553), older number 1136540; the two upper bolt holes in the photo of the bare block | 2 to 4 mm on the photos |
+| How far the right pads stand out from the block | 116 mm from the cylinder plane, like the left ones | estimated | not known |
+| Two lower bolt holes on the right | from the arm's own pattern; covered in the photo of the block | fitted | about 3 mm |
+| Top side of the right arm (scoop, lip, pockets) | after BMW's parts drawing | shape only | not known |
+| Wall thickness of both arms (6 mm), heat shield's size | estimated | | not known |
+
+The check that matters: crossmember, mount, arms and block were each measured on their own photos, and together they close within about 4 mm on both sides. In 4.6.5 only the height had been compared, and that was not enough.
+
+**Steering shaft:** the answer given with 4.6.5 no longer holds. The straight line from the column (X 267, Y 389, Z 471) to the rack (X 183, Y -58, Z 319, master heights) now runs through the left arm at Y 40 to 115. The arm's top there is at Z 364 to 380, its underside at Z 349 to 352. The shaft most likely passes over the arm: with a radius of 10 mm its middle has to be at Z 393 or higher at Y 85 to 115. That means its lower end, above the flexible coupling, sits about 35 mm higher than the line assumed. No photo shows this place.
+
+**Place of the engine:** these measurements don't ask for a move either. The left arm alone would like the engine about 12 mm lower, the right one about 16 mm higher.
+
+Checked: every part is a closed body, and the new parts were tested against all others here and against the underbody's steering rack, front pipes and suspension. Only the crossmember's own seat and one nut beside it still have to follow. The photos belong to other people and are not stored here.
+
 ## What changed in 4.6.5
+
+**Corrected in 4.6.6: the places and sizes of the arms and mounts in this section are wrong.**
 
 **Both engine mount arms are redrawn as the real castings, the mounts stand where the arms put them, and the washer hoses reach the nozzles on the hood.** 18 parts changed (`changed-in-4.6.5.csv`).
 
