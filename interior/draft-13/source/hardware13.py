@@ -3,7 +3,8 @@ Seen on the owner's photos: the black flange screws (bench-IMG_1015, 1016: flang
 Not seen, drawn from their holes: the footwell screws, the rear side screws, the six bolster screws' tips. Every shank length is an estimate: it is as long as the hole allows."""
 import sys,math,numpy as np
 from ccad import *
-from trim13 import CAR,RSC,solids
+from trim13 import CAR,RSC,solids,DX,CS
+from console13_sizes import CUPS
 from surfmesh import fmesh
 def one(s):      # fuse a list, or take the largest solid
     if isinstance(s,(list,tuple)): a=s[0]; s=a+list(s[1:]) if len(s)>1 else a
@@ -25,23 +26,30 @@ P={}
 def put(n,*q): P.setdefault(n,[]).extend(q)
 def trimscrews():
     u=(-.0,.1204,.9927); w=(.0324,.668,.7434); g=(.0358,.8197,.5717); t=(.0434,.989,.1411); m=lambda v:[-a for a in v]
-    for o,d,L,r in(((-68.6,1346.6,469.05),u,11.,2.1),((72.3,1349.3,469.05),u,11.,2.1),((-87.45,1200.95,499.33),w,15.,2.1),((89.4,1190.95,502.05),w,15.,2.1)): put('trim_screws',along(o,m(d))*flange(r,L))
-    for o in((-34.85,1172.35,528.65),(29.8,1169.55,528.65)): put('gauge_clamp_screws',along(o,m(g))*flange(1.75,13.,5.,3.3,2.4,.9,4.,p=1.4))
-    for o in((-105.45,1128.85,709.6),(96.4,1120.05,709.6)): put('panel_top_screws',along(o,m(t))*flange(2.1,7.,5.,3.3,2.4,.9,4.))
+    for o,d,L,r in(((-68.6+DX,1346.6,469.05),u,11.,2.1),((72.3+DX,1349.3,469.05),u,11.,2.1),((-87.45+DX,1200.95,499.33),w,15.,2.1),((89.4+DX,1190.95,502.05),w,15.,2.1)): put('trim_screws',along(o,m(d))*flange(r,L))
+    for o in((-34.85+DX,1172.35,528.65),(29.8+DX,1169.55,528.65)): put('gauge_clamp_screws',along(o,m(g))*flange(1.75,13.,5.,3.3,2.4,.9,4.,p=1.4))
+    for o in((-105.45+DX,1128.85,709.6),(96.4+DX,1120.05,709.6)): put('panel_top_screws',along(o,m(t))*flange(2.1,7.,5.,3.3,2.4,.9,4.))
 def ringscrews():
     for x,y in RSC:
-        h=co(1.55,3.1,2.36,3.76)+Pos(0,0,3.76-7.4)*Sphere(8.02)&cy(3.1,2.3,5.); h=one(h); h=one(h-cross(3.2,4.3,1.6,.8)); s=[q.moved(Location((0,0,2.37))) for q in thread(1.45,8.6,1.1,2.)]; put('shift_ring_screws',CAR*Pos(x,y,0)*one(h+s))
-def bolsterscrews():
-    for o,d,z in(((120.4,1100.1,641.1),(.911,.418,-.01),115.8),((100.9,1198.4,490.3),(.99,.14,.02),87.5),((83.4,1391.4,458.8),(.998,.06,.02),76.5),((-126.8,1111.1,641.),(-.911,.418,.0),-122.1),((-105.5,1206.2,490.3),(-.983,.18,.02),-93.4),((-85.3,1391.3,458.8),(-.997,.07,.02),-78.1)):
-        d=np.array(d); d/=np.linalg.norm(d); o=np.array(o); k=(z-o[0])/d[0]; s=o+d*k; gap=-k; put('bolster_screws',along(s-d*.15,-d)*flange(2.1,gap+11.))
+        h=one([co(1.55,3.1,2.36,3.76),one(Pos(0,0,3.76-7.4)*Sphere(8.02)&cy(3.1,3.75,5.))]); h=one(h-cross(3.2,4.3,1.6,.8)); s=[q.moved(Location((0,0,2.37))) for q in thread(1.45,8.6,1.1,2.)]; put('shift_ring_screws',CAR*Pos(x,y,0)*one(h+s))
+def bolsterscrews():     # heads sit flat on whatever lies innermost at each recess: the steel bracket at the front and rear ones, the plastic at the middle one
+    import trimesh; sh=trimesh.load('work/w/c13/out/console_shell.stl')
+    for s,n in((1,'driver'),(-1,'passenger')):
+        br=trimesh.load(f'work/w/c13/out/bracket_{n}.stl')
+        for k,(y,z,a,b,dp) in enumerate(CUPS[s]):
+            m=sh if k==0 else br; Q=[]
+            for t in np.arange(0,2*math.pi,math.pi/8):
+                h=np.array(m.ray.intersects_location([[s*30,y+4.2*math.cos(t),z+4.2*math.sin(t)]],[[s,0,0]])[0]).reshape(-1,3)
+                if len(h): Q.append(h[np.argmin(abs(h[:,0]))])
+            Q=np.array(Q); c=np.median(Q,0); Q=Q[abs(Q[:,0]-c[0])<2.2]; A=np.c_[Q[:,1]-y,Q[:,2]-z,np.ones(len(Q))]; f=np.linalg.lstsq(A,Q[:,0],rcond=None)[0]; d=np.array([1,-f[0],-f[1]]); d/=np.linalg.norm(d); d*=s; g=lambda dy,dz:float(wx(s,y+dy,z+dz)); ax=np.array([1,-(g(2,0)-g(-2,0))/4,-(g(0,2)-g(0,-2))/4]); q0=np.array([g(0,0),0,0]); t=(q0[0]-f[2])/(ax[0]-f[0]*ax[1]-f[1]*ax[2]); o=q0-ax*t+np.array([0,y,z]); L=abs(float(wx(s,y,z)))-abs(f[2])-dp+.5+11.; say('bolster screw',n,k,o.round(1),'rest',round(float(np.abs(A@f-Q[:,0]).max()),2),'length',round(L,1)); put('bolster_screws',along(o-d*(float(max(0,(s*(A@f-Q[:,0])).max()))+.02),-d)*flange(2.1,L,5.5,3.6,1.7,.7,4.))
 def footscrews():
     for o,d,r,L,R in(((171.8,1007.2,594.4),(.911,.38,-.17),2.4,20.,6.2),((183.,902.1,514.3),(.94,.26,-.21),2.4,18.,6.2),((-179.5,1030.2,595.3),(-.85,.51,-.13),2.4,20.,6.2),((-202.7,935.4,518.4),(-.93,.3,-.21),2.4,18.,6.2)): d=np.array(d); d/=np.linalg.norm(d); put('footwell_screws',along(np.array(o)+d*.02,d)*flange(r,L,R,4.,3.,1.2,4.8,p=1.8))
     for o,d in(((91.6,1911.2,425.2),(1.,.01,.02)),((-82.5,1912.3,423.2),(-1.,.05,.02))): d=np.array(d); d/=np.linalg.norm(d); put('rear_side_screws',along(np.array(o)+d*.02,d)*flange(2.75,18.,7.5,4.6,2.2,1.,4.8,p=1.8))
 def trayscrews():
     w=one(cy(7.5,0,1.3)-cy(3.3,-1,3)); w=fil(w,w.edges().filter_by(GeomType.CIRCLE).filter_by(lambda e:e.radius>6),.3); put('tray_screw_washer',Pos(-27.9,1543.9,397.52)*w); put('tray_screw',Pos(-27.9,1543.9,398.83)*flange(3.,25.,4.7,4.4,2.6,1.,4.8,p=1.,metric=True))
-    w=one(cy(6.1,0,1.)-cy(3.1,-1,3)); put('strap_screw_washer',Pos(-42.9,1626.5,420.22)*w); put('strap_screw',Pos(-42.9,1626.5,421.23)*flange(2.85,22.,4.75,4.4,2.9,.9,4.6,p=1.,metric=True))
+    w=one(cy(6.1,0,1.)-cy(3.1,-1,3)); put('strap_screw_washer',Pos(-42.9,1626.5,421.56)*w); put('strap_screw',Pos(-42.9,1626.5,422.57)*flange(2.85,22.,4.75,4.4,2.9,.9,4.6,p=1.,metric=True))
 def clips():     # bright spring clips: a plate behind the wall, a tongue that bulges through the window, two wings that stand up through the slits
-    K=[((-7.3,23.9),(8.7,23.9),(0,1)),((-26.5,186.),(-11.7,186.),(0,-1)),((4.1,186.),(19.8,186.),(0,-1))]+[((s*66.3,127.7),(s*62.8,112.),(-s,0)) for s in(1,-1)]+[((s*56.5,83.4),(s*53.,67.7),(-s,0)) for s in(1,-1)]; t=.45
+    K=[((-5.8,23.9),(10.2,23.9),(0,1)),((-26.5,186.),(-11.7,186.),(0,-1)),((4.1,186.),(19.8,186.),(0,-1))]+[((s*(a+CS[s][0]),b+CS[s][1]),(s*(c+CS[s][0]),d+CS[s][1]),(-s,0)) for a,b,c,d in((66.3,127.7,62.8,112.),(56.5,83.4,53.,67.7)) for s in(1,-1)]; t=.45
     for p,q,a in K:
         p,q,a=[np.array(v,float) for v in(p,q,a)]; m=(q-p)/np.linalg.norm(q-p); n=np.array([-m[1],m[0]]); n*=np.sign(n@a); bx3=lambda c,l,w,z0,z1:None
         pl=lambda A,B,z0,z1:Solid.extrude(Face(Wire.make_polygon([Vector(*(A-n*t/2),z0),Vector(*(B-n*t/2),z0),Vector(*(B+n*t/2),z0),Vector(*(A+n*t/2),z0)],close=True)),Vector(0,0,z1-z0))

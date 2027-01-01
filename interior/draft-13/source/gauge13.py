@@ -1,8 +1,8 @@
 """Gauge, heater knob and radio panel of the center console, draft 13. Own frame: x toward the driver, y toward the rear, z up, zero at the panel's middle; G puts it in the car.
 Measured on bench-IMG_1011 to 1014: two flat faces, 35 degrees (gauges) and 8 degrees (heater knobs and radio) from upright, a soft fold between them, and a padded shelf on top."""
 from ccad import *
-from trim13 import solids,soft,CAR,PF
-Y0=1150.; G=Location((-3.4,Y0,0),(0,0,-2.5))
+from trim13 import solids,soft,CAR,PF,DX
+Y0=1150.; G=Location((-3.4+DX,Y0,0),(0,0,-2.5))
 BOT=(1193.3,536.9); FOLD=(1151.0,597.6); TOP=(1133.2,727.); END=(1114.6,734.)
 P_=Path([(y-Y0,z) for y,z in(BOT,FOLD,TOP,END)],[7.,9.]); T_=3.
 def fr(a,b,c):    # plane on a face: u to the driver, v up the face, w outward ; origin c

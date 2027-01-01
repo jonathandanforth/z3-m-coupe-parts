@@ -52,4 +52,4 @@ def out(n,parts):
         q=CAR*scale(q,K_); L+=[t for t in(q.solids() if not isinstance(q,Solid) else [q])]
     c=L[0] if len(L)==1 else Compound(children=L); export_step(c,f'work/w/c13/out/{n}.step'); fmesh(c,.04,.2).export(f'work/w/c13/out/{n}.stl'); say(n,all(t.is_valid for t in L),len(L),'solids',round(sum(t.volume for t in L)/1e3,2),'cm3')
 if __name__=='__main__':
-    out('door_coin_box',[box_()]); out('door_coin_box_lid',[lid_()]); out('door_coin_box_spring',spring())
+    L_=lid_(); S_=spring(); S_=S_ if isinstance(S_,list) else list(S_.solids()); out('door_coin_box',[one(box_()-([L_]+S_))]); out('door_coin_box_lid',[L_]); out('door_coin_box_spring',spring())

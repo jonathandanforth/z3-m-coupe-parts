@@ -1,12 +1,19 @@
-# Center console, draft 13
+# Center console, draft 13.1
 
-The center console, drawn from one taken out of the car. `parts.csv` lists 188 parts: the console with its gauges, switches, plugs, 62 wires, screws, handbrake and shifter, and the neighbors that were fitted to it. **The STL and STEP files are in [interior/cad](../cad/)**, with the same names.
+The center console, drawn from one taken out of the car. `parts.csv` lists 194 parts: the console with its gauges, switches, plugs, 62 wires, screws, handbrake and shifter, and the neighbors that were fitted to it. **The STL and STEP files are in [interior/cad](../cad/)**, with the same names.
 
 **For show only, never print or use a copy:** the handbrake, shifter, steering and lock parts.
 
 **Status:** **not printed and not tested for strength.** Most outlines are measured to 1 to 2 mm in photos of a console taken out of the car. Do not print a part to fit a car without checking its row in `parts.csv` first.
 
 The owner's photos and scans of 31 December 2026 were matched with cameras, then every outline was drawn with true lines and arcs and laid back over the photos. At the end the whole model was laid over all nine photos and corrected.
+
+## What changed in 13.1
+
+- The shell, brackets, knee bolsters, trim and gauges were measured again from three bench photos. 134 parts changed.
+- The three stalks are redrawn from five photos: within 1 to 2 mm in every picture, their length along the car to about 5 mm.
+- Ignition lock: what shows is placed to about 3 mm, everything behind it is an estimate. The smaller marks on the stalks are assumed.
+- The driver's bracket is a mirror of the other one; no photo shows it.
 
 ## Files
 

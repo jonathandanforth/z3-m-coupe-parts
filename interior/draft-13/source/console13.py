@@ -107,7 +107,7 @@ S=soft(S,lambda e:e.length>4 and near(e,lambda p:abs(p.X-float(wx(1,p.Y,p.Z))),.
 # ================= front walls: outer skin, and above the ridge a seat 7 mm deeper for the leather bolster
 RG={1:Path([(1066.,660.9),(1166.9,461.6),(1441.,445.)],[88]),-1:Path([(1076.5,655.),(1168.8,463.5),(1441.,445.2)],[88])}
 FR={1:[(884.3,float(low(1,884.3))),(884.3,524.5),(1066.,660.9)],-1:[(919.5,float(low(-1,919.5))),(919.5,525.),(1076.5,655.)]}
-ysh=lambda s,y:y+(0 if s>0 else 11*max(0,min(1,(1290-y)/120)))
+from console13_sizes import CUPS,SCF,SCR,ysh
 # upper edge of the seat, its front edge and two flanges turned inward: bench-IMG_1013, driver's side; the passenger's side lies under its leather and is the same, moved as its screw pockets are
 TPD=[(1111.,666.),(1113.2,656.5),(1122.5,638.5),(1131.6,615.),(1133.4,591.),(1180.,517.3),(1197.,509.5),(1210.,498.3),(1223.,491.9),(1441.,467.)]; TRD=[12.,12.,18.,14.,4.,6.,6.,12.]
 TP={s:Path([(ysh(s,y) if y<1400 else y,z) for y,z in TPD],TRD) for s in(1,-1)}
@@ -145,7 +145,6 @@ def wloc(pl,y,z):            # local coordinates of the wall point at (y,z)
 def wshape(s,c,pts,rad,d0,d1,off=0.):
     pl=wpl(s,*c,off); L=[wloc(pl,*p) for p in pts]; f=lambda u,v:tuple(pl.from_local_coords(Vector(u,v,d0))); return Solid.extrude(Face(rwire(L,rad,f)),Vector(*pl.z_dir)*(d1-d0))
 def wcyl(s,y,z,r,d0,d1,off=0.): pl=wpl(s,y,z,off); return Plane(origin=pl.origin+pl.z_dir*d0,z_dir=pl.z_dir)*Cylinder(r,d1-d0,align=(Align.CENTER,Align.CENTER,Align.MIN))
-SCF={1:[(903.5,513.1),(1009.3,593.4)],-1:[(937.1,517.2),(1033.1,594.6)]}; SCR={1:(1911.3,425.3),-1:(1912.6,423.3)}
 for s in(1,-1):
     for y,z in SCF[s]: ADD.append(wcyl(s,y,z,9.8,-8.6,-1.5)); CUT+=[wcyl(s,y,z,7.25,-5.6,5),wcyl(s,y,z,2.6,-12,2)]
     y,z=SCR[s]; ob=lambda g,d0,d1,a=0.,b=14.:wshape(s,(y,z),[(y-8.5-g+a,z-8.5-g),(y+8.5+b+g,z-8.5-g),(y+8.5+b+g,z+8.5+g),(y-8.5-g+a,z+8.5+g)],8.5+g-.01,d0,d1)
@@ -153,14 +152,14 @@ for s in(1,-1):
 OBD=[(1073.5,531),(1107.5,477),(1143,489),(1109,555.5)]; VQ=[(1073,452),(1045,498),(1073,515),(1101,469)]
 def inset(Q,d): c=np.mean(Q,0); return [tuple(c+(np.array(q)-c)*(1-d/np.linalg.norm(np.array(q)-c))) for q in Q]
 import obd13,chime13; CUT+=[obd13.opening(),chime13.opening(),obd13.seat()[1]]; OBDSEAT=obd13.seat()[0]
-CUPS=[(1200,490.5,11,12),(1392,459.,11,11.5),(1105,641,11,14)]; WIN=[(1098.8,622.3,7.,3.8,53.6,1.),(1117,602.9,6,6.5,0,[5.9,.8,.8,5.9]),(1318,466.5,5.2,5.8,0,2.5)]
+WIN=[(1098.8,622.3,7.,3.8,53.6,1.),(1117,602.9,6,6.5,0,[5.9,.8,.8,5.9]),(1312.5,468.,5.4,5.8,0,2.5)]
 CUPP={}
 for s in(1,-1):
-    for k,(y,z,a,b) in enumerate(CUPS):
-        y=ysh(s,y); CUPP[s,k]=(y,z); r=rect(y-a,y+a,z-b,z+b); g=rect(y-a-2.2,y+a+2.2,z-b-2.2,z+b+2.2)
+    for k,(y,z,a,b,dp) in enumerate(CUPS[s]):
+        CUPP[s,k]=(y,z); r=rect(y-a,y+a,z-b,z+b); g=rect(y-a-2.2,y+a+2.2,z-b-2.2,z+b+2.2)
         if k==0:      # the lower front pocket is open toward the edge of the wall
-            f=lambda d,o:[(y-16.-d,478.6-d),(y+10.+d,478.6-d),(y+10.+d,497.5+o),(y-2.,508.+o),(y-16.-d,514.5+o)]; ADD.append(wshape(s,(y,z),f(2.2,0),[14.5,14.5,1.,2.,1.],-14.2,-8.5)); CUT+=[wshape(s,(y,z),f(0,25),[12.4,12.4,0,0,0],-12.2,-4.5),wcyl(s,y,z,2.6,-22,-5)]; continue
-        ADD.append(wshape(s,(y,z),g,min(a,b)+2.,-14.2+1.7*(k==1),-8.5)); CUT+=[wshape(s,(y,z),r,min(a,b)-.05,-12.2+1.7*(k==1),-4.5),wcyl(s,y,z,2.6,-22,-5)]
+            f=lambda d,o:[(y-16.-d,478.6-d),(y+10.+d,478.6-d),(y+10.+d,497.5+o),(y-2.,508.+o),(y-16.-d,514.5+o)]; ADD.append(wshape(s,(y,z),f(2.2,0),[14.5,14.5,1.,2.,1.],-dp-2,-8.5)); CUT+=[wshape(s,(y,z),f(0,25),[12.4,12.4,0,0,0],-dp,-4.5),wcyl(s,y,z,2.6,-22,-5)]; continue
+        ADD.append(wshape(s,(y,z),g,min(a,b)+2.,-dp-1.8,-8.5)); CUT+=[wshape(s,(y,z),r,min(a,b)-.05,-dp,-4.5),wcyl(s,y,z,2.6,-22,-5)]
     for y,z,a,b,w,r in WIN:
         y=ysh(s,y); c,q=math.cos(math.radians(w)),math.sin(math.radians(w)); CUT.append(wshape(s,(y,z),[(y+u*c-v*q,z+u*q+v*c) for u,v in((-a,-b),(a,-b),(a,b),(-a,b))],r,-14,-5))
 # ---- handbrake slot with a turned-down lip, four clips and the seat of the boot frame's tongue
@@ -195,19 +194,21 @@ q=sweep(Plane(origin=cw@0,z_dir=cw%0)*Circle(.8),path=cw); ADD.append(one(q))
 for y in(1523,1548,1580,1630,1668,1710,1750):
     ADD+=[bx(float(wx(-1,y,450,2.4)),tr(TX0,y)-1.2,y-.9,y+.9,436,463.),bx(tr(TX1,y)+1.,-.6,y-.9,y+.9,446,472.)]
 fw=bx(-83,79,1426,1428.5,453,474.5)
-for x in(66.1,.95,-65.5): fw-=bx(x-6.4,x+6.4,1420,1436,463.5,472.6)      # where the trim's three tongues slip in
+for x in(64.8,-.35,-66.8): fw-=bx(x-6.4,x+6.4,1420,1436,463.5,472.6)      # where the trim's three tongues slip in
 ADD+=[fw]+[bx(x-.9,x+.9,1428,1439 if x<0 else 1432.5,457,474) for x in(-76,-44,-12,14,38,54)]
-# ---- ledges for the trim: a long shelf on gussets, and a lower pad with the screw hole in front of each window switch
-ZL=lambda y:488.9-.118*(y-1225)
-def ledge(s):
-    from trim13 import CAR as CT,T_ as TT
-    xi=lambda y:float(np.interp(y,[1233,1247,1286,1317,1370],[74,72,68.5,64.5,60.5] if s>0 else [71.5,69.5,65,61,57.7])); w=Solid.extrude(wall(s,9.,1180,1420),Vector(-s*70,0,0))
-    sl=lambda y0,y1,dz,t:closed_x([[(y0,ZL(y0)+dz),(y1,ZL(y1)+dz)],[(y1,ZL(y1)+dz),(y1,ZL(y1)+dz+t)],[(y1,ZL(y1)+dz+t),(y0,ZL(y0)+dz+t)],[(y0,ZL(y0)+dz+t),(y0,ZL(y0)+dz)]],-130,130)
-    q=Solid.extrude(Face(Wire.make_polygon([Vector(s*xi(y),y,430) for y in(1233,1247,1286,1317,1370)]+[Vector(s*112,1370,430),Vector(s*112,1233,430)],close=True)),Vector(0,0,90)); w=one(w&q)
-    p=[v for v in((CT*Location((k*70.5,79,-14.95))).position for k in(1,-1)) if v.X*s>0][0]; dp=p.Z-2.5-ZL(p.Y); yb=p.Y-10.5
-    pad=one(w&bx(*sorted((s*40,s*77.)),1300,1400,430,520)); o=[w&sl(1233,yb+2.5,0,2.5),pad&sl(yb,1360.3,dp,2.5),pad&sl(yb,yb+2.5,dp,2.5-dp),pad&sl(1358.3,1360.3,dp,4.5)]      # the pad is open toward the door: the bracket's screw is there
-    for y,lim in((1243,88.),(1274,79.),(1305,67.)): o.append(one(w&bx(*sorted((s*40,s*lim)),1200,1400,430,520))&closed_x([[(y-.9,ZL(y)-9),(y+.9,ZL(y)-9)],[(y+.9,ZL(y)-9),(y+.9,ZL(y)+1)],[(y+.9,ZL(y)+1),(y-.9,ZL(y)+1)],[(y-.9,ZL(y)+1),(y-.9,ZL(y)-9)]],-130,130)-Solid.extrude(Face(Wire.make_polygon([Vector(s*(xi(y)-1),y-3,ZL(y)-.2),Vector(s*(xi(y)+24),y-3,ZL(y)-9.2),Vector(s*(xi(y)-1),y-3,ZL(y)-9.2)],close=True)),Vector(0,6,0)))
-    r=one(w&sl(1233,1235.5,0,2.5)); b=one(one(o[0])+[q for k in o[1:] for q in(k.solids() if hasattr(k,'solids') else [k])]); b=one(b-hole(p.X,p.Y,2.3,p.Z-12,p.Z+12)); say('ledge',s,b.is_valid,round(b.volume/1e3,1),[round(v,1) for v in(p.X,p.Y,p.Z)]); return b
+# ---- shelves for the trim, with the screw hole in front of each window switch
+def ledge(s):      # shelf under each long side of the trim: one flat strip parallel to the trim, one straight inner edge, gussets below; the driver's is twice as long (bench-IMG_1015 and 1016)
+    from trim13 import CAR as CT
+    p=[v for v in((CT*Location((k*70.5,79,-14.95))).position for k in(1,-1)) if v.X*s>0][0]; Z=lambda y:p.Z-2.5-.118*(y-p.Y); pg=lambda Q:closed_x([[Q[i],Q[(i+1)%len(Q)]] for i in range(len(Q))],-130,130)
+    y0,x0,y1,x1=(1214.4,80.9,1357.2,62.2) if s>0 else (1293.5,66.4,1355.5,59.9); xi=lambda y:x0+(x1-x0)*(y-y0)/(y1-y0); e=1.5        # inner edge; the rear edge leans back a little toward the door
+    w=Solid.extrude(wall(s,9.,1180,1420),Vector(-s*70,0,0)); pl=Solid.extrude(Face(Wire.make_polygon([Vector(s*x0,y0,430),Vector(s*x1,y1,430),Vector(s*112,y1+e*2,430),Vector(s*112,y0,430)],close=True)),Vector(0,0,90)); w=one(w&pl); t=2.5; h=3.2; ya,yb=1304.,1319.3
+    Q=[(y0,Z(y0)),(ya,Z(ya)),(ya,Z(ya)+h),(yb,Z(yb)+h),(yb,Z(yb)),(1362,Z(1362)),(1362,Z(1362)+t),(yb+2,Z(yb+2)+t),(yb+2,Z(yb+2)+t+h),(ya-2,Z(ya-2)+t+h),(ya-2,Z(ya-2)+t),(y0,Z(y0)+t)] if s>0 else [(y0,Z(y0)),(1362,Z(1362)),(1362,Z(1362)+t),(y0,Z(y0)+t)]
+    o=[w&pg(Q)]; d_=np.array([s*(112-x1),e*2,0]); d_/=np.linalg.norm(d_); o.append(w&Solid.extrude(Face(Wire.make_polygon([Vector(s*x1,y1-2,Z(y1)),Vector(*(np.array([s*x1,y1-2,Z(y1)])+d_*45)),Vector(*(np.array([s*x1,y1+.0,Z(y1)])+d_*45)),Vector(s*x1,y1,Z(y1))],close=True)),Vector(0,0,t+3.)))      # low wall along the rear edge
+    for y in((1226.2,1257.6,1289.4,1341.) if s>0 else (1308.,1338.5)):        # gussets: nothing at the inner edge, 8.5 deep at the wall
+        xo=float(wx(s,y,Z(y)-5,9.)); g=Solid.extrude(Face(Wire.make_polygon([Vector(s*xi(y),y-.9,Z(y)+.5),Vector(s*xi(y),y-.9,Z(y)-.25),Vector(s*abs(xo),y-.9,Z(y)-8.5),Vector(s*125,y-.9,Z(y)-8.5),Vector(s*125,y-.9,Z(y)+.5)],close=True)),Vector(0,1.8,0)); o.append(w&g)
+    for x,y,r in(((87.3,1244.9,7.3),(75.5,1329.7,6.8)) if s>0 else ((-73.,1322.5,7.),)):      # fine ring left by an ejector pin
+        q=Plane(origin=(x,y,Z(y)),z_dir=(0,.118,1)); o.append(one(q*Cylinder(r,.9)-q*Cylinder(r-.5,3)))
+    L=[q for k in o for q in(k.solids() if hasattr(k,'solids') else [k])]; L.sort(key=lambda q:-q.volume); b=one(L[0]+L[1:]); b=one(b-hole(p.X,p.Y,2.3,p.Z-12,p.Z+12)); say('ledge',s,b.is_valid,round(b.volume/1e3,1),[round(v,1) for v in(p.X,p.Y,p.Z)]); return b
 ADD+=[ledge(1),ledge(-1)]
 # ---- marks on the underside of the tray, read from below
 def mark(txt,x,y,z,h,font=None,ang=0):

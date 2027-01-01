@@ -79,7 +79,8 @@ def insert():
     H+=[cy(2.6,-22,4,x,-36.5) for x in(-77.8,88.)]+[cy(2.6,-22,4,127.4,-37.)]
     # two screws through the floor into the square tabs of the console's tray (place from the tray, heads under the carpet)
     for X,Y in((-39,1511),(-39,1577.6)): H.append(IF.inverse()*cyl((X,Y,405),(0,0,1),2.6,40))
-    S=one(S-H); say('holes',S.is_valid,round(S.volume/1e3,1),len(S.faces())); return S
+    H.append(IF.inverse()*cyl((-42.9,1626.5,405),(0,0,1),7.2,23.5))       # round opening over the head of the strap's screw, hidden below the fleece: assumed, the head stands 3 mm above the insert's underside
+    S=one(S-H); S=one(S-IF.inverse()*import_step('work/w/c13/out/console_shell.step').solids()[0]); say('holes',S.is_valid,round(S.volume/1e3,1),len(S.faces())); return S
 P=[]
 def out(n,parts):
     L=[]

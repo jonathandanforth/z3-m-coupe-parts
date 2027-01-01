@@ -1,8 +1,8 @@
 # Interior
 
-The cabin as 412 parts: console, seats, door trim, steering wheel, pedals, carpets, headliner and what sits behind the trim. The [dashboard](../dashboard/) and the [insides of the doors](../door-inside/) are separate.
+The cabin as 414 parts: console, seats, door trim, steering wheel, pedals, carpets, headliner and what sits behind the trim. The [dashboard](../dashboard/) and the [insides of the doors](../door-inside/) are separate.
 
-**Status:** draft 13. The center console is measured to about 1 to 3 mm in photos and scans; the rest is **not measured.** Nothing was printed or test fitted. Do not print this to fit a car without checking the sizes first.
+**Status:** draft 13.1. The center console is measured to about 1 to 3 mm in photos and scans; the rest is **not measured.** Nothing was printed or test fitted. Do not print this to fit a car without checking the sizes first.
 
 ![Cabin, draft 8](images/cabin.jpg)
 ![Door triangle in its carrier, and the shift lever, draft 9](images/door-triangle-and-shift-lever.png)

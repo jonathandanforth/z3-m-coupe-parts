@@ -14,7 +14,7 @@ The side fender gills are new in 5.4, sized from two photos with a ruler: outlin
 
 ![Steering column covers](images/steering-column-covers.jpg)
 
-The steering column covers are redrawn in 5.5 from six photos, about 1 to 2 mm. They still cut into the steering lock housing and switches of the interior model by 4 to 6 mm. The pair in the interior folder is older; use these.
+The steering column covers are redrawn in 5.5 from six photos, about 1 to 2 mm. The [interior](../interior/) has the same pair, with lock and stalks fitted inside.
 
 Axes are the [car model](../m-coupe-master/)'s: millimeters, zero on the ground at the centerline under the front axle, +Y to the rear, +Z up, +X to the car's left. Every file is already in its place on the car.
 

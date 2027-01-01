@@ -40,4 +40,4 @@ def rearbox():
     def tongue(u0,u1,v,s): return Solid.extrude(Face(Wire.make_polygon([Vector(u0,a,z) for a,z in((v,.2),(v+s*1.6,.2),(v+s*1.6,-3.9),(v+s*2.7,-4.5),(v+s*1.6,-8.5),(v,-8.5))],close=True)),Vector(u1-u0,0,0))
     B=one(B+[tongue(-31.5,31.5,29.4,1),tongue(15.8,28.2,-29.2,-1),tongue(-24.2,-10.8,-29.2,-1)]); return L*B
 if __name__=='__main__':
-    c,b,p,t=hazard(); out('hazard_switch_cap',[c]); out('hazard_switch_body',[b]); out('hazard_switch_pins',p); out('hazard_switch_symbol',t); out('console_rear_box',[rearbox()])
+    c,b,p,t=hazard(); out('hazard_switch_cap',[c]); out('hazard_switch_body',[b]); out('hazard_switch_pins',p); out('hazard_switch_symbol',t); out('console_rear_box',[one(rearbox()-import_step('work/w/c13/out/console_insert.step').solids()[0])])

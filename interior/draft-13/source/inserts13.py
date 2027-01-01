@@ -21,8 +21,9 @@ def tray_():
 if __name__=='__main__':
     out('storage_loose_tray',[tray_()])
     o,i=storage(); g=lambda P:one(walls(-2.3,2.)&above(P)); FT=[(1440,435.4),(1508.,435.4),(1508.,426.1),(1760,426.1)]; FB=[(1440,433.6),(1506.2,433.6),(1506.2,424.3),(1760,424.3)]
-    fl=one(g(FB)-above(FT)); fl=one(fl-[I*cyl((X,Y,420),(0,0,1),5.,5.75) for X,Y in((-39,1511),(-39,1577.6))])      # hollows over the two screw heads
+    fl=one(g(FB)-above(FT)); fl=one(fl-([I*cyl((X,Y,420),(0,0,1),5.,5.75) for X,Y in((-39,1511),(-39,1577.6))]+[I*cyl((-42.9,1626.5,420),(0,0,1),5.3,5.3)]))      # hollows over the two screw heads and the strap's screw
+    P_=Pos(-42.9,1626.5,0); up=(Align.CENTER,Align.CENTER,Align.MIN); fl=one(one(fl+I*P_*Pos(0,0,425.9)*Cone(8.6,6.4,1.7,align=up))-I*P_*Pos(0,0,424)*Cylinder(5.,2.55,align=up))      # the cloth rises 1.5 mm over the strap's screw
     out('storage_fleece',[fl])
     pl=one(cy(7.6,-21.9,-20.1,256.5,-86.8)+[cy(7.2,-27.,-21.8,256.5,-86.8)]); pl=fil(pl,[e for e in pl.edges() if abs(e.center().Z+20.1)<.01],.6); pl=one(pl-cy(5.6,-28.,-22.4,256.5,-86.8)); out('coin_dish_plug',[pl])
-    out('console_rear_screw',[(Pos(256.5,-86.8,-33+5.16)*screw(3.,22.,6.2,4.,2.5,(8.,1.1)))])
+    out('console_rear_screw',[(Pos(256.5,-86.8,-33+5.16)*screw(3.,22.,6.2,4.,2.5,(7.4,1.1)))])
     out('insert_screws',[I*(Pos(X,Y,424.25+1.5)*screw(2.4,16.,4.6,1.5,2.)) for X,Y in((-39,1511),(-39,1577.6))])

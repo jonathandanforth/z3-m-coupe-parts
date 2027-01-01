@@ -4,7 +4,7 @@ Lower edge = the seat in the console (bench-IMG_1009 to 1014); crest and rear en
 from ccad import *
 from trim13 import solids
 from surfmesh import fmesh
-from console13_sizes import CUPS
+from console13_sizes import CUPS,DX,ysh
 from scipy.interpolate import PchipInterpolator as PC
 TC,TL=2.7,1.5
 def arcl(P): return np.r_[0,np.cumsum(np.hypot(*np.diff(P,axis=0).T))]
@@ -25,7 +25,7 @@ def stations(s,N=15):
     pair=[((1455,478),(1457,444)),((1375,487.6),(1375,449.6)),((1284,499.2),(1270,457.3)),((1217+dY*.3,525.5),(1193,470.8)),((1169.5+dY,594.5),(1128.3+dY,551.)),((1150+dY,662.),(1095.2+dY,628.5)),((1139.5+dY,748.),(1056.+dY,703.)),((1136.+dY,775),(1046.+dY,724.))]
     a=[near(cr,lc,p) for p,_ in pair]; b=[near(lo,ll,q) for _,q in pair]; f=PC(a,b); R=[]
     kn,vv=((0,1,4,6,8,10,12,14),(79.8,80.8,86.8,94.,104.9,111.8,114.7,115.7)) if s<0 else ((0,1,4,6,8,10,12,14),(80.6,82.3,92.3,98.7,101.,104.7,107.1,108.))      # lip face = side of the trim / gauge panel + 0.6 to 0.8 mm
-    qs=np.linspace(a[0],a[-1],15); V0=PC(qs[list(kn)],vv)
+    qs=np.linspace(a[0],a[-1],15); V0=PC(qs[list(kn)],[v+(DX if s>0 else -DX) for v in vv])
     bl=PC(np.linspace(a[0],a[-1],len(BUL)),BUL); pr=PC([a[0],a[2],a[3],a[7]],[4.8,5.2,6.2,6.8]); dv=PC([a[0],a[1],a[3],a[4],a[7]],DVO)      # how far outward the top of the roll sits
     for q in np.linspace(a[0],a[-1],N):
         U=at(cr,lc,q); L=at(lo,ll,float(f(q))); c=L-U; uE=np.linalg.norm(c)-.8; c/=np.linalg.norm(c); E_=U+c*uE; vw=abs(float(wx(s,*E_)))
@@ -60,13 +60,13 @@ def quick(s):    # outside shape only, to compare with photos
 def bolster(s):
     R=stations(s); F0,F1,F1c,F2=[body(R,o,k) for o,k in((0,0),(TL,1),(TL,0),(TL+TC,1))]; say('bodies',[f.is_valid for f in(F0,F1,F1c,F2)])
     S0,S1,S2=side(s),side(s,TL),side(s,TL+TC); cov=one((F0&S0)-(F1&S1)); car=one((F1c&S1)-(F2&S2)); nb=Pos(-(80+87.6)/2,1434,454.5)*Box(7.6,20,29)+Pos(-83.1 if s<0 else -81.9,1430,460)*Box(6.,9.6,34.4)+Pos(-(110.5 if s<0 else 103),1139+(0 if s<0 else -9.8),686)*Box(13,14,13.2); cov,car=one(cov-nb),one(car-nb); say('bolster',s,cov.is_valid,car.is_valid,round(cov.volume/1e3,1),round(car.volume/1e3,1))
-    w=lambda y,z,o:np.array([-(abs(float(wx(s,y,z)))-o),y,z]); ys=lambda y:y+(0 if s>0 else 11*max(0,min(1,(1290-y)/120))); add=[]
+    w=lambda y,z,o:np.array([-(abs(float(wx(s,y,z)))-o),y,z]); ys=lambda y:ysh(s,y); add=[]
     def nr(y,z): gy=(w(y+2,z,0)-w(y-2,z,0))/4; gz=(w(y,z+2,0)-w(y,z-2,0))/4; n=np.cross(gy,gz); n/=np.linalg.norm(n); return n*np.sign(n[0])
     def keep(p,tip): return sorted(solids(p-cov),key=lambda q:q.distance_to(Vector(*tip)))[0]
-    for k,(y,z,a,b) in enumerate(CUPS):       # posts: a round core with four ribs, hole for the self-tapping screw
-        y=ys(y); n=nr(y,z); tip=w(y,z,0)+n*(11.7-(1.7 if k==1 else 0)); pl=Plane(origin=tuple(tip),z_dir=tuple(-n)); q=pl*Cylinder(4.3,60,align=(Align.CENTER,Align.CENTER,Align.MIN))+pl*Pos(0,0,31)*Box(15,1.8,58)+pl*Pos(0,0,31)*Box(1.8,15,58)
+    for k,(y,z,a,b,dp) in enumerate(CUPS[s]):       # posts: a round core with four ribs, hole for the self-tapping screw
+        n=nr(y,z); tip=w(y,z,0)+n*(dp-.5); pl=Plane(origin=tuple(tip),z_dir=tuple(-n)); q=pl*Cylinder(4.3,60,align=(Align.CENTER,Align.CENTER,Align.MIN))+pl*Pos(0,0,31)*Box(15,1.8,58)+pl*Pos(0,0,31)*Box(1.8,15,58)
         add.append((keep(one(q),tip),pl*Pos(0,0,-.1)*Cylinder(1.7,14,align=(Align.CENTER,Align.CENTER,Align.MIN))))
-    for y,z,u,v in((1117,602.5,4.1,5.),(1318,466.5,4.2,4.6)):
+    for y,z,u,v in((1117,602.5,4.1,5.),(1312.5,468.,4.2,4.6)):
         y=ys(y); n=nr(y,z); tip=w(y,z,0)+n*11.; pl=Plane(origin=tuple(tip),x_dir=(0,1,0),z_dir=tuple(-n)); add.append((keep(one(pl*Pos(0,0,30)*Box(2*u,2.,60)+pl*Pos(0,0,31)*Box(2.,2*v,58)),tip),None))
     for p,h in add: car=one(car+p)
     for p,h in add:

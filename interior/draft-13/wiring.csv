@@ -10,24 +10,24 @@ oil temperature gauge lamp,X9002,1,brown,0.5,ground,66
 oil temperature gauge,X10059,1,brown with red,0.5,supply,71
 oil temperature gauge,X10059,2,brown,0.5,ground,72
 oil temperature gauge,X10059,3,violet with yellow,0.5,from the oil temperature sender,76
-voltmeter,,1,green,0.5,switched battery voltage,61
+voltmeter,,1,green,0.5,switched battery voltage,60
 voltmeter,,2,brown,0.5,ground,64
 cigarette lighter,X531,1,red with black and white,2.5,"battery voltage, always on (fuse 32)",65
 cigarette lighter,X1014,1,brown,2.5,ground,69
-lighter lamp,X532,1,grey with red,0.5,lighting,71
+lighter lamp,X532,1,grey with red,0.5,lighting,72
 lighter lamp,X532,2,brown,0.5,ground,71
-"seat heater switch, driver",X651,1,grey with red,0.5,lighting,79
-"seat heater switch, driver",X651,2,green with yellow,0.5,switched battery voltage,79
-"seat heater switch, driver",X651,3,green with yellow,0.5,switched battery voltage,78
-"seat heater switch, driver",X651,4,brown,0.5,ground,77
-"seat heater switch, driver",X651,5,white with green,0.5,"to the seat heater control, low",78
-"seat heater switch, driver",X651,6,white with red,0.5,"to the seat heater control, high",77
-"seat heater switch, passenger",X658,1,grey with red,0.5,lighting,79
-"seat heater switch, passenger",X658,2,green with yellow,0.5,switched battery voltage,80
-"seat heater switch, passenger",X658,3,green with yellow,0.5,switched battery voltage,81
-"seat heater switch, passenger",X658,4,brown,0.5,ground,78
-"seat heater switch, passenger",X658,5,white with blue,0.5,"to the seat heater control, low",79
-"seat heater switch, passenger",X658,6,white with yellow,0.5,"to the seat heater control, high",79
+"seat heater switch, driver",X651,1,grey with red,0.5,lighting,84
+"seat heater switch, driver",X651,2,green with yellow,0.5,switched battery voltage,82
+"seat heater switch, driver",X651,3,green with yellow,0.5,switched battery voltage,81
+"seat heater switch, driver",X651,4,brown,0.5,ground,79
+"seat heater switch, driver",X651,5,white with green,0.5,"to the seat heater control, low",74
+"seat heater switch, driver",X651,6,white with red,0.5,"to the seat heater control, high",74
+"seat heater switch, passenger",X658,1,grey with red,0.5,lighting,80
+"seat heater switch, passenger",X658,2,green with yellow,0.5,switched battery voltage,82
+"seat heater switch, passenger",X658,3,green with yellow,0.5,switched battery voltage,83
+"seat heater switch, passenger",X658,4,brown,0.5,ground,74
+"seat heater switch, passenger",X658,5,white with blue,0.5,"to the seat heater control, low",76
+"seat heater switch, passenger",X658,6,white with yellow,0.5,"to the seat heater control, high",75
 air conditioning and recirculation switch,X18349,1,brown,1.0,ground,57
 air conditioning and recirculation switch,X18349,2,black with violet,1.0,to the evaporator control,51
 air conditioning and recirculation switch,X18349,3,yellow,1.5,from the blower switch,60
@@ -45,19 +45,19 @@ ASC switch,X2227,1,red with white and yellow,0.5,switched battery voltage (fuse 
 ASC switch,X2227,2,brown,0.5,ground,67
 ASC switch,X2227,3,grey with red,0.5,lighting,69
 ASC switch,X2227,4,green with blue and yellow,0.5,to the ABS and ASC computer,71
-"window switch, passenger",X324,1,blue with green,0.35,window down,80
-"window switch, passenger",X324,2,white with green,0.35,window up,83
-"window switch, passenger",X324,3,grey with red,0.5,lighting,86
+"window switch, passenger",X324,1,blue with green,0.35,window down,72
+"window switch, passenger",X324,2,white with green,0.35,window up,76
+"window switch, passenger",X324,3,grey with red,0.5,lighting,84
 "window switch, passenger",X324,4,brown,0.5,ground,90
 "window switch, driver",X316,1,black with white,0.35,window down,78
 "window switch, driver",X316,2,violet with white,0.35,window up,81
-"window switch, driver",X316,3,grey with red,0.5,lighting,85
-"window switch, driver",X316,4,brown,0.5,ground,88
-hazard warning switch,X516,2,brown with blue,0.5,to the turn signal relay,85
-hazard warning switch,X516,3,brown,0.5,ground,81
-hazard warning switch,X516,4,grey with red,0.5,lighting,77
-hazard warning switch,X516,5,blue with green,0.5,"indicator lamp, from the relay",81
-warning chime,X522,1,brown,0.5,ground,75
-warning chime,X522,2,black with red,0.5,from the instrument cluster,70
-warning chime,X522,3,red with yellow,0.5,"battery voltage, always on (fuse 31)",67
+"window switch, driver",X316,3,grey with red,0.5,lighting,84
+"window switch, driver",X316,4,brown,0.5,ground,91
+hazard warning switch,X516,2,brown with blue,0.5,to the turn signal relay,81
+hazard warning switch,X516,3,brown,0.5,ground,78
+hazard warning switch,X516,4,grey with red,0.5,lighting,68
+hazard warning switch,X516,5,blue with green,0.5,"indicator lamp, from the relay",88
+warning chime,X522,1,brown,0.5,ground,44
+warning chime,X522,2,black with red,0.5,from the instrument cluster,41
+warning chime,X522,3,red with yellow,0.5,"battery voltage, always on (fuse 31)",42
 handbrake warning switch,,1,brown with black,0.5,to the warning lamp; the switch body is the ground,63

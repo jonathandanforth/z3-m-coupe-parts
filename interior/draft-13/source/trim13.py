@@ -4,8 +4,10 @@ Sizes: trim thread's solution from eight photos of loose trims (buttons, posts, 
 the owner's trim has lost the rib between the first two openings (two stubs are left); it is drawn whole here."""
 from ccad import *
 SKEW=math.radians(3.9); SL=math.radians(35.3); FOLD=199.8; PANEL=50.5; T_=2.5; TILT=6.75
-CAR=Location((.3,1428.1,477.2),(0,0,181.1))*Location((0,0,0),(TILT,0,0))
+from console13_sizes import DX
+CAR=Location((.3+DX,1428.1,477.2),(0,0,181.1))*Location((0,0,0),(TILT,0,0))
 SWX,SWY,SWT=68.5,45.4,2.7; OW,OL=20.3,39.3           # window switch openings: 137 apart (136 to 141 in four readings)
+CS={1:(.35,1.5),-1:(-.46,-2.)}        # the side clips are not opposite each other: passenger's 1.5 forward, driver's 2 rearward (bench-IMG_1015, 1016)
 def box(x0,x1,y0,y1,z0,z1): return bx(x0,x1,y0,y1,z0,z1)
 def rrect(cx,cy,w,l,r,z0,z1): return rz(rect(cx-w/2,cx+w/2,cy-l/2,cy+l/2),r,z0,z1)
 # ---- rounded trapezoid of the shifter opening: offset d to the inside
@@ -62,8 +64,8 @@ def trim():
     A+=[tp(7.7,-13.2,-2.2)-tp(9.8,-14,0),tp(7.7,-13.2,-11.1)-tp(14.4,-14,0)]; C.append(tp(10.,-2.7,5))
     RS=[(19.5,23.3),(49.9,53.3),(60.6,97.6),(69.5,141.7),(33.5,185.6)]; RS+=[(-x,y) for x,y in RS]
     for x,y in RS: A.append(hz_(x,y,3.9,-7.5,-2.2)); C+=[hz_(x,y,3.05,-1.5,4),hz_(x,y,1.3,-7.,0)]
-    C+=[box(x-.87,x+.87,y-3.05,y+3.05,-5,3) for x,y in((-7.3,23.9),(8.7,23.9),(-26.5,186.),(-11.7,186.),(4.1,186.),(19.8,186.))]+[box(s*x-3.05,s*x+3.05,y-.87,y+.87,-5,3) for s in(1,-1) for x,y in((66.3,127.7),(62.8,112.),(56.5,83.4),(53.,67.7))]
-    C+=[box(x-6.25,x+6.25,y-3.1,y+3.1,-10.9,-2.6) for x,y in((.7,25.6),(-19.1,184.),(12.,184.))]+[box(s*x-4.9,s*x+4.9,y-6,y+6,-10.9,-2.6) for s in(1,-1) for x,y in((60.9,119.8),(50.6,75.6))]
+    C+=[box(x-.87,x+.87,y-3.05,y+3.05,-5,3) for x,y in((-5.8,23.9),(10.2,23.9),(-26.5,186.),(-11.7,186.),(4.1,186.),(19.8,186.))]+[box(s*(x+CS[s][0])-3.05,s*(x+CS[s][0])+3.05,y+CS[s][1]-.87,y+CS[s][1]+.87,-5,3) for s in(1,-1) for x,y in((66.3,127.7),(62.8,112.),(56.5,83.4),(53.,67.7))]
+    C+=[box(x-6.25,x+6.25,y-3.1,y+3.1,-10.9,-2.6) for x,y in((2.2,25.6),(-19.1,184.),(12.,184.))]+[box(s*(x+CS[s][0])-4.9,s*(x+CS[s][0])+4.9,y+CS[s][1]-6,y+CS[s][1]+6,-10.9,-2.6) for s in(1,-1) for x,y in((60.9,119.8),(50.6,75.6))]
     # window switch sleeves with their thin ledges
     for s in(1,-1):
         L=sw(s); i,o=-s,s                     # i: toward the shifter
@@ -102,7 +104,7 @@ RSC=[(19.5,23.3),(49.9,53.3),(60.6,97.6),(69.5,141.7),(33.5,185.6)]; RSC+=[(-x,y
 def ring():      # chrome: crowned band, turned down inside the opening, ten countersunk holes
     b=one(tp(0,.02,3.5)-tp(10.9,-1,9)); b=soft(b,lambda e:e.center().Z>3.4,1.7,'ring crown'); k=one(tp(10.3,-6.5,1.5)-tp(12.3,-9,9)) ; b=one(b+k) if 0 else b
     s=one(tp(10.15,-7.,2.6)-tp(11.95,-9,9)); b=one(b+s)
-    for x,y in RSC: b=b-hz_(x,y,1.7,-9,9)-Pos(x,y,2.3)*Cone(1.7,3.2,1.5,align=(Align.CENTER,Align.CENTER,Align.MIN))-hz_(x,y,3.2,3.79,9)
+    for x,y in RSC: b=one(b-[hz_(x,y,1.7,-9,9),Pos(x,y,2.3)*Cone(1.7,3.2,1.5,align=(Align.CENTER,Align.CENTER,Align.MIN)),hz_(x,y,3.2,3.79,9)])
     b=one(b); say('ring',b.is_valid,round(b.volume/1e3,2)); return b
 if __name__=='__main__':
     O='work/w/c13/out/'

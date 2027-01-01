@@ -51,10 +51,17 @@ if W=='net':
     for n in('footwell_net_frame','footwell_net'):
         import trimesh,shutil; save(n,[Pos(-9,0,0)*q for q in rd(n,O)])
 if W=='wire':
-    p=[(-20,985,668),(-50,960,620),(-69,975,520),(-74,1080,478),(-79.5,1220,440),(-80,1300,428.5),(-80,1400,425.5),(-80.2,1500,424.7),(-80.2,1640,424.7),(-79.5,1770,424.7)]
+    p=[(-20,985,668),(-50,974,620),(-69,982,520),(-74,1080,478),(-79.5,1220,440),(-80,1300,428.5),(-80,1400,425.5),(-81.6,1500,424.9),(-82.2,1640,425.1),(-79.5,1770,424.7)]
     s=Spline(*p); save('audio_wiring',[one(sweep(Plane(origin=s@0,z_dir=s%0)*Circle(3.5),path=s))])
 if W=='box':
     for n in 'trim_storage_box trim_storage_box_cover trim_storage_box_nuts trim_storage_box_rear trim_storage_box_mat trim_floor_mat_lock_button trim_partition_side_front trim_partition_side_rear trim_partition_center_rear trim_storage_box_caps trim_storage_screw_caps'.split(): save(n,[Pos(0,21,0)*q for q in rd(n,O)],.05,.2)
+if W=='lid':      # the owner's printed storage lid turned 1.27 degrees up about its hinge rod, so that its front wall rests on the rubber bumpers instead of 1.6 mm inside the insert's rim
+    import shutil,os,trimesh,math
+    b='work/w/c13/out130/console_lid'
+    if not os.path.exists(b+'.stl'): shutil.copy2(OUT+'console_lid.stl',b+'.stl'); shutil.copy2(os.path.realpath(A+'console_lid.step'),b+'.step')
+    o,d=(-78.4,1590.8,509.7),(.0045,.9992,.0393); k=-1.3; m=trimesh.load(b+'.stl'); m.apply_transform(trimesh.transformations.rotation_matrix(math.radians(k),d,o)); m.export(OUT+'console_lid.stl')
+    s=import_step(b+'.step'); ax=Axis(o,d); export_step(s.rotate(ax,k),OUT+'console_lid.step')
+    if not os.path.islink(A+'console_lid.step'): os.remove(A+'console_lid.step'); os.symlink(OUT+'console_lid.step',A+'console_lid.step')
 if W=='knee':
     k=rd('knee_panel',O)[0]; sh=rd('console_shell')[0]; br=rd('bracket_driver')
     for c in[sh]+br:
