@@ -2,7 +2,7 @@
 
 847 parts of the 1999 M Coupe engine bay (US S52): sheet metal, engine inside and out, both airboxes, wiring, hoses, cooling, wipers and heater blower.
 
-**Status:** draft 4.6.4, **not measured.** Do not print this to fit a car without checking the sizes first.
+**Status:** draft 4.6.5, **not measured.** Do not print this to fit a car without checking the sizes first. Engine mounts and their arms carry the engine: for show only, never print or use a copy.
 
 ![With the growl airbox](images/growl-airbox.jpg)
 ![With the stock airbox, engine covers off](images/stock-airbox.jpg)
@@ -13,6 +13,7 @@
 ![Cylinder head and valve cover, before and after](images/head-and-valve-cover.jpg)
 ![Head from below, intake manifold and cowl cover, before and after](images/head-underside-intake-cowl.jpg)
 ![Right inner fender and front panel, before and after](images/inner-fenders.jpg)
+![Engine mount arms, before and after](images/engine-mount-arms.jpg)
 ![From below](images/from-below-front.jpg)
 ![Heater blower, open](images/blower-open.jpg)
 ![Wiper motor and linkage](images/wiper-motor-and-linkage.jpg)
@@ -22,7 +23,7 @@ Axes are the [car model](../m-coupe-master/)'s: millimeters, zero on the ground 
 ## Files
 
 - `parts.csv`: every part, with side, color, material, source and whether it is detailed or approximate
-- `cad/`: STL and STEP, one file per part. 314 files have no STEP here because it is too large or was never made; use the STL.
+- `cad/`: STL and STEP, one file per part. 310 files have no STEP here because it is too large or was never made; use the STL.
 - `NOTES.md`: what changed in each draft, checks and open questions
 - `source/`: the scripts, kept as a record. They need scans and private photos, and their paths need editing, before they run elsewhere
 
