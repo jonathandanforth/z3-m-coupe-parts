@@ -2,9 +2,35 @@
 
 Written while the parts were drawn, newest first. Folders and pictures named here that are not in this repository hold other people's photos and are not shared.
 
-863 parts of the 1999 BMW M Coupe engine bay (US S52), 2027-01-01. Each part is one closed STL and one STEP file, already in place on the car's shared axes. 547 are modeled in detail, 316 are approximate.
+865 parts of the 1999 BMW M Coupe engine bay (US S52), 2027-01-01. Each part is one closed STL and one STEP file, already in place on the car's shared axes. 548 are modeled in detail, 317 are approximate.
 
 Axes in mm: zero on the ground at the centerline under the front axle, +Y rearward, +Z up, +X the car's left. **The master model moves this whole set down 10 mm, as before.**
+
+## What changed in 4.6.4
+
+**Both inner fenders and the front panel are redrawn as clean pressed sheets, and everything that sits on them was fitted again.** 90 parts changed, 2 of them are new (`changed-in-4.6.4.csv`).
+
+- **`front-apron`, `front-apron-right`:** each is one sheet on an even 1.25 mm net. Before, the tower followed the scan, the outer strip was welded on, and every clip had left a ragged cut. New: round holes, a flat seat for the front panel, the outer wall along the wheel arch with 21 spot welds, and the front wall behind the headlight with its two beads.
+- **`front-panel`:** same shape as before within 0.15 mm, with flat seats under its four outer bolts and round holes.
+- **`panel-bolt`, `panel-bolt-front`, new `panel-bolts-right`, new `panel-clip-nuts`:** the bolts were tilted by about 45 degrees and the right pair was missing. All four sit flat now, each with its clip nut.
+- **`fender-harness`, `fender-cable` and their clips** lay up to 4 mm inside the metal. They rest on it now.
+- **`harness-clip`** sat 2 cm under its loom, half inside the sheet. It is redrawn as a strap over the loom with a bolted foot.
+- About 60 clips, plugs, nuts and brackets were seated on the sheet or trimmed flush. Pins and stems go through round holes.
+- A raised ring without any purpose on the left inner fender is gone.
+
+**How sure is it?**
+
+| What | How it is known | Error |
+|---|---|---|
+| Outer edge and fold along the wheel arch, seat of the front panel, bolt places, beads, spot welds (left) | two photos of other cars with the front fender off, one matched camera each | about 4 mm |
+| The same on the right | the left side mirrored; no photo | not known |
+| Strut towers, place in the car | nine photos of a like car with its hood open, scan of this car | 3 to 6 mm |
+| Bolt head and washer | one of the two photos | about 1 mm |
+| Shape of the clip nuts, length of the bolts, sheet thickness (drawn 3 mm) | estimated | not known |
+
+**Found, not changed:** low in the front wall both photos show a round hole of about 20 mm (X 637, Y -358, Z 545), and the wall goes on toward the middle to about X 576. In the model the cap of the low beam and the washer tank stand there, so that part is not drawn. One of them is off by about 1 cm.
+
+Checked: every part is one closed body or a set of closed pieces, and nothing bites into the new sheets any more. The two photos belong to other people and are not stored here.
 
 ## What changed in 4.6.3
 
