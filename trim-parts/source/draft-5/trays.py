@@ -220,7 +220,9 @@ def toweye():
     z=D-DM+7.; w=5.6; c=1719.5; k=lambda px_,py_:V(*q(*tx([(px_,py_)])[0],z),z)
     def half(g): return cq.Edge.makeSpline([k(c+g*a,b) for a,b in((0,732.3),(18.5,727),(31.2,714),(36.3,696),(35.,672),(26.,636),(13.,618),(0,612.5))],tangents=[k(c+g*10,732.3)-k(c,732.3),k(c,612.5)-k(c+g*10,612.5)])
     h=half(1); m=[(0,732.3),(18.5,727),(31.2,714),(36.3,696),(35.,672),(26.,636),(13.,618),(0,612.5)]; ring=cq.Edge.makeSpline([k(c+a,b) for a,b in m]+[k(c-a,b) for a,b in m[-2:0:-1]],periodic=True)
-    s=cq.Workplane(cq.Plane(origin=ring.positionAt(0).toTuple(),xDir=(0,0,1),normal=ring.tangentAt(0).toTuple())).circle(w).sweep(cq.Workplane(cq.Wire.assembleEdges([ring])),isFrenet=False); print('ring',s.val().isValid(),round(s.val().Volume()/1000,1))
+    sw=lambda e:cq.Workplane(cq.Plane(origin=e.positionAt(0).toTuple(),xDir=(0,0,1),normal=e.tangentAt(0).toTuple())).circle(w).sweep(cq.Workplane(cq.Wire.assembleEdges([e])),isFrenet=False)
+    from OCP.BRepBuilderAPI import BRepBuilderAPI_MakeEdge as ME; from OCP.BRep import BRep_Tool; g=BRep_Tool.Curve_s(ring.wrapped,0.,1.); u0,u1=ring._bounds(); um=(u0+u1)/2
+    s=sw(cq.Edge(ME(g,u0,um).Edge())).union(sw(cq.Edge(ME(g,um,u1).Edge())),clean=False); print('ring',s.val().isValid(),round(s.val().Volume()/1000,1))     # two halves: a closed sweep came out of the STEP file inside out
     a,b=k(c,613),k(c+1,482); d=(b-a).normalized(); L=(b-a).Length; A=a.toTuple(); at=lambda t:(a+d*t).toTuple(); D_=d.toTuple()
     t1=(613-590)/1.93; s=s.union(cyl(at(-1),D_,8.6,t1+1.,7.6),clean=False).union(cyl(at(t1-.01),D_,7.6,L-t1-27.,7.5),clean=False)
     n=int(27/3.); r0,r1=6.7,8.2                                                                      # trapezoid thread, pitch 3

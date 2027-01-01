@@ -2,6 +2,8 @@
 
 Written while the parts were drawn, newest first. Folders and pictures named here that are not in this repository hold other people's photos and are not shared.
 
+**Draft 5.2, 2027-01-01 (night):** only `tool_tow_eye`. Shape unchanged, but its STEP file held the ring inside out (volume read 4.3 cm3, really 28.1 cm3). Use the new file. All other STEP files were checked the same way (`source/draft-5/volchk.py`) and are sound. The 3D page now shows the cargo pieces; `page_step.py` and `page5.py` put them there.
+
 **Draft 5.1, 2027-01-01 (night):** 28 parts redrawn or fitted again, two new, five old hardware rows now made from the real pieces.
 
 - **Soundproofing:** redrawn from 0949 and 0951. The upper edge now runs in and out as in the photo (two flutes, rear wing turning outboard to X -643), edges within about 2 mm. In the photo the upper tab is broken off along a Y-shaped crack and leans inboard; it is drawn unbroken. Front of Y 2690 is estimated and led between the side carpet and the damper tower of the car model.

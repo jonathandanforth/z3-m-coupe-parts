@@ -2,11 +2,11 @@
 
 106 current parts: cargo area and tailgate trim, tire repair kit, tool and jack trays with tools, clips, caps, column covers, cabin air outlet, side gills, sill strip and more.
 
-**Status:** draft 5.1, **modeled from photos, not printed and not test fitted.** Do not print a part to fit a car without checking the sizes first.
+**Status:** draft 5.2, **modeled from photos, not printed and not test fitted.** Do not print a part to fit a car without checking the sizes first.
 
 **For show only, never print or use a copy:** the tow eye (`tool_tow_eye`), the tie-down eyes (`tie_down_*`) and the other tools.
 
-New in 5.0 and 5.1: the cargo area and the tailgate, drawn from the owner's photos. Parts lie within about 1 to 3 mm of the photo lines; depths are often estimated. 19 older shapes are marked "superseded" in `parts.csv`, with the part to use instead.
+New since 5.0: the cargo area and the tailgate, drawn from the owner's photos. Parts lie within about 1 to 3 mm of the photo lines; depths are often estimated. 19 older shapes are marked "superseded" in `parts.csv`, with the part to use instead.
 
 Axes are the [car model](../m-coupe-master/)'s: millimeters, zero on the ground at the centerline under the front axle, +Y to the rear, +Z up, +X to the car's left. Every file is already in its place on the car.
 
