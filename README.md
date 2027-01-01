@@ -56,6 +56,7 @@ These show where everything sits. They are not for printing parts that fit.
 - [Texture tiles](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/texture-tiles): 13 printed samples with their settings
 - [Texture library](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/texture-library): textures for curved parts, with a script. A sample plate is printed
 - [Overlay check](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/overlay-check): mismatches found by laying the model over photos and scans
+- [Interior parts list](catalog/photographed-interior.md): 276 parts seen with the console and glove box out, from the steel tube behind the dash to the screws
 - [Phone scans of the car](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/scans)
 
 ## Layout

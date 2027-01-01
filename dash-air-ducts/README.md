@@ -4,6 +4,8 @@ Center distributor and two long ducts that feed the dash vents.
 
 **Status:** not started. No model, not measured.
 
+**Seen in the car:** the passenger side duct runs over the steel cross tube. It is marked PE, polyethylene (H09 in the [photographed interior list](../catalog/photographed-interior.md)).
+
 ## BMW part numbers
 
 | Number | Version |

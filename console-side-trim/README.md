@@ -4,6 +4,8 @@ Long trim along the lower side of the center console. The first two are leather 
 
 **Status:** not started. No model, not measured.
 
+**Seen in the car:** the left one is a leather-covered insert marked ABS+PC. Three posts take its screws from inside the console, and all three are broken on the reference car (C56 to C61 in the [photographed interior list](../catalog/photographed-interior.md)).
+
 ## BMW part numbers
 
 | Number | Version |
