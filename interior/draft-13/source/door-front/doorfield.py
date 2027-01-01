@@ -90,7 +90,7 @@ def edge5(p,P,r=5.,h=3.5): d=np.where(shapely.contains(p,P),shapely.distance(p.e
 STR=STRIPX(Y,Z)+edge5(STRIP,_P)+EY                 # coarse copy; the strip itself is drawn on its own finer grid
 FLOOR=674.5+np.maximum(DIP(Y,Z,y0=948.)*S3((Z-515)/14)-2.2,0)+EY          # bed of the leather; 1 mm is left under the insert's rolled-in edge
 BACKF=np.maximum(676.8,smax(np.full_like(Y,676.8),np.maximum(MAIN-EY+3.6,np.where(ins(INS.buffer(5)),FLOOR-EY+2.2,600.)),.4))+EY      # back of the panel: as before, and further out where the face turns inward
-PWALL=678.+((6.9+2.7*(1-S3((Z-490)/12)))*S3((Y-966)/20)*(1-S3((Y-1126)/14))+2.2*S3((Y-1126)/14)*(1-S3((Y-1262)/6)))*S3((Z-424)/16)          # pocket's rear wall, inside face. A GUESS until measured: the scan reads 24 to 30 mm behind the flat face, the door steel as drawn now (draft 2.2) has a raised bead 18 to 19 mm behind it at Z 494 to 514, so the wall is 17 deep there and 20 below, where the coin holder stands
+PWALL=678.+(6.3+(1-S3((Z-493)/8))*(5.3-2.0*S3((Y-1090)/14)-1.6*S3((Y-1126)/14)))*S3((Y-966)/20)*(1-S3((Y-1262)/6))*S3((Z-410)/15)          # pocket's rear wall, inside face, fitted to door-inside 2.3 (steel, foam, sealing bead, the window lifter's nut) with about 1 mm of air: 21.6 mm behind the flat face in front, 19.6 where the coin holder ends, 18 behind it, 16.3 in the upper third. STILL A GUESS until measured: the scan reads 24 to 30
 # ---- upper roll
 RT=[(105,212),(140,218),(250,234.5),(400,243),(600,250),(830,253),(900,247),(960,238),(1045,229),(1060,227),(1086,222.5),(1095,225),(1108,241),(1121,261),(1131,277),(1139,292),(1142,310),(1142,360)]
 ROLL=rnd(SP(soft(M(RT[:-1],672)+M(ROLLB[::-1],664))),5).intersection(FC)

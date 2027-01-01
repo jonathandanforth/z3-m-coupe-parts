@@ -15,6 +15,13 @@ Left door; the right one is its mirror image. Axes as in the master car.
 - Most marks agree within 5 pixels; Y and Z of the main steel about 1 cm. Depth (X) is weaker, give or take 8 mm: see draft 1.4.
 - Reference model only. Don't make hinges, latch, striker, check strap, beam or airbag mounts from it for a car.
 
+## New in draft 2.3: room for the door panel's map pocket
+- Changed parts: door_shell, door_insulation (door_sealant and door_spot_welds follow by 1.5 mm at most). Hinges, latch and everything else as in 2.2.
+- The heights of the steel's ridges were never measured, only their places: photos show them from the front. They were 5 to 8.5 mm and the map pocket hit them. Now 3 mm: the ridge at Z 494 to 514 (Y 972 to 1232), the two upright ones below it, and the rim around the lower front opening.
+- The foam sheet lies back against the steel behind the pocket, up to 9 mm further out (Y 1098 to 1280, Z 404 to 540).
+- The steel's recess itself stays 18 mm behind the raised face: the photos support that, and the window lifter's plate is bolted on right behind it (X 710.6, from Z 499 up and Y 1095 back).
+- map-pocket-limits-2.3.txt: X of the first thing behind the pocket at every 15 x 8 mm (s steel, f foam, c spring clip, b sealing bead). The grid misses one small thing: the window lifter's nut stands in to X 693 at Y 1110 to 1124, Z 510 to 524.
+
 ## New in draft 2.2: refitted to the car model's newest door and fender
 - CORRECTION to 2.1: its swing was checked with an older, flatter door skin (draft stage of December). The car model's newest skin (stage-2027-01-01-front-and-arches/stl/door.stl) stands 16 to 20 mm further out at the front edge, and with it the 2.1 hinge line met the fender past 57 degrees.
 - Lower pin X 772, Y 853 at Z 441: the outer end of what the close-up of the bare hinge allows (X 767 to 773, Y 848 to 853).

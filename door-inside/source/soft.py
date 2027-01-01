@@ -2,6 +2,30 @@ from more import *
 import json,fast_simplification
 AIRPTS=((1498,704),(1498,599),(1769,664),(1756,592))   # clip nuts, printed by more.py
 ins=trimesh.load('work/w/m/Door_sound_insulation_left.stl'); ins.merge_vertices(); ins=ins.subdivide_to_size(30); ins.merge_vertices(); v_=ins.vertices.copy(); v_[:,0]-=__import__('geo').ease(v_[:,1]); v_[:,0]+=OUTB-16-.054*(v_[:,2]-400); ins.vertices=v_;   # leans with the steel
+def pocket_press(t):      # the sheet lies back against the steel behind the card's map pocket (Y 974 to 1280, Z 404 to 532)
+    from scipy.ndimage import minimum_filter,gaussian_filter; from scipy.interpolate import RegularGridInterpolator as RI
+    for _ in range(4): e=t.edges_unique_length[t.edges_unique_inverse].reshape(-1,3).max(1); k=(e>9)&(t.triangles[:,:,1].max(1)>1085)&(t.triangles[:,:,1].min(1)<1305)&(t.triangles[:,:,2].min(1)<556); t=split(t,k)
+    gy=np.arange(1080.,1302,3);gz=np.arange(396.,561,3);A,B=np.meshgrid(gy,gz,indexing='ij'); s=trimesh.load('work/w/out/door_shell.stl'); O=np.c_[np.full(A.size,600.),A.ravel()+.01,B.ravel()+.01]
+    loc,ri,_=s.ray.intersects_location(O,np.tile([1.,0,0],(len(O),1)),multiple_hits=False); f=(702.3-.054*(B-470)).ravel(); h=f.copy(); h[ri]=loc[:,0]; h=np.minimum(h,f+1.).reshape(A.shape)
+    P=np.c_[np.full(A.size,760.),A.ravel()+.01,B.ravel()+.01]; loc,ri,_=t.ray.intersects_location(P,np.tile([-1.,0,0],(len(P),1)),multiple_hits=False); o=np.full(A.size,np.nan); o[ri]=loc[:,0]; C=np.c_[np.ones(A.size),A.ravel()-1180,B.ravel()-470,(A.ravel()-1180)*(B.ravel()-470)]; k=~np.isnan(o); o=(C@np.linalg.lstsq(C[k],o[k],rcond=None)[0]).reshape(A.shape)      # where the sheet's outer side lies now
+    d=np.maximum(gaussian_filter(minimum_filter(h,5),1.)-.5-o,0); g=RI((gy,gz),d,bounds_error=False,fill_value=None); v=t.vertices.copy(); sm=SH.sm; y,z=v[:,1],v[:,2]
+    w=sm((1292-y)/14)*sm((552-z)/16); u=w*g(np.c_[np.clip(y,1080,1299),np.clip(z,396,558)]); v[:,0]+=u; t.vertices=v; print('foam pressed back, most',u.max().round(1)); return t
+def split(t,k):           # halves every edge longer than 9 mm that belongs to a marked triangle, both sides alike
+    L=set(); E=np.sort(t.faces[k][:,[0,1,1,2,2,0]].reshape(-1,2),1); E=np.unique(E,axis=0); E=E[np.linalg.norm(t.vertices[E[:,0]]-t.vertices[E[:,1]],axis=1)>9]
+    V=list(t.vertices); mid={}
+    for a,b in E: mid[(a,b)]=len(V); V.append((t.vertices[a]+t.vertices[b])/2)
+    F=[]; q=lambda a,b:mid.get((min(a,b),max(a,b)))
+    for a,b,c in t.faces:
+        m=[q(a,b),q(b,c),q(c,a)]; n=sum(x is not None for x in m)
+        if n==0: F.append((a,b,c)); continue
+        if n==3: F+=[(a,m[0],m[2]),(m[0],b,m[1]),(m[2],m[1],c),(m[0],m[1],m[2])]; continue
+        P=[a,b,c]
+        if n==1:
+            i=[x is not None for x in m].index(True); A_,B_,C_=P[i],P[(i+1)%3],P[(i+2)%3]; F+=[(A_,m[i],C_),(m[i],B_,C_)]
+        else:
+            i=[x is None for x in m].index(True); A_,B_,C_=P[i],P[(i+1)%3],P[(i+2)%3]; u,v=m[(i+1)%3],m[(i+2)%3]; F+=[(u,C_,v),(A_,B_,u),(A_,u,v)]
+    return trimesh.Trimesh(np.array(V),np.array(F),process=False)
+ins=pocket_press(ins)
 print("ins",ins.is_watertight)
 M=man(ins); M=M^prism(SH.RC.buffer(-9),600,800)
 hc=SH.HANDLE.buffer(4); M=M-prism(hc,600,800)-prism(Point(*map(float,pt(1278,682))).buffer(16),600,800)

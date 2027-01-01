@@ -20,7 +20,7 @@ if W=='pocket':
     oi=big(TB.difference(shapely.affinity.translate(R,0,.7))); oo=big(tb2.difference(SP(R.exterior).intersection(SP([(900,300),(1083.8,300),(1083.8,700),(900,700)])))); P0=668-F.HLIP+F.EY
     CR=SP([(950,499),(984,499),(984,540),(950,540)]).difference(F.OPEN.buffer(.35)).intersection(oo); CR=big(CR); oo=big(oo.difference(CR))
     sl=lambda o:prx([(1206,300),(1456,300),(1456,700),(1206,700)],560,720)&Plane(origin=(680.4+o,1232,500),x_dir=(0,0,1),z_dir=Vector(66,33,0).normalized()).location*Pos(0,0,100)*Box(900,900,200)
-    a=pz(oo,590,705)&slab(P0+3.25,F.PWALL+1.5,YS,ZS); tick(f'outside {a.is_valid} {a.volume/1e3:.0f}'); a=a-sl(2.4); b=pz(oi,590,705)&slab(P0-25.,F.PWALL,YS,ZS); b=b-sl(0); b=b-bx(674.3,720,940,1300,380,402.); tick(f'inside {b.is_valid} {b.volume/1e3:.0f}')
+    a=pz(oo,590,705)&slab(P0+3.25,F.PWALL+1.5,YS,ZS); tick(f'outside {a.is_valid} {a.volume/1e3:.0f}'); a=a-sl(2.4); b=pz(oi,590,705)&slab(P0-25.,F.PWALL,YS,ZS); b=b-sl(0); b=b-bx(674.3,720,940,1300,380,428.2); tick(f'inside {b.is_valid} {b.volume/1e3:.0f}')
     a=a-bx(BACK-.4,720,940,1300,380,426); a=max((a-b).solids(),key=lambda q:q.volume); tick(f'box {a.is_valid} {a.volume/1e3:.1f}')
     c=pz(big(tb2.buffer(4).difference(F.OPEN.buffer(.35))),580,710)&slab(np.full_like(F.Y,585.),F.MAIN+3.15,YS,ZS); a=max((a-c).solids(),key=lambda q:q.volume); tick(f'trimmed {a.is_valid} {a.volume/1e3:.1f}')
     from scipy.ndimage import grey_dilation; import doorstretch as DS

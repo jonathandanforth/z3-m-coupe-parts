@@ -2,7 +2,7 @@
 
 The cabin as 414 parts: console, seats, door trim, steering wheel, pedals, carpets, headliner and what sits behind the trim. The [dashboard](../dashboard/) and the [insides of the doors](../door-inside/) are separate.
 
-**Status:** draft 13.8. The center console is measured to about 1 to 3 mm in photos and scans; the rest is **not measured.** Nothing was printed or test fitted. Do not print this to fit a car without checking the sizes first.
+**Status:** draft 13.9. The center console is measured to about 1 to 3 mm in photos and scans; the rest is **not measured.** Nothing was printed or test fitted. Do not print this to fit a car without checking the sizes first.
 
 ![Cabin, draft 8](images/cabin.jpg)
 ![Door triangle in its carrier, and the shift lever, draft 9](images/door-triangle-and-shift-lever.png)
@@ -16,7 +16,7 @@ The center console is new in draft 13: drawn from one taken out of the car, with
 ## Files
 
 - `parts.csv`: every part, with side, color, material, source and whether it is detailed or approximate
-- `cad/`: STL and STEP, one file per part. No STEP for `door_panel_main`: too large, use the STL.
+- `cad/`: STL and STEP, one file per part.
 - `print/`: older STL drafts of nine console parts (draft 12), turned for printing. Not measured with calipers and not test printed. Draft 13 shows that several had the wrong shape: don't print them
 - `NOTES.md`: what changed in each draft, checks and open questions
 - `source/`: the scripts, kept as a record. They need scans and private photos, and their paths need editing, before they run elsewhere
