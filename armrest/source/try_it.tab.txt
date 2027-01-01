@@ -1,0 +1,891 @@
+{
+ "title": "Try it",
+ "show": "world",
+ "format": "3.147",
+ "physics": 7,
+ "result": "simulated",
+ "floor": {
+  "material": "carpet",
+  "color": "#2b2b2d",
+  "z": -230
+ },
+ "place": {
+  "sky": "fair",
+  "land": [
+   {
+    "relief": "hills"
+   }
+  ],
+  "scatter": [
+   {
+    "model": [
+     "oak_tree",
+     "slender_tree"
+    ],
+    "beyond": 14000,
+    "count": 60
+   }
+  ]
+ },
+ "design": {
+  "fixed": true,
+  "hollow": [
+   "console",
+   "base",
+   "housing"
+  ],
+  "flexible": [
+   "rings"
+  ],
+  "bends": [
+   {
+    "part": "base",
+    "from": [
+     "base.latch_x - base.tab_w / 2",
+     "-base.width / 2 - 2",
+     -11
+    ],
+    "to": [
+     "base.latch_x + base.tab_w / 2",
+     "-base.width / 2 + 7",
+     "base.tab_h + 1.5"
+    ]
+   }
+  ]
+ },
+ "props": {
+  "handbrake": {
+   "material": "leather",
+   "color": "#46474c",
+   "ghost": true,
+   "shapes": [
+    {
+     "tube": [
+      [
+       170,
+       -112,
+       -14
+      ],
+      [
+       110,
+       -112,
+       2
+      ],
+      [
+       40,
+       -112,
+       12
+      ],
+      [
+       -70,
+       -112,
+       18
+      ]
+     ],
+     "d": [
+      46,
+      34,
+      24,
+      28
+     ]
+    },
+    {
+     "cylinder": [
+      16,
+      8
+     ],
+     "at": [
+      -86,
+      -112,
+      19
+     ],
+     "turn": [
+      0,
+      -83,
+      0
+     ],
+     "finish": "metal",
+     "color": "#c9ccd0"
+    }
+   ]
+  },
+  "shifter": {
+   "material": "leather",
+   "color": "#46474c",
+   "ghost": true,
+   "shapes": [
+    {
+     "lathe": [
+      [
+       0,
+       0
+      ],
+      [
+       62,
+       0
+      ],
+      [
+       50,
+       14
+      ],
+      [
+       24,
+       46
+      ],
+      [
+       9,
+       70
+      ],
+      [
+       0,
+       70
+      ]
+     ],
+     "at": [
+      -300,
+      -35,
+      0
+     ]
+    },
+    {
+     "cylinder": [
+      12,
+      60
+     ],
+     "at": [
+      -300,
+      -35,
+      85
+     ],
+     "finish": "metal",
+     "color": "#b9bcc0"
+    },
+    {
+     "ball": [
+      46,
+      46,
+      54
+     ],
+     "at": [
+      -300,
+      -35,
+      125
+     ]
+    }
+   ]
+  },
+  "passenger": {
+   "material": "leather",
+   "color": "#2b2b2d",
+   "shapes": [
+    {
+     "box": [
+      560,
+      440,
+      150
+     ],
+     "at": [
+      90,
+      330,
+      -150
+     ],
+     "round": 50
+    },
+    {
+     "box": [
+      520,
+      95,
+      120
+     ],
+     "at": [
+      90,
+      140,
+      -95
+     ],
+     "round": 45
+    },
+    {
+     "box": [
+      150,
+      460,
+      620
+     ],
+     "at": [
+      430,
+      330,
+      150
+     ],
+     "turn": [
+      0,
+      18,
+      0
+     ],
+     "round": 60
+    },
+    {
+     "box": [
+      130,
+      90,
+      560
+     ],
+     "at": [
+      395,
+      130,
+      150
+     ],
+     "turn": [
+      0,
+      18,
+      0
+     ],
+     "round": 42
+    }
+   ]
+  },
+  "dash": {
+   "material": "leather",
+   "color": "#55575d",
+   "shapes": [
+    {
+     "box": [
+      260,
+      1500,
+      300
+     ],
+     "at": [
+      -640,
+      100,
+      110
+     ],
+     "round": 60
+    },
+    {
+     "box": [
+      120,
+      230,
+      330
+     ],
+     "at": [
+      -500,
+      -35,
+      60
+     ],
+     "round": 18
+    },
+    {
+     "cylinder": [
+      52,
+      6
+     ],
+     "at": [
+      -438,
+      -95,
+      170
+     ],
+     "turn": [
+      0,
+      90,
+      0
+     ],
+     "finish": "metal",
+     "color": "#cfd2d6",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      52,
+      6
+     ],
+     "at": [
+      -438,
+      -35,
+      170
+     ],
+     "turn": [
+      0,
+      90,
+      0
+     ],
+     "finish": "metal",
+     "color": "#cfd2d6",
+     "ghost": true
+    },
+    {
+     "cylinder": [
+      52,
+      6
+     ],
+     "at": [
+      -438,
+      25,
+      170
+     ],
+     "turn": [
+      0,
+      90,
+      0
+     ],
+     "finish": "metal",
+     "color": "#cfd2d6",
+     "ghost": true
+    },
+    {
+     "box": [
+      4,
+      180,
+      46
+     ],
+     "at": [
+      -439,
+      -35,
+      95
+     ],
+     "color": "#101113",
+     "finish": "gloss",
+     "ghost": true
+    }
+   ]
+  },
+  "door": {
+   "material": "leather",
+   "color": "#6b6d73",
+   "shapes": [
+    {
+     "box": [
+      1500,
+      60,
+      420
+     ],
+     "at": [
+      0,
+      610,
+      0
+     ],
+     "round": 20
+    }
+   ]
+  },
+  "outside": {
+   "material": "painted metal",
+   "color": "#e8b920",
+   "ghost": true,
+   "shapes": [
+    {
+     "box": [
+      1500,
+      50,
+      70
+     ],
+     "at": [
+      0,
+      650,
+      235
+     ],
+     "round": 24
+    }
+   ]
+  },
+  "fob": {
+   "material": "ABS",
+   "color": "#17181a",
+   "grams": 38,
+   "at": [
+    -195,
+    -70,
+    0
+   ],
+   "turn": [
+    0,
+    0,
+    30
+   ],
+   "shapes": [
+    {
+     "box": [
+      62,
+      30,
+      12
+     ],
+     "round": 5,
+     "at": [
+      0,
+      0,
+      6
+     ]
+    },
+    {
+     "box": [
+      36,
+      9,
+      3
+     ],
+     "at": [
+      46,
+      0,
+      6
+     ],
+     "finish": "metal",
+     "color": "#c4c7cb"
+    }
+   ]
+  },
+  "tray": {
+   "material": "carpet",
+   "color": "#6a6b70",
+   "shapes": [
+    {
+     "box": [
+      230,
+      84,
+      100
+     ],
+     "at": [
+      0,
+      0,
+      -88
+     ]
+    },
+    {
+     "box": [
+      170,
+      84,
+      40
+     ],
+     "at": [
+      203,
+      0,
+      -90
+     ]
+    }
+   ]
+  },
+  "console_top": {
+   "material": "leather",
+   "color": "#606268",
+   "shapes": [
+    {
+     "box": [
+      372,
+      200,
+      220
+     ],
+     "at": [
+      -302,
+      -30,
+      -111.5
+     ],
+     "round": 6
+    },
+    {
+     "box": [
+      70,
+      200,
+      220
+     ],
+     "at": [
+      331,
+      -30,
+      -111.5
+     ],
+     "round": 6
+    },
+    {
+     "box": [
+      410,
+      87,
+      220
+     ],
+     "at": [
+      90,
+      -86.6,
+      -111.5
+     ]
+    },
+    {
+     "box": [
+      410,
+      27,
+      220
+     ],
+     "at": [
+      90,
+      57,
+      -111.5
+     ]
+    },
+    {
+     "box": [
+      34,
+      66,
+      6
+     ],
+     "at": [
+      -140,
+      -4,
+      0
+     ],
+     "color": "#3a3b3e",
+     "round": 2
+    },
+    {
+     "prism": [
+      [
+       -7,
+       -5
+      ],
+      [
+       7,
+       -5
+      ],
+      [
+       0,
+       7
+      ]
+     ],
+     "width": 0.6,
+     "at": [
+      -140,
+      -4,
+      3.4
+     ],
+     "turn": [
+      90,
+      0,
+      180
+     ],
+     "color": "#d8402c",
+     "ghost": true
+    }
+   ]
+  }
+ },
+ "joints": {
+  "storage": {
+   "friction": "0.05 N·m"
+  },
+  "cupholder": {
+   "friction": "0.05 N·m"
+  }
+ },
+ "grips": {
+  "frame_r": {
+   "kind": "edge",
+   "at": [
+    262,
+    -40,
+    25
+   ],
+   "from": [
+    0,
+    -1,
+    0
+   ],
+   "thumb": [
+    0,
+    0,
+    1
+   ]
+  },
+  "base": {
+   "kind": "finger",
+   "at": [
+    "base.latch_x",
+    "-base.width / 2 + 0.8",
+    9
+   ],
+   "from": [
+    0,
+    -1,
+    0
+   ]
+  },
+  "fob": {
+   "kind": "pinch",
+   "at": [
+    0,
+    0,
+    8
+   ],
+   "from": [
+    0,
+    -0.3,
+    1
+   ],
+   "thumb": [
+    0,
+    -1,
+    0
+   ]
+  }
+ },
+ "camera": {
+  "from": [
+   -28,
+   30
+  ],
+  "at": [
+   95,
+   -10,
+   40
+  ],
+  "span": 720
+ },
+ "scenes": [
+  {
+   "title": "Park a coffee",
+   "seconds": 9,
+   "inputs": [
+    "housing.cup_a >= 76"
+   ],
+   "expect": [
+    "tumbler on housing",
+    "joint of cupholder over 170 deg"
+   ],
+   "steps": [
+    {
+     "t": 0.6,
+     "for": 2.2,
+     "drive": "cupholder",
+     "to": 180,
+     "most": "3 N·m",
+     "hand": false,
+     "button": "Fold the pad over"
+    },
+    {
+     "t": 3.4,
+     "for": 2,
+     "carry": "tumbler",
+     "lift": 110,
+     "to": [
+      "housing",
+      "housing.ax",
+      0,
+      "housing.floor_z + 1.5"
+     ],
+     "button": "Set the cup in"
+    },
+    {
+     "t": 6.4,
+     "for": 0.5,
+     "push": [
+      "rear_core",
+      230,
+      0,
+      38
+     ],
+     "force": [
+      "-5 N",
+      0,
+      0
+     ],
+     "hand": false,
+     "button": "Brake hard"
+    }
+   ],
+   "props": {
+    "tumbler": {
+     "material": "paper",
+     "color": "#e9e4da",
+     "grams": "380 g",
+     "at": [
+      330,
+      -60,
+      0
+     ],
+     "shapes": [
+      {
+       "lathe": [
+        [
+         0,
+         0
+        ],
+        [
+         30,
+         0
+        ],
+        [
+         41,
+         118
+        ],
+        [
+         0,
+         118
+        ]
+       ]
+      },
+      {
+       "lathe": [
+        [
+         35.2,
+         40
+        ],
+        [
+         39.9,
+         90
+        ],
+        [
+         0,
+         90
+        ]
+       ],
+       "color": "#6b4527"
+      },
+      {
+       "lathe": [
+        [
+         43.5,
+         117
+        ],
+        [
+         43.5,
+         122
+        ],
+        [
+         39,
+         133
+        ],
+        [
+         0,
+         133
+        ]
+       ],
+       "color": "#1c1c1e"
+      }
+     ]
+    }
+   },
+   "grips": {
+    "frame_r": {
+     "kind": "edge",
+     "at": [
+      262,
+      -40,
+      25
+     ],
+     "from": [
+      0,
+      -1,
+      0
+     ],
+     "thumb": [
+      0,
+      0,
+      1
+     ]
+    },
+    "base": {
+     "kind": "finger",
+     "at": [
+      "base.latch_x",
+      "-base.width / 2 + 0.8",
+      9
+     ],
+     "from": [
+      0,
+      -1,
+      0
+     ]
+    },
+    "fob": {
+     "kind": "pinch",
+     "at": [
+      0,
+      0,
+      8
+     ],
+     "from": [
+      0,
+      -0.3,
+      1
+     ],
+     "thumb": [
+      0,
+      -1,
+      0
+     ]
+    },
+    "tumbler": {
+     "kind": "wrap",
+     "at": [
+      0,
+      0,
+      100
+     ],
+     "from": [
+      0.3,
+      -1,
+      0
+     ],
+     "thumb": [
+      0,
+      0,
+      1
+     ]
+    }
+   }
+  },
+  {
+   "title": "Stash the keys",
+   "seconds": 8,
+   "inputs": [],
+   "expect": [
+    "joint of storage under 3 deg"
+   ],
+   "steps": [
+    {
+     "t": 0.6,
+     "for": 1.5,
+     "push": [
+      "base",
+      "base.latch_x",
+      "-base.width / 2 + 0.8",
+      8
+     ],
+     "force": [
+      0,
+      "20 N",
+      0
+     ],
+     "ramp": 0.3,
+     "reach": 40,
+     "button": "Press and open"
+    },
+    {
+     "t": 1.1,
+     "for": 1.4,
+     "drive": "storage",
+     "to": 72,
+     "most": "3 N·m",
+     "hand": false
+    },
+    {
+     "t": 3.2,
+     "for": 1.8,
+     "carry": "fob",
+     "lift": 70,
+     "to": [
+      -14,
+      -10,
+      -34
+     ],
+     "turn": [
+      0,
+      0,
+      0
+     ],
+     "button": "Drop the keys in"
+    },
+    {
+     "t": 5.8,
+     "for": 1.8,
+     "drive": "storage",
+     "to": 0,
+     "most": "3 N·m",
+     "hand": false,
+     "button": "Close it"
+    }
+   ],
+   "props": {}
+  }
+ ]
+}

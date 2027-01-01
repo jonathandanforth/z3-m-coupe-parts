@@ -2,7 +2,7 @@
 
 Molded tray that holds the car's tools.
 
-**Status:** not started. No model, not measured.
+**Status:** draft 3 for the M Coupe's own tray, about 1 to 2 cm by photos. Not measured with calipers, not printed. There is no print file yet.
 
 ## BMW part numbers
 
@@ -41,9 +41,18 @@ Order from: worked out from the parts diagram, not from a BMW procedure. Confirm
 
 A printed tray could be redrawn around the tools you own.
 
+## Draft 3
+
+The M Coupe's tray has two round sockets, a plug wrench and a tow eye. It sits on the car's left, beside the battery cover. It is `cad/m_coupe_tool_tray`, in the [car's shared axes](../m-coupe-master/#axes-shared-by-every-part). The tools and strap are in [trim parts](../trim-parts/).
+
+`cad/other_version_*` is draft 2, in three pieces. It was traced from a loose tray that has a lug wrench and a jack well, so it is another version. The model is 482 x 534 mm.
+
+Check first: overall width and length, height, depth of each pocket.
+
 ## Models
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy, draft 3 | [scripts](../trim-parts/source/), shared with the other trim parts | [STEP and STL](cad/) | not here yet |
+| Other version, draft 2 | [scripts](../trim-parts/source/) | [STEP and STL](cad/) | not here yet |
 | Alternative | none yet | | |

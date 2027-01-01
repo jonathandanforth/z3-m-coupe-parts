@@ -2,7 +2,7 @@
 
 Center fresh air vent with moving vanes.
 
-**Status:** not started. No model. Outline estimated from a photo, not measured by hand.
+**Status:** no file of its own yet. A draft shape is in the [car model](../m-coupe-master/). Outline estimated from a photo, not measured by hand.
 
 ## BMW part numbers
 
@@ -22,8 +22,8 @@ Center fresh air vent with moving vanes.
 
 | Size | Value | From |
 |---|---|---|
-| Face width | about 260 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
-| Face height | about 95 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
+| Face width | about 235 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
+| Face height | about 85 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
 
 Still to measure:
 

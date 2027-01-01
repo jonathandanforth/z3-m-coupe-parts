@@ -2,7 +2,7 @@
 
 BMW accessory spoiler for the Z3 coupe and M Coupe. A center piece sits on the tailgate, and a left and right piece carry the line around onto the fenders.
 
-**Status:** being modeled now in the 3D Printable Models project. Not printed or test fitted. No files in this repository yet.
+**Status:** draft, fitted to a phone scan of the car. The scan's scale has not been checked with a tape measure, so it can be about 1.5 percent off. Not printed or test fitted.
 
 ## BMW part numbers
 
@@ -52,9 +52,23 @@ Order from: the current model, which leaves 1 mm for adhesive. How BMW's kit was
 
 Wide exterior part held on by adhesive. If a piece comes off at speed it is dangerous to others, so test the bond hard before driving. This is a different part from the [rear spoiler](../rear-spoiler/), 51718401850, which is the one in the BMW diagram. Whether both can be on the car at once is not confirmed.
 
+## Draft
+
+![Plain version, first draft](images/plain-draft-1.png)
+![Wiper cutout version](images/wiper-cutout.png)
+
+The pictures show the shapes before they were fitted to the scan. The files were refitted on 28 December 2026 to the redrawn tailgate, and sit about 1 mm off it. **Do not use older files:** their middle piece touches the tailgate or leaves a gap by the wiper. The side pieces can still be up to 1 mm off the rear fenders of the car model, which were smoothed afterwards. Each STL holds all the printed sections in place: five for the center and two for each side.
+
+- **Plain:** about 80 mm tall in the middle. It runs into the rear wiper hub by up to about 9 mm, so the wiper has to come off.
+- **Wiper cutout:** the same shape from behind, with a scoop on the glass side. It clears the parked wiper by about 5 mm. The wiper's sweep has not been checked.
+
+Before printing, measure the tailgate from gap to gap just above the badge. The scan says 996 mm.
+
+An [airflow simulation](airflow/results.md) at 70 mph found no dependable change in drag or lift from either version. It used slightly earlier shapes.
+
 ## Models
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy, plain | in progress, 9 printed sections: 5 for the center, 2 for each side | not here yet | not here yet |
-| Alternative, with rear wiper cutout | in progress, same sections with a pocket in the center piece | not here yet | not here yet |
+| OEM copy, plain | not here yet | [STL](cad/ducktail-plain.stl) | not here yet |
+| Alternative, with rear wiper cutout | not here yet | [STL](cad/ducktail-wiper-cutout.stl) | not here yet |

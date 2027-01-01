@@ -2,7 +2,7 @@
 
 Lower console trim around the shifter, listed by BMW as "cover storage compartment, bottom".
 
-**Status:** not started. No model, not measured.
+**Status:** draft 0.7, from phone scans and photos, about 1 to 3 mm. Not measured with calipers, not printed.
 
 ## BMW part numbers
 
@@ -50,12 +50,22 @@ Order from: BMW repair instruction 51 16 200, 25 11 000 ([M Coupe repair instruc
 
 Also made in other interior colors as 51162491397 to 51162491401.
 
+## Draft 0.7
+
+The trim with its underside, plus the ring, gasket, boot, button strip, window switches and knob around it, each in its own axes. The [interior](../interior/) has the same parts in place in the car.
+
+- The switch is drawn from photos of a removed one with a ruler beside it, about 0.5 mm.
+- The trim comes from a phone scan of the console, enlarged 3.6 percent to match the printed console lid, and from photos of a new trim. Those photos are not stored here.
+- Check first: trim thickness (model 2.5 mm), depth of the switch sleeves (13.1 mm, about half a millimeter either way), and the thin ledges that hold the switches (1.6 mm deep and thick).
+
+If the window switches push through, see the [window switch brace](../window-switch-brace/).
+
 ## Models
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
-| Alternative | none yet | | |
+| OEM copy, draft 0.7 | [source](source/) | [STEP and STL](cad/) | not here yet |
+| Repair | [window switch brace](../window-switch-brace/) | | |
 
 ### Already published elsewhere
 

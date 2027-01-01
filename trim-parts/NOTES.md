@@ -1,0 +1,36 @@
+# Design notes
+
+Written while the parts were drawn, newest first. Folders and pictures named here that are not in this repository hold other people's photos and are not shared.
+
+**Draft 4.9, 2026-12-30:** key, blade and battery cover back in the ignition lock's final place (interior files of 02:09 UTC, lock face at Y 1150, Z 676). Shapes unchanged.
+
+**Draft 4.8, 2026-12-30:** the upper column cover's front left corner is set back about 1.5 mm clear of the dashboard's opening and spring nut (driver_cover 7.1). The key's 4.8 place followed a trial move of the lock; use 4.9. The lower cover stays 4.7.
+
+*Joint 44 mm below the column axis, stepped slots for the stalk switches, round lock hole, lower cover 36 mm deep. They already stand in their final place with interior draft 12: do not move or cut them again. The key follows the lock. No overlap with the lock, stalks, switches or column. Guesses: the left switch slot is mirrored from the right, and the front end is hidden in the dash.
+It is kept in `loose-column-covers/` (draft 4.4 shapes, about 3 to 8 mm), as its own parts, not in the car. Which version the owner's car carries is not settled.
+
+**Draft 4.4, 2026-12-30:** fitted to interior draft 12. Steering column covers and ignition key moved with the column (shape of the covers unchanged). Tool tray's raised edge is 1.8 mm above the deck instead of 6; its strap now lies in the pressed way, ring on top, all under the floor carpet. The later tire kit holder is 5 mm lower and stands beside the jack tray, which it cut into. The column covers and key of this draft are replaced by 4.7.
+
+**Draft 4.6, 2026-12-30:** the luggage net's top bar sits in the net slot of roller case draft 5.3 (center Y 2168.95, Z 848.05): it rests on the lip's rear edge and touches the front edge of the top panel. The pull strap is flattened where it touches the case. The net hooks sit at the headliner and stay put. Draft 4.5 was for case 5.2, whose slot was too narrow.
+
+**Draft 4.2 and 4.3, 2026-12-29:** pull edge, cross bar and net bar fitted to the new roller case and to two photos (black car, silver car). The pull edge (4.3) is 192 mm deep and droops 2.5 degrees, a mean of the two photos within about 5 mm; they look along nearly the same slope, so droop and depth can trade off; the bar ends at X 472 with folded tabs; the net bar is 26 mm further forward and 11 mm lower. The roller case, rollers, end covers, bracket, clips, spacers and nuts are superseded: use `../cargo-cover-case/`.
+
+35 of 74 parts redrawn after laying the model over the photos with a matched camera. `parts.csv` says "draft 4" on those rows. The full list of mismatches is `../overlay-check/views/trim.csv`. Nothing has been printed or measured with calipers. README-draft-3.md has the older notes, which still hold for the other parts.
+
+**Redrawn:** steering column covers, cabin air outlets with flaps, front plate base, front bumper side supports, inner sill strips, luggage cover (cassette, rollers, pull edge, cross bar, end covers, clips, spacers, nuts), luggage net bar, amplifier cover and plate, subwoofer cover and loudspeaker cover, cover clips and rivets, tool tray with tools, jack tray, spare bulb box (moved).
+
+**Front plate base:** the car version is bent 40 mm at its six folds so that it lies on the bumper. The loose part is flatter: set BEND = 0 in source/draft-4/lot.py for that shape.
+
+**Still superseded:** the storage box panel, its cover, mat, caps, lock button and trim_partition parts (use `../interior/`), and trim_luggage_cover_support (use `../cargo-cover-case/` for the bracket and `../cargo-cover-holder/` for the holder).
+
+**Neighbors that have to move:** see "open" in trim.csv: stalks and ignition lock, luggage cover studs, padded side trim, subwoofer box, battery cover, left cargo side wall.
+
+- `source/draft-4/`: shapes (trunk, trays, column, outlet, lot, lotcar) and camera matching (ovt, b18, sec, f16, g17).
+- `compare/draft-4/`: overlays on photos.
+- The only print file is still the side fender grille, unchanged.
+- Have someone qualified check the steering column covers before anyone drives with a printed one.
+
+## References (links only, pictures are not copied)
+- BMW repair manual, group 51: https://workshop-manuals.com/bmw/3_series_e36/m_coupe_s52_coupe/2_repair_instructions/51__body_equipment_(coupe)/
+- Parts diagrams and product photos: https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/
+- Black M Coupe listing: https://bringatrailer.com/listing/1999-bmw-m-coupe-99/

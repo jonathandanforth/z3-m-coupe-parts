@@ -1,0 +1,8 @@
+partdown 3
+assembly "Window switch, complete" {
+  use body = part("window_switch.part")
+  use base = part("switch_base.part")
+  use clips = part("switch_clips.part")
+  joint base_at = fixed(body.seat, base.seat, same_way: true)
+  joint clips_at = fixed(body.seat, clips.seat, same_way: true)
+}

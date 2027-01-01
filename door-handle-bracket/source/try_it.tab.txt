@@ -1,0 +1,12 @@
+{"title": "Try it", "about": "Pick up a bracket and look it over", "show": "world", "format": "4.160", "physics": 8, "result": "simulated",
+ "place": "workbench", "scaleProp": false,
+ "design": {"loose": ["mirrored", "as_photographed"]},
+ "props": {
+  "screwdriver": {"model": "screwdriver", "at": ["120 mm", "95 mm", 0], "turn": [0, 0, "70 deg"]},
+  "screw_a": {"on": "as_photographed", "at": ["-8.8 mm", "10.2 mm", "4 mm"], "material": "steel", "color": "#b9bdc2", "shapes": [{"cylinder": ["8 mm", "2 mm"], "at": [0, 0, "-0.6 mm"], "ghost": true}, {"cylinder": ["3.8 mm", "18 mm"], "at": [0, 0, "-10 mm"], "ghost": true}]},
+  "screw_b": {"on": "as_photographed", "at": ["5.7 mm", "7.6 mm", "4 mm"], "material": "steel", "color": "#b9bdc2", "shapes": [{"cylinder": ["8 mm", "2 mm"], "at": [0, 0, "-0.6 mm"], "ghost": true}, {"cylinder": ["3.8 mm", "18 mm"], "at": [0, 0, "-10 mm"], "ghost": true}]}},
+ "grips": {"as_photographed": {"kind": "pinch", "at": ["14 mm", 0, "4.5 mm"], "from": [1, 0, 0], "thumb": [0, 0, 1]}, "mirrored": {"kind": "pinch", "at": ["14 mm", 0, "4.5 mm"], "from": [1, 0, 0], "thumb": [0, 0, 1]}},
+ "camera": {"from": ["20 deg", "28 deg"], "at": [0, "25 mm", "20 mm"], "span": "270 mm"},
+ "scenes": [
+  {"title": "Pick it up", "duration": "4 s", "expect": ["travel of as_photographed over 40 mm"], "inputs": ["30 mm < all.zsize < 80 mm"],
+   "steps": [{"t": "0.6 s", "for": "1.6 s", "carry": "as_photographed", "to": ["95 mm", "-50 mm", "60 mm"], "hold": "1 s", "button": "Pick it up"}]}]}

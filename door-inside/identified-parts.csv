@@ -1,0 +1,66 @@
+no,part,seen in,bmw_number,status,model part
+1,"Inner door steel, pressed","black door; yellow, hinge corner; yellow, lower edge; yellow, rear corner",41510307023 (complete door),redrawn,door_shell
+2,Outer door skin,"yellow, whole door",41510307023 (complete door),already in the car model,door_left
+3,Skin edge folded over the inner steel,"yellow, hinge corner; yellow, lower edge; yellow, rear corner",part of the door,new part,door_hem
+4,Spot welds (12 made out),"black door; yellow, hinge corner; yellow, lower edge",,new part,door_spot_welds
+5,"Door hinge, upper, door half","black door; yellow, hinge corner; yellow, whole door",41521960233,redrawn,door_hinge_door_half
+6,"Door hinge, lower, door half","black door; yellow, hinge corner; yellow, whole door",41511960205,redrawn,door_hinge_door_half
+7,Thick clamp plate over each hinge leaf (2),"black door; yellow, hinge corner; yellow, whole door",,new part,door_hinge_clamp_plates
+8,Hinge nuts with flange (4) and stud ends,"black door; yellow, hinge corner; yellow, whole door",07119905515,redrawn,door_hinge_nuts
+9,Hinge barrel bore for the pin,"yellow, hinge corner",pin in repair kit 41511960998,redrawn,door_hinge_pins
+10,Flat raised seats under the hinges,"black door; yellow, hinge corner",,drawn in the door steel,door_shell
+11,Door check strap,black door,51218397708,redrawn,door_check_strap
+12,Pin at the end of the check strap,black door,51218141116,new part,door_check_pin
+13,Pad around the check strap,black door,"51218122579, likely",new part,door_check_gasket
+14,Rubber flap beside the check strap,black door,,left out: not on the scanned car nor on a yellow M Coupe,
+15,Screws of the door check (2),scan of 29 December,,new part,door_check_bolts
+16,Rubber cover around the bracket on the post,listing photos of a yellow M Coupe,,new part,door_check_cover
+17,"Rectangular opening of the wiring, with raised rim","yellow, hinge corner",,drawn in the door steel,door_shell
+18,Window 54 x 35 mm and two square holes behind the inner handle,"yellow, lower edge; red door",,drawn in the door steel,door_shell
+19,Slot for the check strap,"yellow, hinge corner",,drawn in the door steel,door_shell
+20,Round pressing in the lower front corner,"yellow, hinge corner; yellow, whole door",,drawn in the door steel,door_shell
+21,Square drain slots at the lower corners (2),"yellow, hinge corner; yellow, rear corner",,drawn in the door steel,door_shell
+22,Drain pockets in the lower wall (3),"black door; yellow, lower edge; yellow, whole door",,drawn in the door steel,door_shell
+23,"Round holes in the lower wall (3), one with a collar","yellow, lower edge; yellow, rear corner; yellow, whole door",,drawn in the door steel,door_shell
+24,Shallow triangular pressing at the lower rear corner,"black door; yellow, rear corner",,drawn in the door steel,door_shell
+25,Seal step around the raised part,"black door; yellow, hinge corner; yellow, lower edge",,drawn in the door steel,door_shell
+26,"Openings for speaker, lower front, airbag, handle, lifter and lock","black door; yellow, lower edge",,drawn in the door steel,door_shell
+27,Holes and tabs for the panel clips and screws,"black door; yellow, lower edge",,drawn in the door steel,door_shell
+28,Grey unpainted area around the speaker opening,black door,,"that car only: same steel, yellow on an M Coupe",door_shell
+29,"Side impact beam, tube 29 mm",black door,part of 41510307023,new part,door_impact_beam
+30,Bracket of the impact beam,black door,,new part,door_impact_beam_brackets
+31,Bolt with washer of the impact beam,black door,,new part,door_impact_beam_bolt
+32,"Window lifter, base plate",black door,51338410553,redrawn,lifter_plate
+33,"Window lifter, main arm",black door,part of 51338410553,redrawn,lifter_arm
+34,"Window lifter, second arm",black door,part of 51338410553,redrawn,lifter_arm_short
+35,"Window lifter, pivot rivets",black door,part of 51338410553,new part,lifter_rivets
+36,"Window lifter, roller at the arm end",black door,part of 51338410553,new part,lifter_rollers
+37,Nut of the window lifter in its hole,black door,61611356101,new part,lifter_nuts
+38,Clip nuts of the side airbag (4),black door,likely 07129904220,new part,door_airbag_nuts
+39,Clip nut behind the pull handle,black door,,new part,door_pull_nut
+40,Slotted spring clips on the lower edge of the opening,black door,use not confirmed,new part,door_lower_clips
+41,Screw insert at the top of the panel,black door,,new part,door_trim_insert
+42,"Door handle inside, chrome",black door,,"already in the car model, its depth and place corrected",door_handle_inner
+43,Frame of the inside handle,black door,,"already in the car model, its depth and place corrected",door_handle_bezel
+44,Latch opening in the rear face,black door,,drawn in the door steel,door_shell
+45,"Wiring connector to the body, with screw holes",black door,61108380825 (door loom),new part,door_connector
+46,Contact insert of the connector,black door,part of the loom,new part,door_connector_insert
+47,Rubber boot of the wiring,black door,part of the loom,redrawn,door_loom_boot
+48,Door wiring loom,black door,61108380825,new part,door_loom
+49,White plug at the end of the loom,black door,use not known,new part,door_loom_plug
+50,Loose spliced wires,black door,,left out: looks like a repair on that car,
+51,Lead of the side airbag along the lower edge of the opening,red door,part of the loom,new part,door_airbag_lead
+52,Yellow plug of the side airbag,red door,part of the loom; use inferred from its place and color,new part,door_airbag_plug
+53,Clip nut beside the inner handle,red door,,new part,door_handle_nut
+54,Cranked support leg of the window lifter,red door; black door,part of 51338410553,new part,lifter_leg
+55,Label at the lower edge,red door; white roadster,,new part,door_label
+56,"Shelf along the top with upright rim and notch, square opening, two oval holes, fourth clip tab",red door,,drawn in the door steel,door_shell
+57,Moisture barrier: white foam with black bead,blue roadster,51488410037 / 038,"already in the car model, recolored white",door_insulation
+58,Bead of black sealant around the recess,black door,,new part,door_sealant
+59,"Rubber cap, front upper corner",black door,,new part,door_front_cap
+60,"Rubber cap, rear upper corner",black door,,already in the car model,door_corner_cap
+61,Window channel strip along the top edge,black door,"51218397635 / 636, to confirm",already in the car model,outer window strip
+62,Side window,black door,,"in the car model; not taken from this photo, whose glass has the roadster's rounded rear corner",
+63,Door striker on the rear post,yellow car without door,51218399245,"already in the car model, placed by the car model from body photos",door_striker
+64,Hinge halves on the front post,listing photos of a yellow M Coupe,,plate and tongue heights measured; how it is fixed is not seen,door_hinge_post_half
+65,Post end of the wiring connector,"yellow, whole door",,"place read from this photo, about 2 cm",door_connector

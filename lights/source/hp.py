@@ -1,0 +1,5 @@
+import sys; sys.argv=['x','none']; sys.path.insert(0,'work/w')
+src=open('work/w/high3.py').read(); src=src[:src.index("    CP=sq(O,1.05)")].replace("F.out('lens_red',k,.004)","pass").replace("import sys; W_=sys.argv[1:]","import sys; W_=[]")
+exec(src)
+Y=lambda x,z:f(x,z)-4.; p=sbox(-300,1141,300,1186).difference(WIN)
+t=T(vol(p,Y,lambda x,z:Y(x,z)+14.,3,3).transform(F.A)); print(t.bounds); t.export('work/w/hpatch.stl')

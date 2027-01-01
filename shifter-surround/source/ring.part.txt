@@ -1,0 +1,13 @@
+partdown 3
+part "Shifter ring, chrome" {
+  material "ABS"
+  color "#d5d8dc"
+  bought
+  designation "Already in the car: chrome shifter ring"
+  sketch plan on xy(1.09 mm) { band = spline([[0 mm, 17.17 mm], [17.32 mm, 18.85 mm], [32.63 mm, 25.29 mm], [45.36 mm, 35.84 mm], [52.08 mm, 50.97 mm], [56.19 mm, 67.11 mm], [60.08 mm, 83.31 mm], [64.11 mm, 99.47 mm], [67.96 mm, 115.67 mm], [71.39 mm, 131.96 mm], [73.76 mm, 148.44 mm], [72.24 mm, 164.94 mm], [63.73 mm, 179.04 mm], [49.53 mm, 187.49 mm], [33.31 mm, 191.08 mm], [16.72 mm, 192.48 mm], [0 mm, 192.83 mm], [-16.72 mm, 192.48 mm], [-33.31 mm, 191.08 mm], [-49.53 mm, 187.49 mm], [-63.73 mm, 179.04 mm], [-72.24 mm, 164.94 mm], [-73.76 mm, 148.44 mm], [-71.39 mm, 131.96 mm], [-67.96 mm, 115.67 mm], [-64.11 mm, 99.47 mm], [-60.08 mm, 83.31 mm], [-56.19 mm, 67.11 mm], [-52.08 mm, 50.97 mm], [-45.36 mm, 35.84 mm], [-32.63 mm, 25.29 mm], [-17.32 mm, 18.85 mm]]) - spline([[0 mm, 25.87 mm], [15.6 mm, 27.4 mm], [29.26 mm, 33.38 mm], [39.99 mm, 43.51 mm], [44.88 mm, 57.61 mm], [48.44 mm, 72.12 mm], [51.94 mm, 86.66 mm], [55.57 mm, 101.16 mm], [59.06 mm, 115.69 mm], [62.18 mm, 130.31 mm], [64.74 mm, 145.03 mm], [64.51 mm, 159.92 mm], [57.59 mm, 172.89 mm], [44.58 mm, 179.96 mm], [29.91 mm, 182.74 mm], [15.01 mm, 183.84 mm], [0 mm, 184.14 mm], [-15.01 mm, 183.84 mm], [-29.91 mm, 182.74 mm], [-44.58 mm, 179.96 mm], [-57.59 mm, 172.89 mm], [-64.51 mm, 159.92 mm], [-64.74 mm, 145.03 mm], [-62.18 mm, 130.31 mm], [-59.06 mm, 115.69 mm], [-55.57 mm, 101.16 mm], [-51.94 mm, 86.66 mm], [-48.44 mm, 72.12 mm], [-44.88 mm, 57.61 mm], [-39.99 mm, 43.51 mm], [-29.26 mm, 33.38 mm], [-15.6 mm, 27.4 mm]]) }
+  band = extrude(plan, 3.48 mm)
+  crown = fillet(edges(band.top), 1.74 mm)
+  // Screw places from the trim's own pockets.
+  screws = hole(xy(4.57 mm), at: [[19.57 mm, 23.15 mm], [49.89 mm, 53.26 mm], [60.65 mm, 97.61 mm], [69.57 mm, 141.74 mm], [33.48 mm, 186.42 mm], [-19.57 mm, 23.15 mm], [-49.89 mm, 53.26 mm], [-60.65 mm, 97.61 mm], [-69.57 mm, 141.74 mm], [-33.48 mm, 186.42 mm]], d: 3.26 mm, depth: 1.74 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

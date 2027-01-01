@@ -1,0 +1,81 @@
+partdown 3
+part "Door handle bracket" {
+  material "ASA"
+  color "#2f3236"
+  made by print(walls: 6, infill: 100, supports: true)
+  or made by print(process: "MJF"), material "PA12"
+  or made by machine, material "6061-T6"
+
+  // rough: every size below was read off one photo with no ruler in it, taking the screw heads as 8 mm across. Outlines may be 10 percent off, and the tab's lean and height more than that. Measure before trusting a print.
+  param plate_t = 9 mm in 5..12 mm "Plate thickness"
+  // why: thicker than the metal plate looks. The heads sit in pockets so that screws of about the same length reach
+  param metal_t = 4 mm in 2..7 mm "Plate left under the screw heads"
+  param tab_lean = 39 deg in 0..60 deg "Tab lean from the plate"
+  param tab_h = 20 mm in 8..35 mm "Tab tip, above the plate's underside"
+  param tab_x = 18.5 mm in 5..30 mm "Tab hole, sideways from plate hole"
+  param tab_y = 53.8 mm in 35..65 mm "Tab hole, up from plate hole"
+  param tab_depth = 25 mm in 12..32 mm "Tab block depth"
+  param tab_hole = 9 mm in 5..13 mm "Tab bolt hole"
+  param tab_lip = 7 mm in 3..14 mm "Thickness under the bolt"
+  param nut_pocket = 14 mm in 9..16 mm "Pocket behind the bolt hole"
+  param plate_hole = 9 mm in 5..12 mm "Plate bolt hole"
+  param screw_d = 4.5 mm in 3..5.5 mm "Screw holes"
+  param head_d = 8.6 mm in 6..10 mm "Screw head pocket"
+  param web_h = 18 mm in 9..19 mm "Height of the joining web"
+
+  // The tab leans up and toward the inside of the handle, along this direction
+  let way = 65.7 deg
+  let nx = sin(tab_lean) * cos(way)
+  let ny = sin(tab_lean) * sin(way)
+  let nz = cos(tab_lean)
+  let ux = sqrt(1 - nx * nx)
+  // The tip sits 3.8 across and 37.0 down from the hole, measured along the tab
+  let hole_z = tab_h + 3.8 mm * nx * nz / ux - 37.0 mm * ny / ux
+  frame tab_face = place(origin: [0 - tab_x, tab_y, hole_z], z: [nx, ny, nz], x: [ux, 0 - nx * ny / ux, 0 - nx * nz / ux])
+
+  // Screw plate, traced from the lower metal piece
+  sketch plate_plan on xy {
+    raw = polygon([[-26.5 mm, 13.2 mm], [-8.9 mm, 16.3 mm], [-6.7 mm, 17.9 mm], [8 mm, 13.5 mm], [19 mm, 9.1 mm], [15.5 mm, -5.6 mm], [5.6 mm, -16.2 mm], [-4.2 mm, -11.3 mm], [-13.9 mm, -4.4 mm], [-21.5 mm, 5.3 mm]])
+    outline = round(raw, 1.5 mm)
+  }
+  plate = extrude(plate_plan, plate_t)
+
+  // Bolt tab, traced from the upper metal piece, wavy side included
+  sketch tab_plan on tab_face {
+    raw = polygon([[-10.8 mm, 10.9 mm], [-3.9 mm, 16.0 mm], [4.9 mm, 19.7 mm], [11.8 mm, 22.6 mm], [16.3 mm, 21.6 mm], [16.9 mm, 9.1 mm], [16.0 mm, -1.3 mm], [12.7 mm, -20.9 mm], [9.8 mm, -31.4 mm], [7.6 mm, -34.6 mm], [3.8 mm, -37.0 mm], [-0.9 mm, -33.3 mm], [-5.4 mm, -26.6 mm], [-5.4 mm, -20.8 mm], [-8.1 mm, -13.3 mm], [-12.6 mm, -6.8 mm], [-13.9 mm, 1.1 mm]])
+    outline = round(raw, 2 mm)
+  }
+  tab = extrude(tab_plan, tab_depth, down: true)
+  tab_rim = chamfer(edges(tab.start, tab.sides), 0.6 mm)
+  // why: the plate sits flat on the handle's ledge, so the tab may not reach below it there
+  ledge_room = cut(plate_plan, depth: 30 mm)
+
+  // Web that joins the two, where the metal version is bent and screwed together
+  // why: it runs down past the left screw because a web that stopped at the bend tore there in the pull test
+  sketch web_plan on xy {
+    raw = polygon([[-26.4 mm, 13 mm], [-21.2 mm, 5.6 mm], [-15.4 mm, 5.6 mm], [-14.6 mm, 14.4 mm], [-8.9 mm, 16.4 mm], [-6.7 mm, 17.6 mm], [-4.5 mm, 30 mm], [-25 mm, 30 mm]])
+    outline = round(raw, 1.5 mm)
+  }
+  web = extrude(web_plan, web_h)
+  // why: nothing may stand above the tab's face, because that face meets the door
+  web_trim = cut(above: tab_face)
+
+  // Bolt hole in the tab, with room behind it for a nut and washer
+  sketch tab_hole_plan on tab_face { hole = circle(d: tab_hole) }
+  tab_bolt = cut(tab_hole_plan, depth: 60 mm)
+  frame lip_back = place(origin: [0 - tab_x - nx * tab_lip, tab_y - ny * tab_lip, hole_z - nz * tab_lip], z: [nx, ny, nz], x: [ux, 0 - nx * ny / ux, 0 - nx * nz / ux])
+  sketch pocket_plan on lip_back { pocket = circle(d: nut_pocket) }
+  nut_room = cut(pocket_plan, depth: 60 mm)
+
+  // Plate bolt hole and the two screws into the handle
+  sketch plate_hole_plan on xy { hole = circle(d: plate_hole) }
+  plate_bolt = cut(plate_hole_plan)
+  let screws = [[-8.8 mm, 10.2 mm], [5.7 mm, 7.6 mm]]
+  // Pocket for each head then a cone for the head
+  head_pockets = hole(plate.top, at: screws, d: head_d, depth: plate_t - metal_t - 0.2 mm)
+  screw_holes = hole(head_pockets[0].floor, at: screws, d: screw_d, countersink_d: head_d - 0.2 mm)
+
+  frame print_bed = place(tab.start, at: [0, 0])
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame plate_center = place(origin: [0, 0, plate_t], z: [0, 0, 1])
+}

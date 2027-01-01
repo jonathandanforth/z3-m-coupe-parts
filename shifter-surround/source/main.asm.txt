@@ -1,0 +1,22 @@
+partdown 3
+assembly "M Coupe window switch trim and brace" {
+  use trim = part("trim.part")
+  use ring = part("ring.part")
+  use gasket = part("gasket.part")
+  use boot = part("boot.part")
+  use switch_right = assembly("switch_set.asm")
+  use switch_left = assembly("switch_set.asm")
+  use buttons = part("buttons.part")
+  use knob = part("knob.part")
+  use brace_right = part("brace.part")
+  use brace_left = part("brace.part", mirror: yz)
+  joint ring_at = fixed(trim.seat, ring.seat, same_way: true)
+  joint gasket_at = fixed(trim.seat, gasket.seat, same_way: true)
+  joint boot_at = fixed(trim.seat, boot.seat, same_way: true)
+  joint buttons_at = fixed(trim.panel_face, buttons.seat, same_way: true)
+  joint knob_at = fixed(trim.seat, knob.seat, same_way: true)
+  joint right_at = fixed(trim.right_switch, switch_right.body.seat, same_way: true)
+  joint left_at = fixed(trim.left_switch, switch_left.body.seat, same_way: true)
+  joint brace_right_at = fixed(trim.right_switch, brace_right.seat, same_way: true)
+  joint brace_left_at = fixed(trim.left_switch, brace_left.seat, same_way: true)
+}

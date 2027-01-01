@@ -1,0 +1,46 @@
+{
+ "title": "Hard pull, both bolts",
+ "format": "5.160",
+ "target": 2,
+ "body": "as_photographed",
+ "inputs": ["300 N"],
+ "partMaterial": "ASA",
+ "madeFor": {
+  "loads": "source=dq3u8mc2166136261;axis=z;parts=e4c2i,1,0;300 N @  @ 300=300;#=qmbmfo",
+  "strength": "formed=",
+  "answer": "source=dq3u8mc2166136261;axis=z;solid=139266799;strength=120957087;up=[0,0,1];asked=2391392945;seconds=28"
+ },
+ "partBox": [
+  [-38.35,-15.86,-36.73],
+  [18.74,69.75,19.4]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,0],
+ "loadDuration": 0,
+ "temperature": "60 °C",
+ "clamps": [
+  {
+   "name": "Tab bolt",
+   "faces": [
+    "nut_room flat [-0.26,-0.57,-0.78] from [-27.07,44.05,-11.02] to [-13.55,55.52,-2.22] 0t7z-lpm3-58-@8agw"
+   ]
+  },
+  {
+   "name": "Plate bolt",
+   "faces": [
+    "plate_bolt hole [0,0,-1] from [-4.5,-4.5,0] to [4.5,4.5,9] 0t7z-lpm3-314-@ahto"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Handle screws",
+   "faces": [
+    "screw_holes concave [0,0,1] from [-13,6,2.25] to [-4.6,14.4,4.2] 0t7z-o4ff-79-wry2-@lp3u",
+    "screw_holes concave [0,0,1] from [1.5,3.4,2.25] to [9.9,11.8,4.2] 0t7z-s0yb-79-1bkz-@ng8j"
+   ],
+   "force": [0,0,"-300 N"],
+   "supports": false
+  }
+ ]
+}

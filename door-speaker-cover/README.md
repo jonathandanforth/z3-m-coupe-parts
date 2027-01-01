@@ -2,7 +2,7 @@
 
 Speaker grille in the door.
 
-**Status:** not started. No model. Outline estimated from a photo, not measured by hand.
+**Status:** draft 2, resized after the scale of the photos was corrected. Sizes are estimates from photos, about 4 percent either way, and depths and hidden sides are guesses. Not measured with calipers, not printed. There is no print file for this size yet.
 
 ## BMW part numbers
 
@@ -18,8 +18,8 @@ Speaker grille in the door.
 
 | Size | Value | From |
 |---|---|---|
-| Overall length | about 210 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
-| Greatest width | about 85 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
+| Overall length | about 191 mm | estimated from a photo, scaled from the floor tiles, about 4 percent either way |
+| Greatest width | about 75 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
 
 Still to measure:
 
@@ -47,11 +47,21 @@ Order from: worked out from the parts diagram, not from a BMW procedure. Confirm
 
 The door speakers in the [reference car](../catalog/reference-car.md) are not original, and the door tweeters are gone. Check the clearance over the new speaker before modeling.
 
+## Draft 2
+
+Traced from photos of loose parts. Depths, back sides and hidden clips are guesses. The files in `cad/` are in the [car's shared axes](../m-coupe-master/#axes-shared-by-every-part).
+
+The files are for the left side. The right side is a mirror image.
+
+Check first: skirt depth, clip positions and size, clearance over the speakers fitted.
+
+Its length was set from the door trim it sits on, which was itself sized from the measured [door covering](../door-covering/).
+
 ## Models
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy, draft 2 | [scripts](../trim-parts/source/), shared with the other trim parts | [STEP and STL](cad/) | not here yet |
 | Alternative | none yet | | |
 
 A [speaker adapter](../speaker-adapter/) sits behind this cover when a non-BMW speaker is fitted.

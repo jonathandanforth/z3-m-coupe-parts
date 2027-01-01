@@ -1,0 +1,50 @@
+Part,Size,Where from,Was,Now,How sure
+Roller case,"end of the top skin, plan view",photo,square at X 535,"slanted: X 542 at the front (Y 2162), 554 at Y 2228, 570 at Y 2257, 594.5 at the rear tip (Y 2276)","1 cm sideways, 3 mm in shape"
+Roller case,top front edge at Z 861,"photo, checked against the black car",Y 2168,"Y 2166 measured, 2168 kept",2 mm
+Roller case,rear edge at Z 824,"photo, checked against the black car",Y 2279,"Y 2275 to 2278 measured, 2279 kept",3 mm
+Roller case,front lip with the net slot,photo and BMW R51 1197,missing,"two walls 7 mm apart at Y 2145 to 2155, ends at X 595",1 cm sideways
+Roller case,net slot,photo,cut into the top skin,13 mm gap in front of the top skin; the skin is closed,sure
+Roller case,lower lip ends,photo,X 527,X 580,1 cm
+End bracket,shape,"photo, BMW R51 1197",flat plate,"slanted end wall, upright front wall, two clip posts, sloping rib, two feet",visible faces 3 mm; hidden faces estimated
+Studs and nuts,front,BMW R51 1197 and a bright spot in the photo,"X 574, Y 2190","X 606, Y 2194",1 cm
+Studs and nuts,rear,"photo, nut visible","X 574, Y 2248","X 600, Y 2262",5 mm
+Spring clips,front and rear,"photo, BMW R51 1196","X 574, Y 2209 and 2229","X 578, Y 2190 and X 598, Y 2230; 13 wide, 17 high",5 mm
+Skin screws,head,photo,missing,"X 541.5, Y 2219, about 6 mm across",3 mm
+End cover,outer edge at the side trim,edge of the pocket in the photo,X 585 to 620,"X 628 to 631, tip at X 622, Y 2271; the side slopes out from the roof",1 cm
+Side trim pocket,edge,photo,"X about 640 to 650, not the same shape","X 632 at Y 2157 to 2232, 626 at Y 2255, tip 619 at Y 2262, 600 at Y 2273, 580 at Y 2281","1 cm, for the interior"
+Net top bar,center,rests in the net slot,"Y 2184, Z 863","Y 2158, Z 858","5 mm, for the trim set"
+Cross bar,end,photo; groove in the scanned holder,X 498,"photo reads 468 to 476; the holder groove needs 470 to 492, so about 485","1 cm, for the trim set"
+Cross bar,flat end tab,photo,"12 mm deep, plain","about 17 mm deep, 22 long, rear edge folded over","3 mm, for the trim set"
+"Draft 5.1, silver car",,,,,
+Roller case,height of the top skin,"silver car and black car, both cameras",Z 861 at the front,Z 855 at the front; nearly flat top,3 mm
+Roller case,back face,silver car,rounded into the top,"steep face 19 mm high, crease at Y 2272, Z 840",3 mm
+"Roller case, brackets, clips, nuts",sideways place,silver car; black car agrees,X as in draft 5,"7 mm further in on each side (studs X 599 and 593, case tip X 586)",4 mm
+Roller case,cut end below the crease,"photo with the end cover off, matched again",slanted in one line,"X 560 at the crease, 586 at the lower tip",3 mm
+End cover,outer tip,"silver car, black car","blunt, 12 mm high","pointed, X 631, Y 2256; roof falls in a straight line from X 581 to the tip",4 mm
+End cover,top,"silver car, black car",Z 867,Z 861,3 mm
+Pull edge,rear corner,silver car,X 461,"X 443, Y 2297; then X 419 at Y 2352, 395 at Y 2391, 342 at Y 2421, 250 at Y 2456, center Y 2477","6 mm, for the trim set"
+Cargo cover holder,screw,"silver car, both sides","X 494, Y 2872, Z 890 in the car model","on the line through X 490, Y 2850, Z 833 and X 473, Y 2872, Z 847",8 mm across the line; for the car model
+Side trim,lower inner edge,"silver car, right side",X 517 at Z 755,"at Z 755: X 534 at Y 2386, 552 at Y 2531, 565 at Y 2647","8 mm, for the car model and interior"
+Loading sill,long slots,silver car,"5 a side, 24 mm apart","6 a side, 20 mm apart, X about 150 to 250","5 mm, for the car model"
+Loading sill,square caps,silver car,X 137 and X 353,X 126 at the middle; outer ones about 40 mm higher on the photo than modeled; two more squares at X 20 beside the latch,"1 cm, for the car model"
+Right service flap,outline,silver car,small flap,"covers the whole rear side carpet, pointed at the top near Y 2720, Z 783; two round knobs near Y 2738, Z 686 and Z 537; label between them","2 cm, for the car model"
+"Draft 5.2, the owner's broken right end cover",,,,,
+End cover,wall,caliper on the real part,3 estimated,2.54,measured
+End cover,"long rib, thickness",caliper,missing,1.41,measured
+End cover,"clip pocket, gap between its ribs",caliper,estimated,8.90,measured
+End cover,rib beside the glue,caliper,,2.08; modeled at 2.0,the reading may include some glue
+End cover,reading of 4.02,caliper,,not used,the jaw sits on a lump of clear glue
+End cover,"overall, in its own axes",five pieces put back together,103 x 144 x 48,about 98 x 165 x 85,"1 to 2 mm; breaks close to 0.5 to 1 mm, up to 1.9 where glue sits"
+End cover,front wall,pieces,ended at Z 821,"drops to Z 799 on the outer side, front at Y 2115","2 mm in shape, 5 mm in place"
+End cover,tab,pieces,on the inner edge,on the outer edge; its tongue is broken off,tongue estimated
+End cover,clip pockets,pieces,"6 to 12 mm off, square to the car",turned 6 and 16 degrees,1 to 2 mm
+End cover,rib heights and webs,pieces,,6 to 13 mm,estimated from the scan
+End cover,tilt in the car,"silver and black car, contact with the case",,about 17 degrees,"rear edge within 1 mm sideways, 1 to 6 mm in height; tip 5 to 6 mm in the black car; outer front bulges about 7 mm past the edge seen there"
+Roller case,front,has to clear the real end cover; the photo with the cover off fits either way,Y 2145,Y 2159,5 mm
+Spring clips,width,pocket gap 8.90,13,"fits the pocket, 12 long",1 mm
+Case/End cover,left end cover,mirror image of the right,,,not seen itself
+"Draft 5.3, net slot restored",,,,,
+Roller case,"net slot, front lip to top panel",photo with the end cover off,6 (error in 5.2),"12.8; lip front Y 2155, lip rear wall ends Y 2163, panel starts Y 2176",photo reads 13; 1 mm
+End cover,place,both car photos fit within a few tenths of a mm anywhere from 0 to 6 mm further forward; the slot decides,5.2,"4 mm further forward, 1 mm outward, 1 mm up: Y 2111 to 2292, X 531 to 629, Z 800 to 870",fore-aft 4 mm
+Spring clips,center,pockets of the real cover,Y 2193 and 2237,Y 2189 and 2233 (the photo read 2190 and 2230),3 mm
+Net top bar,center,rests in the slot,"Y 2158, Z 858",about Y 2169; height where it rests,for the trim set

@@ -1,0 +1,1 @@
+cd project/dash; (cat w6.list; echo dash_airbag_lid_frame; echo dash_screw_cap; echo dash_switch_pocket_1; echo dash_passenger_cover; echo dash_gauge_backing) | xargs -P4 -n1 v/bin/python wcad.py > w6.log 2>&1; echo done >> w6.log

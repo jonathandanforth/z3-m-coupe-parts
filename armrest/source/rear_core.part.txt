@@ -1,0 +1,28 @@
+partdown 2
+part "Rear pad core" {
+  material "ASA" (density: 0.00107 g/mm3)
+  color "#b9a27c"
+  made by print(walls: 4, infill: 25)
+  or made by print(process: "SLS"), material "PA12"
+  use s = part("sizes.part")
+  let x0 = s.pad_start
+  let x1 = s.rear_end - 1.4
+  let mid = (x0 + x1) / 2
+  let len = x1 - x0
+  let seam = s.rear_seam
+  let top_z = s.rear_top
+  let inset = s.leather + s.foam_side
+  let core_top = top_z - s.leather - s.foam
+
+  // The board that the foam is glued to and the leather is pulled around
+  sketch board_plan on xy(seam) { outline = rect(len - 2 * inset, s.pad_w - 2 * inset, center: [mid, 0], corner: s.edge_r - 2) }
+  board = extrude(board_plan, core_top - seam)
+  soft_edge = fillet(edges(board.top, board.sides), 3.5)
+  frame print_bed = place(board.top, at: [0, 0])
+  // A step all round the underside hides the leather's glued edge, so the pad still sits flat
+  sketch step_plan on xy(seam + s.leather + 0.1) { outline = rect(len, s.pad_w, center: [mid, 0]) - rect(len - 2 * inset - 26, s.pad_w - 2 * inset - 26, center: [mid, 0], corner: 5) - repeat(circle(d: 12), at: [[144, 26], [144, -26], [202, 30], [202, -30], [276, 26], [276, -26]]) }
+  leather_step = cut(step_plan, depth: s.leather + 0.1)
+  // Brass M4 inserts, melted in from below
+  inserts = hole(board.bottom, at: [[144, -26], [144, 26], [202, -30], [202, 30], [276, -26], [276, 26]], d: 5.6, depth: 5.2)
+  frame zero = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,1 @@
+timeout 60 v/bin/python -u lidA.py | tail -2; timeout 60 v/bin/python -u lidB.py 2>&1 | tail -2;timeout 60 v/bin/python -u run62.py |tail -8 && (timeout 50 ./r.sh top.py 2>/dev/null & timeout 50 ./r.sh shot.py & wait)

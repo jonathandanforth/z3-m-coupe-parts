@@ -1,0 +1,1 @@
+L=($(tr ',' ' ' < $1)); K=$2; for ((i=0;i<K;i++)); do S=""; for ((j=i;j<${#L[@]};j+=K)); do S="$S ${L[$j]}"; done; (python3 work/ovl45.py $S > work/ova_$i.txt 2>&1; echo done > work/ova_$i.done) & done; wait

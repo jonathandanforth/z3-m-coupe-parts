@@ -1,0 +1,12 @@
+partdown 2
+part "Hinge pin" {
+  use s = part("sizes.part")
+  material "304 stainless"
+  color "#b9bdc2"
+  bought
+  designation "Steel rod 4 x 80"
+  sketch rod_plan on xz(-40) { outline = circle(d: s.pin_d, center: [s.hinge_x, s.hinge_z]) }
+  rod = extrude(rod_plan, 80)
+  ends = chamfer(edges(rod.start + rod.end), 0.4)
+  frame zero = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

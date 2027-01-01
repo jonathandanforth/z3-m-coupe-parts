@@ -1,0 +1,3 @@
+cd work/w; export OMP_NUM_THREADS=1; P=/opt/cad/bin/python
+$P tail_lens.py taillight_lens_red > t1.log 2>&1 & $P tail_lens.py taillight_lens_clear_turn taillight_lens_clear_reverse > t2.log 2>&1 & $P tail_house.py taillight_housing taillight_gasket taillight_gasket_strip > t3.log 2>&1 & $P tail_house.py $(for n in reverse fog brake turn tail_inner tail_outer; do echo taillight_socket_$n taillight_contact_$n taillight_bulb_${n}_base taillight_bulb_${n}_glass taillight_bulb_${n}_filament; done) taillight_studs taillight_nuts taillight_spacers > t4.log 2>&1 & wait
+grep -hE "Error|false" t[1-4].log | cut -c1-200; tail -n3 t[1-3].log | cut -c1-300

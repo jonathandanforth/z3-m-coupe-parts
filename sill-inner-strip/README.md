@@ -2,7 +2,7 @@
 
 Long strip along the inside of the door sill.
 
-**Status:** not started. No model, not measured.
+**Status:** draft 2, resized after the scale of the photos was corrected. Sizes are estimates from photos, about 4 percent either way, and depths and hidden sides are guesses. Not measured with calipers, not printed. There is no print file for this size yet.
 
 ## BMW part numbers
 
@@ -43,9 +43,17 @@ Order from: BMW repair instruction 51 47 000 ([M Coupe repair instructions](http
 - **Material:** ASA. PETG for test fits only, no PLA.
 - **Printer:** 256 mm bed. Split the part if it is longer.
 
+## Draft 2
+
+Traced from photos of loose parts. Depths, back sides and hidden clips are guesses. The files in `cad/` are in the [car's shared axes](../m-coupe-master/#axes-shared-by-every-part).
+
+Check first: which strip it is, length (model 633 mm), the section at the end, clip spacing.
+
+Needs supports. Each strip is longer than the bed, so it will need to be printed in pieces.
+
 ## Models
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy, draft 2 | [scripts](../trim-parts/source/), shared with the other trim parts | [STEP and STL](cad/) | not here yet |
 | Alternative | none yet | | |

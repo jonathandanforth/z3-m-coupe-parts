@@ -1,0 +1,88 @@
+{
+ "title": "Push up off the front",
+ "format": "3.147",
+ "target": 2,
+ "maxDeflection_mm": 4,
+ "body": "base",
+ "inputs": [
+  "base.heel_r"
+ ],
+ "partMaterial": "ASA",
+ "madeFor": {
+  "loads": "source=d1gdkqrb2166136261;axis=z;parts=0wlaq,2,2 155qd,1,1 29h2s,1,0 ddj9l,1,1 e6d62,1,0 o9pwt,1,1 pqfm7,1,0 s5w9n,1,0 talwn,1,0 v84o5,1,1 xbbxr,1,0 z8yys,1,0;0wlaq:contact=-113.9,112.5,-89.9,85.2,-88.1,87 -42.2,41.9,23.7,23.7,39.6,39.6 -7,26,4.4,4.4,18.9,18.9;155qd:contact=-113.9,112.5,-102.7,99.8 -42.2,41.9,31.3,37.7 -7,26,6.3,12.7;ddj9l:contact=-113.9,112.5,-113.9,112.5 -42.2,41.9,-42.2,41.9 -7,26,-7,16.4;o9pwt:contact=-113.9,112.5,-112.5,111.1 -42.2,41.9,-40.8,40.8 -7,26,26,26;v84o5:contact=-113.9,112.5,-109.3,107.9 -42.2,41.9,-37.6,37.6 -7,26,26,26;ddj9l:material=ABS;base.heel_r=8.5;#=19e3cqs",
+  "touches": "0=1;0:ddj9l=1;1=1;1:ddj9l=1;2=1;2:ddj9l=1;3=1;3:v84o5=1;3:o9pwt=1;4=1;4:v84o5=1;4:o9pwt=1;5=1;5:v84o5=1;5:o9pwt=1;6=1;6:v84o5=1;6:o9pwt=1",
+  "strength": "formed=",
+  "answer": "source=d1gdkqrb2166136261;axis=z;solid=1310189741;strength=2753702512;up=[0,0,1];asked=3727381598;seconds=46",
+  "edges": "lw7iiq=y 37.7~39 37.7~41.3 near min:37.7 max:41.3;nd3k7w=x -22~-22 -112.76~111.36 near max0:-33.3 min1:29.3,y 14~14 -41.06~41.06 near min0:13.8 max0:18.2,z 26~26 26~26 near min:26 min:26|pad_holes hole [0,0,-1] from [-37.7,13.8,22] to [-33.3,18.2,26] 0t7z-swpq-285-5hvv-0rep-@his4|pad_holes hole [0,0,-1] from [29.3,13.8,22] to [33.7,18.2,26] 0t7z-ukzo-285-wegl-4jyq-@j2ny;14ginab=x -22~-22 -112.76~111.36 near max0:-33.3 min1:29.3,y -14~-14 -41.06~41.06 middle max0:-19.8 min2:13.8,z 26~26 26~26 near min:26 min:26|pad_holes hole [0,0,-1] from [-37.7,-24.2,22] to [-33.3,-19.8,26] 0t7z-d0tg-285-kbpp-qp1e-@abuj|pad_holes hole [0,0,-1] from [29.3,-24.2,22] to [33.7,-19.8,26] 0t7z-6bge-285-l19v-7uif-@yxpx|pad_holes hole [0,0,-1] from [-37.7,13.8,22] to [-33.3,18.2,26] 0t7z-swpq-285-5hvv-0rep-@his4;15avhxy=x 18~18 -112.76~111.36 near min0:29.3 max1:-33.3,y 14~14 -41.06~41.06 near min0:13.8 max0:18.2,z 26~26 26~26 near min:26 min:26|pad_holes hole [0,0,-1] from [29.3,13.8,22] to [33.7,18.2,26] 0t7z-ukzo-285-wegl-4jyq-@j2ny|pad_holes hole [0,0,-1] from [-37.7,13.8,22] to [-33.3,18.2,26] 0t7z-swpq-285-5hvv-0rep-@his4;1vnpee1=x 18~18 -112.76~111.36 near min0:29.3 max1:-33.3,y -14~-14 -41.06~41.06 middle max0:-19.8 min2:13.8,z 26~26 26~26 near min:26 min:26|pad_holes hole [0,0,-1] from [29.3,-24.2,22] to [33.7,-19.8,26] 0t7z-6bge-285-l19v-7uif-@yxpx|pad_holes hole [0,0,-1] from [-37.7,-24.2,22] to [-33.3,-19.8,26] 0t7z-d0tg-285-kbpp-qp1e-@abuj|pad_holes hole [0,0,-1] from [29.3,13.8,22] to [33.7,18.2,26] 0t7z-ukzo-285-wegl-4jyq-@j2ny"
+ },
+ "partBox": [
+  [-113.9,-42.2,-7],
+  [112.5,41.94,26]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "seconds": 0,
+ "clamps": [
+  {
+   "name": "Rim, driver side front",
+   "faces": [
+    "feet flat [0,0,-1] from [-113.9,-42.2,0] to [-14,24.1,0] 0t7z-m3x4-6-36ql-@rkz7"
+   ],
+   "rests": true
+  },
+  {
+   "name": "Rim, driver side rear",
+   "faces": [
+    "feet flat [0,0,-1] from [9.2,-42.2,0] to [112.5,24.1,0] 0t7z-s0yb-6-j1ny-@rkz7"
+   ],
+   "rests": true
+  },
+  {
+   "name": "Heel",
+   "faces": [
+    "heel convex [1,0,0] from [-85,37.7,1.63] to [82,41.3,4.4] 0t7z-lpm3-127-@6itv"
+   ],
+   "between": {
+    "y": [37.7,39]
+   }
+  }
+ ],
+ "forces": [
+  {
+   "name": "Palm 1",
+   "faces": [
+    "body flat [0,0,1] from [-112.76,-41.06,26] to [111.36,41.06,26] 0t7z-lpm3-99-@c1ly"
+   ],
+   "spot": [-22,14,26],
+   "newtons": [0,0,-147.09975],
+   "supports": false
+  },
+  {
+   "name": "Palm 2",
+   "faces": [
+    "body flat [0,0,1] from [-112.76,-41.06,26] to [111.36,41.06,26] 0t7z-lpm3-99-@c1ly"
+   ],
+   "spot": [-22,-14,26],
+   "newtons": [0,0,-147.09975],
+   "supports": false
+  },
+  {
+   "name": "Palm 3",
+   "faces": [
+    "body flat [0,0,1] from [-112.76,-41.06,26] to [111.36,41.06,26] 0t7z-lpm3-99-@c1ly"
+   ],
+   "spot": [18,14,26],
+   "newtons": [0,0,-147.09975],
+   "supports": false
+  },
+  {
+   "name": "Palm 4",
+   "faces": [
+    "body flat [0,0,1] from [-112.76,-41.06,26] to [111.36,41.06,26] 0t7z-lpm3-99-@c1ly"
+   ],
+   "spot": [18,-14,26],
+   "newtons": [0,0,-147.09975],
+   "supports": false
+  }
+ ]
+}

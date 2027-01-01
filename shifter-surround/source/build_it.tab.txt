@@ -1,0 +1,141 @@
+{
+ "title": "Build it",
+ "about": "Print the braces and glue them in from the shifter opening",
+ "show": "build",
+ "format": "4.160",
+ "buy": [
+  {
+   "name": "{material} filament, black",
+   "parts": [
+    "brace.part"
+   ],
+   "note": "For: {parts}",
+   "inputs": [
+    "material = ASA or ABS"
+   ]
+  },
+  {
+   "name": "Two-part plastic bonding adhesive, thick gel type",
+   "note": "Pick one rated for ABS and polycarbonate blends that doesn't run, with at least 10 minutes of working time."
+  },
+  {
+   "name": "Thin foam tape, 1 mm",
+   "note": "Takes up any wobble around a switch."
+  },
+  {
+   "name": "Isopropyl alcohol and 120 grit sandpaper"
+  },
+  {
+   "name": "Masking tape"
+  },
+  {
+   "name": "Cable ties, 2.5 mm wide, about 150 mm long, pack",
+   "note": "Two hold each brace up while the glue cures, and a second tie's head locks each one."
+  },
+  {
+   "name": "Two flat wooden sticks, about 60 mm long"
+  }
+ ],
+ "tools": [
+  "Calipers",
+  "Plastic trim tool",
+  "Flashlight and small mirror",
+  "Side cutters",
+  "Rag"
+ ],
+ "before": [
+  {
+   "title": "Check the fit before you print",
+   "note": "Switch the ignition off. Take off the shift knob, the boot with its ring, and the insulation. The trim stays in.\nReach up to each window switch from the shifter opening and feel whether anything but loose wires stands in the way. The brace needs about 48 mm below the trim's top face on its way in, and 36 mm once it sits. The scan and the ruler photo show about 65 mm on the passenger side. No photo shows the full height on the driver's side.\nThe gray plastic beside the driver's switch looks like the console's side wall. From the photos it stands about 7 mm or more outside the brace.\nThe factory sleeve is taken as 13.1 mm deep, worked out from photos to about half a millimeter. The brace works from 12.6 to 13.6 mm, and the dry fit shows whether yours is in that range."
+  }
+ ],
+ "steps": [
+  {
+   "title": "Open the console and take the switches out",
+   "note": "The trim and its buttons stay in the car.\nStuff a rag into the hole around the shifter, so nothing drops in.\nFrom the shifter opening, push each window switch up and out. Unplug it and let the plug hang below the trim.",
+   "moves": [
+    {
+     "on": "trim",
+     "up": "+z"
+    },
+    {
+     "add": "buttons",
+     "on": "trim",
+     "from": [
+      0,
+      0.53,
+      -0.848
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dry fit each brace",
+   "note": "Lower a brace through the shifter opening with its tall wall toward the shifter and its slotted wall toward the rear of the car. Its door side and dash side are open.\nSlide it under the switch hole, bring the plug up through the brace's floor, and lift the brace over the sleeve until it stops.\nHold it there and press a switch in until its clips click. It should sit level with the trim. Push it out again from below.\nIf the switch stops before it clicks, the brace sits too high. Glue it about half a millimeter lower. If you can still push the switch down more than 1 mm, stick a strip of thin foam tape on the brace's floor.",
+   "moves": [
+    {
+     "add": "brace_right",
+     "on": "trim",
+     "from": "-z"
+    },
+    {
+     "add": "brace_left",
+     "on": "trim",
+     "from": "-z"
+    }
+   ]
+  },
+  {
+   "title": "Glue the braces and tie them up",
+   "note": "Take the braces out. Sand the outside of each sleeve and the inside of each brace, then wipe both with alcohol.\nPush a cable tie up through each slit in the brace's floor, so its head stays underneath.\nPut masking tape on the trim around the hole. Spread glue inside the brace's two walls and on its rim, and lift it into place.\nLay a stick across the hole. Pull each tie up past the stick, slide the head of a second tie down onto it, and snug it until the brace touches the sleeve.\nWipe glue out of the hole and the clip notch. Leave it for the full cure time on the label, then cut the ties and pull them out."
+  },
+  {
+   "title": "Plug in and seat the switches",
+   "note": "Pull each plug up through the brace and push it onto the switch. Press the switch in until both clips click.\nWith the braces glued on, a switch only comes out upward. Push it up from below, through the opening in the brace's floor. Don't press it down to remove it.",
+   "moves": [
+    {
+     "add": "switch_right",
+     "on": "trim",
+     "from": "+z",
+     "by": "snap"
+    },
+    {
+     "add": "switch_left",
+     "on": "trim",
+     "from": "+z",
+     "by": "snap"
+    }
+   ]
+  },
+  {
+   "title": "Refit the insulation, boot, ring and knob",
+   "note": "Check that both windows work first. Then put the insulation back, fit the boot with its ring, and push the knob on last.",
+   "moves": [
+    {
+     "add": "gasket",
+     "on": "trim",
+     "from": "+z"
+    },
+    {
+     "add": "boot",
+     "on": "trim",
+     "from": "+z"
+    },
+    {
+     "add": "ring",
+     "on": "gasket",
+     "from": "+z"
+    },
+    {
+     "add": "knob",
+     "on": "trim",
+     "from": "+z"
+    }
+   ]
+  }
+ ],
+ "flexible": [
+  "switch_right.clips",
+  "switch_left.clips"
+ ]
+}

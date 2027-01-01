@@ -1,0 +1,53 @@
+point,kind,x_mm,y_mm,z_mm,photos,confidence
+"Shelf front hook 1, center of top",mounting point,483,2095,633,7,good
+"Shelf front hook 2, center of top",mounting point,426,2095,630,7,good
+"Shelf front hook 3, center of top",mounting point,355,2097,632,7,good
+"Shelf front hook 4, center of top",mounting point,303,2098,631,6,good
+"Shelf front hook 5, center of top",mounting point,-302,2099,631,7,good
+"Shelf front hook 6, center of top",mounting point,-355,2098,631,7,good
+"Shelf front hook 7, center of top",mounting point,-427,2095,629,5,good
+"Shelf front hook 8, center of top",mounting point,-482,2094,633,5,good
+"Shelf front tab, left end",mounting point,66,2099,616,5,good
+"Shelf front tab, right end",mounting point,-65,2103,618,5,good
+"Shelf trim bracket 1, hole",mounting point,297,2381,623,7,good
+"Shelf trim bracket 1, left mounting stud, tip",mounting point,306,2335,605,3,good
+"Shelf trim bracket 1, right mounting stud, tip",mounting point,281,2340,608,4,good
+"Shelf trim bracket 2, hole",mounting point,157,2383,623,7,good
+"Shelf trim bracket 2, left mounting stud, tip",mounting point,167,2334,601,3,good
+"Shelf trim bracket 2, right mounting stud, tip",mounting point,143,2339,607,4,good
+"Shelf trim bracket 3, hole (white plug in it)",mounting point,82,2384,625,7,good
+"Shelf trim bracket 3, left mounting stud, tip",mounting point,93,2338,607,3,good
+"Shelf trim bracket 3, right mounting stud, tip",mounting point,72,2341,610,3,good
+"Shelf trim bracket 4, hole",mounting point,-104,2382,625,7,good
+"Shelf trim bracket 4, left mounting stud, tip",mounting point,-91,2341,609,3,good
+"Shelf trim bracket 4, right mounting stud, tip",mounting point,-115,2340,609,3,good
+"Shelf trim bracket 5, hole",mounting point,-300,2368,622,2,low
+"Stud near front edge, left, tip",mounting point,424,2137,638,4,good
+"Stud near front edge, middle-left, tip",mounting point,243,2130,636,6,good
+"Stud on rear block, left, tip",mounting point,354,2339,637,7,good
+"Stud on rear block, middle, tip",mounting point,36,2346,644,6,good
+"Stud on shelf, middle-right, tip",mounting point,-76,2236,642,7,good
+"Tie-down loop, left, center",mounting point,433,2632,520,3,good
+"Tie-down loop, right, center",mounting point,-454,2621,507,5,good
+"Upper side trim stud, front, left, tip",mounting point,607,2203,810,2,low
+"Upper side trim stud, front, right, tip",mounting point,-619,2176,813,2,low
+"Upper side trim stud, rear, left, tip",mounting point,606,2257,810,2,low
+"Upper side trim stud, rear, right, tip",mounting point,-614,2239,812,2,low
+"Floor under shelf, left",floor or wall,333,2374,453,4,medium
+"Floor under shelf, right",floor or wall,-317,2369,473,11,medium
+"Floor, front left corner",floor or wall,398,2405,450,6,medium
+"Floor, front right corner",floor or wall,-375,2392,445,6,medium
+"Floor, left corner by the rear plug",floor or wall,602,2881,463,6,medium
+"Floor, left edge 2",floor or wall,449,2653,474,4,medium
+"Floor, left edge 3",floor or wall,523,2791,458,7,medium
+"Floor, left edge at the 88 cm line",floor or wall,436,2613,435,7,medium
+"Floor, rear left",floor or wall,434,2945,443,4,medium
+"Floor, rear right",floor or wall,-465,2926,462,5,medium
+"Floor, right edge 2",floor or wall,-422,2416,420,5,medium
+"Floor, right edge 4",floor or wall,-455,2694,502,3,medium
+"Floor, right edge 5",floor or wall,-463,2722,462,3,medium
+"Floor, right edge at the 88 cm line",floor or wall,-443,2593,426,5,medium
+"Left side wall by the shelf, end of the shoulder",floor or wall,519,2391,720,1,low
+"Left side wall by the shelf, start of the shoulder",floor or wall,440,2400,711,3,medium
+"Left side wall, end of the shoulder",floor or wall,523,2639,749,2,medium
+"Left side wall, start of the shoulder",floor or wall,457,2619,725,3,medium

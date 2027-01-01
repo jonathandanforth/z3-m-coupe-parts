@@ -1,0 +1,13 @@
+partdown 3
+part "Switch spring clips" {
+  use s = part("sizes.part")
+  material "Stainless steel"
+  color "#c4c7cb"
+  bought
+  designation "Part of the window switch: two spring clips"
+  // Drawn as they sit when they grip the trim's ledges from below.
+  let z = s.proud
+  sketch side on yz(-2.55 mm) { clips = polygon([[17.7 mm, z - 17.2 mm], [19.9 mm, z - 14.5 mm], [18.7 mm, z - 13.4 mm], [18.95 mm, z - 13.15 mm], [20.4 mm, z - 14.5 mm], [17.7 mm, z - 17.8 mm]]) + polygon([[-17.7 mm, z - 17.2 mm], [-19.9 mm, z - 14.5 mm], [-18.7 mm, z - 13.4 mm], [-18.95 mm, z - 13.15 mm], [-20.4 mm, z - 14.5 mm], [-17.7 mm, z - 17.8 mm]]) }
+  clips = extrude(side, 5.1 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

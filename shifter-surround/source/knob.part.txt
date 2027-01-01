@@ -1,0 +1,11 @@
+partdown 3
+part "Shift knob" {
+  material "Leather" (density: 900 kg/m3)
+  color "#2b2c2f"
+  bought
+  designation "Already in the car: shift knob"
+  // rough: for looks. Its height and place come from the scan.
+  sketch half on xz { knob = path([0, 29.2 mm], line([10 mm, 29.2 mm]), line([11.5 mm, 56 mm]), spline([[15 mm, 74 mm], [20.5 mm, 90 mm], [19 mm, 101 mm], [10 mm, 107 mm], [0, 107.8 mm]]), line([0, 29.2 mm])) }
+  knob = revolve(half, axis: y)
+  frame seat = place(origin: [-2 mm, -108 mm, 0], z: [0, 0, 1])
+}

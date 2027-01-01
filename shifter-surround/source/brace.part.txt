@@ -1,0 +1,70 @@
+partdown 3
+part "Switch brace" {
+  use s = part("sizes.part")
+  material "ASA"
+  color "#e08a2e"
+  made by print(walls: 5, infill: 50, layer: 0.2 mm)
+  or made by print(walls: 5, infill: 50), material "ABS"
+  // X points outward, to the side of the car, and Y toward the dash. Zero is the switch's center, at the trim's top face.
+  // Its front and outer walls are left out, so it clears the screw post in front and the gray plastic beside the switch.
+  param glue = 0.4 mm in 0.2..0.8 mm "Glue gap around the factory sleeve"
+  param wall = 4 mm in 3..5 mm "Rear wall"
+  param side = 5 mm in 3..7 mm "Inner wall"
+  param play = 0.6 mm in 0..1.5 mm "Gap between the switch's base and the floor"
+  param floor_t = 10 mm in 6..12 mm "Floor thickness"
+  param front = 24 mm in 18..27 mm "How far the inner wall runs toward the dash"
+  let top = -s.deck_t - 0.3 mm
+  let rim = -s.sleeve_z - 0.3 mm
+  let floor = s.proud - s.sw_floor - play
+  let bottom = floor - floor_t
+  let hx = s.open_w / 2 + 0.3 mm
+  let sx = s.open_w / 2 + s.sleeve_t + glue
+  let sy = s.open_l / 2 + s.sleeve_t + glue
+  let oy = sy + wall
+  let out = hx + 1.8 mm
+  let in_y = s.sw_len / 2 + 0.7 mm
+
+  // Upper part: an inner and a rear wall that glue to the outside of the factory sleeve.
+  sketch skirt_plan on xy(rim) {
+    block = polygon([[-sx - side, -oy], [hx - 0.6 mm, -oy], [hx - 0.6 mm, front], [-sx - side, front]], corner: [2 mm, 0.5 mm, 0, 1.5 mm])
+    sleeve = polygon([[-sx, -sy], [hx + 10 mm, -sy], [hx + 10 mm, front + 10 mm], [-sx, front + 10 mm]], corner: [3.6 mm, 0, 0, 0])
+    skirt = block - sleeve
+  }
+  skirt = extrude(skirt_plan, top - rim)
+
+  // Lower part: the same two walls, thicker, beside the switch. Their rim glues to the bottom of the sleeve.
+  sketch box_plan on xy(bottom) {
+    block = polygon([[-sx - side, -oy], [hx, -oy], [hx, front], [-sx - side, front]], corner: [2 mm, 1 mm, 0, 1.5 mm])
+    room = polygon([[-hx, -in_y], [hx + 5 mm, -in_y], [hx + 5 mm, front + 5 mm], [-hx, front + 5 mm]], corner: [0.8 mm, 0, 0, 0])
+    walls = block - room
+  }
+  box = extrude(box_plan, rim - bottom)
+  sketch notch_plan on xy(rim) { b = polygon([[-3.6 mm, 1 mm - in_y], [6.6 mm, 1 mm - in_y], [3.6 mm, -in_y - 3.2 mm], [-3.6 mm, -in_y - 3.2 mm]]) }
+  notch = cut(notch_plan, depth: 7 mm)
+
+  // Floor: a bar under each end of the switch's base. The plug passes between them.
+  sketch floor_plan on xy(bottom) {
+    rear = polygon([[-hx - 1 mm, -in_y - 1 mm], [hx - 0.6 mm, -in_y - 1 mm], [hx - 0.6 mm, -12 mm], [-5.5 mm, -12 mm], [-hx, -7 mm], [-hx - 1 mm, -7 mm]], corner: [0, 0.5 mm, 1 mm, 3 mm, 0, 0])
+    shelf = polygon([[-hx - 1 mm, 7 mm], [-hx, 7 mm], [-9 mm, 8.9 mm], [8.6 mm, 9.2 mm], [out, 9.2 mm], [out, 16.5 mm], [4 mm, 17.6 mm], [-4 mm, 20.5 mm], [-hx + 1 mm, front], [-hx - 1 mm, front]], corner: [0, 0, 1 mm, 0, 0, 2.5 mm, 3 mm, 3 mm, 0, 0])
+    // The outer bar joins the shelf to the rear, so the shelf is carried at both ends.
+    outer = polygon([[4 mm, -oy], [out - 1.5 mm, -oy], [out, 1.5 mm - oy], [out, 10 mm], [7.2 mm, 10 mm], [8.6 mm, 7.5 mm], [8.6 mm, -9.5 mm], [6 mm, -12.5 mm], [4 mm, -12.5 mm]], corner: [0, 0, 0, 0, 0, 1 mm, 2 mm, 0, 0])
+    floor = rear + shelf + outer
+  }
+  floor_bars = extrude(floor_plan, floor_t)
+
+  // Rounded groove at the foot of the inner wall, so the shelf's root has no sharp corner.
+  sketch root_plan on xz(6.5 mm) { groove = polygon([[-hx + 0.5 mm, floor], [-hx - 2.4 mm, floor], [-hx - 2.4 mm, floor + 5 mm], [-hx, floor + 8 mm], [-hx + 0.5 mm, floor + 8 mm]], corner: [0, 2.4 mm, 2 mm, 0, 0]) }
+  root = cut(root_plan, depth: front + 8 mm)
+
+  // Two slits for small cable ties, which hold the brace up from above while the glue cures.
+  sketch tie_plan on xy(floor) { ties = repeat(rect(3.4 mm, 1.8 mm), at: [[-4.5 mm, 14.5 mm], [0, -15.5 mm]]) }
+  tie_slits = cut(tie_plan)
+
+  // Slot that clears the trim's rear rib. Its outer side slopes so that it prints without support.
+  sketch slot_plan on xz(oy + 1 mm) { slot = polygon([[-6.8 mm, top + 1 mm], [-6.8 mm, -7.8 mm], [-1.2 mm, -7.8 mm], [4.8 mm, top + 1 mm]]) }
+  slot = cut(slot_plan, depth: wall + 1.5 mm)
+
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+  // Printed on its inner side, so no layer line crosses the walls that hold the switch.
+  frame print_bed = place(origin: [-sx - side, 0, bottom / 2 + top / 2], z: [-1, 0, 0])
+}

@@ -2,7 +2,7 @@
 
 M side vent in the front fender: a painted body, a dark insert, a chrome strip with six fins, and an M badge.
 
-**Status:** not started. No model. Outline estimated from a photo, not measured by hand.
+**Status:** draft 1. The outline comes from a photo with a steel rule, about 2 percent either way. Every depth is a guess and there are no clips yet. Not printed.
 
 ## BMW part numbers
 
@@ -58,11 +58,19 @@ Order from: worked out from the parts diagram, not from a BMW procedure. Confirm
 
 The sizes above come from the left vent. The rule lay on top, nearer the camera than the vent, so the real sizes may be slightly larger. Good for planning, not for fit. The chrome strip comes off: with it removed, a row of slots shows where it attaches.
 
+## Draft 1
+
+Three pieces a side: painted body, black backing, and one bright bar with six blades. The model is 486 x 96 mm. That is slightly more than the sizes above, which came from an earlier reading of the same photo. The right side is a mirror of the left.
+
+It has no way to attach to the car yet. Check first: depth of the painted body and the backing, how far the blades stand in, and the clips and slots under the bright bar.
+
+Each piece is cut in two for the bed. Join the bar halves with a 20 mm piece of 1.75 mm filament in the hole at the cut. The body and bar need supports. The body needs paint, the bar needs a chrome finish, and the M badge is not modeled: reuse the original.
+
 ## Models
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy, draft 1 | [scripts](../trim-parts/source/), shared with the other trim parts | [STL, left side](cad/) | [3MF, both sides](print/side-fender-grilles-asa.3mf) |
 | Alternative | none yet | | |
 
 ### Already published elsewhere

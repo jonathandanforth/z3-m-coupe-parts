@@ -1,0 +1,19 @@
+partdown 3
+part "Shift boot" {
+  material "Leather" (density: 900 kg/m3)
+  color "#242527"
+  bought
+  designation "Already in the car: shift boot"
+  // rough: for looks only.
+  sketch a on xy(1.08 mm) { o = spline([[0.00 mm, 27.83 mm], [15.24 mm, 29.34 mm], [28.53 mm, 35.22 mm], [38.73 mm, 45.33 mm], [43.26 mm, 59.16 mm], [46.71 mm, 73.32 mm], [50.12 mm, 87.48 mm], [53.68 mm, 101.61 mm], [57.08 mm, 115.78 mm], [60.13 mm, 130.03 mm], [62.70 mm, 144.36 mm], [62.72 mm, 158.89 mm], [56.13 mm, 171.59 mm], [43.36 mm, 178.30 mm], [29.04 mm, 180.89 mm], [14.50 mm, 181.93 mm], [0.00 mm, 182.20 mm], [-14.50 mm, 181.93 mm], [-29.04 mm, 180.89 mm], [-43.36 mm, 178.30 mm], [-56.13 mm, 171.59 mm], [-62.72 mm, 158.89 mm], [-62.70 mm, 144.36 mm], [-60.13 mm, 130.03 mm], [-57.08 mm, 115.78 mm], [-53.68 mm, 101.61 mm], [-50.12 mm, 87.48 mm], [-46.71 mm, 73.32 mm], [-43.26 mm, 59.16 mm], [-38.73 mm, 45.33 mm], [-28.53 mm, 35.22 mm], [-15.24 mm, 29.34 mm]]) }
+  sketch b on xy(13 mm) { o = spline([[0, 56.53 mm], [26.09 mm, 67.39 mm], [35.87 mm, 104.36 mm], [35.87 mm, 141.32 mm], [19.57 mm, 163.07 mm], [0, 165.23 mm], [-19.57 mm, 163.07 mm], [-35.87 mm, 141.32 mm], [-35.87 mm, 104.36 mm], [-26.09 mm, 67.39 mm]]) }
+  // The neck ends where the metal collar starts in the scan.
+  sketch c on xy(29.1 mm) { o = spline([[0.00 mm, 95.50 mm], [8.82 mm, 98.36 mm], [14.27 mm, 105.86 mm], [14.27 mm, 115.14 mm], [8.82 mm, 122.64 mm], [0.00 mm, 125.50 mm], [-8.82 mm, 122.64 mm], [-14.27 mm, 115.14 mm], [-14.27 mm, 105.86 mm], [-8.82 mm, 98.36 mm]]) }
+  boot = loft([a, b])
+  neck = loft([b, c])
+  // A thin skin, open at the bottom and around the shift lever.
+  inside = shell(open: boot.bottom, wall: 1.5 mm)
+  sketch lever_plan on xy(29.1 mm) { o = circle(d: 19.6 mm, center: [0.3 mm, 111.9 mm]) }
+  lever_opening = cut(lever_plan, depth: 4 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

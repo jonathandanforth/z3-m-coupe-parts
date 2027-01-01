@@ -1,0 +1,31 @@
+partdown 2
+assembly "Z3 armrest with cupholder" {
+  use console = part("console.part")
+  use rod = part("rod.part")
+  use base = part("front_base.part")
+  use rings = part("ring.part", copies: 2)
+  use front_core = part("front_core.part")
+  use front_foam = part("front_foam.part")
+  use front_leather = part("front_leather.part")
+  use housing = part("housing.part")
+  use pin = part("pin.part")
+  use frame_r = part("rear_carrier.part")
+  use rear_core = part("rear_core.part")
+  use rear_foam = part("rear_foam.part")
+  use rear_leather = part("rear_leather.part")
+  joint rod_held = fixed(console.rod_seat, rod.axis_mid, same_way: true)
+  joint storage = revolute(rod.axis_mid, base.hinge, limit: 0..72 deg, at: 0 deg, same_way: true)
+  joint front_ring = fixed(base.front_peg, rings[0].seat, same_way: true)
+  joint rear_ring = fixed(base.rear_peg, rings[1].seat, same_way: true)
+  joint core_on = fixed(base.zero, front_core.zero, same_way: true)
+  joint foam_on = fixed(front_core.zero, front_foam.zero, same_way: true)
+  joint leather_on = fixed(front_core.zero, front_leather.zero, same_way: true)
+  joint housing_on = fixed(console.zero, housing.zero, same_way: true)
+  joint pin_in = fixed(housing.zero, pin.zero, same_way: true)
+  joint cupholder = revolute(housing.hinge_axis, frame_r.hinge_axis, limit: 0..180 deg, at: 0 deg, same_way: true)
+  joint rear_core_on = fixed(frame_r.zero, rear_core.zero, same_way: true)
+  joint rear_foam_on = fixed(rear_core.zero, rear_foam.zero, same_way: true)
+  joint rear_leather_on = fixed(rear_core.zero, rear_leather.zero, same_way: true)
+  pose cups_open = [cupholder: 180 deg]
+  pose storage_open = [storage: 72 deg]
+}

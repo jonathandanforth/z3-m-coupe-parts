@@ -2,7 +2,7 @@
 
 Mounting base for the front license plate.
 
-**Status:** not started. No model. Outline estimated from a photo, not measured by hand.
+**Status:** draft 2, resized after the scale of the photos was corrected. Sizes are estimates from photos, about 4 percent either way, and depths and hidden sides are guesses. Not measured with calipers, not printed. There is no print file for this size yet.
 
 ## BMW part numbers
 
@@ -17,8 +17,8 @@ Mounting base for the front license plate.
 
 | Size | Value | From |
 |---|---|---|
-| Overall width | about 560 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
-| Overall height | about 165 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
+| Overall width | about 512 mm | estimated from a photo, scaled from the floor tiles, about 4 percent either way |
+| Overall height | about 147 mm | estimated from a photo, scaled from the floor tiles, about 4 percent either way |
 
 Still to measure:
 
@@ -43,9 +43,17 @@ Order from: worked out from the parts diagram, not from a BMW procedure. Confirm
 - **Material:** ASA. PETG for test fits only, no PLA.
 - **Printer:** 256 mm bed. Split the part if it is longer.
 
+## Draft 2
+
+Traced from photos of loose parts. Depths, back sides and hidden clips are guesses. The files in `cad/` are in the [car's shared axes](../m-coupe-master/#axes-shared-by-every-part).
+
+Check first: width, how far the middle stands out from the ends (model 26 mm), spacing of the two bumper bolts (model 262 mm), depth.
+
+It is longer than the bed, so it will need to be printed in pieces.
+
 ## Models
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy, draft 2 | [scripts](../trim-parts/source/), shared with the other trim parts | [STEP and STL](cad/) | not here yet |
 | Alternative | none yet | | |

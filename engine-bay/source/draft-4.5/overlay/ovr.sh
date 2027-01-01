@@ -1,0 +1,1 @@
+L=($(tr ',' ' ' < $1)); K=${2:-4}; for ((i=0;i<K;i++)); do S=""; for ((j=i;j<${#L[@]};j+=K)); do S="$S ${L[$j]}"; done; (timeout 170 python3 work/ovl45.py $S > work/ov_$i.txt 2>&1) & done; wait; for ((i=0;i<K;i++)); do cat work/ov_$i.txt; done | sort -rn | awk '{a=$2;b=$3;k=(a<b)?a b:b a; if(!(k in s)) print; s[k]=1}'

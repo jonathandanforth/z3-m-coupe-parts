@@ -1,0 +1,80 @@
+{
+ "title": "Slush and wind",
+ "format": "5.159",
+ "target": 2,
+ "maxDeflection": "40 mm",
+ "body": "left_flap",
+ "inputs": ["20 N"],
+ "partMaterial": "TPU 68D",
+ "madeFor": {
+  "loads": "source=dhl2dim3391073977;axis=z;parts=7k7tf,1,0 9kz7k,1,0 bih4y,1,0 cdfmt,1,1 couwo,1,0 czyni,10,3 ot1i3,1,0 ty3u9,1,1 zr3ii,2,1;cdfmt:contact=620.9,870.4,620.9,869.3 2794.2,2871.3,2794.2,2871.3 124.9,375.9,202,375.9;czyni:contact=620.9,870.4,644.9,753.3,805.1,664.6,773.5,832.4 2794.2,2871.3,2794.2,2800.5,2805.2,2834.1,2837.9,2842.7 124.9,375.9,255.9,276,336.5,276.9,296.9,359.9;ty3u9:contact=620.9,870.4,620.9,848.8 2794.2,2871.3,2794.2,2871.3 124.9,375.9,210.9,375.9;zr3ii:contact=620.9,870.4,804,870.4 2794.2,2871.3,2794.2,2838.5 124.9,375.9,357.1,375.9;czyni:material=304 stainless;cdfmt:material=ABS;ty3u9:material=ABS;20 N @  @ 20=20;#=ubw6p0",
+  "touches": "0=1;0:czyni=1;0:cdfmt=1;0:ty3u9=1;1=1;1:czyni=1;1:cdfmt=1;1:ty3u9=1;2=1;2:czyni=1;2:cdfmt=1;2:ty3u9=1;3=1;3:cdfmt=1;3:ty3u9=1;4=1;4:cdfmt=1;4:ty3u9=1;5=1;5:cdfmt=1;5:ty3u9=1;6=0",
+  "strength": "formed=;settings=nn35qe;layers=-ky,hl,4u;figures=1213239895;yield=10;source=dhl2dim3391073977;axis=z;making=151i4wo;main.asm#left_flap:print=5,100,0.2 0.754,-0.633,-0.174",
+  "answer": "source=dhl2dim3391073977;axis=z;solid=165039315;strength=1368853164;up=[0,0,1];asked=2719896872;seconds=62"
+ },
+ "partBox": [
+  [620.9,2794.23,124.94],
+  [870.44,2871.3,375.88]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "loadDuration": 0,
+ "allowances": [
+  {
+   "name": "warm day and printed layers",
+   "strength": 0.7,
+   "stiffness": 0.7
+  }
+ ],
+ "clamps": [
+  {
+   "name": "Inner screw",
+   "faces": [
+    "shape flat [-0.02,1,-0.06] from [646.42,2811.63,258.29] to [663.41,2812.66,275.26] 0t7z-dkxe-70-8vg6-m7mk"
+   ]
+  },
+  {
+   "name": "Middle screw",
+   "faces": [
+    "shape flat [0.04,1,-0.05] from [754.65,2816.36,278.31] to [771.64,2817.42,295.28] 0t7z-kb6z-70-74g8-m7mk"
+   ]
+  },
+  {
+   "name": "Outer screw",
+   "faces": [
+    "shape flat [0.25,0.96,0.11] from [808.77,2804.2,339] to [825.23,2808.83,355.89] 0t7z-10xk-73-74g8"
+   ]
+  },
+  {
+   "name": "Pad 1 against the arch",
+   "faces": [
+    "shape flat [-0.05,1,-0.04] from [659.31,2809.51,220.4] to [682.28,2810.95,243.34] 0t7z-qu18-73-oaai-m7mk"
+   ],
+   "rests": true
+  },
+  {
+   "name": "Pad 2 against the arch",
+   "faces": [
+    "shape flat [-0.09,1,0] from [703.72,2812.25,236.88] to [739.59,2815.37,267.98] 0t7z-dnho-70-8vg6-a4um"
+   ],
+   "rests": true
+  },
+  {
+   "name": "Pad 3 against the arch",
+   "faces": [
+    "shape flat [0.08,0.99,0.07] from [781.36,2813.11,277.37] to [811.26,2816.35,307.23] 0t7z-w97c-58-a4um-q9gq"
+   ],
+   "rests": true
+  }
+ ],
+ "forces": [
+  {
+   "name": "Slush",
+   "faces": [
+    "shape freeform [0,-0.01,0] from [620.9,2794.23,124.94] to [870.44,2871.3,375.88] 0t7z-ahhc-226-7d7x"
+   ],
+   "spot": ["745 mm","2812.5 mm","150 mm"],
+   "force": [0,"20 N",0]
+  }
+ ]
+}

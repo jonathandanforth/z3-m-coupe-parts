@@ -1,0 +1,22 @@
+partdown 2
+part "Front pad foam" {
+  material "EVA foam" (density: 0.00009 g/mm3)
+  color "#d8c98f"
+  made by cut then glue
+  use s = part("sizes.part")
+  let x0 = s.front_mid - s.front_len / 2
+  let x1 = s.front_mid + s.front_len / 2
+  let mid = (x0 + x1) / 2
+  let len = x1 - x0
+  let seam = s.front_seam
+  let top_z = s.front_top
+  let inset = s.leather
+  let core_in = s.leather + s.foam_side
+  sketch outer_plan on xy(seam + s.leather + 0.1) { outline = rect(len - 2 * inset, s.pad_w - 2 * inset, center: [mid, 0], corner: s.edge_r - s.leather) }
+  pad = extrude(outer_plan, top_z - s.leather - seam - s.leather - 0.4)
+  soft_edge = fillet(edges(pad.top, pad.sides), s.edge_r - s.leather - 0.3)
+  // Room for the core that it is glued over
+  sketch core_plan on xy(top_z - s.leather - s.foam) { outline = rect(len - 2 * core_in, s.pad_w - 2 * core_in, center: [mid, 0], corner: s.edge_r - 2) }
+  core_room = cut(core_plan, depth: top_z - s.leather - s.foam - seam)
+  frame zero = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,18 @@
+partdown 3
+part "Shared sizes" {
+  // Axes: X toward the passenger, Y toward the dash from the trim's rear seam, Z up from the trim's top face.
+  // The deck sits about 8 degrees nose-up in the car; it is drawn level here.
+  param deck_t = 2.5 mm in 1.5..4 mm "Trim thickness (guess)"
+  param sw_x = 71 mm in 65..76 mm "Switch center, from the middle"
+  param sw_y = 46.5 mm in 40..52 mm "Switch center, from the rear seam"
+  param sw_turn = 2.7 deg in 0..5 deg "How far each switch leans out toward the dash"
+  param open_w = 20.2 mm in 18..23 mm "Switch opening width"
+  param open_l = 39.4 mm in 36..42 mm "Switch opening length"
+  param sleeve_t = 3.2 mm in 1.5..4 mm "Wall of the factory sleeve around each switch"
+  param sleeve_z = 13.1 mm in 9..16 mm "Factory sleeve depth, from the trim's top"
+  param proud = 0 mm in -2..4 mm "Switch cap height above the trim"
+  param sw_len = 35.3 mm in 34..37 mm "Switch body length"
+  param sw_floor = 25.1 mm in 23..28 mm "Switch cap to the bottom of its yellow base"
+  sketch dot on xy { d = circle(d: 1 mm) }
+  mark = extrude(dot, 1 mm)
+}

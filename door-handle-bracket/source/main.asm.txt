@@ -1,0 +1,10 @@
+partdown 3
+assembly "Door handle brackets, both doors" {
+  // rough: which door the photographed handle belongs to isn't known, so the parts are named by the photo
+  use as_photographed = part("bracket.part")
+  use mirrored = part("bracket.part", mirror: yz)
+  frame left_place = place(origin: [-42 mm, 0, 0], z: [0, 0, 1])
+  frame right_place = place(origin: [42 mm, 0, 0], z: [0, 0, 1])
+  joint a = fixed(left_place, mirrored.seat, same_way: true)
+  joint b = fixed(right_place, as_photographed.seat, same_way: true)
+}

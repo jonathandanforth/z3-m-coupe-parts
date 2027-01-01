@@ -2,7 +2,7 @@
 
 Vent behind the rear bumper that lets cabin air out. It has light flaps.
 
-**Status:** not started. No model. Outline estimated from a photo, not measured by hand.
+**Status:** draft 2, resized after the scale of the photos was corrected. Sizes are estimates from photos, about 4 percent either way, and depths and hidden sides are guesses. Not measured with calipers, not printed. There is no print file for this size yet.
 
 ## BMW part numbers
 
@@ -17,8 +17,8 @@ Vent behind the rear bumper that lets cabin air out. It has light flaps.
 
 | Size | Value | From |
 |---|---|---|
-| Overall width | about 130 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
-| Overall height | about 120 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
+| Overall width | about 118 mm | estimated from a photo, scaled from the floor tiles, about 4 percent either way |
+| Overall height | about 109 mm | estimated from a photo, scaled from the floor tiles, about 4 percent either way |
 
 Still to measure:
 
@@ -48,9 +48,17 @@ Order from: worked out from the parts diagram, not from a BMW procedure. Confirm
 
 The flaps have to close by themselves, or water and exhaust fumes can get in. Keep the original flaps if they are still good.
 
+## Draft 2
+
+Traced from photos of loose parts. Depths, back sides and hidden clips are guesses. The files in `cad/` are in the [car's shared axes](../m-coupe-master/#axes-shared-by-every-part).
+
+Check first: body opening width and height, flange thickness, housing depth, spacing of the two screw posts (model 98 mm), clip positions.
+
+Needs supports. The four flaps are meant for TPU 95A.
+
 ## Models
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy, draft 2 | [scripts](../trim-parts/source/), shared with the other trim parts | [STEP and STL](cad/) | not here yet |
 | Alternative | none yet | | |

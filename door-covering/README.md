@@ -2,7 +2,7 @@
 
 Flat, tapered snap-in cover in the door card, number 17 in the door diagram. It sits behind the tweeter cavity, between the cavity and the window glass (location confirmed by the owner). The wide end is cut off at an angle.
 
-**Status:** not started. No model, not measured.
+**Status:** a draft shape, measured from photos, is in the [interior](../interior/) as `door_window_triangle` (left) and `door_window_triangle_right`. Not checked with calipers, not printed.
 
 ## BMW part numbers
 
@@ -16,19 +16,26 @@ Flat, tapered snap-in cover in the door card, number 17 in the door diagram. It 
 
 ## Dimensions
 
-No published sizes were found.
+No published sizes were found. These were read from photos of a right-hand part lying on a printed millimeter grid.
 
-- Length and width about 165 x 45 mm (`estimated` from a photo of a loose left-hand part, about 10 percent either way)
+| Size | Value | From |
+|---|---|---|
+| Length | about 150 mm | measured from photos |
+| Width | about 42 mm | measured from photos |
+| Plate thickness | about 1.7 mm | measured from photos |
+| Rib depth | about 4.2 mm | measured from photos |
+| Spacing of the three tabs | 46.6 mm | measured from photos |
 
 To measure:
 
-- [ ] Overall length, width and height
-- [ ] Size of the hole or recess it fits
+- [ ] Length, width and thickness again, with calipers
 - [ ] Leg or tab length, thickness and catch depth
 - [ ] Thickness of the material it grips
 - [ ] Clearance to the window glass and to the tweeter cavity
 
 Label every size `measured`, `scanned`, `catalog` or `estimated`.
+
+It clips into a longer trim, about 300 mm long, that sits in the door behind the loudspeaker cover. No BMW number was found for that one. It is in the interior as `door_tweeter_carrier`.
 
 ## How to recognize it
 
@@ -55,5 +62,5 @@ Order from: no procedure was found.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy, draft | in the [interior](../interior/) | STEP and STL in the interior's `cad/` | not here yet |
 | Alternative | none yet | | |

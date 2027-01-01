@@ -2,7 +2,7 @@
 
 Fresh air vent at each end of the dash.
 
-**Status:** not started. No model. Outline estimated from a photo, not measured by hand.
+**Status:** no file of its own yet. A draft shape is in the [car model](../m-coupe-master/). Outline estimated from a photo, not measured by hand.
 
 ## BMW part numbers
 
@@ -18,8 +18,8 @@ Fresh air vent at each end of the dash.
 
 | Size | Value | From |
 |---|---|---|
-| Face width | about 130 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
-| Face height | about 95 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
+| Face width | about 120 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
+| Face height | about 85 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
 
 Still to measure:
 

@@ -2,7 +2,7 @@
 
 Lower shell around the steering column.
 
-**Status:** not started. No model, not measured.
+**Status:** draft 3. The loose part that draft 2 was traced from is the upper cover, not the lower one, so both are redrawn. Depth is good to about 1 cm. Not measured with calipers, not printed. There is no print file yet.
 
 ## BMW part numbers
 
@@ -42,9 +42,15 @@ Order from: worked out from the parts diagram, not from a BMW procedure. Confirm
 
 Near your knees in a crash. Keep the edges rounded and the walls no stiffer than the original. Disconnect the battery and wait before working near the airbag.
 
+## Draft 3
+
+Drawn from product photos of the part and a photo of a loose upper cover. Width is good to about 4 percent. The openings for the lock and stalks are cut around the parts in the car model. The files in `cad/` are in the [car's shared axes](../m-coupe-master/#axes-shared-by-every-part).
+
+Check first: everything.
+
 ## Models
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | not started | `cad/` | `print/` |
+| OEM copy, draft 3 | [scripts](../trim-parts/source/), shared with the other trim parts | [STEP and STL](cad/) | not here yet |
 | Alternative | none yet | | |

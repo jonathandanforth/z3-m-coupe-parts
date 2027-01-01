@@ -1,0 +1,148 @@
+partdown 3
+part "Console trim, original" {
+  use s = part("sizes.part")
+  // Shapes from photos of a new trim, 51 16 2 491 396. Sizes and angles set by the phone scan of the car, scaled to the printed console lid.
+  // rough: heights on the underside are good to about 2 mm, and the thickness is a guess.
+  material "ABS"
+  color "#3a3b3e"
+  made by injection_mold
+  or made by print(walls: 4, infill: 40), material "ASA"
+  let t = s.deck_t
+  param fold = 200 mm in 190..210 mm "Length of the flat part, on the center line"
+  param slope = 33 deg in 25..45 deg "Slope of the button panel, from the flat part"
+  param skew = 2 deg in 0..8 deg "How far the button panel turns toward the driver"
+  param panel = 55 mm in 48..62 mm "Height of the button panel, along its slope"
+  let ey = panel * cos(slope)
+  let ez = panel * sin(slope)
+  let nx = t * sin(slope)
+  let nz = t * cos(slope)
+  let k = t * tan(slope / 2)
+
+  frame profile = place(origin: [0, 0, 0], z: [cos(skew), -sin(skew), 0], x: [sin(skew), cos(skew), 0])
+  sketch side_view on profile {
+    outline = polygon([[-20 mm, -t], [fold + k, -t], [fold + ey + nx, ez - nz], [fold + ey, ez], [fold, 0], [-20 mm, 0]], corner: [0, 15.22 mm, 0.43 mm, 0.87 mm, 13.04 mm, 0])
+  }
+  shell = extrude(side_view, 239.14 mm, both: true)
+
+  // Side edges: they spread toward the dash, then flare along the button panel.
+  sketch plan on xy {
+    outline = path([-80.98 mm, 0], line([80.98 mm, 0]), spline([[83.26 mm, 32.61 mm], [85.55 mm, 65.22 mm], [88.48 mm, 108.7 mm], [91.63 mm, 163.05 mm], [93.81 mm, 195.66 mm], [95.66 mm, 220.66 mm], [98.92 mm, 245.66 mm], [101.09 mm, 256.53 mm]]), line([-101.09 mm, 256.53 mm]), spline([[-98.92 mm, 245.66 mm], [-95.66 mm, 220.66 mm], [-93.81 mm, 195.66 mm], [-91.63 mm, 163.05 mm], [-88.48 mm, 108.7 mm], [-85.55 mm, 65.22 mm], [-83.26 mm, 32.61 mm], [-80.98 mm, 0]]))
+  }
+  sides = cut(plan, outside: true)
+  // Fine shadow line along the rear edge.
+  sketch groove_plan on xy(-1.1 mm) { g = rect(217.4 mm, 1.09 mm, center: [0, 0]) }
+  groove = cut(groove_plan, depth: 0.65 mm)
+
+  // Shifter opening: a wall drops from the deck and turns inward as a flange that holds the boot.
+  sketch boot_plan on xy { o = spline([[0 mm, 27.18 mm], [13.88 mm, 28.27 mm], [27.53 mm, 33.89 mm], [38.51 mm, 43.56 mm], [43.49 mm, 57.45 mm], [47.02 mm, 71.83 mm], [50.49 mm, 86.21 mm], [54.08 mm, 100.58 mm], [57.56 mm, 114.96 mm], [60.67 mm, 129.44 mm], [63.31 mm, 143.99 mm], [63.39 mm, 158.75 mm], [56.89 mm, 171.75 mm], [44.02 mm, 178.77 mm], [29.49 mm, 181.47 mm], [14.74 mm, 182.55 mm], [0 mm, 182.83 mm], [-14.74 mm, 182.55 mm], [-29.49 mm, 181.47 mm], [-44.02 mm, 178.77 mm], [-56.89 mm, 171.75 mm], [-63.39 mm, 158.75 mm], [-63.31 mm, 143.99 mm], [-60.67 mm, 129.44 mm], [-57.56 mm, 114.96 mm], [-54.08 mm, 100.58 mm], [-50.49 mm, 86.21 mm], [-47.02 mm, 71.83 mm], [-43.49 mm, 57.45 mm], [-38.51 mm, 43.56 mm], [-27.53 mm, 33.89 mm], [-13.88 mm, 28.27 mm]]) }
+  boot_opening = cut(boot_plan)
+  sketch boot_wall_plan on xy(-t + 0.2 mm) { w = spline([[0.00 mm, 22.80 mm], [14.54 mm, 24.23 mm], [27.30 mm, 29.77 mm], [37.42 mm, 39.13 mm], [42.12 mm, 52.22 mm], [45.45 mm, 65.77 mm], [48.72 mm, 79.33 mm], [52.10 mm, 92.86 mm], [55.35 mm, 106.42 mm], [58.26 mm, 120.07 mm], [60.61 mm, 133.81 mm], [60.25 mm, 147.70 mm], [53.69 mm, 159.76 mm], [41.59 mm, 166.43 mm], [27.91 mm, 169.08 mm], [14.00 mm, 170.12 mm], [0.00 mm, 170.40 mm], [-14.00 mm, 170.12 mm], [-27.91 mm, 169.08 mm], [-41.59 mm, 166.43 mm], [-53.69 mm, 159.76 mm], [-60.25 mm, 147.70 mm], [-60.61 mm, 133.81 mm], [-58.26 mm, 120.07 mm], [-55.35 mm, 106.42 mm], [-52.10 mm, 92.86 mm], [-48.72 mm, 79.33 mm], [-45.45 mm, 65.77 mm], [-42.12 mm, 52.22 mm], [-37.42 mm, 39.13 mm], [-27.30 mm, 29.77 mm], [-14.54 mm, 24.23 mm]]) - spline([[0.00 mm, 25.00 mm], [12.77 mm, 26.01 mm], [25.33 mm, 31.18 mm], [35.43 mm, 40.07 mm], [40.01 mm, 52.85 mm], [43.26 mm, 66.08 mm], [46.45 mm, 79.31 mm], [49.75 mm, 92.53 mm], [52.95 mm, 105.76 mm], [55.81 mm, 119.08 mm], [58.24 mm, 132.47 mm], [58.32 mm, 146.04 mm], [52.34 mm, 158.00 mm], [40.50 mm, 164.46 mm], [27.13 mm, 166.95 mm], [13.56 mm, 167.94 mm], [0.00 mm, 168.20 mm], [-13.56 mm, 167.94 mm], [-27.13 mm, 166.95 mm], [-40.50 mm, 164.46 mm], [-52.34 mm, 158.00 mm], [-58.32 mm, 146.04 mm], [-58.24 mm, 132.47 mm], [-55.81 mm, 119.08 mm], [-52.95 mm, 105.76 mm], [-49.75 mm, 92.53 mm], [-46.45 mm, 79.31 mm], [-43.26 mm, 66.08 mm], [-40.01 mm, 52.85 mm], [-35.43 mm, 40.07 mm], [-25.33 mm, 31.18 mm], [-12.77 mm, 26.01 mm]]) }
+  boot_wall = extrude(boot_wall_plan, 10.7 mm, down: true)
+  sketch boot_flange_plan on xy(-13.2 mm) { w = spline([[0 mm, 24.78 mm], [15.8 mm, 26.34 mm], [29.68 mm, 32.36 mm], [40.68 mm, 42.53 mm], [45.78 mm, 56.76 mm], [49.4 mm, 71.49 mm], [52.96 mm, 86.23 mm], [56.63 mm, 100.94 mm], [60.17 mm, 115.68 mm], [63.33 mm, 130.52 mm], [65.88 mm, 145.45 mm], [65.49 mm, 160.55 mm], [58.36 mm, 173.66 mm], [45.21 mm, 180.91 mm], [30.34 mm, 183.79 mm], [15.22 mm, 184.92 mm], [0 mm, 185.22 mm], [-15.22 mm, 184.92 mm], [-30.34 mm, 183.79 mm], [-45.21 mm, 180.91 mm], [-58.36 mm, 173.66 mm], [-65.49 mm, 160.55 mm], [-65.88 mm, 145.45 mm], [-63.33 mm, 130.52 mm], [-60.17 mm, 115.68 mm], [-56.63 mm, 100.94 mm], [-52.96 mm, 86.23 mm], [-49.4 mm, 71.49 mm], [-45.78 mm, 56.76 mm], [-40.68 mm, 42.53 mm], [-29.68 mm, 32.36 mm], [-15.8 mm, 26.34 mm]]) - spline([[0 mm, 31.52 mm], [12.99 mm, 32.54 mm], [25.82 mm, 37.91 mm], [35.65 mm, 47.46 mm], [39.85 mm, 60.75 mm], [43.15 mm, 74.31 mm], [46.41 mm, 87.86 mm], [49.8 mm, 101.41 mm], [53.1 mm, 114.96 mm], [56.05 mm, 128.59 mm], [58.69 mm, 142.29 mm], [59.34 mm, 156.19 mm], [53.83 mm, 168.67 mm], [41.55 mm, 174.94 mm], [27.81 mm, 177.29 mm], [13.88 mm, 178.24 mm], [0 mm, 178.49 mm], [-13.88 mm, 178.24 mm], [-27.81 mm, 177.29 mm], [-41.55 mm, 174.94 mm], [-53.83 mm, 168.67 mm], [-59.34 mm, 156.19 mm], [-58.69 mm, 142.29 mm], [-56.05 mm, 128.59 mm], [-53.1 mm, 114.96 mm], [-49.8 mm, 101.41 mm], [-46.41 mm, 87.86 mm], [-43.15 mm, 74.31 mm], [-39.85 mm, 60.75 mm], [-35.65 mm, 47.46 mm], [-25.82 mm, 37.91 mm], [-12.99 mm, 32.54 mm]]) }
+  boot_flange = extrude(boot_flange_plan, 2.17 mm)
+
+  // Pockets for the chrome ring's ten screws, and the slits and windows for its clips.
+  pockets = hole(xy, at: [[19.57 mm, 23.15 mm], [49.89 mm, 53.26 mm], [60.65 mm, 97.61 mm], [69.57 mm, 141.74 mm], [33.48 mm, 186.42 mm], [-19.57 mm, 23.15 mm], [-49.89 mm, 53.26 mm], [-60.65 mm, 97.61 mm], [-69.57 mm, 141.74 mm], [-33.48 mm, 186.42 mm]], d: 6.09 mm, depth: 1.52 mm)
+  sketch slit_plan on xy {
+    along = repeat(rect(1.74 mm, 6.09 mm, corner: 0.33 mm), at: [[-7.28 mm, 23.7 mm], [8.7 mm, 23.7 mm], [-26.52 mm, 186.53 mm], [-11.74 mm, 186.75 mm], [4.13 mm, 186.75 mm], [19.78 mm, 186.53 mm]])
+    across = repeat(rect(6.09 mm, 1.74 mm, corner: 0.33 mm), at: [[66.31 mm, 127.72 mm], [-66.31 mm, 127.72 mm], [62.83 mm, 111.96 mm], [-62.83 mm, 111.96 mm], [56.52 mm, 83.37 mm], [-56.52 mm, 83.37 mm], [53.05 mm, 67.72 mm], [-53.05 mm, 67.72 mm]])
+  }
+  slits = cut(slit_plan)
+  sketch window_plan on xy(-t - 0.11 mm) {
+    ends = repeat(rect(12.5 mm, 9.78 mm), at: [[0.71 mm, 26.09 mm], [-19.13 mm, 184.25 mm], [11.96 mm, 184.25 mm]])
+    side_windows = repeat(rect(9.78 mm, 11.96 mm), at: [[60.87 mm, 119.79 mm], [50.55 mm, 75.55 mm], [-60.87 mm, 119.79 mm], [-50.55 mm, 75.55 mm]])
+  }
+  windows = cut(window_plan)
+
+  // Factory sleeve around each window switch.
+  frame right_switch = place(origin: [s.sw_x, s.sw_y, 0], z: [0, 0, 1], x: [cos(s.sw_turn), -sin(s.sw_turn), 0])
+  frame left_switch = place(origin: [-s.sw_x, s.sw_y, 0], z: [0, 0, 1], x: [cos(s.sw_turn), sin(s.sw_turn), 0])
+  frame right_under = place(origin: [s.sw_x, s.sw_y, -s.sleeve_z], z: [0, 0, 1], x: [cos(s.sw_turn), -sin(s.sw_turn), 0])
+  frame left_under = place(origin: [-s.sw_x, s.sw_y, -s.sleeve_z], z: [0, 0, 1], x: [cos(s.sw_turn), sin(s.sw_turn), 0])
+  frame right_step_top = place(origin: [s.sw_x, s.sw_y, 2.17 mm - s.sleeve_z], z: [0, 0, 1], x: [cos(s.sw_turn), -sin(s.sw_turn), 0])
+  sketch right_sleeve_plan on right_under { r = rect(s.open_w + 2 * s.sleeve_t, s.open_l + 2 * s.sleeve_t, corner: 4.35 mm) }
+  right_sleeve = extrude(right_sleeve_plan, s.sleeve_z - t + 0.22 mm)
+  // The sleeve is shallower along its outer side.
+  sketch right_step_plan on right_step_top { r = rect(8.7 mm, s.open_l + 8.7 mm, center: [11.09 mm, 0]) }
+  right_step = cut(right_step_plan, depth: 3.26 mm)
+  sketch right_open_plan on right_switch { r = rect(s.open_w, s.open_l, corner: 2.17 mm) }
+  right_open = cut(right_open_plan)
+  frame left_step_top = place(origin: [-s.sw_x, s.sw_y, 2.17 mm - s.sleeve_z], z: [0, 0, 1], x: [cos(s.sw_turn), sin(s.sw_turn), 0])
+  sketch left_sleeve_plan on left_under { r = rect(s.open_w + 2 * s.sleeve_t, s.open_l + 2 * s.sleeve_t, corner: 4.35 mm) }
+  left_sleeve = extrude(left_sleeve_plan, s.sleeve_z - t + 0.22 mm)
+  // The sleeve is shallower along its outer side.
+  sketch left_step_plan on left_step_top { r = rect(8.7 mm, s.open_l + 8.7 mm, center: [-11.09 mm, 0]) }
+  left_step = cut(left_step_plan, depth: 3.26 mm)
+  sketch left_open_plan on left_switch { r = rect(s.open_w, s.open_l, corner: 2.17 mm) }
+  left_open = cut(left_open_plan)
+
+  // Factory ledges: a thin lip across the front and rear of each sleeve. The switch's end tabs sit on it and its spring clips grip it from below.
+  // rough: depth and thickness are estimates.
+  param lip = 1.6 mm in 0.5..3 mm "Factory ledge depth"
+  sketch right_lip_plan on right_under { lips = repeat(rect(s.open_w - 2.5 mm, lip + 0.5 mm), at: [[-1.25 mm, s.open_l / 2 + 0.25 mm - lip / 2], [-1.25 mm, -s.open_l / 2 - 0.25 mm + lip / 2]]) }
+  right_lips = extrude(right_lip_plan, 1.6 mm)
+  sketch left_lip_plan on left_under { lips = repeat(rect(s.open_w - 2.5 mm, lip + 0.5 mm), at: [[1.25 mm, s.open_l / 2 + 0.25 mm - lip / 2], [1.25 mm, -s.open_l / 2 - 0.25 mm + lip / 2]]) }
+  left_lips = extrude(left_lip_plan, 1.6 mm)
+
+  // Side rails: a step-down wall and flange that hook under the leather, longer on the driver's side.
+  sketch rail_plan on xy(-9.24 mm) {
+    right_rail = polygon([[81.96 mm, 28.26 mm], [85.55 mm, 28.26 mm], [92.39 mm, 134.79 mm], [84.13 mm, 134.79 mm], [82.39 mm, 71.74 mm], [84.79 mm, 67.39 mm]])
+    left_rail = polygon([[-81.96 mm, 28.26 mm], [-85.55 mm, 28.26 mm], [-95.66 mm, 185.88 mm], [-88.05 mm, 185.88 mm], [-82.39 mm, 71.74 mm], [-84.79 mm, 67.39 mm]])
+  }
+  rails = extrude(rail_plan, 1.96 mm)
+  sketch rail_wall_plan on xy(-9.24 mm) {
+    right_wall = polygon([[83.26 mm, 68.26 mm], [85.33 mm, 68.26 mm], [89.79 mm, 134.79 mm], [91.53 mm, 176.09 mm], [89.57 mm, 176.09 mm], [87.83 mm, 134.79 mm]])
+    left_wall = polygon([[-83.26 mm, 68.26 mm], [-85.33 mm, 68.26 mm], [-92.61 mm, 185.88 mm], [-90.66 mm, 185.88 mm]])
+  }
+  rail_walls = extrude(rail_wall_plan, 6.74 mm)
+  sketch rib_plan on xy(-10.87 mm) {
+    ribs = polygon([[85.22 mm, 72.83 mm], [86.74 mm, 72.83 mm], [90.22 mm, 132.61 mm], [88.7 mm, 132.61 mm]]) + polygon([[-85.22 mm, 72.83 mm], [-86.74 mm, 72.83 mm], [-88.81 mm, 106.53 mm], [-87.29 mm, 106.53 mm]]) + polygon([[-88.37 mm, 126.09 mm], [-89.89 mm, 126.09 mm], [-93.48 mm, 183.7 mm], [-91.96 mm, 183.7 mm]])
+  }
+  rail_ribs = extrude(rib_plan, 1.85 mm)
+
+  // Two screw posts in front of the switches.
+  sketch post_plan on xy(-14.46 mm) { p = repeat(circle(d: 8.04 mm), at: [[70.33 mm, 81.96 mm], [-70.33 mm, 81.96 mm]]) }
+  posts = extrude(post_plan, 11.96 mm)
+  sketch post_foot_plan on xy(-4.35 mm) { p = repeat(circle(d: 11.41 mm), at: [[70.33 mm, 81.96 mm], [-70.33 mm, 81.96 mm]]) }
+  post_feet = extrude(post_foot_plan, 1.85 mm)
+  sketch post_hole_plan on xy(-4.67 mm) { p = repeat(circle(d: 3.26 mm), at: [[70.33 mm, 81.96 mm], [-70.33 mm, 81.96 mm]]) }
+  post_holes = cut(post_hole_plan, depth: 10.87 mm)
+
+  // Three rear clips that slip under the rear console, each with a cross rib.
+  sketch tongue_plan on xy(-7.83 mm) { p = repeat(rect(10.87 mm, 9.35 mm), at: [[65.76 mm, -0.54 mm], [-0.65 mm, -0.54 mm], [-65.76 mm, -0.54 mm]]) }
+  tongues = extrude(tongue_plan, 1.96 mm)
+  sketch tongue_root_plan on xy(-7.83 mm) { p = repeat(rect(10.87 mm, 2.17 mm), at: [[65.76 mm, 3.04 mm], [-0.65 mm, 3.04 mm], [-65.76 mm, 3.04 mm]]) }
+  tongue_roots = extrude(tongue_root_plan, 5.43 mm)
+  sketch cross_plan on xy(-6.52 mm) {
+    long = repeat(rect(1.52 mm, 16.3 mm), at: [[65.22 mm, 13.7 mm], [-0.98 mm, 13.7 mm], [-65.76 mm, 13.7 mm]])
+    wide = repeat(rect(9.78 mm, 1.52 mm), at: [[65.22 mm, 13.04 mm], [-0.98 mm, 13.04 mm], [-65.76 mm, 13.04 mm]])
+    cross = long + wide
+  }
+  crosses = extrude(cross_plan, 4.02 mm)
+
+  // Rib across the underside at the fold.
+  sketch fold_plan on xy(-6.3 mm) { p = polygon([[-90 mm, 200.6 mm], [90 mm, 194.4 mm], [90 mm, 196.2 mm], [-90 mm, 202.4 mm]]) }
+  fold_rib = extrude(fold_plan, 3.91 mm)
+
+  // Button panel: lighter hole, five switch openings with ribs between, and two screw posts behind.
+  frame panel_face = place(origin: [0, fold / cos(skew), 0], z: [-sin(slope) * sin(skew), -sin(slope) * cos(skew), cos(slope)], x: [cos(skew), -sin(skew), 0])
+  frame panel_back = place(origin: [6.1 mm * sin(slope) * sin(skew), fold / cos(skew) + 6.1 mm * sin(slope) * cos(skew), -6.1 mm * cos(slope)], z: [-sin(slope) * sin(skew), -sin(slope) * cos(skew), cos(slope)], x: [cos(skew), -sin(skew), 0])
+  sketch grid_plan on panel_back {
+    fins = repeat(rect(1.74 mm, 44.57 mm), at: row(from: [-38.7 mm, 25.54 mm], to: [88.7 mm, 25.54 mm], count: 6))
+    collar = circle(d: 30.44 mm, center: [-63.05 mm, 27.5 mm])
+    posts = repeat(circle(d: 6.52 mm), at: [[-85.87 mm, 35.87 mm], [91.31 mm, 35.87 mm]])
+    grid = fins + collar + posts
+  }
+  grid = extrude(grid_plan, 3.91 mm)
+  sketch button_plan on panel_face {
+    slots = repeat(rect(22.17 mm, 40.22 mm, corner: 1.09 mm), at: row(from: [-26.09 mm, 25.54 mm], to: [75.87 mm, 25.54 mm], count: 5))
+    lighter = circle(d: 24.46 mm, center: [-63.05 mm, 27.5 mm])
+  }
+  button_openings = cut(button_plan)
+  sketch bevel_plan on panel_face {
+    slot_rims = repeat(rect(23.7 mm, 41.74 mm, corner: 1.52 mm), at: row(from: [-26.09 mm, 25.54 mm], to: [75.87 mm, 25.54 mm], count: 5))
+    lighter_rim = circle(d: 26.96 mm, center: [-63.05 mm, 27.5 mm])
+  }
+  bevels = cut(bevel_plan, depth: 0.87 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

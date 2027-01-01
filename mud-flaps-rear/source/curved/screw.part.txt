@@ -1,0 +1,19 @@
+partdown 3
+part "Screw and wide washer" {
+  // rough: the screw size suits a plastic panel about 3 mm thick. The panel is not measured.
+  material "304 stainless"
+  color "#b9bdc2"
+  bought
+  param length = 1.25 inch in 1..1.5 inch "Screw length"
+  designation "No. 10 x {length:inch} in pan head self-tapping screw, stainless, with a 3/4 in wide washer"
+  sketch washer_plan on xy { ring = circle(d: 19 mm) }
+  washer = extrude(washer_plan, 1.2 mm)
+  sketch shank_plan on xy { rod = circle(d: 4.4 mm) }
+  shank = extrude(shank_plan, length, down: true)
+  sketch head_plan on washer.top { disc = circle(d: 9.3 mm) }
+  head = extrude(head_plan, 3 mm)
+  head_rim = fillet(edges(head.top, head.sides), 1.4 mm)
+  sketch drive_plan on head.top { drive = rect(4.6 mm, 1.2 mm) + rect(1.2 mm, 4.6 mm) }
+  drive = cut(drive_plan, depth: 1.8 mm)
+  frame under = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

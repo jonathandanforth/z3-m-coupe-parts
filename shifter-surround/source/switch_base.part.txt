@@ -1,0 +1,18 @@
+partdown 3
+part "Switch base and socket" {
+  use s = part("sizes.part")
+  material "PA66" (density: 1370 kg/m3)
+  color "#c9a81c"
+  bought
+  designation "Part of the window switch: yellow base"
+  let z = s.proud - s.sw_floor
+  sketch plate_plan on xy(z) { o = rect(19.3 mm, s.sw_len, corner: 1.4 mm) }
+  plate = extrude(plate_plan, 1.5 mm)
+  sketch socket_plan on xy(z - 5.7 mm) {
+    outer = rect(8.1 mm, 16.4 mm, corner: 0.5 mm, center: [4.4 mm, 0])
+    inner = rect(5.4 mm, 13.4 mm, center: [4.4 mm, 0])
+    wall = outer - inner
+  }
+  socket = extrude(socket_plan, 5.8 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

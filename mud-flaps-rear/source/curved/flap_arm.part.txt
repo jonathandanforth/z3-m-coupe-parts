@@ -1,0 +1,12 @@
+partdown 3
+part "Rear mud flap, arm" {
+  // rough: traced from photos of the original pair and fitted to phone scans of the left arch, good to about 5 mm. Glued over the lower piece.
+  material "TPU 68D" (density: 1260 kg/m3, modulus: 100 MPa, yield: 10 MPa, ultimate: 22 MPa)
+  color "#26272a"
+  made by print(walls: 5, infill: 100)
+  shape = import("flap_arm.stl")
+  frame print_bed = place(origin: [868.80 mm, 2726.62 mm, 518.00 mm], z: [0.15, -0.853, 0.5])
+  frame mount = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame screw_top = place(origin: [822.364 mm, 2768.510 mm, 455.298 mm], z: [-0.39724, -0.80614, -0.43856], x: [1, 0, 0])
+  frame screw_arm = place(origin: [819.135 mm, 2791.298 mm, 397.544 mm], z: [-0.37565, -0.90542, -0.19773], x: [1, 0, 0])
+}

@@ -1,0 +1,15 @@
+from pick import *
+np.set_printoptions(suppress=True)
+# h_wall.png displayed 2000 wide
+S=lambda n,L:print(n,hit('h',disp('h',L)).tolist())
+S('slot corners',[(1470,278),(1472,360),(1322,482),(1318,408)]); S('slot rim',[(1480,262),(1484,372),(1330,500),(1305,405)])
+S('pressing',[(620,650),(690,588),(760,600),(840,680),(875,750),(850,860),(780,895),(650,760)])
+S('round pressing ctr/crease',[(640,720),(872,745)])
+S('ledge kink',[(1285,540),(1320,520),(1060,730),(900,735)])
+S('lower face holes',[(872,212),(738,175),(538,55),(608,30)])
+S('face edge highlights',[(520,510),(660,525),(925,400),(1100,260),(1300,75)])
+S('corner lip', [(825,1240),(790,1060)])
+f=lambda L,x:plane('h',disp('h',L),[1,0,.05],[x,0,423])
+for x in(778,781,784): print('plate',x,f([(1290,540),(1070,725),(1172,820),(1385,625)],x).tolist(),'nut base',f([(1298,615),(1176,722)],x).tolist())
+for x in(751,755,759): print('barrel axis',x,f([(1420,620),(1338,715)],x).tolist())
+print('tail',f([(1490,685),(1410,768)],765).tolist())

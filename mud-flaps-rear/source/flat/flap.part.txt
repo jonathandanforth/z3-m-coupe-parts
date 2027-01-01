@@ -1,0 +1,83 @@
+partdown 3
+part "Rear mud flap" {
+  // rough: 68D is the stiffer flexible filament that feeds from an AMS. The maker's sheet gives a doubtful stiffness, so this uses a cautious 100 MPa. The yield is an estimate.
+  material "TPU 68D" (density: 1260 kg/m3, modulus: 100 MPa, yield: 10 MPa, ultimate: 22 MPa)
+  color "#26272a"
+  made by print(walls: 4, infill: 100)
+  or made by print(process: "MJF"), material "TPU 90A" (density: 1200 kg/m3, modulus: 20 MPa, yield: 8 MPa, ultimate: 9 MPa), warning "Softer, so it bends about five times as far"
+
+  // Lying as printed: x runs toward the middle of the car, y up, z rearward. The smooth face on the bed faces the wheel.
+  param high = 235 mm in 200..245 mm "Height"
+  param reach = 110 mm in 95..116 mm "Outer edge, past the tire's middle"
+  param sheet = 3.5 mm in 2.4..5 mm "Sheet thickness"
+  param rib_h = 10 mm in 6..12 mm "Rib height below the bumper"
+  param rib_top = 8 mm in 3..9 mm "Rib height behind the bumper"
+  param rib_w = 4 mm in 3..6 mm "Rib width"
+  param main_rib = 9 mm in 4..12 mm "Width of the two main ribs"
+  // rough: spacer heights are read from a phone scan of the arch, good to about 5 mm.
+  param gap_in = 12 mm in 9..20 mm "Spacer, top inner screw"
+  param gap_out = 16 mm in 9..24 mm "Spacer, top outer screw"
+  param gap_low_in = 12 mm in 9..20 mm "Spacer, lower inner screw"
+  param gap_low_out = 17 mm in 9..22 mm "Spacer, lower outer screw"
+  param screw_d = 5.5 mm in 4.5..7 mm "Screw slots"
+
+  let inner_screw = [72 mm, high - 24 mm]
+  let outer_screw = [-40 mm, high - 28 mm]
+  let low_in = [62 mm, high - 97 mm]
+  let low_out = [-16 mm, high - 93 mm]
+
+  // The outline tucks inside the wheel arch at the top, then flares out below the bumper to cover the wide tire.
+  sketch outline_plan on xy {
+    outline = polygon([[95 mm, 0], [-reach, 0], [-reach, high - 107 mm], [-66 mm, high - 49 mm], [-61 mm, high], [91 mm, high]], corner: [26 mm, 38 mm, 60 mm, 46 mm, 14 mm, 14 mm])
+  }
+  panel = extrude(outline_plan, sheet)
+
+  // The two wide ribs run straight into the lower screws and carry most of the bending, widening as they reach them. Swept ribs keep the hanging part from curling up at speed, and channel water down and out.
+  sketch rib_plan on xy(sheet - 1 mm) {
+    r0 = stroke([-44 mm, high - 13 mm], spline([[-51 mm, high - 52 mm], [-84 mm, high - 108 mm], [-93 mm, 95 mm], [-90 mm, 14 mm]]), width: rib_w)
+    r1 = stroke([-22 mm, high - 13 mm], spline([[-28 mm, high - 52 mm], [-62 mm, high - 108 mm], [-70 mm, 95 mm], [-70 mm, 12 mm]]), width: rib_w)
+    r2 = stroke([0 mm, high - 13 mm], spline([[-6 mm, high - 52 mm], [-41 mm, high - 108 mm], [-47 mm, 95 mm], [-48 mm, 12 mm]]), width: rib_w)
+    r3 = stroke([14 mm, high - 13 mm], spline([[8 mm, high - 52 mm], [-16 mm, high - 93 mm], [-21 mm, 95 mm], [-23 mm, 12 mm]]), width: main_rib)
+    r4 = stroke([34 mm, high - 13 mm], spline([[32 mm, high - 52 mm], [17 mm, high - 108 mm], [10 mm, 95 mm], [6 mm, 12 mm]]), width: rib_w)
+    r5 = stroke([56 mm, high - 13 mm], spline([[58 mm, high - 52 mm], [62 mm, high - 97 mm], [50 mm, 95 mm], [41 mm, 12 mm]]), width: main_rib)
+    r6 = stroke([77 mm, high - 13 mm], spline([[77 mm, high - 52 mm], [80 mm, high - 108 mm], [76 mm, 95 mm], [70 mm, 14 mm]]), width: rib_w)
+    out_flare = slot(from: [-21 mm, 86 mm], to: [low_out[0] - 0.5 mm, low_out[1] - 1 mm], width: main_rib, end_width: 25 mm)
+    in_flare = slot(from: [48 mm, 86 mm], to: [low_in[0] - 0.5 mm, low_in[1] - 1 mm], width: main_rib, end_width: 25 mm)
+  }
+  ribs = extrude(rib_plan, rib_h + 1 mm)
+
+  // The ribs drop to a low height where the bumper is close behind them, and fade out at both ends.
+  sketch rib_slope on yz {
+    above = polygon([[0, sheet], [32 mm, sheet + rib_h], [92 mm, sheet + rib_h], [106 mm, sheet + rib_top], [high - 34 mm, sheet + rib_top], [high - 10 mm, sheet], [high + 10 mm, sheet], [high + 10 mm, sheet + 40 mm], [-10 mm, sheet + 40 mm], [-10 mm, sheet]])
+  }
+  rib_fade = cut(rib_slope)
+
+  // Spacers hold the flap off the bumper so grit rinses out instead of being trapped.
+  sketch inner_pad on xy { pad = slot(from: [inner_screw[0] - 4 mm, inner_screw[1]], to: [inner_screw[0] + 4 mm, inner_screw[1]], width: 20 mm) }
+  inner_spacer = extrude(inner_pad, sheet + gap_in, draft: 2 deg)
+  sketch outer_pad on xy { pad = slot(from: [outer_screw[0] - 4 mm, outer_screw[1]], to: [outer_screw[0] + 4 mm, outer_screw[1]], width: 20 mm) }
+  outer_spacer = extrude(outer_pad, sheet + gap_out, draft: 2 deg)
+  sketch low_in_pad on xy { pad = slot(from: [low_in[0] - 4 mm, low_in[1]], to: [low_in[0] + 4 mm, low_in[1]], width: 20 mm) }
+  low_in_spacer = extrude(low_in_pad, sheet + gap_low_in, draft: 2 deg)
+  sketch low_out_pad on xy { pad = slot(from: [low_out[0] - 4 mm, low_out[1]], to: [low_out[0] + 4 mm, low_out[1]], width: 20 mm) }
+  low_out_spacer = extrude(low_out_pad, sheet + gap_low_out, draft: 2 deg)
+
+  // Sideways slots let the flap shift 8 mm to line up with the arch.
+  sketch slot_plan on xy {
+    inner_slot = slot(from: [inner_screw[0] - 4 mm, inner_screw[1]], to: [inner_screw[0] + 4 mm, inner_screw[1]], width: screw_d)
+    outer_slot = slot(from: [outer_screw[0] - 4 mm, outer_screw[1]], to: [outer_screw[0] + 4 mm, outer_screw[1]], width: screw_d)
+    low_in_slot = slot(from: [low_in[0] - 4 mm, low_in[1]], to: [low_in[0] + 4 mm, low_in[1]], width: screw_d)
+    low_out_slot = slot(from: [low_out[0] - 4 mm, low_out[1]], to: [low_out[0] + 4 mm, low_out[1]], width: screw_d)
+  }
+  screw_slots = cut(slot_plan)
+
+  // A small bevel on the bed side hides any squashed first layer.
+  front_bevel = chamfer(edges(panel.start, panel.sides), 0.8 mm)
+
+  frame print_bed = place(panel.start, at: [0, 0])
+  frame mount = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame screw_in = place(origin: [inner_screw[0], inner_screw[1], 0], z: [0, 0, -1], x: [1, 0, 0])
+  frame screw_out = place(origin: [outer_screw[0], outer_screw[1], 0], z: [0, 0, -1], x: [1, 0, 0])
+  frame screw_low_in = place(origin: [low_in[0], low_in[1], 0], z: [0, 0, -1], x: [1, 0, 0])
+  frame screw_low_out = place(origin: [low_out[0], low_out[1], 0], z: [0, 0, -1], x: [1, 0, 0])
+}

@@ -1,0 +1,37 @@
+partdown 3
+part "Window switch" {
+  use s = part("sizes.part")
+  material "PA66" (density: 1140 kg/m3)
+  color "#17181a"
+  mass 14 g
+  bought
+  designation "Already in the car: window switch, marked 8 368 941"
+  // Measured from ruler photos of the removed switch, to about 0.5 mm.
+  let z = s.proud
+  sketch cap_plan on xy(z - 7.2 mm) { o = rect(19.4 mm, 36.2 mm, corner: 1.2 mm) }
+  body = extrude(cap_plan, 7.2 mm)
+  sketch neck_plan on xy(z - 10.2 mm) { o = rect(17.4 mm, 32.8 mm, corner: 1 mm) }
+  neck = extrude(neck_plan, 3.1 mm)
+  // Flange around the body. Only its two end tabs reach over the trim's ledges.
+  sketch flange_plan on xy(z - 10.95 mm) {
+    ring = rect(19.8 mm, s.sw_len + 0.3 mm, corner: 1 mm)
+    tabs = rect(10.6 mm, 37.6 mm, corner: 0.4 mm)
+    flange = ring + tabs
+  }
+  flange = extrude(flange_plan, 0.8 mm)
+  sketch body_plan on xy(z - 23.6 mm) { o = rect(19.6 mm, s.sw_len, corner: 1 mm) }
+  lower = extrude(body_plan, 12.7 mm)
+  soft = fillet(edges(body.top, body.sides), 0.8 mm)
+  // Two finger dishes, 18 mm apart, as in the photo.
+  sketch dish_half on yz { d = path([-9.1 mm, z - 1.2 mm], arc([-3 mm, z + 0.4 mm], radius: 12 mm, way: ccw), line([-9.1 mm, z + 0.4 mm])) }
+  dish_a = cut(dish_half, axis: y, at: -9.1 mm)
+  dish_b = mirror(dish_a, across: xz)
+  // The window symbol in each dish.
+  sketch symbol on xy(z) {
+    outer = repeat(polygon([[-3 mm, -1.6 mm], [3 mm, -1.6 mm], [3 mm, 0.4 mm], [1.2 mm, 1.9 mm], [-1.6 mm, 1.9 mm], [-3 mm, 0.4 mm]]), at: [[0, -9.1 mm], [0, 9.1 mm]])
+    inner = repeat(polygon([[-2.4 mm, -1 mm], [2.4 mm, -1 mm], [2.4 mm, 0.2 mm], [0.9 mm, 1.3 mm], [-1.3 mm, 1.3 mm], [-2.4 mm, 0.2 mm]]), at: [[0, -9.1 mm], [0, 9.1 mm]])
+    line = outer - inner
+  }
+  symbols = cut(symbol, depth: 1.5 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

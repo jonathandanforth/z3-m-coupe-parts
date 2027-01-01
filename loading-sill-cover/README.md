@@ -2,7 +2,7 @@
 
 Protective cover on the edge you slide luggage over.
 
-**Status:** not started. No model, not measured.
+**Status:** no file of its own yet. A draft shape is in the [car model](../m-coupe-master/), not measured.
 
 ## BMW part numbers
 

@@ -1,0 +1,28 @@
+partdown 2
+part "Shared sizes" {
+  // Every part reads its main sizes from here, so that the pads, base and hinge always agree.
+  param pad_w: length = 81.6 in 76..84 "Width over the leather"
+  param front_top: length = 38.5 in 34..60 "Height of the front pad"
+  param rear_top: length = 48.5 in 42..75 "Height of the rear pad"
+  param leather: length = 1.2 in 0.8..2 "Leather thickness"
+  param foam: length = 6 in 3..12 "Foam thickness on top"
+  param foam_side: length = 2 in 1..4 "Foam thickness at the sides"
+  param edge_r: length = 8 in 5..12 "Rounding of the leather edge"
+  param front_len: length = 223.6 in 200..240 "Front pad length"
+  param front_mid: length = -0.7 in -5..5 "Middle of the front pad"
+  param front_seam: length = 26 in 24..32 "Where the front leather starts"
+  // rough: read from one photo of the closed cupholder lid, give or take 10.
+  param rear_start: length = 115.5 in 112..120 "Where the rear housing starts"
+  param rear_len: length = 174.5 in 150..200 "Rear housing length"
+  param deck_h: length = 21 in 16..32 "Height of the cupholder rim"
+  param rear_seam: length = 29 in 22..36 "Where the rear leather starts"
+  param hinge_x: length = 121.5 in 118..128 "Hinge position along the car"
+  param pin_d: length = 4 in 3..6 "Hinge pin diameter"
+  param barrel_d: length = 11 in 9..14 "Hinge barrel diameter"
+  // why: halfway between the two pad tops, so the rear pad lands flat on the front one when it is folded over.
+  let hinge_z = (front_top + rear_top) / 2 + 0.5
+  let rear_end = rear_start + rear_len
+  let pad_start = hinge_x + 8
+  sketch gauge_plan on xy { outline = rect(10, 10) }
+  gauge = extrude(gauge_plan, 1)
+}

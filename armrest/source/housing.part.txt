@@ -1,0 +1,70 @@
+partdown 2
+part "Cupholder housing" {
+  use s = part("sizes.part")
+  material "ASA" (density: 0.00107 g/mm3)
+  color "#3f4246"
+  made by print(walls: 6, infill: 100)
+  or made by print(process: "SLS"), material "PA12"
+  param cup_a: length = 76 in 66..77 "Front cup opening"
+  param cup_b: length = 68 in 60..76 "Rear cup opening"
+  param cup_depth: length = 64 in 45..80 "Cup depth"
+  param wall: length = 4 in 3..6 "Side wall thickness"
+  let x0 = s.rear_start
+  let x1 = s.rear_end
+  // why: far enough back that a tall paper cup, about 90 wide at its rim, clears the hinge and the folded pad.
+  let ax = x0 + 56
+  let bx = ax + (cup_a + cup_b) / 2 + 4
+  let floor_z = s.deck_h - cup_depth
+  let ax_seat = ax
+
+  // The box that stands on the console, where the old cupholder stood
+  sketch box_plan on xy(-0.5) { outline = rect(x1 - x0, 84, center: [(x0 + x1) / 2, 0], corner: [5, 8, 8, 5]) }
+  box = extrude(box_plan, s.deck_h + 0.5, draft: 2.5 deg)
+  hollow = shell(open: box.bottom, wall: wall)
+
+  // Two cup sleeves, open at the top and closed below
+  sketch sleeve_plan on xy(floor_z - 3) { sleeve_a = circle(d: cup_a + 6, center: [ax, 0]) & rect(200, 78, center: [ax, 0])
+    sleeve_b = circle(d: cup_b + 6, center: [bx, 0]) }
+  sleeves = extrude(sleeve_plan, cup_depth + 1)
+  sketch bore_plan on xy(s.deck_h) { bore_a = circle(d: cup_a, center: [ax, 0])
+    bore_b = circle(d: cup_b, center: [bx, 0]) }
+  bores = cut(bore_plan, depth: cup_depth)
+  rims = fillet(edges(bores.walls, box.top), 1.6)
+
+  // Two ears that hold the hinge pin
+  let ear = formula(is: circle(r: 6.2, center: [s.hinge_x, s.hinge_z]) + polygon([[s.hinge_x - 6.2, s.hinge_z], [s.hinge_x - 5.6, s.deck_h - 2], [s.hinge_x + 7.6, s.deck_h - 2], [s.hinge_x + 7.6, s.deck_h + 6], [s.hinge_x + 6.2, s.hinge_z]]))
+  sketch ear_a_plan on xz(-40.3) { outline = ear() }
+  ear_a = extrude(ear_a_plan, 10.4)
+  sketch ear_b_plan on xz(29.9) { outline = ear() }
+  ear_b = extrude(ear_b_plan, 10.4)
+  // Solid roots under the ears
+  sketch root_plan on xy(2) { roots = repeat(rect(18, 9.4, center: [s.hinge_x + 4.4, 0]), at: [[0, 35.1], [0, -35.1]]) }
+  roots = extrude(root_plan, s.deck_h - 3)
+  // why: the ears print in flat layers, and a sideways yank would peel those apart. A steel M4 x 35 screw up through each one clamps the layers together.
+  sketch screw_plan on xy(37) { pilots = repeat(circle(d: 3.4), at: [[s.hinge_x, 35.1], [s.hinge_x, -35.1]]) }
+  ear_screws = cut(screw_plan, depth: 36)
+  sketch clear_plan on xy(15) { shanks = repeat(circle(d: 4.4), at: [[s.hinge_x, 35.1], [s.hinge_x, -35.1]]) }
+  ear_shanks = cut(clear_plan, depth: 14)
+  pin_hole = cut(along: [[s.hinge_x, -60, s.hinge_z], [s.hinge_x, 60, s.hinge_z]], d: s.pin_d + 0.05)
+
+  ear_a_edges = fillet(edges(ear_a.end + ear_a.start, ear_a.sides, convex), 1.4)
+  ear_b_edges = fillet(edges(ear_b.end + ear_b.start, ear_b.sides, convex), 1.4)
+
+  // rough: two screw posts between the cups. They move to the old cupholder's two screw holes once those are measured.
+  let post_x = ax + cup_a / 2 + 2
+  sketch post_plan on xy(floor_z - 3) { posts = repeat(circle(d: 14), at: [[post_x, 30], [post_x, -30]]) }
+  posts = extrude(post_plan, cup_depth + 1)
+  screws = hole(box.top, at: [[post_x, 30], [post_x, -30]], d: 5.4, counterbore_d: 10.5, counterbore_depth: cup_depth - 3)
+
+  frame print_bed = place(sleeves.start.near([ax_seat, 0, floor_z - 3]), at: [0, 0])
+  // Solid behind the finger scoops
+  sketch back_plan on xy(6) { backs = repeat(rect(46, 9), at: [[258, 35.6], [258, -35.6]]) - circle(d: cup_b + 1, center: [bx, 0]) }
+  backs = extrude(back_plan, s.deck_h - 7)
+  // Scoops for a fingertip under the pad's edge, on both sides
+  sketch scoop_plan on xy(s.deck_h) { scoops = repeat(ellipse(38, 8), at: [[258, 41.4], [258, -41.4]]) }
+  scoops = cut(scoop_plan, depth: 10)
+  magnets = hole(box.top, at: [[282, 33], [282, -33]], d: 8.1, depth: 3.1)
+
+  frame hinge_axis = place(origin: [s.hinge_x, 0, s.hinge_z], z: [0, -1, 0], x: [1, 0, 0])
+  frame zero = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

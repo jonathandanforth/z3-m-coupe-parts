@@ -16,24 +16,46 @@ The console lid's newest version, [0.8.0](console-lid/), has the same size, hing
 
 ## Drafts
 
-**None of these is ready to fit to a car.** Sizes come mostly from photos and phone scans. Most live on other branches until they are measured.
+Everything in this table is unmeasured or only partly measured, and almost none of it has been printed or fitted. Sizes come from photos and phone scans. Check them on your car first.
+
+| Design | Covers |
+|---|---|
+| [Master model](m-coupe-master/) | the whole stock car, 2,609 parts, in shared axes |
+| [Interior](interior/) | 349 parts: console, seats, door trim, wheel, carpets, headliner |
+| [Dashboard](dashboard/) | 150 parts, front, back and behind |
+| [Engine bay](engine-bay/) | 830 parts, with the stock or the growl airbox and the inside of the engine |
+| [Underbody and wheels](underbody/) | 295 parts, for display, with a printable 1:5 wheel set |
+| [Lights](lights/) | 177 parts, all six kinds of lamp, inside and out |
+| [Inside of the doors](door-inside/) | 58 parts: steel, hinges, latch, window lifter, wiring |
+| [Ducktail spoiler](ducktail-spoiler/) | plain, and with a rear wiper cutout |
+| [Front mud flaps](mud-flaps-front/) | one piece a side |
+| [Rear mud flaps](mud-flaps-rear/) | curved and flat versions |
+| [Trim parts](trim-parts/) | 74 parts: stock trunk trim, clips, caps, column covers, cabin air outlet, sill strip and more |
+| [Shifter surround](shifter-surround/) | the trim around the shifter and window switches |
+| [Shifter and switch trim, one piece](shifter-trim/) | custom replacement that carries the window switches |
+| [Window switch brace](window-switch-brace/) | custom repairs for switches that push through. Do not print the braces yet |
+| [Armrest with cupholder](armrest/) | custom, concept |
+| [Door handle repair bracket](door-handle-bracket/) | custom |
+| [Cargo cover roller case](cargo-cover-case/) | the case behind the seats, with its end covers |
+| [Cargo cover holder](cargo-cover-holder/) | the hooks near the hatch |
+
+### On other branches
 
 | Design | What it is | Status |
 |---|---|---|
-| [Window switch brace](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/window-switch-brace) | repair for switches that push through the console | A printed test piece held the switch well, but the brace itself hits the console frame. **Don't print it yet.** |
 | [Heater control lever](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/climate-lever/heater-control-lever) | lever with a steel pin instead of the plastic one that snaps | Not printed. Sizes from one photo, and some are known to be wrong |
-| [Door handle repair bracket](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/door-handle-bracket) | holds a broken inner door handle | Not printed. Sizes from one photo |
-| [Rear mud flaps](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/mud-flaps-rear) | curved and flat versions | Not printed |
-| [Front mud flaps](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/mud-flaps-front) | one piece a side | Not printed |
-| [Ducktail spoiler](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/ducktail-spoiler) | plain, and with a rear wiper cutout | Not printed |
-| [Armrest with cupholder](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/armrest) | custom, replaces the cup holder and console lid | Concept, not printed |
-| [Shifter surround](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/shifter-surround) | trim around the shifter and window switches | Not printed |
-| [Trim parts](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/trim-parts) | 74 parts: trunk trim, clips, caps, covers and more | Not printed |
 | [Growl air box](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/growl-airbox/growl-airbox) | custom, louder | Not printed, paused |
 | [Stock air box copy](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/oem-airbox/oem-airbox) | copy of the original | Not printed, not a drop-in yet |
 | [Trim clip 51138399231](trim-clips/) | one of eleven clips | No record of a print |
 
-**For reference, not for printing:** the [whole car model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) with its [engine bay](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/engine-bay), [interior](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/interior), [dashboard](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/dashboard) and [underbody](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/underbody), and [phone scans of the car](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/scans).
+## Research and tools
+
+| Folder | What it is |
+|---|---|
+| [Overlay check](overlay-check/) | every mismatch found by laying the model over photos and scans |
+| [Printing lessons](printing-lessons/LESSONS.md) | what test prints in ASA taught, and how sure each lesson is |
+| [Texture library](texture-library/) | textures to put on any curved part, with a script |
+| [Texture tiles](texture-tiles/) | 13 flat sample tiles with their settings |
 
 ## Layout
 
@@ -45,7 +67,13 @@ Each part has its own folder:
 - `reference/`: photos and scans the part was measured from
 - `CHANGELOG.md`: what changed in each revision
 
+Phone scans of the car itself are in [`scans/`](scans/).
+
 Parts that have not been started yet have the same folders, empty, and a README with the BMW numbers, the sizes to measure and the install order. See the [parts catalog](catalog/) for the full list.
+
+## Badges and names
+
+BMW's roundels, M badges, model lettering, tire lettering and label texts are left out of the models and pictures. Blank badges and plates mark their places. BMW, M and Z3 are trademarks of BMW AG, used here only to say which car a part fits. Other people's photos are linked, not copied.
 
 ## Revisions
 

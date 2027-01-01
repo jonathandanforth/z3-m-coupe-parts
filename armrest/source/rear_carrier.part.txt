@@ -1,0 +1,35 @@
+partdown 2
+part "Rear armrest frame" {
+  use s = part("sizes.part")
+  material "ASA" (density: 0.00107 g/mm3)
+  color "#3f4246"
+  made by print(walls: 6, infill: 100)
+  or made by print(process: "SLS"), material "PA12"
+  param gap: length = 0.15 in 0.1..0.8 "Gap above the cupholder rim"
+  param pin_gap: length = 0.6 in 0.3..1 "Extra width of the pin hole"
+  let low = s.deck_h + gap
+  let x1 = s.rear_end - 0.8
+  let hx = s.hinge_x
+  let hz = s.hinge_z
+
+  // The plate that carries the pad. Folded over, its underside faces up
+  sketch plate_plan on xy(low) { outline = rect(x1 - hx - 8, s.pad_w, center: [(x1 + hx + 8) / 2, 0], corner: 7) }
+  plate = extrude(plate_plan, s.rear_seam - low)
+  low_edge = fillet(edges(plate.bottom, plate.sides), 1.5)
+
+  // The barrel, and the web that ties it to the plate, between the two hinge ears
+  // why: the web's lower front corner is right under the pin, so it swings clear of the housing.
+  sketch hinge_plan on xz(-29.4) { outline = circle(d: s.barrel_d, center: [hx, hz]) + polygon([[hx - 5, hz - 2.2], [hx + 0.5, low], [hx + 30, low], [hx + 30, s.rear_seam - 0.4], [hx + 7.4, s.rear_seam], [hx + 5.4, hz]]) }
+  hinge = extrude(hinge_plan, 58.8)
+  pin_hole = cut(along: [[hx, -60, hz], [hx, 60, hz]], d: s.pin_d + pin_gap)
+
+  frame print_bed = place(plate.bottom, at: [0, 0])
+  root_a = fillet(edges(near: [hx + 8, 29.4, s.rear_seam - 3]), 3)
+  root_b = fillet(edges(near: [hx + 8, -29.4, s.rear_seam - 3]), 3)
+  // Screws up into the pad's core
+  pad_holes = hole(plate.bottom, at: [[144, 26], [144, -26], [202, 30], [202, -30], [276, 26], [276, -26]], d: 4.4, counterbore_d: 8, counterbore_depth: 2.6)
+  // Magnets that keep it shut
+  magnets = hole(plate.bottom, at: [[282, 33], [282, -33]], d: 8.1, depth: 3.1)
+  frame hinge_axis = place(origin: [hx, 0, hz], z: [0, -1, 0], x: [1, 0, 0])
+  frame zero = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

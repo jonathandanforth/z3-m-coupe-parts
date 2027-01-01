@@ -2,7 +2,7 @@
 
 Center distributor and two long ducts that feed the dash vents.
 
-**Status:** not started. No model, not measured.
+**Status:** no file of its own yet. A draft shape is in the [car model](../m-coupe-master/), not measured.
 
 ## BMW part numbers
 
