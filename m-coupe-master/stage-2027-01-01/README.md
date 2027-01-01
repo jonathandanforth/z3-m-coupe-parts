@@ -1,6 +1,6 @@
 # Master model, stage of 1 January 2027: open tailgate, cargo area, rear corner, door opening
 
-**Status:** in progress, **modeled from photos and scans, not printed and not test fitted.** 130 parts. STEP files follow with the finished stage.
+**Status:** in progress, **modeled from photos and scans, not printed and not test fitted.** 112 parts. STEP files follow with the finished stage.
 
 Stock parts in `stl/`, car coordinates in mm (zero on the ground under the front axle, +Y rearward, +Z up, +X the car's left). `parts.csv` lists them.
 
@@ -21,3 +21,5 @@ Hood, bumpers, side panels, doors and wheel arches are in [front and arches](../
 **Doubles still in those zip files:** leave out door_sill_tread, f_sill_cover_end, f_sill_cover_top, f_sill_carpet_strip, door_striker, striker_plate, fuel_filler_cap, trim_sill_inner_strip and f_jack_tray_clip. Better parts take their place here or in the trim parts.
 
 Lettering and badges are left off. The striker, lock, hinges, struts, door check and sensors are for show only: never print or use a copy.
+
+Parts that were redrawn later the same night, such as the tunnel, carpets, side vents, cowl and tailgate opening, are in [tunnel and gills](../stage-2027-01-01-tunnel-and-gills/) and no longer here.

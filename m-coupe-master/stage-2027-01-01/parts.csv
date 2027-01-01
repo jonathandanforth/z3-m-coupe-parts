@@ -4,7 +4,6 @@ cargo_floor_carpet,Floor carpet of the cargo area,,"open-hatch photo of a silver
 cargo_shelf,Shelf behind the seats,,measured cargo photos,0.04
 cargo_side_carpet_left,"Molded side carpet of the cargo area, left",,"open-hatch photo of a silver 1999 M Coupe with matched camera, about 1 cm; front end against the cover behind the seats, rear part to the sill trim from the owner's measured points",1.63
 cargo_side_carpet_right,"Molded side carpet of the cargo area, right",,"open-hatch photo of a silver 1999 M Coupe with matched camera, about 1 cm; runs behind the tool flap",0.76
-cowl_cover,Windshield cowl cover,,"nine photos of a like 1999 car with its hood open, one matched camera for each, checked against the scan of this car",1.02
 cowl_seal,Rubber seal along the base of the windshield,,"nine photos of a like 1999 car with its hood open, one matched camera for each, checked against the scan of this car",0.9
 door_check_bracket,"Door check, bracket on the post",,fork seen from the front on a yellow M Coupe; size taken from the pin,0.03
 door_check_cover,Rubber cover around the bracket of the door check,,"collar 32 mm tall around the bracket on the post, from two photos of a yellow M Coupe; its depth is a guess",0.03
@@ -18,18 +17,12 @@ door_sill_foam,Foam strip under the door sill cover,,"Eight photos of a loose pa
 door_sill_insert,Insert in the door sill cover,,"the owner's own scan of 29 December, about 5 mm; the lettering on it is left off",0.01
 door_sill_lines,"Five lines on the door sill strip, left",,"the owner's own scan of 29 December, about 5 mm; the lettering on it is left off",0.01
 door_sill_lines_right,"Five lines on the door sill strip, right",,"the owner's own scan of 29 December, about 5 mm; the lettering on it is left off",0.01
-floor_carpet,"Floor carpet, driver side",,"two photos of a black 1999 M Coupe (driver's and passenger's footwell) with matched cameras, about 1.5 cm; lies on the underbody model's floor pan of 29 December, foam under the outer part, soft cove up to the tunnel",0.23
-floor_carpet_right,"Floor carpet, passenger side",,"two photos of a black 1999 M Coupe (driver's and passenger's footwell) with matched cameras, about 1.5 cm; lies on the underbody model's floor pan of 29 December, foam under the outer part, soft cove up to the tunnel",0.22
-floor_pan,Floor pan with transmission tunnel,,"traced from underside photos of a 1999 M roadster, same chassis; position good to about 2 cm for the outline; tunnel height at the shifter from a phone scan of this car; jack points and rear axle mounts from BMW's body alignment sheet for the Z3 roadster and coupe (repair manual, R41 0793 and 0798); plan position from the photos, heights and thickness estimated",1.01
 foot_rest,Driver's foot rest,,"the owner's own scan of 29 December (place 1 cm, sizes 2 mm) and a photo of the driver's footwell of a 1999 M Coupe; eight round lengthwise ribs that stop short of the plain lower end; lies flat on the toe board, about 4 cm thick; length at the top, under the dash, is a guess",0.44
-front_brake_funnel,Front brake air funnel,,"the owner's photos of the loose part on floor tiles, about 10 percent on size; position behind the bumper opening, direction of the bend is a guess",1.44
 front_crossmember,Front crossmember,,"solved together from three underside photos of a 1999 M roadster on a ramp and lift photos of an M Coupe (cameras within 1 to 3 pixels); widths and lengths good to about 5 mm, heights to about 1 cm",0.9
 fuel_cap,Fuel cap (16111184664 or 16116754492),,"the owner's photos of the loose part on floor tiles, about 10 percent on size; position from the fuel door in photos",0.6
 fuel_filler_pipe,Fuel filler pipe,,"joins the filler pot behind the fuel door to the right tank half; ends set by both parts, the run between them is hidden",0.77
 hatch_hinge,Tailgate hinge,,"the owner's open-hatch photo and a reference photo of another Z3 coupe, sizes estimated",0.07
 hatch_inner_rail,"Tailgate inner frame, upper rail",,"the owner's open-hatch photo and a reference photo of another Z3 coupe, sizes estimated",16.5
-hatch_opening,"Tailgate opening, painted flange",,"the owner's open-hatch photo and a reference photo of another Z3 coupe, sizes estimated",15.85
-hatch_seal,Tailgate seal,,"the owner's open-hatch photo and a reference photo of another Z3 coupe, sizes estimated",12.1
 hatch_sill_cover,"Tailgate sill cover, outer",,"the owner's open-hatch photo and a reference photo of another Z3 coupe, sizes estimated",2.63
 hatch_striker,Tailgate lock striker,,"the owner's open-hatch photo and a reference photo of another Z3 coupe, sizes estimated",0.08
 hatch_strut_body,"Tailgate gas strut 51248399296, tube",,"the owner's open-hatch photo and a reference photo of another Z3 coupe, sizes estimated",0.15
@@ -48,7 +41,6 @@ sill_inner_trim,Inner sill trim,,"the owner's own scan of 29 December, about 5 m
 sunroof_seal,Sunroof seal,,"the owner's side photos of the car, about 1 cm",0.7
 trunk_side_panel,Side floor panel behind the wheel,,shape from the BMW parts drawing https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/bodywork/floor_panel_trunk_wheel_housing_rear.html; size and place fitted between the parts around it,0.69
 trunk_well,"Battery well under the cargo floor, between the mufflers",,"bottom, width and rear end from two phone scans of this car, good to about 1 cm; plate, ribs and drain from lift photos of two 1999 M Coupes",0.06
-tunnel_insulation,Insulation mat in the tunnel beside the gearbox,,black mat on the tunnel walls in the photos from below; thickness estimated,0.4
 f_antenna_cable,Antenna cable,PVC,"4.5 m per BMW; drawn from the roof to the foot of the windshield post, the rest behind the dashboard is left out",3.29
 f_battery,Battery,Polypropylene,175 x 315 x 190 mm with flush folding handles and a raised lid over two thirds of its width; brand and warnings left off,0.23
 f_battery_box,Battery box,ABS,"BMW 51712268653; liner with ribs, its flange held by two studs",0.24
@@ -66,7 +58,6 @@ f_cargo_rear_carpet,Carpet strip below the loading sill,Needle felt,rises from t
 f_cargo_rear_panel_left,Panel behind the left wheel arch,Needle felt on fiber board,fixed; the right side has the loose flap with the tire kit behind it,1.41
 f_cargo_side_carpet_front_left,"Side carpet over the wheel arch, left",Needle felt on fleece,front flap of the side carpet,0.13
 f_cargo_side_carpet_front_right,"Side carpet over the wheel arch, right",Needle felt on fleece,front flap of the side carpet,0.13
-f_damper_tower_rear,Rear damper tower,Steel,"closes the space between the wheel housing and the cargo side carpet around the rear damper; no photo shows it bare, so the shape is a guess that fits damper, mount and brace",0.04
 f_door_seal18,Door seal on the body,EPDM,"rubber profile pushed onto the welded flange around the door opening, with a round bulb that the door presses on; how full the bulb is at the rear post is a guess",1.03
 f_floor_bracket_cap_nuts,Plastic cap nuts on the brackets,Polyamide,"BMW 51161943122, 18 mm washer (by shape)",0.06
 f_floor_brackets,Front brackets of the loose floor panel,Steel,two boxes of painted steel in front of the trays; the bolts under the black nuts hold the panel's front edge,0.07
@@ -84,7 +75,6 @@ f_gate_lock_bolts,Tailgate lock rivets and bolts,Steel,"two rivets, two bolts",0
 f_gate_lock_claws,"Tailgate lock, catches",Steel,,0.03
 f_gate_lock_lever,Tailgate lock lever,Steel,both rods pull on it,0.02
 f_gate_lock_trim,Tailgate lock trim,ABS,"frame with a raised, sloped middle around the lock, from a photo of the open tailgate of a like car",0.05
-f_gate_lower_panel,Tailgate lower trim panel,ABS,"tray across the tailgate with a wide field for the insert, an oval pocket for the lock and five brackets along its top edge; shape from the parts drawing, size from the tailgate",5.05
 f_gate_plugs,Tailgate plugs beside the hinges and in the middle (3),Rubber,"30 mm, dished",0.3
 f_gate_railing,Tailgate railing,ABS,"long curved strip over the brackets at the foot of the glass, flared at both ends",2.18
 f_gate_side_trim,"Tailgate window trim, side",ABS,"curved strip along the glass with a stepped, pointed end that tucks under the upper strip, ribs and clip pockets on the back",0.65
@@ -92,13 +82,10 @@ f_gate_trim_clips,Spring clips for the upper window trim,Spring steel,spring cli
 f_gate_upper_trim,"Tailgate window trim, upper",ABS,"long strip along the top of the glass with a rib, screw bosses and a locating pin on the back",0.39
 f_hatch_boot_foot,"Tailgate wiring boot, foot on the body",EPDM,oval foot on the painted wall; drawn as it stands with the tailgate open,1.08
 f_hatch_boot_funnel,"Tailgate wiring boot, funnel on the tailgate",EPDM,flat triangular flange narrowing to the bellows,0.91
-f_hatch_buffers,Tailgate stop buffers (2),EPDM,ribbed rubber knobs beside the glass,0.14
 f_hatch_gate_studs,"Tailgate strut ball stud, tailgate","Steel, painted with the body","round flange, hexagon and ball on the tailgate",0.06
 f_hatch_hinge_bolt,Tailgate hinge bolt on the body,"Steel, painted with the body","countersunk, hexagon socket",0.02
 f_hatch_hinge_bracket,"Tailgate hinge, bracket on the tailgate","Steel, painted with the body",two cheeks with knuckles around the hinge pin; moves with the tailgate,0.05
 f_hatch_hinge_pin,Tailgate hinge pin,Steel,"8 mm class, riveted; size estimated",0.03
-f_hatch_inner,"Tailgate, pressed inner panel",Steel,"hemmed to the skin, with openings for the lock and the wiper motor; the yellow rim shows around the trim when the tailgate is open",4.13
-f_hatch_seal_grip,"Tailgate seal, felt-covered grip","EPDM, flocked",clamps on the painted flange; its lip lies on the loading sill trim; the rubber bulb is its own part (hatch_seal),3.93
 f_hatch_striker_bolts,Tailgate lock striker bolts (2),"Steel, zinc plated","hexagon socket head, with washer",0.06
 f_hatch_striker_guides,"Tailgate lock striker, side guides (2)",POM,light plastic blocks that center the lock,0.02
 f_hatch_strut_studs,"Tailgate strut ball stud, body","Steel, painted with the body","round flange, hexagon and ball on the painted wall",0.06
@@ -108,7 +95,6 @@ f_opening_plugs,Body plugs beside the tailgate seal (2),Steel,"small round plugs
 f_partition_beam,"Partition behind the seats, crossmember over the tank",Steel,"closes the fuel tank space at the top and carries the cargo shelf; openings over the tank's lids. Place from the floor pan, tank and shelf; openings and holes estimated",1.51
 f_pillar_a_inner,"Windshield post, inner panel",Steel,"closes the hinge post toward the footwell, with the access holes of the drawing; round opening for the woofer in the footwell, per interior draft 11",0.5
 f_pillar_b_inner_right,"Door post, inner panel, right",Steel,the same with a recess for the filler neck,0.15
-f_pillar_b_upper,"Door post reinforcement, upper",Steel,"hat section behind the belt guide, from the shoulder up to the roof",0.15
 f_post_pad,"Door post insulation, right lower",Foam,"on the right side only, per BMW",0.07
 f_rear_absorber,Rear bumper crash plate,Steel,flange of the rear crash tube on the body; the tube itself is inside the rear frame member and not shown,0.07
 f_rear_bumper_top_rivets,Rivets in the bumper's top edge (2),PA,black expanding rivets that hold the bumper's top ledge to the steel shelf under the tailgate; seen in two open-tailgate photos,0.46
@@ -116,16 +102,12 @@ f_rear_cable_cover,Rear cable cover,ABS,"long bent channel over the wiring behin
 f_rear_rail_trim,"Upper side trim, rear end beside the hatch",ABS,"removable end of the side rail, with the opening behind the cargo cover holder and the narrow face along the hatch seal; BMW repair manual pictures R51 1180 to 1184 and the owner's cargo photos",1.33
 f_roof_frame_front,Inner side frame: windshield post and roof edge,Steel,"pressed hat section that closes the outer frame into a box, with the round access holes",1.75
 f_roof_rear_frame,"Rear window frame, upper part",Steel,panel under the rear of the roof with the two round loudspeaker openings and one in the middle,1.52
-f_seal_corner,Molded rubber corner of the door seal,Rubber,joins the seal along the door post to the seal around the window,0.29
 f_side_trim_lip,"Side trim behind the door, front edge",ABS,"one piece with the side trim in the car, separate here",0.37
 f_sill_box,"Door sill, inner steel box",Steel,"outer plate with twelve 36 mm holes in raised rims, shelf 80 mm above it, upright wall up to the door seal",1.22
-f_sill_cover,Door sill cover,ABS,"one piece: flat step, upright wall behind the door seal, and the sweep up to the door post with its raised edge",1.78
 f_sill_cover_plug,"Sill cover, round plug (rear end)",PE,covers the screw in the upright side of the sill cover,0.03
 f_sill_top_panel,"Door sill, painted top panel",Steel,"wall and shelf over the inner box, cut out around the three clip plates",0.28
 f_tail_panel,Rear body panel behind the tail lights,Steel,"pressed sheet with the five bulb openings, the window, two lamp studs and ribs as on the car; a shelf that slopes out below the bumper's top edge; the middle under the lock from BMW's parts drawing",7.56
 f_trunk_floor_pad,Cargo floor insulation,Felt,BMW 51488399040; fills the height between steel floor and carpet,0.95
 f_trunk_side_floor,Trunk floor beside the pan,Steel,"closes the floor between the pan and the inner side panel; the yellow strip beside the trays in the photo from above, its outer part is under the corner well and the tire kit",0.1
-f_tunnel_collar,Steel between firewall and transmission tunnel,Steel,"flat sheet that closes the firewall's arch round the front of the tunnel, spot-welded to both",0.02
 f_tunnel_pad,"Tunnel insulation, front",Felt,between the tunnel and the heater box,0.37
 f_water_channel_rear,"Water channel cover, rear",ABS,"smooth black corner cover beside the tail light, its edges and bends measured in two open-tailgate photos",1.36
-f_water_channel_side,"Water channel cover, side",ABS,"thick black cover above the tail light, outline from the open-tailgate photo",0.52

@@ -10,7 +10,7 @@ New since 5.0: the cargo area and the tailgate, drawn from the owner's photos. P
 
 ![Side fender gill, front and back](images/side-gill.jpg)
 
-The side fender gills are new in 5.4, sized from two photos with a ruler: outline, bar and blades within about 1 mm, wall thickness and depth estimated. The [car model](../m-coupe-master/stage-2027-01-01-front-and-arches/) still holds an older gill; use these.
+The side fender gills are new in 5.4, sized from two photos with a ruler: outline, bar and blades within about 1 mm, wall thickness and depth estimated. The [car model](../m-coupe-master/stage-2027-01-01-tunnel-and-gills/) holds the same shape, fitted into its fender.
 
 Axes are the [car model](../m-coupe-master/)'s: millimeters, zero on the ground at the centerline under the front axle, +Y to the rear, +Z up, +X to the car's left. Every file is already in its place on the car.
 
