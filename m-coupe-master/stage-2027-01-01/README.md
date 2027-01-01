@@ -1,6 +1,6 @@
 # Master model, stage of 1 January 2027: open tailgate, cargo area, rear corner, door opening
 
-**Status:** in progress, **modeled from photos and scans, not printed and not test fitted.** 110 parts. STEP files follow with the finished stage.
+**Status:** in progress, **modeled from photos and scans, not printed and not test fitted.** 105 parts. STEP files follow with the finished stage.
 
 Stock parts in `stl/`, car coordinates in mm (zero on the ground under the front axle, +Y rearward, +Z up, +X the car's left). `parts.csv` lists them.
 
@@ -22,6 +22,8 @@ Hood, bumpers, side panels, doors and wheel arches are in [front and arches](../
 
 Lettering and badges are left off. The striker, lock, hinges, struts, door check and sensors are for show only: never print or use a copy.
 
-Parts that were redrawn later the same night, such as the tunnel, carpets, side vents, cowl and tailgate opening, are in [tunnel and gills](../stage-2027-01-01-tunnel-and-gills/) and no longer here.
+Parts that were redrawn later the same night, such as the cowl and tailgate opening, are in [tunnel and gills](../stage-2027-01-01-tunnel-and-gills/) and no longer here.
 
-Parts that were redrawn later the same night, such as the floor and tunnel, carpets, door shell, latch post and striker, are in [cabin height](../stage-2027-01-01-cabin-height/) and no longer here.
+Parts that were moved with the cabin later the same night, such as the striker, are in [cabin height](../stage-2027-01-01-cabin-height/) and no longer here.
+
+Parts that were redrawn after that, such as the hood, side panel, gill, door seal, door shell, floor and floor carpets, are in [doors and gill flank](../stage-2027-01-01-doors-and-gill-flank/) and no longer here.

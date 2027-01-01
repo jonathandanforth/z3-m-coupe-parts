@@ -10,7 +10,6 @@ door_check_cover,Rubber cover around the bracket of the door check,,"collar 32 m
 door_check_pin,Pin of the door check strap,,"27 mm tall; its place on the post from two photos of a white Z3 with open doors, about 1 cm either way",0.01
 door_connector,"Door wiring connector, housing",,"long housing with a square screw hole at each end, 110 mm, from the photo of a bare left Z3 door, straightened and scaled on the car model's door outline; place on the post from a yellow M Coupe, about 2 cm",0.02
 door_connector_insert,"Door wiring connector, contact insert",,"round contacts at one end, flat ones at the other, from the photo of a bare left Z3 door, straightened and scaled on the car model's door outline",0.21
-door_glass,Door glass,,photos,0.51
 door_loom_boot,Rubber boot of the wiring between door and body,,"eleven folds, root 46 mm high at Z 463 to 508, over the rectangular opening in the front face,, from the photo of a bare left Z3 door, straightened and scaled on the car model's door outline",0.77
 door_sill_clips,Clips under the door sill cover (6),,"Eight photos of a loose pair from a Z3 roadster, front and back, solved together, about 1 to 4 pixels; length and place from two photos of open roadster doors, about 5 mm; same outline in photos of a 1999 M Coupe; place, flank and outer side from the owner's own scan of 29 December, about 5 mm; BMW lists six clips 51478399492 for the 1999 M Coupe",0.02
 door_sill_foam,Foam strip under the door sill cover,,"Eight photos of a loose pair from a Z3 roadster, front and back, solved together, about 1 to 4 pixels; length and place from two photos of open roadster doors, about 5 mm; same outline in photos of a 1999 M Coupe; place, flank and outer side from the owner's own scan of 29 December, about 5 mm",0.0
@@ -36,7 +35,6 @@ rear_side_panel_inner,Inner side panel behind the wheel housing,,shape from the 
 roof_lip,Rear spoiler,,photos,5.38
 seat_occupancy_module,Seat sensor electronics under the passenger seat,,"In BMW's parts list (electric parts airbag, items 3 and 4), passenger seat only; Made the way such a part is normally made, sized to the free space around it; on the floor under the seat",0.41
 side_airbag_sensor,"Side airbag sensor, outside housing",,"BMW's parts list has one each side (electric parts airbag, item 5) with two screws. Made the way such a part is normally made, sized to the free space around it; a closed plastic housing on the inside of the sill, behind the carpet. Outside shape only. Safety part: never print",0.29
-side_trim_rear_lower,"Side trim behind the door, lower part",,"BMW repair manual picture R51 1350: one molded piece that sweeps from the window shelf down to the sill, bulged in the middle; fitted to the door seal of the body model of 28 December, about 1.5 cm. It was a flat carpet panel before",0.1
 sill_inner_trim,Inner sill trim,,"the owner's own scan of 29 December, about 5 mm; the ribs behind are a guess",0.53
 sunroof_seal,Sunroof seal,,"the owner's side photos of the car, about 1 cm",0.7
 trunk_side_panel,Side floor panel behind the wheel,,shape from the BMW parts drawing https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/bodywork/floor_panel_trunk_wheel_housing_rear.html; size and place fitted between the parts around it,0.69
@@ -58,7 +56,6 @@ f_cargo_rear_carpet,Carpet strip below the loading sill,Needle felt,rises from t
 f_cargo_rear_panel_left,Panel behind the left wheel arch,Needle felt on fiber board,fixed; the right side has the loose flap with the tire kit behind it,1.41
 f_cargo_side_carpet_front_left,"Side carpet over the wheel arch, left",Needle felt on fleece,front flap of the side carpet,0.13
 f_cargo_side_carpet_front_right,"Side carpet over the wheel arch, right",Needle felt on fleece,front flap of the side carpet,0.13
-f_door_seal18,Door seal on the body,EPDM,"rubber profile pushed onto the welded flange around the door opening, with a round bulb that the door presses on; how full the bulb is at the rear post is a guess",1.03
 f_floor_bracket_cap_nuts,Plastic cap nuts on the brackets,Polyamide,"BMW 51161943122, 18 mm washer (by shape)",0.06
 f_floor_brackets,Front brackets of the loose floor panel,Steel,two boxes of painted steel in front of the trays; the bolts under the black nuts hold the panel's front edge,0.07
 f_floor_foam_strip,Foam strip at the front edge of the floor,Polyurethane foam,"BMW 51712493811 (by length); cracked and crumbling on this car, drawn whole",0.07
@@ -89,7 +86,6 @@ f_hatch_hinge_pin,Tailgate hinge pin,Steel,"8 mm class, riveted; size estimated"
 f_hatch_striker_bolts,Tailgate lock striker bolts (2),"Steel, zinc plated","hexagon socket head, with washer",0.06
 f_hatch_striker_guides,"Tailgate lock striker, side guides (2)",POM,light plastic blocks that center the lock,0.02
 f_hatch_strut_studs,"Tailgate strut ball stud, body","Steel, painted with the body","round flange, hexagon and ball on the painted wall",0.06
-f_hinge_post,Door hinge post,Steel,"painted steel the door hinges bolt to: wide rear face with its step, rounded outer corner, flange for the door seal, flare into the sill, side wall with the pocket for the hinges",0.72
 f_opening_plugs,Body plugs beside the tailgate seal (2),Steel,"small round plugs, from the open-tailgate photo",0.08
 f_partition_beam,"Partition behind the seats, crossmember over the tank",Steel,"closes the fuel tank space at the top and carries the cargo shelf; openings over the tank's lids. Place from the floor pan, tank and shelf; openings and holes estimated",1.51
 f_pillar_a_inner,"Windshield post, inner panel",Steel,"closes the hinge post toward the footwell, with the access holes of the drawing; round opening for the woofer in the footwell, per interior draft 11",0.5
@@ -101,7 +97,6 @@ f_rear_cable_cover,Rear cable cover,ABS,"long bent channel over the wiring behin
 f_rear_rail_trim,"Upper side trim, rear end beside the hatch",ABS,"removable end of the side rail, with the opening behind the cargo cover holder and the narrow face along the hatch seal; BMW repair manual pictures R51 1180 to 1184 and the owner's cargo photos",1.33
 f_roof_frame_front,Inner side frame: windshield post and roof edge,Steel,"pressed hat section that closes the outer frame into a box, with the round access holes",1.75
 f_roof_rear_frame,"Rear window frame, upper part",Steel,panel under the rear of the roof with the two round loudspeaker openings and one in the middle,1.52
-f_side_trim_lip,"Side trim behind the door, front edge",ABS,"one piece with the side trim in the car, separate here",0.37
 f_sill_box,"Door sill, inner steel box",Steel,"outer plate with twelve 36 mm holes in raised rims, shelf 80 mm above it, upright wall up to the door seal",1.22
 f_sill_cover_plug,"Sill cover, round plug (rear end)",PE,covers the screw in the upright side of the sill cover,0.03
 f_sill_top_panel,"Door sill, painted top panel",Steel,"wall and shelf over the inner box, cut out around the three clip plates",0.28

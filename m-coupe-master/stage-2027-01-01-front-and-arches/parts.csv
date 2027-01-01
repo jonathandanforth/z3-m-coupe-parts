@@ -4,7 +4,6 @@ door,Door,,photos,3.84
 door_hem,Folded edge of the outer skin,,"folded over the inner steel along the front, lower and rear edge, as in photos of a bare yellow M Coupe door; width about 10 mm",1.49
 front_bumper,Front bumper,,photos,26.56
 front_bumper_side_support,front bumper side support,,,0.29
-hood,Hood,,photos,59.78
 quarter,"Rear quarter panel, left",,scan of the real car,13.47
 quarter_right,"Rear quarter panel, right, with the fuel door recess",,scan of the real car,14.03
 rear_bumper,Rear bumper,,scan of the real car,26.43
@@ -20,7 +19,6 @@ side_marker_reflector,"Side marker, front side marker, reflector",,"photos with 
 side_marker_socket,"Side marker, front side marker, bulb holder",,"photos with matched cameras, BMW part drawings",0.11
 side_marker_socket_pins,"Side marker, front side marker, bulb holder, pins",,"photos with matched cameras, BMW part drawings",0.0
 side_marker_socket_seal,"Side marker, front side marker, bulb holder, rubber ring",,"photos with matched cameras, BMW part drawings",0.05
-side_panel,Front fender,,photos,14.36
 side_repeater_bulb_contacts,"Side turn signal, side turn signal, bulb, contacts",,"photos with matched cameras, BMW part drawings",0.0
 side_repeater_bulb_filament,"Side turn signal, side turn signal, bulb, filament",,"photos with matched cameras, BMW part drawings",1.18
 side_repeater_bulb_glass,"Side turn signal, side turn signal, bulb, glass",,"photos with matched cameras, BMW part drawings",0.09
@@ -41,11 +39,9 @@ f_fender_bolts,Lower fender bolts (4 a side),Steel,along the ledge under the hoo
 f_fender_ledge,"Lower fender, top ledge",Steel,"the steel ledge the hood closes on, seen in the owner's photo of the open hood; its width is a guess",0.44
 f_fender_lower_bracket,"Front fender side panel, lower bracket",Steel,"channel welded inside the lower edge; 13 mm clip holes every 43 mm, screw tab at the door end",2.61
 f_fender_top_flange,"Front fender side panel, top flange",Steel,"lip, step and shelf under the hood edge, three stamped dips, a slot and three holes",1.83
-f_gill_grid,"Side fender grille, fine diamond ribs on the black insert",ABS,"factory texture; sanded smooth on this car, so off by default",2.36
 f_hinge_arm_front,"Hood hinge, front arm",Steel,the long arm with two holes and a pointed tip,0.21
 f_hinge_arm_rear,"Hood hinge, rear arm",Steel,,0.18
 f_hinge_bolts_hood,"Hood hinge bolts, hood side",Steel,"M8 x 16, two a side per BMW; drawn short, so they stay under the skin",0.04
-f_hinge_plate,"Hood hinge, plate on the hood",Steel,"bolts to the inner panel through oval holes, which set the gap of the hood",0.26
 f_hinge_plate_pins,"Hood hinge, pins on the plate",Steel,,0.06
 f_hood_ground_strap,Hood ground strap,Copper,braided wire from the hood to the body by the left hinge,0.21
 f_hood_ground_strap_nut,Hood ground strap nut,Steel,M6 per BMW,0.03

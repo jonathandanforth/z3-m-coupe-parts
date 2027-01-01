@@ -25,14 +25,11 @@ f_hatch_buffers,Tailgate stop buffers (2),EPDM,ribbed rubber knobs beside the gl
 f_hatch_inner,"Tailgate, pressed inner panel",Steel,"hemmed to the skin, with openings for the lock and the wiper motor; the yellow rim shows around the trim when the tailgate is open",3.66
 f_hatch_seal_grip,"Tailgate seal, felt-covered grip","EPDM, flocked",clamps on the painted flange; its lip lies on the loading sill trim; the rubber bulb is its own part (hatch_seal),4.34
 f_hood_cable,Hood release cable,Steel,from the lever by the driver's feet along the left fender to the left lock,2.54
-f_hood_inner,"Hood, pressed inner panel",Steel,"frame and seven pockets pressed in one; pockets, ribs and drain holes read off a photo of the open hood of a like car, laid over this hood; depths from four photos",12.41
 f_hood_lock_collar,"Hood lock, collar on the pin",PA66,"black collar that carries the end of the spring, seen on a raised hood",0.11
 f_hood_lock_spring,"Hood lock, spring",Steel,cone spring that lifts the hood when the lock lets go,2.63
-f_pillar_b_upper,"Door post reinforcement, upper",Steel,"hat section behind the belt guide, from the shoulder up to the roof",0.18
 f_rear_glass_glue,"Rear glass, glue bead",Rubber,"hidden part, size assumed; fills the dark gap round the glass",0.6
 f_roof_frame_rear,Inner side frame: roof edge over the side window,Steel,"rear piece, reaches the post beside the tailgate",0.91
 f_sill_cover,Door sill cover,ABS,"one piece: flat step, upright wall behind the door seal, and the sweep up to the door post with its raised edge",1.78
-f_trim_gill_clips,"Clips, side fender grille (6 a side)",nylon,"51132495559, no picture found; drawn as a usual push-in clip",0.58
 f_washer_wires,Wires of the heated washer nozzles,PVC,"thin pair beside the hose, held by the same clips; read off a raised hood",1.34
 f_water_channel_side,"Water channel cover, side",ABS,"thick black cover above the tail light, outline from the open-tailgate photo",0.47
 f_wheel_shield,Dirt shield ahead of the right rear wheel,PP,"BMW 51718400421, right side only, below the fuel filler",0.13
@@ -41,9 +38,6 @@ front_apron,"Strut tower and inner fender panel, left",sheet steel,"two photos o
 front_apron_right,"Strut tower and inner fender panel, right",sheet steel,"two photos of other cars of this type with the front fender off, one matched camera each (reference only, not shared); tower and place in the car from nine photos of a like 1999 car with its hood open and the scan of this car",1.04
 front_brake_funnel,Front brake air funnel,,"the owner's photos of the loose part on floor tiles, about 10 percent on size; position behind the bumper opening, direction of the bend is a guess",1.46
 fuel_filler_pot,Rubber fuel filler pot (51718400209 or 51718410659),,"the owner's photos of the loose part on floor tiles, about 10 percent on size; position from the fuel door in photos",0.52
-gill,Side fender grille,,"ruler photo of the real part, depth not measured",2.79
-gill_backing,"Side fender grille, black painted hollow",,two ruler photos of the real part,0.76
-gill_chrome,"Side fender grille, chrome bar and blades (one piece)",,two ruler photos of the real part,3.2
 hatch_opening,"Tailgate opening, painted flange",,"the owner's open-hatch photo and a reference photo of another Z3 coupe, sizes estimated",15.98
 hatch_seal,Tailgate seal,,"the owner's open-hatch photo and a reference photo of another Z3 coupe, sizes estimated",12.57
 parking_brake_cable_left,"Parking brake cable, left",coated steel cable,"matched to lift photos of another 1999 M Coupe through a camera solved on BMW's chassis points, good to about 2 cm and two close-ups of the right rear wheel; the run forward into the tunnel is hidden and estimated",2.08

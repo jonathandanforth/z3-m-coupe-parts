@@ -21,10 +21,11 @@ The pictures are from 28 December 2026 and older than the files. Badges are pain
 | cad/m-coupe-stock-engine.zip | The engine inside and out, air intake, charging and belts |
 | cad/m-coupe-stock-engine-bay.zip | The rest of the engine bay in nine files by area. The wiring file takes a few minutes to open |
 | cad/m-coupe-stock-underbody-and-wheels.zip | Suspension, brakes, wheels, driveline, exhaust, fuel system |
-| [stage-2027-01-01](stage-2027-01-01/) | **Newer:** 110 parts of the tailgate, cargo area, rear corner, door opening and floor, STL. They replace the parts of the same name in the zip files |
-| [stage-2027-01-01-front-and-arches](stage-2027-01-01-front-and-arches/) | **Newer:** 65 parts: hood, bumpers, fender sides, doors, quarters and wheel arches, STL |
-| [stage-2027-01-01-tunnel-and-gills](stage-2027-01-01-tunnel-and-gills/) | **Newer:** 54 parts: side vents, wipers, cowl, tailgate opening and seal, small corrections, STL |
-| [stage-2027-01-01-cabin-height](stage-2027-01-01-cabin-height/) | **Newest:** the cabin sits about 25 mm higher and the door panels further back. 29 large parts already moved, and a table with the shift of every other part, STL |
+| [stage-2027-01-01](stage-2027-01-01/) | **Newer:** 105 parts of the tailgate, cargo area, rear corner, door opening and floor, STL. They replace the parts of the same name in the zip files |
+| [stage-2027-01-01-front-and-arches](stage-2027-01-01-front-and-arches/) | **Newer:** 61 parts: hood, bumpers, fender sides, doors, quarters and wheel arches, STL |
+| [stage-2027-01-01-tunnel-and-gills](stage-2027-01-01-tunnel-and-gills/) | **Newer:** 48 parts: side vents, wipers, cowl, tailgate opening and seal, small corrections, STL |
+| [stage-2027-01-01-cabin-height](stage-2027-01-01-cabin-height/) | **Newer:** the cabin sits about 25 mm higher and the door panels further back. 19 large parts already moved, and a table with the shift of every other part, STL |
+| [stage-2027-01-01-doors-and-gill-flank](stage-2027-01-01-doors-and-gill-flank/) | **Newest:** 48 parts: door seal and its corner, door post trim, door insides, hood and side panel around the side gill, floor and carpets, STL |
 | part-list.csv | Every part: area, name, status, BMW numbers, where its shape comes from |
 
 `part-list.csv` has 2,609 rows. The model holds about engine bay draft 4.3.1, interior draft 11.2, dashboard draft 5.5 and headlight draft 2. The folders [engine bay](../engine-bay/), [interior](../interior/), [dashboard](../dashboard/), [lights](../lights/) and [insides of the doors](../door-inside/) are newer than what is in these files.
