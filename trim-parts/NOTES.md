@@ -2,6 +2,14 @@
 
 Written while the parts were drawn, newest first. Folders and pictures named here that are not in this repository hold other people's photos and are not shared.
 
+**Draft 5.3, 2027-01-01 (night):** both steering column covers redrawn, now the version in the owner's own car.
+
+- The owner's photo IMG_1007 settles which version the car has: the joint runs about 10 to 15 mm below the column axis, as on the loose pair, not 44 mm as on the black 1999 car. One shape was solved against five photos together (`source/draft-5/cf.py`, readings and cameras inside), then drawn as clean surfaces (`col5.py`, `col5b.py`) and laid over the photos again.
+- Size: upper 154 long, 147 wide, 62 high over the joint; lower 149 long, 60 deep. Joint, rim, crease, sunken panel, stalk windows, front slot, screw pocket, finger hollow and the opening for the lock come from the photos. Edges land within about 1 to 2 mm, on the loose pair about 2 mm.
+- Unsure: front tips of the upper cover (the photos differ by 4 mm), rear lower edge of the lower cover (the owner's car shows it running forward as it goes down, the shop photo does not; up to 10 mm), wall thickness 2.5, catches inside.
+- The pair stands 4 degrees steeper than the column. It clears the column tube, the contact ring and the wheel. Still cutting into it, because these follow the older covers: turn signal and wiper stalks with their switches (about 20 mm too far forward), ignition lock and switch (about 30 mm too far forward), and the dashboard's driver cover at the front left corner (up to 10 mm).
+- The black car's pair (4.7 and 4.8) is kept in `other-column-covers-black-car/`.
+
 **Draft 5.2, 2027-01-01 (night):** only `tool_tow_eye`. Shape unchanged, but its STEP file held the ring inside out (volume read 4.3 cm3, really 28.1 cm3). Use the new file. All other STEP files were checked the same way (`source/draft-5/volchk.py`) and are sound. The 3D page now shows the cargo pieces; `page_step.py` and `page5.py` put them there.
 
 **Draft 5.1, 2027-01-01 (night):** 28 parts redrawn or fitted again, two new, five old hardware rows now made from the real pieces.

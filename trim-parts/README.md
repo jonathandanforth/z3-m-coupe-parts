@@ -2,7 +2,7 @@
 
 106 current parts: cargo area and tailgate trim, tire repair kit, tool and jack trays with tools, clips, caps, column covers, cabin air outlet, side gills, sill strip and more.
 
-**Status:** draft 5.2, **modeled from photos, not printed and not test fitted.** Do not print a part to fit a car without checking the sizes first.
+**Status:** draft 5.3, **modeled from photos, not printed and not test fitted.** Do not print a part to fit a car without checking the sizes first.
 
 **For show only, never print or use a copy:** the tow eye (`tool_tow_eye`), the tie-down eyes (`tie_down_*`) and the other tools.
 
@@ -14,6 +14,7 @@ Axes are the [car model](../m-coupe-master/)'s: millimeters, zero on the ground 
 
 - `parts.csv`: every part, with side, color, material, source and whether it is detailed or approximate
 - `cad/`: STL and STEP, one file per part.
+- `other-column-covers-black-car/`: the steering column covers of a black 1999 US car. The pair in `cad/` is the version in the owner's car; compare the joint between the halves before you choose
 - `NOTES.md`: what changed in each draft, checks and open questions
 - `source/`: the scripts, kept as a record. They need scans and private photos, and their paths need editing, before they run elsewhere
 
