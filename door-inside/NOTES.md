@@ -15,7 +15,18 @@ Left door; the right one is its mirror image. Axes as in the master car.
 - Most marks agree within 5 pixels; Y and Z of the main steel about 1 cm. Depth (X) is weaker, give or take 8 mm: see draft 1.4.
 - Reference model only. Don't make hinges, latch, striker, check strap, beam or airbag mounts from it for a car.
 
-## New in draft 2.1: hinge line moved outward, door opens to 68 degrees
+## New in draft 2.2: refitted to the car model's newest door and fender
+- CORRECTION to 2.1: its swing was checked with an older, flatter door skin (draft stage of December). The car model's newest skin (stage-2027-01-01-front-and-arches/stl/door.stl) stands 16 to 20 mm further out at the front edge, and with it the 2.1 hinge line met the fender past 57 degrees.
+- Lower pin X 772, Y 853 at Z 441: the outer end of what the close-up of the bare hinge allows (X 767 to 773, Y 848 to 853).
+- Upper pin X 770, Y 855 at Z 680. Its barrel is hidden in every photo: this place is CHOSEN so that the door clears the fender, not measured. The line now leans 0.7 degree instead of 2.3, nearer to the 1 degree the photos hint at.
+- Upper steel seat X 780 (was 769), to carry that hinge. The lower seat stays at 786.5.
+- Axis for the swing: through (772, 853, 441), direction (-0.00837, 0.00837, 0.99993). The strap turns about a parallel line through 724, 879, 625 at 0.96 of the door's angle.
+- Door steel's ledge and the folded skin edge now follow the newest skin: up to 15 mm further out. Clips, latch, window lifter and the cabin side stay, latch, its screws, lock motor and rear spot welds within 2 mm.
+- Check strap 6 mm longer at its hidden end, slot, roller box and gasket opening 3 to 4 mm wider, so that it runs free to 68 degrees.
+- Checked with source/sw21.py, newest skin with side_panel, hood and gill of stage-2027-01-01-doors-and-gill-flank. Gap to the fender: 6 mm at 57 degrees, 3.7 at 62, 2.1 at 65, 0.4 at 68. Parts of the hinge: no contact. At 5 to 8 degrees the front edge passes the gill at Z 610 to 640 with no gap (contact 0.1 mm deep or less): door and gill come from two different stages, so check it again with a matching pair.
+- front-edge-sections-2.2.png: cuts through the front edge at Z 415, 441, 550 and 680.
+
+## New in draft 2.1 (pin places and swing check replaced by 2.2): hinge line moved outward, door opens to 68 degrees
 - Lower pin X 769, Y 851.5 at Z 441 (was 755, 846). Measured on the close-up of the bare lower hinge: camera fitted again to plate, studs and nuts, then the 17 mm bore put on the height where the leaf's edge meets the barrel. Six runs with different assumptions give X 767 to 773, Y 848 to 853, and two chords of the bore agree within 0.5 mm, as a true circle must. Scripts: source/bar.py, bar2.py, bar3.py.
 - Both photos of a yellow M Coupe with its door open (0428, 0459) agree: the old place would show the knuckle where the photos show a flat tongue.
 - Upper pin X 759.5, Y 851.5 at Z 680. NOT measured: its barrel is hidden in every photo. It is the furthest out that clears the steel seat at X 769. So the hinge line leans 9.5 mm inward over 239 mm, 2.3 degrees. The photos hint at a lean in this direction of about 1 degree. The door's rear end rises about 35 mm when open.
@@ -24,7 +35,7 @@ Left door; the right one is its mirror image. Axes as in the master car.
 - Construction corrected: the door's barrel (Z 428 to 454, upper 667 to 692) STANDS ON one knuckle of the post half (Z 409 to 427, upper 647 to 666). It was a fork around the barrel. Bushes in the bore added; pin 12 mm assumed.
 - Lower plate shifted 1 to 3 mm rearward relative to its nuts, as the close-up shows.
 - Wiring connector 28 mm wide, X 743.4 to 771: clears the car model's newest post and the swinging door.
-- Checked with source/sw21.py against side_panel, hood and gill of stage-2027-01-01-doors-and-gill-flank: no contact from 2 to 68 degrees, 11 mm or more to the fender when open. Shut, skin to side panel reads 1.0 mm at its closest: that is this folder's older skin.
+- Checked with source/sw21.py against side_panel, hood and gill of stage-2027-01-01-doors-and-gill-flank: no contact from 2 to 68 degrees, but with an older door skin: see the correction in 2.2.
 
 ## New in draft 2.0: door steel 1.5 percent longer, as agreed with the car model and the interior
 - LOAD THE WHOLE SET AS IT IS. No offsets on top: the car model's places of 2027-01-01 are in these files.

@@ -252,3 +252,15 @@ Two listing photos through the open doors, matched with cameras by the whole-car
 - **Over the front pipes, passenger's side.** The top of the steel was level at Z 257. It now falls with the pipes: Z 241.5 at Y 560, 235 at Y 700, 227.5 at Y 850, 222.5 at Y 950, 219.5 at Y 1010, then down to the floor (Z 184) at Y 1158. The underside is 12 to 15 mm above the pipes back to Y 1010, and the heat shield lies between. The old height only kept the shield far away from the pipes; nothing showed it. The pipes did not move.
 - **Over the fuel filter, driver's side.** Still level at Z 209 from Y 845, but only to Y 1142, where the filter's body ends. Then down to the floor (Z 184) at Y 1165 instead of a wall at Y 1195. The hose behind the filter now runs straight back instead of over a bend that was an assumption. Both hoses ahead of the filter now pass under the floor instead of through it.
 - The steel next to the tunnel, between X -350 and 350, has its top at Z 184 where nothing is raised.
+
+**Open, tunnel side on the passenger's side (reading from the interior model, 1 January, not applied).** The net's lower wire (Y 751 to 1160, Z 274) in two photos of two cars lies 4 to 8 mm inside this steel plus carpet at Y 950 to 1060, and the scan of 31 December reads the side 10 to 20 mm narrower there (Z 250 to 290). Together they suggest about 10 mm less half width on that short stretch. Further forward, Y 700 to 820 above Z 290, the scan reads both sides 15 to 40 mm wider than this steel, and the net's front eye agrees. The evidence against a narrower tunnel (bolts of the gearbox crossmember in the lift photo) covers the driver's side only, below Z 240. To do with the next change of the tunnel: check the gearbox, the front pipes and the heat shields for room, then change both places in one step.
+
+### Engine mount seats moved, 1 January
+
+The two round seats on the front crossmember follow the mounts of engine bay 4.6.5: center X 262.8 left and right, Y 8.9 (were X 258, Y 26). Top still Z 254, sheet 3.6 mm, hole 11 mm for the M10 stud, 7.2 mm hole for the locating pin 24 mm ahead of it, and a 28 mm opening from below for the flange nut. Checked against the new mounts, nuts and both arms: they fit. With engine bay 4.6.4 or older the seats do not match. The seat now stands 20 mm out in front of the beam; no photo shows this place, so its shape is an assumption.
+
+**Open, the seats above are in the wrong place.** The engine bay model solved four photos of the bare crossmember, BMW 31112229040 ([bmwpartsdeal](https://www.bmwpartsdeal.com/oem-bmw-z3_m-front_cross_member.html), link only), with this model's plate holes as the scale (about 1 cm). To do in one step once it sends final numbers for the mounts:
+
+- The seat is a welded ear BEHIND the beam, next to the rear frame bolt: two holes near X 326, Y 101 and X 312, Y 73, about 25 mm below the frame bolts' upper faces.
+- Frame bolts at X 393, Y -64 and 102, which fits BMW's points (X 395, Y -68 and 101). Here they are at X 383, Y -32 and 105.
+- The ball joint's plate leans 25 to 30 degrees: upper end of the hole near X 296, ball at X 337.

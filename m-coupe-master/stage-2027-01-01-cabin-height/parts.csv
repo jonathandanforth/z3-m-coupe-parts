@@ -8,7 +8,6 @@ f_tunnel_pad,"Tunnel insulation, front",Felt,0.44
 f_tunnel_collar,Steel between firewall and transmission tunnel,Steel,0.02
 f_trim_storage_box_bracket,Foot bracket of the storage box,"steel, zinc plated",0.17
 tunnel_carpet_shifter_panel,Loose carpet piece round the shifter,carpet,0.09
-door_panel_upper,"Door panel, upper roll",vinyl over foam,0.94
 door_molding,"Molding under the upper roll, widening to a wedge at the front",PVC,0.21
 steering_column_tube,Steering column jacket tube,"steel, painted",1.2
 steering_spindle,Steering spindle in the column,steel,0.93

@@ -30,7 +30,6 @@ rear_side_panel_inner,Inner side panel behind the wheel housing,,shape from the 
 roof_lip,Rear spoiler,,photos,5.38
 seat_occupancy_module,Seat sensor electronics under the passenger seat,,"In BMW's parts list (electric parts airbag, items 3 and 4), passenger seat only; Made the way such a part is normally made, sized to the free space around it; on the floor under the seat",0.41
 side_airbag_sensor,"Side airbag sensor, outside housing",,"BMW's parts list has one each side (electric parts airbag, item 5) with two screws. Made the way such a part is normally made, sized to the free space around it; a closed plastic housing on the inside of the sill, behind the carpet. Outside shape only. Safety part: never print",0.29
-sill_inner_trim,Inner sill trim,,"the owner's own scan of 29 December, about 5 mm; the ribs behind are a guess",0.53
 sunroof_seal,Sunroof seal,,"the owner's side photos of the car, about 1 cm",0.7
 trunk_side_panel,Side floor panel behind the wheel,,shape from the BMW parts drawing https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/bodywork/floor_panel_trunk_wheel_housing_rear.html; size and place fitted between the parts around it,0.69
 trunk_well,"Battery well under the cargo floor, between the mufflers",,"bottom, width and rear end from two phone scans of this car, good to about 1 cm; plate, ribs and drain from lift photos of two 1999 M Coupes",0.06

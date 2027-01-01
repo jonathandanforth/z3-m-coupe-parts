@@ -24,12 +24,12 @@ def man2(m,f):
 for f in('side_panel','hood','gill'):
     m=trimesh.load(f'm-coupe-master/stage-2027-01-01-doors-and-gill-flank/stl/{f}.stl'); k=man2(m,f); print(f,k.status(),round(k.volume()/1e3)); F['* '+f]=k.trim_by_plane((1,0,0),600).trim_by_plane((0,1,0),600).trim_by_plane((0,-1,0),-1000) if k.status()==mf.Error.NoError else None
 F={k:v for k,v in F.items() if v is not None}
-AX=np.array([-9.5,0,239.]); AX/=np.linalg.norm(AX); P0=np.array([769.,851.5,441.])
+AX=np.array([-2.,2.,239.]); AX/=np.linalg.norm(AX); P0=np.array([772.,853.,441.])
 def turn(a,ax=AX,p=P0):
     r=R.from_rotvec(-np.radians(a)*ax).as_matrix(); return np.c_[r,p-r@p]
 for a in [float(x) for x in sys.argv[1:]] or (0,2,5,10,20,30,40,48,55,62,67,68):
     g=lambda k:0 if k in BODY or k[0]=='*' else 2 if k=='door_check_strap' else 1
-    T=turn(a); T2=turn(a,AX,np.array([724,879,625.])); B={k:(v if g(k)==0 else v.transform(T2 if g(k)==2 else T)) for k,v in {**A,**F}.items()}; r=[]; N=list(B)
+    T=turn(a); T2=turn(a*.96,AX,np.array([724,879,625.])); B={k:(v if g(k)==0 else v.transform(T2 if g(k)==2 else T)) for k,v in {**A,**F}.items()}; r=[]; N=list(B)
     for i,x in enumerate(N):
         for y in N[i+1:]:
             if g(x)!=g(y):

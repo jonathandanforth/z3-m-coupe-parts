@@ -29,7 +29,6 @@ f_hood_lock_collar,"Hood lock, collar on the pin",PA66,"black collar that carrie
 f_hood_lock_spring,"Hood lock, spring",Steel,cone spring that lifts the hood when the lock lets go,2.63
 f_rear_glass_glue,"Rear glass, glue bead",Rubber,"hidden part, size assumed; fills the dark gap round the glass",0.6
 f_roof_frame_rear,Inner side frame: roof edge over the side window,Steel,"rear piece, reaches the post beside the tailgate",0.91
-f_sill_cover,Door sill cover,ABS,"one piece: flat step, upright wall behind the door seal, and the sweep up to the door post with its raised edge",1.78
 f_washer_wires,Wires of the heated washer nozzles,PVC,"thin pair beside the hose, held by the same clips; read off a raised hood",1.34
 f_water_channel_side,"Water channel cover, side",ABS,"thick black cover above the tail light, outline from the open-tailgate photo",0.47
 f_wheel_shield,Dirt shield ahead of the right rear wheel,PP,"BMW 51718400421, right side only, below the fuel filler",0.13

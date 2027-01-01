@@ -26,7 +26,7 @@ i=distance_transform_edt(bad,return_distances=False,return_indices=True); xs=gau
 Xs=RegularGridInterpolator((cy,cz),xs,bounds_error=False,fill_value=None)(np.stack([np.clip(Y,cy[0],cy[-1]),np.clip(Z,cz[0],cz[-1])],-1))
 def outline():
     a=[];b=[]
-    for q in np.r_[np.linspace(298,797,90)]:
+    for q in np.r_[np.linspace(300.2,797,90)]:
         s=skin.section([0,0,1],[0,0,q]).vertices; a.append((s[:,1].min(),q)); b.append((s[:,1].max(),q))
     return Polygon(a+b[::-1]).buffer(0)
 OUT=outline(); IN=OUT.buffer(-1.6)
@@ -81,9 +81,9 @@ def field():
     S=lambda p:sd(p,Y,Z)
     hem=S(OUT); up=sm((Z-326)/22); led=Xs-2.4-(4.+10.2*up)*sm((hem-9)/13)      # hem, then the ledge, 15 mm in from the skin; along the bottom the flange stays flat up to the wall
     led=led-2.*sm((S(Polygon([(1884,462),(1848,457),(1838,412),(1862,385)]))+3)/11)     # creased panel on the rear ledge
-    flat=np.minimum(786.5-.0694*(Z-423),Xs-4.); led=led+(flat-led)*sm((925-Y)/20)*sm((hem-11)/11)*sm((Z-352)/22)      # the front ledge runs straight between the two hinges
+    flat=np.minimum(786.5-.0258*(Z-423),Xs-4.); led=led+(flat-led)*sm((925-Y)/20)*sm((hem-11)/11)*sm((Z-352)/22)      # the front ledge runs straight between the two hinges
     led=gaussian_filter(led,4.)*up+led*(1-up)
-    for zz,xs,yy in((423.,786.5,874.),(675.,769.,879.)): led=led+(xs-led)*sm(1-np.maximum(abs(Y-yy)-18,0)/8)*sm(1-np.maximum(abs(Z-zz)-35,0)/10)   # flat seats of the hinges
+    for zz,xs,yy in((423.,786.5,874.),(675.,780.,879.)): led=led+(xs-led)*sm(1-np.maximum(abs(Y-yy)-18,0)/8)*sm(1-np.maximum(abs(Z-zz)-35,0)/10)   # flat seats of the hinges
     led=np.minimum(led,Xs-2.4)
     a=S(R); b=S(RB); w=np.maximum(b-a,4.)
     sh=2.5*sm((Y-1733)/4)*sm((1788-Y)/8)*sm((400-Z)/20)                                # the lower wall steps in behind Y 1735
@@ -132,7 +132,7 @@ def build():
     top=Polygon([(700,250),(2100,250)]+[(2100,787)]+RIM+[(700,784)]); M=M^prism(IN.intersection(top),600,900)
     for k,h in holes.items(): M=M-prism(h,630,718)
     bx=lambda x0,x1,y0,y1,z0,z1:mf.Manifold.cube((x1-x0,y1-y0,z1-z0)).translate((x0,y0,z0))
-    M=M-bx(700.5,731.5,870,908,610,640)                                   # slot of the check strap in the front wall
+    M=M-bx(700.5,734.5,870,908,610,640)                                   # slot of the check strap in the front wall
     wy=lambda x,zz:float(np.interp(x,*(lambda c:(c[::-1],Y[:,0][:140][::-1]))(F[:140,int((zz-290)/G)])))    # where the front wall stands
     y0=wy(754,486); fr=lambda e,ya,yb:mf.Manifold.extrude(mf.CrossSection([np.array(shapely.geometry.polygon.orient(box(743-e,463-e,764+e,508+e).buffer(-2).buffer(3)).exterior.coords)[:-1]]),yb-ya).rotate((90,0,0)).translate((0,yb,0))
     print('front wall at the wiring slot',y0,'at the strap',wy(716,625)); M=M+(fr(3.2,y0-2.2,y0+1.4)-fr(.6,y0-9,y0+9)); M=M-fr(0,y0-14,y0+14)   # rectangular opening of the wiring, with its pressed rim
