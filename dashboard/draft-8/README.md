@@ -21,6 +21,8 @@ The dashboard drawn again, and for the first time what is behind and under it. 5
 
 Each folder has `stl/`, `step/`, `parts.csv` and a README. The ten largest skin parts and most thin wires have STL only. Axes are the [car model](../../m-coupe-master/)'s.
 
+[all-parts.csv](all-parts.csv) lists the whole dashboard in one table: these parts and those of draft 7.2 that stay, 564 in all.
+
 **Loading it into a car model:** parts replace those of [draft 7.2](../) with the same name (there with `dash_` in front for the skin). Take these out of draft 7.2, they were wrong or are drawn anew under other names: support_tube_old, support_bracket_left, support_bracket_right, support_bolts, relay_bracket, relay_carriers, relay_orange, relay_white, relay_violet, relay_blue, relay_grey, dash_cover_corner, dash_lower_closing, heater_control_drums, heater_control_label, center_gauge_bodies, center_gauge_bulb_holders and the eight `switch_*` parts of the console. Center gauges, panel, radio and console switches come from the [new center console](../../interior/draft-13/). Every other part of draft 7.2 stays: instrument cluster, left side.
 
 **Open: the place of everything under the dash.** The scan that places it reads turned by about 2.4 degrees against older scans. Parts next to each other are good to about 5 mm, but the whole group can still shift by up to 3 cm.
