@@ -1,4 +1,4 @@
-# Center console, draft 13.5
+# Center console, draft 13.6
 
 The center console, drawn from one taken out of the car. `parts.csv` lists 235 parts: the console with its gauges, switches, plugs, 62 wires, screws, handbrake and shifter, and the neighbors that were fitted to it. **The STL and STEP files are in [interior/cad](../cad/)**, with the same names.
 
@@ -8,11 +8,15 @@ The center console, drawn from one taken out of the car. `parts.csv` lists 235 p
 
 The owner's photos and scans of 31 December 2026 were matched with cameras, then every outline was drawn with true lines and arcs and laid back over the photos. At the end the whole model was laid over all nine photos and corrected.
 
+## What changed in 13.6
+
+- The storage net beside the passenger's legs hangs in one bent wire, now with its lower part. Corners read in photos of two cars, within 1 to 13 mm. What holds the uprights, and the peg behind the rear one, are not visible and guessed.
+
 ## What changed in 13.5
 
 - Both raised places in the carpet beside the tunnel are 25 to 35 mm lower, as two photos through the open doors show. Floor mats, tape, heel pad and locks were laid on them again. They belong with the [underbody](../../underbody/) floor of the same day.
 - Upper door panel and sill tread have smooth faces; the loudspeaker cover has its two cut corners.
-- Open: the front third of the lower door panel has more relief in the scan than here. The pocket stands out 40 to 50 mm there, about 30 here.
+- Open, in the front 110 mm of the lower door panel: the triangle under the loudspeaker has a ridge of 10 to 16 mm that is nearly flat here, the insert above the map pocket lies 7 to 10 mm back, and the pocket's rear wall about 30 mm back, here 11.
 
 ## What changed in 13.4
 
