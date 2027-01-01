@@ -56,7 +56,7 @@ These show where everything sits. They are not for printing parts that fit.
 - [Texture tiles](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/texture-tiles): 13 printed samples with their settings
 - [Texture library](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/texture-library): textures for curved parts, with a script. A sample plate is printed
 - [Overlay check](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/overlay-check): mismatches found by laying the model over photos and scans
-- [Interior parts list](catalog/photographed-interior.md): 276 parts seen with the console and glove box out, from the steel tube behind the dash to the screws
+- [Interior parts list](catalog/photographed-interior.md): 276 parts seen with the console and glove box out, from the steel tube behind the dash to the screws, with [46 photos](catalog/photos-2026-12-31/README.md)
 - [Phone scans of the car](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/scans)
 
 ## Layout
@@ -73,7 +73,7 @@ Parts that have not been started yet have the same folders, empty, and a README 
 
 ## Badges and names
 
-BMW's roundels, M badges and label texts are left out of the models. Blank badges mark their places. BMW, M and Z3 are trademarks of BMW AG, used here only to say which car a part fits. Other people's photos are linked, not copied.
+BMW's roundels, M badges and label texts are left out of the models. The owner's photos and scans show the real parts, so small maker's marks on them can be seen. Blank badges mark their places. BMW, M and Z3 are trademarks of BMW AG, used here only to say which car a part fits. Other people's photos are linked, not copied.
 
 ## Revisions
 
