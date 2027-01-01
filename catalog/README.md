@@ -59,10 +59,10 @@ This is the reverse of the removal order in the [BMW repair instructions](https:
 | [Rear luggage railing (upper side trim)](../rear-luggage-railing/) | 51478400113, 51478400114 +2 more | 1 per side | Possible | Not started |
 | [Front luggage side panel](../front-luggage-side-panel/) | 51478400119, 51478401668 +3 more | 1 per side | Possible | Not started |
 | [Rear trunk side trim (wheel housing)](../rear-trunk-side-trim/) | 51478399997, 51478401834 +2 more | 1 per side | Possible | Not started |
-| [Roller blind support](../roller-blind-support/) | 51478400115, 51478400116 +2 more | 1 per side | Good | Not started |
+| [Roller blind support](../roller-blind-support/) | 51478400115, 51478400116 +2 more | 1 per side | Good | 0.1.0, ready for a first test fit |
 | [Lashing eye cap](../lashing-eye-cap/) | 51478149010, 51478400799 | 3 | Good | Not started |
 | [Trunk side trim support](../trunk-side-support/) | 51478400375, 51478400376 | 1 per side | Good | Not started |
-| [Trunk panel locking button](../trunk-locking-button/) | 51468401895, 51468400411 | 6 | Good | Not started |
+| [Trunk panel locking button](../trunk-locking-button/) | 51468401895, 51468400411 | 6 | Good | 0.1.0, ready for a first test fit |
 | [Water channel cover, side](../trunk-water-channel-cover/) | 51498407089, 51498407090 | 1 per side | Possible | Not started |
 | [Luggage cover clamp](../roller-blind-clamp/) | 51478410040 | 4 | Good | Not started |
 
@@ -106,7 +106,7 @@ This is the reverse of the removal order in the [BMW repair instructions](https:
 
 | Part | BMW number | Per car | Suitability | Status |
 |---|---|---|---|---|
-| [Luggage cover end cover](../roller-blind-end-cover/) | 51478400135, 51478400136 +2 more | 1 per side | Good | Not started |
+| [Luggage cover end cover](../roller-blind-end-cover/) | 51478400135, 51478400136 +2 more | 1 per side | Good | 5.4.0, ready for a first test fit |
 | [Luggage net hook](../roller-blind-hook/) | 51448400407, 51448400408 | 1 per side | Good | Not started |
 | [Roller blind spacer](../roller-blind-spacer/) | 11742241414 | 4 | Good | Not started |
 | [Rear storage box](../rear-storage-box/) | 51468400131, 51468401474 +12 more | 1 | Possible | Not started |
@@ -164,7 +164,7 @@ This is the reverse of the removal order in the [BMW repair instructions](https:
 | [Rear console tray](../console-tray-rear/) | 51168399088 | 1 | Good | Not started |
 | [Console tray frame](../console-tray-frame/) | 51168399321, 51168398836 +1 more | 1 each | Good | Not started |
 | [Console switch blank, small](../console-plug/) | 51168400712 | 1 | Good | Not started |
-| [Shifter surround](../shifter-surround/) | 51162491396, 51168411423 +5 more | 1 | Good | Not started |
+| [Shifter surround](../shifter-surround/) | 51162491396, 51168411423 +5 more | 1 | Good | Repair brace 0.9.4 for a dry fit. Trim not released |
 | [Shifter covering insert](../shifter-insert/) | 25112491560 | 1 | Good | Not started |
 | [Console switch blank, large](../console-cover/) | 51162492136 | 1 | Good | Not started |
 | [Console side grille](../console-vent-cover/) | 51168398996, 51168398997 | 1 | Good | Not started |
@@ -181,7 +181,7 @@ This is the reverse of the removal order in the [BMW repair instructions](https:
 | [Door speaker cover](../door-speaker-cover/) | 51418397539, 51418397540 | 1 per side | Good | Not started |
 | [Door coin box](../door-coin-box/) | 51418397813 | 1 | Good | Not started |
 | [Door molding](../door-molding/) | 51418398737, 51418398738 +4 more | 1 per side | Possible | Not started |
-| [Door covering](../door-covering/) | 51418407767, 51418407768 | 1 per side | Good | Not started |
+| [Door covering](../door-covering/) | 51418407767, 51418407768 | 1 per side | Good | 0.1.0, ready for a first test fit |
 | [Door screw cover](../door-screw-cover/) | 51411903734, 51418398921 | to be confirmed | Good | Not started |
 | [Door trim bush](../door-bush/) | 51418144139 | 2 | Good | Not started |
 | [Inner sill strip](../sill-inner-strip/) | 51478399867, 51478399868 | 2 | Possible | Not started |
