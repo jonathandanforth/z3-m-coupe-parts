@@ -1,6 +1,6 @@
 # Dashboard, draft 8
 
-The dashboard drawn again, and for the first time what is behind and under it. 508 parts, modeled from photos and a phone scan of a car with its console and glove box out.
+The dashboard drawn again, and for the first time what is behind and under it. 515 parts, modeled from photos and a phone scan of a car with its console and glove box out.
 
 **Status:** in progress, **not printed and not test fitted.** Behind and under the dash, parts lie within about 2 mm of the photos that show them and about 5 mm against each other. The whole group can still shift by up to 3 cm, see below. The skin is less sure, about 5 to 10 mm. Each `parts.csv` says how sure a part's place is.
 
@@ -8,8 +8,8 @@ The dashboard drawn again, and for the first time what is behind and under it. 5
 
 | Folder | What is in it | Parts |
 |---|---|---|
-| [skin](skin/) | the dash you see: pad, covers, vents, ducts, glove box lid | 31 |
-| [steel](steel/) | cross tube, tall supports, floor bracket, strut, body brackets, screws and welds | 66 |
+| [skin](skin/) | the dash you see: pad, covers, vents, ducts, glove box lid | 33 |
+| [steel](steel/) | cross tube, tall supports, floor bracket, strut, body brackets, screws and welds | 71 |
 | [control-units](control-units/) | ABS and traction control, cruise control, wiper unit, body computer, airbag control unit (outside shape), with plugs | 40 |
 | [heater](heater/) | heater and air conditioning box, pipes, flaps, firewall mat, heater panel from behind with levers and cables | 90 |
 | [dash-edge-and-glove-box](dash-edge-and-glove-box/) | lower lip of the dash, its clips, the leather underside, glove box frame and hardware, lower trim | 21 |
