@@ -1,0 +1,81 @@
+name,title,material,note,stl_MB
+c_pillar_trim,c pillar trim,,,1.33
+cargo_floor_carpet,cargo floor carpet,,,0.22
+cargo_shelf,cargo shelf,,,0.04
+cargo_side_carpet_left,cargo side carpet left,,,1.24
+cargo_side_carpet_right,cargo side carpet right,,,0.75
+floor_pan,floor pan,,,0.97
+hatch_hinge,hatch hinge,,,0.07
+hatch_hinge_cover,hatch hinge cover,,,0.67
+hatch_inner_rail,hatch inner rail,,,16.5
+hatch_opening,hatch opening,,,19.26
+hatch_seal,hatch seal,,,12.1
+hatch_sill_cover,hatch sill cover,,,2.63
+hatch_sill_trim,hatch sill trim,,,2.43
+hatch_striker,hatch striker,,,0.08
+hatch_strut_body,hatch strut body,,,0.15
+hatch_strut_rod,hatch strut rod,,,0.19
+hatch_wiring_boot,hatch wiring boot,,,9.22
+headliner_rear_edge,headliner rear edge,,,0.75
+quarter_trim,quarter trim,,,1.43
+rear_bumper,rear bumper,,,26.14
+rear_side_panel_inner,rear side panel inner,,,0.14
+roof_lip,roof lip,,,5.9
+trunk_well,trunk well,,,0.06
+f_battery,Battery,Polypropylene,175 x 315 x 190 mm with flush folding handles and a raised lid over two thirds of its width; brand and warnings left off,0.23
+f_battery_box,Battery box,ABS,"BMW 51712268653; liner with ribs, its flange held by two studs",0.25
+f_battery_cable_negative,Ground cable,"Copper, PVC jacket","BMW 12421737755, 380 mm; from the negative post to the stud beside the box",0.2
+f_battery_cable_positive,Positive cables in their sleeves,Copper in corrugated polyamide sleeves,BMW 12421406562; run forward under the carpet,0.52
+f_battery_clamp_bolts,Bolts of the battery clamps,"Steel, zinc plated",M6,0.04
+f_battery_clamps,Battery positive clamp,Lead,lead-tin clamps with split ring,0.14
+f_battery_cover,Battery cover,ABS,"flat lid in 49 mm squares over the opening in the cargo floor, under the carpet, with a stepped, ribbed tab at the rear",0.14
+f_battery_ground_stud,Studs and nuts of the battery box,Steel,M8; the left one also takes the ground cable,0.06
+f_battery_label,Battery label,Vinyl,place and size only; the print is left off,0.01
+f_battery_terminal_cover,Battery positive terminal cover,Polypropylene,"square cap with a cable cut-out, one leg and a ribbed corner to grip",0.1
+f_cargo_cover_holder,Cargo cover holder,ABS+PC,"BMW 51478400115 / 51478401697 left, 51478400116 / 51478401698 right; on the crest of the side rail, turned to the outline in the owner's photo",4.87
+f_cargo_cover_holder_screw,Screw of the cargo cover holder,Steel,"4.8 x 19 mm, per BMW",0.02
+f_cargo_floor_panel,Loose floor panel,Fiber board with needle felt,"lies over battery, tool tray and jack tray",0.04
+f_cargo_rear_carpet,Carpet strip below the loading sill,Needle felt,rises from the floor to the sill trim and up both sides,0.42
+f_cargo_rear_panel_left,Panel behind the left wheel arch,Needle felt on fiber board,fixed; the right side has the loose flap with the tire kit behind it,0.34
+f_cargo_side_carpet_front_left,"Side carpet over the wheel arch, left",Needle felt on fleece,front flap of the side carpet,0.13
+f_cargo_side_carpet_front_right,"Side carpet over the wheel arch, right",Needle felt on fleece,front flap of the side carpet,0.13
+f_floor_bracket_cap_nuts,Plastic cap nuts on the brackets,Polyamide,"BMW 51161943122, 18 mm washer (by shape)",0.06
+f_floor_brackets,Front brackets of the loose floor panel,Steel,two boxes of painted steel in front of the trays; the bolts under the black nuts hold the panel's front edge,0.05
+f_floor_foam_strip,Foam strip at the front edge of the floor,Polyurethane foam,"BMW 51712493811 (by length); cracked and crumbling on this car, drawn whole",0.07
+f_gate_drain_plugs,Tailgate drain plugs (2),EPDM,small rubber plugs near the lower edge,0.03
+f_gate_front_seal,Rubber edge along the tailgate's hinge side,EPDM,"clipped on the edge of the painted panel, about 6 mm wide in view",1.26
+f_gate_grip,Tailgate pull grip,ABS,flat lens in the mouth of the pull bowl,0.09
+f_gate_insert,Tailgate trim insert,Polypropylene,"wide carpeted panel with a notch over the lock, set into the lower panel",0.36
+f_gate_insert_clips,Tailgate insert screws (16),ABS,hold the insert from behind,0.12
+f_gate_lock,Tailgate lock,Steel,two plates with a mouth for the striker pin,0.04
+f_gate_lock_bolts,Tailgate lock rivets and bolts,Steel,"two rivets, two bolts",0.06
+f_gate_lock_claws,"Tailgate lock, catches",Steel,,0.03
+f_gate_lock_lever,Tailgate lock lever,Steel,both rods pull on it,0.02
+f_gate_lock_trim,Tailgate lock trim,ABS,"frame with a raised, sloped middle around the lock, from a photo of the open tailgate of a like car",0.05
+f_gate_lower_panel,Tailgate lower trim panel,ABS,"tray across the tailgate with a wide field for the insert, an oval pocket for the lock and five brackets along its top edge; shape from the parts drawing, size from the tailgate",5.07
+f_gate_plugs,Tailgate plugs beside the hinges and in the middle (3),Rubber,"30 mm, dished",0.3
+f_gate_railing,Tailgate railing,ABS,"long curved strip over the brackets at the foot of the glass, flared at both ends",2.18
+f_gate_side_trim,"Tailgate window trim, side",ABS,"curved strip along the glass with a stepped, pointed end that tucks under the upper strip, ribs and clip pockets on the back",0.65
+f_gate_trim_clips,Spring clips for the upper window trim,Spring steel,spring clips in the slots along the top of the tailgate; one slot on this car is empty and one clip has a torn hook,0.04
+f_gate_upper_trim,"Tailgate window trim, upper",ABS,"long strip along the top of the glass with a rib, screw bosses and a locating pin on the back",0.39
+f_hatch_boot_foot,"Tailgate wiring boot, foot on the body",EPDM,oval foot on the painted wall; drawn as it stands with the tailgate open,1.08
+f_hatch_boot_funnel,"Tailgate wiring boot, funnel on the tailgate",EPDM,flat triangular flange narrowing to the bellows,0.91
+f_hatch_buffers,Tailgate stop buffers (2),EPDM,ribbed rubber knobs beside the glass,0.14
+f_hatch_gate_studs,"Tailgate strut ball stud, tailgate","Steel, painted with the body","round flange, hexagon and ball on the tailgate",0.06
+f_hatch_hinge_bolt,Tailgate hinge bolt on the body,"Steel, painted with the body","countersunk, hexagon socket",0.02
+f_hatch_hinge_bracket,"Tailgate hinge, bracket on the tailgate","Steel, painted with the body",two cheeks with knuckles around the hinge pin; moves with the tailgate,0.05
+f_hatch_hinge_pin,Tailgate hinge pin,Steel,"8 mm class, riveted; size estimated",0.03
+f_hatch_inner,"Tailgate, pressed inner panel",Steel,"hemmed to the skin, with openings for the lock and the wiper motor; the yellow rim shows around the trim when the tailgate is open",4.13
+f_hatch_seal_grip,"Tailgate seal, felt-covered grip","EPDM, flocked",clamps on the painted flange; its lip lies on the loading sill trim; the rubber bulb is its own part (hatch_seal),3.93
+f_hatch_striker_bolts,Tailgate lock striker bolts (2),"Steel, zinc plated","hexagon socket head, with washer",0.06
+f_hatch_striker_guides,"Tailgate lock striker, side guides (2)",POM,light plastic blocks that center the lock,0.02
+f_hatch_strut_studs,"Tailgate strut ball stud, body","Steel, painted with the body","round flange, hexagon and ball on the painted wall",0.06
+f_opening_plugs,Body plugs beside the tailgate seal (2),Steel,"small round plugs, from the open-tailgate photo",0.08
+f_rear_bumper_top_rivets,Rivets in the bumper's top edge (2),PA,black expanding rivets that hold the bumper's top ledge to the steel shelf under the tailgate; seen in two open-tailgate photos,0.46
+f_rear_cable_cover,Rear cable cover,ABS,"long bent channel over the wiring behind the left side trim, with slots and two hooks at its foot; which way its foot points is a guess",0.12
+f_rear_rail_trim,"Upper side trim, rear end beside the hatch",ABS,"removable end of the side rail, with the opening behind the cargo cover holder and the narrow face along the hatch seal; BMW repair manual pictures R51 1180 to 1184 and the owner's cargo photos",1.33
+f_sill_caps,Loading sill screw caps (6),ABS,flat square caps with a fine joint,0.09
+f_tail_panel,Rear body panel behind the tail lights,Steel,"pressed sheet with the five bulb openings, the window, two lamp studs and ribs as on the car; a shelf that slopes out below the bumper's top edge; the middle under the lock from BMW's parts drawing",7.56
+f_trunk_floor_pad,Cargo floor insulation,Felt,BMW 51488399040; fills the height between steel floor and carpet,0.95
+f_water_channel_rear,"Water channel cover, rear",ABS,"smooth black corner cover beside the tail light, its edges and bends measured in two open-tailgate photos",1.36
+f_water_channel_side,"Water channel cover, side",ABS,"thick black cover above the tail light, outline from the open-tailgate photo",0.52
