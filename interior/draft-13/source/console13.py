@@ -158,7 +158,7 @@ def slot(o,z0,z1): return rz([(SL[0][0]-o,SL[0][1]-o),(SL[1][0]+o,SL[1][1]-o),(S
 CUT.append(slot(0,380,540)); ADD.append(one((slot(2.2,385,520)&above(FL.off(5.4),-20,149))-above(FL.off(2.),-21,150)-slot(0,384,521)))
 for x,y,g in((13.9,1512.5,-1),(61.9+.75,1513.5,1),(13.9,1556,-1),(63.2,1555.5,1)):
     z=ZW(y)-W_; ADD.append(bx(x-g*3.4,x+g*3.,y-9,y+9,z-7,z+.5)-bx(x-g*1.7,x+g*1.3,y-5.5,y+5.5,z-9,z+2)); CUT.append(bx(x-g*1.7,x+g*1.3,y-5.5,y+5.5,z-9,z-1.))
-zr=ZW(1806); ADD.append(bx(33,54,1800.5,1812,zr-9,zr-2.5)-bx(35,52,1799,1810,zr-7,zr-4.6))
+zr=ZW(1806); ADD.append(bx(33,54,1800.5,1812,zr-9,zr-2.5)); CUT.append(bx(35,52,1799,1810,zr-7,zr-4.6))
 # ---- hazard switch opening with its collar
 hz=lambda g,z0,z1,r:rz(rect(-71.4-g,-13.8+g,1441.8-g,1468.6+g),r,z0,z1)
 ADD+=[hz(2.2,457,474.,5.7)-hz(0,455,480,3.5),hz(.5,457,459,3.9)-hz(-2.4,456,460,1.5)]; CUT+=[hz(0,459,490,3.5),hz(-2.4,440,490,1.5)]

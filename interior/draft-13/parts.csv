@@ -73,3 +73,30 @@ hazard_switch_symbol,Hazard warning switch: printed triangle,#c0392b,print,measu
 hazard_switch_body,Hazard warning switch: body,#1b1c1e,plastic,estimated,not seen
 hazard_switch_pins,Hazard warning switch: contacts,#c9a645,brass,estimated,not seen
 console_rear_box,Open box in the rear opening,#2a2b2e,ABS,"frame measured 1.5 mm, depth estimated",photo from above
+door_coin_box,Coin holder in the driver's door pocket (51 41 8 397 813),#26272a,ABS,measured 1 mm,photos of the loose part
+door_coin_box_lid,Coin holder: lid,#26272a,ABS,measured 1 mm,photos of the loose part
+door_coin_box_spring,Coin holder: springs under the coins,#b9bcc0,spring steel,"seen, 1 to 2 mm",photos of the loose part
+quarter_trim,"Side trim panels in the cargo area, left rib lowered to clear the cargo cover",#232426,ABS,"rib measured, panel 1 to 3 cm","cargo cover design, draft 12"
+handbrake_lever,"Handbrake lever, pressed steel (drawn with the brake on; it turns about the axle)",#2a2b2d,"steel, black",measured 2 to 3 mm; the front part inside the grip is estimated,"IMG_0985, 0986, 0987; scans 152141, 161525"
+handbrake_pins,"Handbrake: hollow axle, pawl pin and rivet",#b9bcc0,steel,measured 2 mm,"IMG_0986, 0987"
+handbrake_cable_plate,Handbrake: plate that pulls both cables,#3a3b3d,steel,measured 2 mm,"IMG_0985, 0986"
+handbrake_cable_nuts,Handbrake: adjusting nuts (2) and lock nuts (2),#c9ccd0,"steel, zinc",measured 1 mm,"IMG_0985, 0986"
+handbrake_cable_ends,Handbrake: threaded ends of the two cables,#c9ccd0,"steel, zinc","diameter 0.5 mm, thread standard M6","IMG_0985, 0986"
+handbrake_cable_tubes,Handbrake: guide tubes of the two cables,#1c1d1f,"steel, black","upper part 2 mm, lower part estimated","IMG_0985, 0987"
+handbrake_base,Handbrake: base with the toothed segment (34 41 1 158 013),#8e9194,steel,"outline 2 to 4 mm; teeth and pawl slot not visible, drawn from how it must work","IMG_0986, 0987; BMW repair manual"
+handbrake_base_bolts,Handbrake: bolts of the base (2),#c8b36a,"steel, yellow zinc","front one 1 mm, rear one 3 mm","scan 161525, IMG_0987"
+handbrake_switch,Handbrake warning light switch,#e6e4da,plastic,measured 2 mm,"IMG_0985, 0987"
+handbrake_switch_contacts,Handbrake warning light switch: contacts,#c9a645,brass,measured 2 mm,IMG_0987
+handbrake_grip,"Handbrake grip, leather over a hard core",#2b2c2e,leather,"measured 2 mm, underside 4 mm",two close-up photos with solved cameras
+handbrake_button,Handbrake release button,#1b1c1e,plastic,"measured 1 mm, hidden part estimated",two close-up photos with solved cameras
+handbrake_boot,Handbrake boot: sleeve and large panel (wrinkles left out),#2b2c2e,leather,"outline 3 mm, folds 5 mm",two close-up photos with solved cameras
+handbrake_boot_cuff,Handbrake boot: rolled cuff behind the grip,#2b2c2e,leather,measured 3 mm,two close-up photos with solved cameras
+handbrake_boot_frame,Frame that holds the boot in the console,#1b1c1e,plastic,"estimated from the slot, the four clip places and the tongue seat in the console",IMG_1011 to 1014
+handbrake_stitching,Handbrake: stitching on grip and sleeve,#3a3b3e,thread,"seam lines 2 mm, stitch length 0.5 mm",two close-up photos with solved cameras
+shift_lever,"Gear shift lever, bare",#b08d57,"steel, yellow zinc",measured 2 mm; below the boot estimated,scans of 27 and 31 December
+shift_dust_boot,Gear shift dust boot,#26282a,rubber,"measured 2 to 3 mm, inside estimated",scans of 27 and 31 December
+shifter_foam,Foam under the leather shifter boot,#3c3d40,foam,"estimated: named by the owner, never photographed",space between the two boots
+shifter_boot,"Leather shifter boot, two panels (wrinkles left out)",#2b2c2e,leather,"outline 1 mm, hang 5 mm",first scan of 27 December
+shifter_boot_stitching,Leather shifter boot: two double seams,#3a3b3e,thread,seam lines 5 mm,first scan of 27 December
+tunnel_carpet,Carpet of the transmission tunnel with its openings,#26272b,carpet,"openings 3 to 5 mm, flanks 2 mm",scans of 27 and 31 December
+tunnel_carpet_shifter_panel,Loose carpet piece round the shifter,#26272b,carpet,cut line 3 mm; its rear edge lies under wires and is estimated,scan of 31 December

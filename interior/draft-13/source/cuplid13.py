@@ -36,7 +36,9 @@ def lid():
     y_=lambda z:-41.8+1.3*(z-ZB)/27
     A_.append(Solid.extrude(Face(Wire.make_polygon([Vector(194.4,y,z) for y,z in((-39.9,9),(-37.9,9),(-36.6,-2.4),(-36.6,-7.4),(-37.6,-7.4),(-38.5,-4.6),(-37.8,-4.2),(-38.4,1.2),(-40.2,1.2))],close=True)),Vector(12.2,0,0)))
     for k in range(5): z=5.5+2.5*k; A_.append(rodc(.55,189.,203.,y_(z)+.15,z))
-    L=one(L+A_); say('lid',L.is_valid,len(L.solids()),round(L.volume/1e3,1)); return L
+    L=one(L+A_)
+    L=max((L-bx(118.8,122.,-39.6,-35.,-4.,7.4)).solids(),key=lambda q:q.volume)   # pocket .3 clear of the insert's small upright tab (release 0.13.1)
+    say('lid',L.is_valid,len(L.solids()),round(L.volume/1e3,1)); return L
 def loop(c0,r0,c1,r1,a,plane):    # rubber ring round two round things: cord radius a; c = centres (u,v), plane(u,v)->Vector
     r0+=a; r1+=a; u=np.subtract(c1,c0); d=np.hypot(*u); u=u/d; n=np.array([-u[1],u[0]]); s=(r0-r1)/d; k=math.sqrt(1-s*s)
     t=[u*s+n*k,u*s-n*k]; p=lambda c,r,w:plane(*(np.array(c)+r*np.array(w)))

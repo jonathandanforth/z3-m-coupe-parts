@@ -1,6 +1,8 @@
 # Center console, draft 13
 
-The new center console, still being drawn. 74 parts so far: one-piece shell, shifter trim and ring, gauge panel, steel brackets, both knee bolsters, the three gauges, warning chime, lighter socket, dash switches, window switches, the diagnostic socket with its cover, the storage box with cup holders and coin dish, both lids with their hinge parts, the grille, the hazard switch and the rear box. It will replace the console parts of [draft 12.1](../).
+The new center console, still being drawn. 101 parts so far: one-piece shell, shifter trim and ring, gauge panel, steel brackets, both knee bolsters, the three gauges, warning chime, lighter socket, dash switches, window switches, the diagnostic socket with its cover, the storage box with cup holders and coin dish, both lids with their hinge parts, the grille, the hazard switch, the rear box, the handbrake, the shift lever with its boots, the door coin box, the quarter trim and the tunnel carpet. It will replace the console parts of [draft 12.1](../).
+
+**For show only, never print or use a copy:** the handbrake and shifter parts.
 
 **Status:** in progress, **not printed and not tested for strength.** Most outlines are measured to 1 to 2 mm in photos of a console taken out of the car. Do not print a part to fit a car without checking its row in `parts.csv` first.
 
@@ -15,6 +17,6 @@ The owner's photos and scans of 31 December 2026 were matched with cameras, then
 
 Axes are the [car model](../../m-coupe-master/)'s: millimeters, X to the driver's side, Y to the rear, Z up, zero on the ground at the centerline under the front axle.
 
-Found while drawing: the storage box, both cup holders and the coin dish are one molded piece. The hazard switch has no frame of its own; the console's molded collar holds it. Rubber rings, not springs, hold both lids on their hinge rods. Still missing: plugs and wires, handbrake, shift lever, boots, carpet, most screws.
+Found while drawing: the storage box, both cup holders and the coin dish are one molded piece. The hazard switch has no frame of its own; the console's molded collar holds it. Rubber rings, not springs, hold both lids on their hinge rods. Still missing: plugs and wires, most screws and clips.
 
 The gauge maker's and the console maker's lettering are left out.
