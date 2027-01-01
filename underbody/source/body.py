@@ -8,8 +8,12 @@ def hump(d):
     """hollow space under the pan: centre tunnel and the pocket for the front pipes; d grows it by the sheet thickness"""
     import tunnel
     t=tunnel.body(9-d,559-(0 if d else 4),1870+(0 if d else 4),160. if d else 150.)          # sloped sides from two scans of the console, d=2 is the outside of the steel
-    p=loft([rrect(-262,558-(0 if d else 4),180,190+2*d,150+2*d,30),rrect(-262,985,180,190+2*d,150+2*d,30),rrect(-250,1158,146,170+2*d,103+2*d,30)])      # over the outer front pipe; the floor is flat again from Y 1160
-    f=loft([rrect(291,y,172,80+2*d,70+2*d,24) for y in(845-(0 if d else 4),1000,1195-(d-2 if d else 0))])      # recess for the fuel filter, driver's side
+    R_=lambda cx,y,top,w,r=30,zb=105.: rrect(cx,y,(top+d-zb+d)/2+zb-d,w+2*d,top-zb+2*d,r)      # top: underside of the steel
+    e=0 if d else 4; lo=lambda *q: loft(list(q))
+    # over the front pipes, 12 to 15 mm above them and falling with them (two photos through the open doors: steel near Z 225 to 232 from Y 700 to 1000); flat floor again from Y 1160
+    p=lo(R_(-262,558-e,240.1+.05*e,190),R_(-262,1010,217.5,190),R_(-250,1160,181.5,170))
+    # recess for the fuel filter, driver's side: level to behind the filter's body, down to the floor by Y 1165 (mat lock at Y 1201 in the same photos)
+    f=lo(R_(291,845-e-d,207,80,24,137.),R_(291,1142,207,80,24,137.),R_(291,1165,181.5,80,20,137.))
     p2=p.fuse(f); return [t,p2]
 TOPH=[(460,2200,4.8,1),(460,2260,5.2,1),(460,2330,7.2,1),(404,2470,12.1,.6),(404,2560,14.5,1.1667),(340,2520,10.5,2.154)]
 HOLES=[(512,1161,26),(546,819,34),(398,1735,21),(474,1822,12),(326,1768,16)]   # drain and paint holes seen in the lift photos, with their plugs in small.py
@@ -265,8 +269,8 @@ def hml(): return shield(mid(1200),14,[(186,1430,169.6)])
 def hmr(): return shield(mid(1262),14,[(186,1430,169.6)],-1)
 @part('heat_shield_front_right','Heat shield round the front exhaust pipes',B,False,SH,AF,'detailed',Q+'; upper part behind the pipes partly hidden')
 def hfr():
-    f=lambda a,b,zt:[(a,170),(a-10,169),(a-18,196),(a-30,zt-12),(a-50,zt),(b+10,zt),(b,zt-6)]
-    return shield([(585,f(366,214,246)),(900,f(366,214,246)),(985,f(366,212,246)),(1060,f(360,206,226))],22,[(361,640,168.6),(361,960,168.6)] if 0 else [],-1)
+    f=lambda a,b,zt:[(a,170),(a-10,169),(a-11,min(192,zt-22)),(a-17,zt-14),(a-38,zt),(b+10,zt),(b,zt-5)]      # between the pipes and the steel, about 5 mm under it
+    return shield([(585,f(366,214,233.2)),(900,f(366,214,217.6)),(1005,f(366,212,212.2)),(1060,f(360,206,200.6))],22,[(361,640,168.6),(361,960,168.6)] if 0 else [],-1)
 @part('heat_shield_battery_well','Heat shield between muffler and battery well',B,True,SH,AF,'detailed',Q)
 def hbw(): return quilt([(2716,[(111,425),(110.5,300),(110.5,262),(112.5,238)]),(3000,[(111,425),(110.5,300),(110.5,262),(112.5,238)])],14,cell=14.,amp=1.3,side=-1,t=1)
 @part('brake_fuel_lines','Brake and fuel lines with clips',B,False,'#4a4c4e','coated steel tube','detailed',OV)

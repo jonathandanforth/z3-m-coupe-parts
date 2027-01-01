@@ -244,3 +244,11 @@ The interior model reads the tunnel's sides, Y 900 to 1220, as 6 mm narrower at 
 Each wheel is a face, a rear barrel, two tire halves and a disc, glued together. The barrel profile is simplified and the spoke grooves are shallower than on the full-size part. Every piece passed the overhang, floating-material and thin-wall checks, and the assembled pieces do not overlap. The tire bore has 0.12 mm of clearance per side on the wheel. Not printed yet.
 
 To assemble: glue the outer tire half onto the face from behind, glue on the inner half, push the barrel in from the back, then glue the disc to the hub.
+
+### Two raised places in the floor lowered, 1 January
+
+Two listing photos through the open doors, matched with cameras by the whole-car thread (good to about 5 mm), show the carpet lower than it lay on this floor.
+
+- **Over the front pipes, passenger's side.** The top of the steel was level at Z 257. It now falls with the pipes: Z 241.5 at Y 560, 235 at Y 700, 227.5 at Y 850, 222.5 at Y 950, 219.5 at Y 1010, then down to the floor (Z 184) at Y 1158. The underside is 12 to 15 mm above the pipes back to Y 1010, and the heat shield lies between. The old height only kept the shield far away from the pipes; nothing showed it. The pipes did not move.
+- **Over the fuel filter, driver's side.** Still level at Z 209 from Y 845, but only to Y 1142, where the filter's body ends. Then down to the floor (Z 184) at Y 1165 instead of a wall at Y 1195. The hose behind the filter now runs straight back instead of over a bend that was an assumption. Both hoses ahead of the filter now pass under the floor instead of through it.
+- The steel next to the tunnel, between X -350 and 350, has its top at Z 184 where nothing is raised.

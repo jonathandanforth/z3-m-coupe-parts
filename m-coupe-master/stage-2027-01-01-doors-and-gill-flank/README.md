@@ -39,3 +39,5 @@ Floor, tunnel insulation, tunnel carpet and floor carpets are the current ones w
 Outline of the gill and the hood flank: about 2 mm. Seal corner and post trim: about 3 mm. Nothing here was measured on the car with calipers.
 
 Hinge post, latch, latch post, striker and seat belt parts are for show only: never print or use a copy. Every part here already stands in its final place: don't add the values of [moved-parts.csv](../stage-2027-01-01-cabin-height/moved-parts.csv) to it.
+
+The floor, floor carpets and upper door panel here are a few hours older than those in [underbody](../../underbody/) and [interior](../../interior/) draft 13.5, where the raised places beside the tunnel are 25 to 35 mm lower.

@@ -34,7 +34,7 @@ def fvc():
 @part('fuel_filter_hoses','Fuel hoses at the filter with clamps',F,False,BL,'rubber','approximate',FP+'fuel_pipe_and_mounting_parts.html; bends fitted between filter, valve unit and floor lines')
 def ffh():
     a=tube([(FX,562,FZ),(FX,566,FZ),(FX,582,FZ)],7,5,4.05) if 0 else ring((FX+4.6,549,FZ+12),(FX+4.6,550,FZ+12),1,.5)
-    h=[tube([(223,540,252),(223,560,252),(240,640,206),(FX-6,800,176),(FX,868,FZ),(FX,890,FZ)],7,30,4.05),tube([(205,540,252),(205,560,252),(214,640,190),(258,790,176),(316,880,171),(326,900,171)],6.5,24,4.05),tube([(FX,1146,FZ),(FX,1166,FZ),(FX-1,1182,184),(FX-2,1202,171),(285,1218,171)],7,12,4.05)]
+    h=[tube([(223,540,252),(223,560,252),(224,650,173.5),(FX-6,800,173.5),(FX,868,FZ),(FX,890,FZ)],7,30,4.05),tube([(205,540,252),(205,560,252),(212,656,177),(258,790,173),(316,880,171),(326,900,171)],6.5,24,4.05),tube([(FX,1146,FZ),(FX,1170,FZ-.5),(FX-2,1202,170.5),(285,1218,171)],7,12,4.05)]
     return group(*h,clampy(FX,1150,FZ,7.05),clampy(FX,884,FZ,7.05),clampy(223,548,252,7.05),clampy(205,548,252,7.05))
 many('fuel_filter_hoses',7)
 @part('fuel_tank_pipes','Pipe set at the front of the tank',F,False,'#2b2d30','plastic','approximate',FS+'fuel_tank_mounting_parts.html; run fitted between bulkhead and tank, the ends over the tank are hidden')

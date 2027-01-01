@@ -1,12 +1,18 @@
-# Center console, draft 13.4
+# Center console, draft 13.5
 
-The center console, drawn from one taken out of the car. `parts.csv` lists 234 parts: the console with its gauges, switches, plugs, 62 wires, screws, handbrake and shifter, and the neighbors that were fitted to it. **The STL and STEP files are in [interior/cad](../cad/)**, with the same names.
+The center console, drawn from one taken out of the car. `parts.csv` lists 235 parts: the console with its gauges, switches, plugs, 62 wires, screws, handbrake and shifter, and the neighbors that were fitted to it. **The STL and STEP files are in [interior/cad](../cad/)**, with the same names.
 
 **For show only, never print or use a copy:** the pedals, handbrake, shifter, steering and lock parts.
 
 **Status:** **not printed and not tested for strength.** Most outlines are measured to 1 to 2 mm in photos of a console taken out of the car. Do not print a part to fit a car without checking its row in `parts.csv` first.
 
 The owner's photos and scans of 31 December 2026 were matched with cameras, then every outline was drawn with true lines and arcs and laid back over the photos. At the end the whole model was laid over all nine photos and corrected.
+
+## What changed in 13.5
+
+- Both raised places in the carpet beside the tunnel are 25 to 35 mm lower, as two photos through the open doors show. Floor mats, tape, heel pad and locks were laid on them again. They belong with the [underbody](../../underbody/) floor of the same day.
+- Upper door panel and sill tread have smooth faces; the loudspeaker cover has its two cut corners.
+- Open: the front third of the lower door panel has more relief in the scan than here. The pocket stands out 40 to 50 mm there, about 30 here.
 
 ## What changed in 13.4
 
