@@ -1,6 +1,6 @@
 # Dashboard, draft 8
 
-The dashboard drawn again, and for the first time what is behind and under it. 485 parts, modeled from photos and a phone scan of a car with its console and glove box out.
+The dashboard drawn again, and for the first time what is behind and under it. 486 parts, modeled from photos and a phone scan of a car with its console and glove box out.
 
 **Status:** in progress, **not printed and not test fitted.** Behind and under the dash, parts lie within about 2 mm of the photos that show them and about 5 mm in the car. The skin is less sure, about 5 to 10 mm. Each `parts.csv` says how sure a part's place is.
 
@@ -8,10 +8,10 @@ The dashboard drawn again, and for the first time what is behind and under it. 4
 
 | Folder | What is in it | Parts |
 |---|---|---|
-| [skin](skin/) | the dash you see: pad, covers, vents, ducts, glove box lid | 30 |
-| [steel](steel/) | cross tube, tall supports, floor bracket, strut, body brackets, screws and welds | 67 |
+| [skin](skin/) | the dash you see: pad, covers, vents, ducts, glove box lid | 29 |
+| [steel](steel/) | cross tube, tall supports, floor bracket, strut, body brackets, screws and welds | 66 |
 | [control-units](control-units/) | ABS and traction control, cruise control, wiper unit, body computer, airbag control unit (outside shape), with plugs | 40 |
-| [heater](heater/) | heater and air conditioning box, pipes, flaps, firewall mat, heater panel from behind with levers and cables | 86 |
+| [heater](heater/) | heater and air conditioning box, pipes, flaps, firewall mat, heater panel from behind with levers and cables | 89 |
 | [dash-edge-and-glove-box](dash-edge-and-glove-box/) | lower lip of the dash, its clips, the leather underside, glove box frame and hardware, lower trim | 21 |
 | [wiring](wiring/) | every harness wire that shows in the photos, plugs, tape, ties, antenna leads | 176 |
 | [added-later](added-later/) | things that did not come from the factory: loose wires, crimps, taps, radio body, code reader | 65 |

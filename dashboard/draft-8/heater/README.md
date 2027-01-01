@@ -1,6 +1,6 @@
 # Dashboard draft 8: Heater and air conditioning under the dash, heater panel from behind
 
-86 parts in `stl/`, 61 of them also in `step/`. Shared car axes: mm, zero on the ground, centerline, under the front axle; +Y rearward, +Z up, +X the car's left.
+89 parts in `stl/`, 62 of them also in `step/`. Shared car axes: mm, zero on the ground, centerline, under the front axle; +Y rearward, +Z up, +X the car's left.
 
 `parts.csv` lists every part with its title, the id in the catalog of photographed parts, how it is held, how sure its place is, color and size.
 
