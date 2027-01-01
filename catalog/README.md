@@ -8,7 +8,7 @@ Non-metal parts of the 1999 BMW M Coupe (US, S52) that could reasonably be 3D pr
 - **Possible:** probably longer than the 256 mm bed, or a visible surface that needs finishing.
 - Suitability is a judgment made before measuring.
 - Almost no sizes are published for these parts. Anything unmeasured is a checklist in the part's folder, never a guess.
-- **Draft model:** drawn in detail from photos, scans or drawings. **Rough stand-in:** a simple shape that holds the place. **Outer surface only:** the visible side, with nothing behind it. None of these has been checked with calipers or printed, unless the part's page says so.
+- **Draft model:** drawn in detail from photos, scans or drawings. **Rough stand-in:** a simple shape that holds the place. **Outer surface only:** the visible side, with nothing behind it. **Measured in photos:** good to about 1 to 3 mm, hidden sides estimated. None of these has been checked with calipers or printed, unless the part's page says so.
 - Drafts are on the [`dev/drafts` branch](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts), not here. Each part's page links its draft, and the `draft_model` column in parts.csv gives the path. Drafts were matched to BMW numbers by name and place, so confirm the number on the car.
 - Models other people have published are in [existing-models.md](existing-models.md). Look there before starting a part.
 - Parts left out, with the reason, are in [not-for-printing.md](not-for-printing.md).
@@ -141,11 +141,11 @@ This is the reverse of the removal order in the [BMW repair instructions](https:
 | [Glove box cover](../glove-box-cover/) | 51168410477 | 1 | Good | Rough stand-in, not measured |
 | [Kick panel](../kick-panel/) | 51438399853, 51438399854 +2 more | 1 per side | Possible | Draft model, not measured |
 | [Heater control panel](../heater-control-panel/) | 64118398898, 64118398937 | 1 each | Good | Draft model, not measured |
-| [Heater control knob and ring](../heater-control-knob/) | 64118398837, 64118380216 +1 more | to be confirmed | Good | Draft model, not measured |
+| [Heater control knob and ring](../heater-control-knob/) | 64118398837, 64118380216 +1 more | to be confirmed | Good | Draft model, measured in photos |
 | [Instrument panel surround](../instrument-panel-surround/) | 51458399919, 51458399607 | 1 | Possible | Draft model, not measured |
 | [Panel turn lock and insert](../panel-turn-lock/) | 51161932255, 51711916199 +1 more | 2 of each | Good | Rough stand-in, not measured |
 | [Kick panel button](../kick-panel-button/) | 51458116321, 51438399616 | 2 | Good | Draft model, not measured |
-| [Single switch frame](../switch-frame/) | 61311387996 | 1 | Good | Draft model, needs redrawing |
+| [Single switch frame](../switch-frame/) | 61311387996 | 1 | Good | Not started |
 | [Light switch knob and cover](../light-switch-knob/) | 61318389547, 61318389880 +5 more | 1 of each | Good | Draft model, not measured |
 | [Mirror switch knob](../mirror-switch-knob/) | 61311372463 | 1 | Good | Draft model, not measured |
 | [Side air duct](../side-window-defrost-duct/) | 64228410705, 64228410706 | 1 per side | Good | Draft model, not measured |
@@ -161,19 +161,19 @@ This is the reverse of the removal order in the [BMW repair instructions](https:
 | [Console lid](../console-lid/) | not confirmed | 1 | Good | Model v0.8.0 (satin), not printed; v0.5.0 printed and in use |
 | [Cup holder](../cup-holder/) | 51168398250, 51168413622 +1 more | 1 | Good | Not started |
 | [Diagnostic socket cover](../phone-connection-cover/) | 51162497214, 51168412639 | 1 | Good | Not started |
-| [Rear switch panel](../rear-switch-cover/) | 51168407211 | 1 | Good | Rough stand-in, needs redrawing |
-| [Front console tray](../console-tray-front/) | 51168119624 | 1 | Good | Draft model, needs redrawing |
-| [Rear console tray](../console-tray-rear/) | 51168399088 | 1 | Good | Draft model, needs redrawing |
+| [Rear switch panel](../rear-switch-cover/) | 51168407211 | 1 | Good | Not started |
+| [Front console tray](../console-tray-front/) | 51168119624 | 1 | Good | Draft model, measured in photos |
+| [Rear console tray](../console-tray-rear/) | 51168399088 | 1 | Good | Draft model, measured in photos |
 | [Console tray frame](../console-tray-frame/) | 51168399321, 51168398836 +1 more | 1 each | Good | Draft model, not measured |
 | [Console switch blank, small](../console-plug/) | 51168400712 | 1 | Good | Not started |
 | [Shifter surround](../shifter-surround/) | 51162491396, 51168411423 +5 more | 1 | Good | Not started |
 | [Shifter covering insert](../shifter-insert/) | 25112491560 | 1 | Good | Draft model, not measured |
 | [Console switch blank, large](../console-cover/) | 51162492136 | 1 | Good | Not started |
 | [Console side grille](../console-vent-cover/) | 51168398996, 51168398997 | 1 | Good | Not started |
-| [Console rear cover](../console-rear-cover/) | 51168399268, 51168399269 | 1 | Good | Rough stand-in, needs redrawing |
-| [Console side trim](../console-side-trim/) | 51162491375, 51162491376 +4 more | 1 per side | Possible | Draft model, needs redrawing |
-| [Center gauge and radio panel](../center-gauge-panel/) | 51162491388, 51162491389 +5 more | 1 | Possible | Draft model, not measured |
-| [Gauge and shifter trim rings](../gauge-ring/) | 51162491394, 51162491402 | to be confirmed | Good | Draft model, not measured |
+| [Console rear cover](../console-rear-cover/) | 51168399268, 51168399269 | 1 | Good | Not started |
+| [Console side trim](../console-side-trim/) | 51162491375, 51162491376 +4 more | 1 per side | Possible | Draft model, measured in photos |
+| [Center gauge and radio panel](../center-gauge-panel/) | 51162491388, 51162491389 +5 more | 1 | Possible | Draft model, measured in photos |
+| [Gauge and shifter trim rings](../gauge-ring/) | 51162491394, 51162491402 | to be confirmed | Good | Draft model, measured in photos |
 
 ### Doors, sills and roof
 

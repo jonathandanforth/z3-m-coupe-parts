@@ -2,7 +2,7 @@
 
 Flat frame around a single switch.
 
-**Status:** draft model, not measured, and it needs redrawing: it is about 7 mm too wide. The shape is [hazard_switch_frame.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/hazard_switch_frame.step) in the interior model on the `dev/drafts` branch. Not checked with calipers, not printed.
+**Status:** not started. No model, not measured. The 1999 car in the [interior photos](../catalog/photographed-interior.md) has none: its hazard switch sits in a molded collar of the console.
 
 ## BMW part numbers
 
@@ -40,5 +40,5 @@ Order from: worked out from the parts diagram, not from a BMW procedure. Confirm
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | [draft model](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/hazard_switch_frame.step) | on `dev/drafts` | none yet |
+| OEM copy | not started | `cad/` | `print/` |
 | Alternative | none yet | | |

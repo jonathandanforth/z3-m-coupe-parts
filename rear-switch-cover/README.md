@@ -2,7 +2,7 @@
 
 Panel for three switches at the back of the console.
 
-**Status:** rough stand-in, not measured, and it needs redrawing: it was a guess. The shape is [console_rear_switch_panel.step](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/console_rear_switch_panel.step) in the interior model on the `dev/drafts` branch. Not checked with calipers, not printed.
+**Status:** not started. No model, not measured. The 1999 car in the [interior photos](../catalog/photographed-interior.md) has an open box at the back of the console instead.
 
 ## BMW part numbers
 
@@ -44,5 +44,5 @@ Order from: worked out from the parts diagram, not from a BMW procedure. Confirm
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| OEM copy | [rough stand-in](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/interior/cad/step/console_rear_switch_panel.step) | on `dev/drafts` | none yet |
+| OEM copy | not started | `cad/` | `print/` |
 | Alternative | none yet | | |
