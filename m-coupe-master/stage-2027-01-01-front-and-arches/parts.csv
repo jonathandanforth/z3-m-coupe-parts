@@ -1,0 +1,73 @@
+name,title,material,note,stl_MB
+arch_liner_front,Front wheel arch liner,,"fitted around the published tire size; ribs, corner radius and the closing panel behind the wheel from the lift photos",1.71
+door,Door,,photos,3.84
+door_hem,Folded edge of the outer skin,,"folded over the inner steel along the front, lower and rear edge, as in photos of a bare yellow M Coupe door; width about 10 mm",1.49
+door_shell,Pressed inner steel of the door,,"overlaid on ten photos: a bare black left and a bare red right Z3 door, two whole yellow M Coupe doors, a masked yellow door and three close-ups of it, and a white Z3 with both doors open; points left out of the solve land within 2 to 8 mm",4.13
+front_bumper,Front bumper,,photos,26.56
+front_bumper_side_support,front bumper side support,,,0.29
+gill,Side fender grille,,"ruler photo of the real part, depth not measured",5.63
+gill_backing,"Side fender grille, black backing",,"ruler photo of the real part, depth not measured",2.56
+gill_chrome,"Side fender grille, chrome bar and blades (one piece)",,"ruler photo of the real part, depth not measured",4.93
+hood,Hood,,photos,59.78
+quarter,"Rear quarter panel, left",,scan of the real car,13.47
+quarter_right,"Rear quarter panel, right, with the fuel door recess",,scan of the real car,14.03
+rear_bumper,Rear bumper,,scan of the real car,26.43
+side_marker_bulb_contacts,"Side marker, front side marker, bulb, contacts",,"photos with matched cameras, BMW part drawings",0.0
+side_marker_bulb_filament,"Side marker, front side marker, bulb, filament",,"photos with matched cameras, BMW part drawings",1.18
+side_marker_bulb_glass,"Side marker, front side marker, bulb, glass",,"photos with matched cameras, BMW part drawings",0.09
+side_marker_cable_plug,"Side marker, front side marker, cable plug",,"photos with matched cameras, BMW part drawings",0.04
+side_marker_clip,"Side marker, front side marker, spring clip",,"photos with matched cameras, BMW part drawings",0.0
+side_marker_gasket,"Side marker, front side marker, gasket",,"photos with matched cameras, BMW part drawings",0.2
+side_marker_housing,"Side marker, front side marker, housing",,"photos with matched cameras, BMW part drawings",0.19
+side_marker_lens,"Side marker, front side marker, clear lens",,"photos with matched cameras, BMW part drawings",2.2
+side_marker_reflector,"Side marker, front side marker, reflector",,"photos with matched cameras, BMW part drawings",0.12
+side_marker_socket,"Side marker, front side marker, bulb holder",,"photos with matched cameras, BMW part drawings",0.11
+side_marker_socket_pins,"Side marker, front side marker, bulb holder, pins",,"photos with matched cameras, BMW part drawings",0.0
+side_marker_socket_seal,"Side marker, front side marker, bulb holder, rubber ring",,"photos with matched cameras, BMW part drawings",0.05
+side_panel,Front fender,,photos,14.36
+side_repeater_bulb_contacts,"Side turn signal, side turn signal, bulb, contacts",,"photos with matched cameras, BMW part drawings",0.0
+side_repeater_bulb_filament,"Side turn signal, side turn signal, bulb, filament",,"photos with matched cameras, BMW part drawings",1.18
+side_repeater_bulb_glass,"Side turn signal, side turn signal, bulb, glass",,"photos with matched cameras, BMW part drawings",0.09
+side_repeater_clip,"Side turn signal, side turn signal, spring clip",,"photos with matched cameras, BMW part drawings",0.0
+side_repeater_gasket,"Side turn signal, side turn signal, gasket",,"photos with matched cameras, BMW part drawings",0.3
+side_repeater_housing,"Side turn signal, side turn signal, housing",,"photos with matched cameras, BMW part drawings",0.11
+side_repeater_lens,"Side turn signal, side turn signal, clear lens",,"photos with matched cameras, BMW part drawings",1.55
+side_repeater_reflector,"Side turn signal, side turn signal, reflector",,"photos with matched cameras, BMW part drawings",0.1
+side_repeater_socket,"Side turn signal, side turn signal, bulb holder",,"photos with matched cameras, BMW part drawings",0.11
+side_repeater_socket_pins,"Side turn signal, side turn signal, bulb holder, pins",,"photos with matched cameras, BMW part drawings",0.0
+side_repeater_socket_seal,"Side turn signal, side turn signal, bulb holder, rubber ring",,"photos with matched cameras, BMW part drawings",0.05
+sill,Sill,,photos,1.98
+washer_hose_main,Washer hose from the pump to the hood,,"nine photos of a like 1999 car with its hood open, one matched camera for each, checked against the scan of this car",0.41
+washer_hose_rear,Washer hose from the pump to the rear window,,"nine photos of a like 1999 car with its hood open, one matched camera for each, checked against the scan of this car",0.37
+f_arch_liner_front_lip,"Front wheel housing cover, lower lip",PP,bends forward onto the bumper's lower edge; one piece with the cover in the car,0.37
+f_arch_liner_front_lip_screws,"Front wheel housing cover, lower screws (2 a side)",Steel,sheet metal screws with washer,0.14
+f_fender_bolts,Lower fender bolts (4 a side),Steel,along the ledge under the hood; number and places are a guess,0.04
+f_fender_ledge,"Lower fender, top ledge",Steel,"the steel ledge the hood closes on, seen in the owner's photo of the open hood; its width is a guess",0.44
+f_fender_lower_bracket,"Front fender side panel, lower bracket",Steel,"channel welded inside the lower edge; 13 mm clip holes every 43 mm, screw tab at the door end",2.61
+f_fender_top_flange,"Front fender side panel, top flange",Steel,"lip, step and shelf under the hood edge, three stamped dips, a slot and three holes",1.83
+f_gill_grid,"Side fender grille, fine diamond ribs on the black insert",ABS,"factory texture; sanded smooth on this car, so off by default",2.36
+f_hinge_arm_front,"Hood hinge, front arm",Steel,the long arm with two holes and a pointed tip,0.21
+f_hinge_arm_rear,"Hood hinge, rear arm",Steel,,0.18
+f_hinge_bolts_hood,"Hood hinge bolts, hood side",Steel,"M8 x 16, two a side per BMW; drawn short, so they stay under the skin",0.04
+f_hinge_plate,"Hood hinge, plate on the hood",Steel,"bolts to the inner panel through oval holes, which set the gap of the hood",0.26
+f_hinge_plate_pins,"Hood hinge, pins on the plate",Steel,,0.06
+f_hood_ground_strap,Hood ground strap,Copper,braided wire from the hood to the body by the left hinge,0.21
+f_hood_ground_strap_nut,Hood ground strap nut,Steel,M6 per BMW,0.03
+f_hood_inner,"Hood, pressed inner panel",Steel,"frame and seven pockets pressed in one; pockets, ribs and drain holes read off a photo of the open hood of a like car, laid over this hood; depths from four photos",12.41
+f_hood_labels,"Hood labels, right side",Vinyl,"emission label in the middle pocket and the small label on the rib, as on a raised hood of a like US car",0.43
+f_hood_mat,Hood insulation mat,Foam,molded mat with a pressed edge and the raised round field in its middle,10.31
+f_hood_mat_clips,Hood insulation push buttons (13),Nylon,"30 mm head, 13 mm stem per BMW; places read off a raised hood seen from below",0.93
+f_hood_plugs,"Hood, plugs in the inner panel (6)",Nylon,"four slotted plugs and two flat caps, seen on a raised hood",0.24
+f_hood_side_seal,Hood side seal,EPDM,"410 mm strip along the rear part of the hood side, per BMW; section approximate",0.63
+f_quarter_extension,Side panel extension ahead of the rear wheel,Steel,closes the space between the door post and the wheel housing,0.09
+f_rear_bumper_side_bracket,"Rear bumper side bracket, ribbed",Polypropylene,"two groups of ribs with a flat plate between, under the side edge of the bumper; two pegs stand in its oval holes",0.21
+f_strut_ball_hood,"Hood strut ball pin, hood side",Steel,M8 per BMW,0.15
+f_strut_bracket,Hood strut bracket on the hood,Steel,,0.07
+f_strut_end_rod,"Hood gas strut, lower ball socket",Nylon,,0.12
+f_strut_end_tube,"Hood gas strut, upper ball socket",Nylon,,0.12
+f_strut_rod,"Hood gas strut, rod",Steel,,0.17
+f_strut_tube,"Hood gas strut, tube",Steel,"770 N per BMW; tube on the hood end, as in the photo",0.32
+f_trim_gill_clips,"Clips, side fender grille (3 a side)",nylon,"51132495559, no picture found; drawn as a usual push-in clip",0.04
+f_washer_nozzle,Windshield washer nozzle,ABS,"two on the hood, places read off the photo",0.03
+f_wheel_house_outer,"Rear wheel housing, outer half",Steel,"closes the space between the inner housing and the lip of the wheel opening; follows both, undercoated",0.1
+f_wheel_shield,Dirt shield ahead of the right rear wheel,PP,"BMW 51718400421, right side only, below the fuel filler",0.04

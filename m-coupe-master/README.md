@@ -21,7 +21,8 @@ The pictures are from 28 December 2026 and older than the files. Badges are pain
 | cad/m-coupe-stock-engine.zip | The engine inside and out, air intake, charging and belts |
 | cad/m-coupe-stock-engine-bay.zip | The rest of the engine bay in nine files by area. The wiring file takes a few minutes to open |
 | cad/m-coupe-stock-underbody-and-wheels.zip | Suspension, brakes, wheels, driveline, exhaust, fuel system |
-| [stage-2027-01-01](stage-2027-01-01/) | **Newer:** 138 parts of the tailgate, cargo area, rear corner, door opening and floor, STL. They replace the parts of the same name in the zip files |
+| [stage-2027-01-01](stage-2027-01-01/) | **Newer:** 130 parts of the tailgate, cargo area, rear corner, door opening and floor, STL. They replace the parts of the same name in the zip files |
+| [stage-2027-01-01-front-and-arches](stage-2027-01-01-front-and-arches/) | **Newer:** 72 parts: hood, bumpers, fender sides, side vents, doors, quarters and wheel arches, STL |
 | part-list.csv | Every part: area, name, status, BMW numbers, where its shape comes from |
 
 `part-list.csv` has 2,609 rows. The model holds about engine bay draft 4.3.1, interior draft 11.2, dashboard draft 5.5 and headlight draft 2. The folders [engine bay](../engine-bay/), [interior](../interior/), [dashboard](../dashboard/), [lights](../lights/) and [insides of the doors](../door-inside/) are newer than what is in these files.

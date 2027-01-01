@@ -1,0 +1,255 @@
+edge,station,x_mm,y_mm,z_mm,photos,accuracy_mm,earlier_model_off_mm,source,note
+"front wheel arch, lower rear end (sill)",-17 deg,786.2,379.6,192.9,12,0.5,"radius +13.5, width -4.4",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 397.0"
+"front wheel arch, lower rear end (sill)",-14 deg,792.1,378.4,214.7,17,0.5,"radius +8.5, width -6.1",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 390.0"
+"front wheel arch, lower rear end (sill)",-11 deg,796.0,377.5,235.6,17,0.5,"radius +5.6, width -5.6",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 384.6"
+"front wheel arch, lower rear end (sill)",-8 deg,799.0,376.7,256.1,17,0.5,"radius +2.4, width -6.4",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 380.4"
+"front wheel arch, lower rear end (sill)",4 deg,808.2,366.4,334.6,17,0.5,"radius -6.2, width +0.4",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 367.3"
+"front wheel arch, lower rear end (sill)",7 deg,810.1,362.7,353.5,17,0.5,"radius -5.0, width +2.2",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 365.5"
+"front wheel arch, outer edge",4 deg,808.2,366.4,334.6,17,0.5,"radius -6.2, width +0.4",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 367.3"
+"front wheel arch, outer edge",8 deg,810.6,361.3,359.8,17,0.5,"radius -4.7, width +2.5",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 364.8"
+"front wheel arch, outer edge",12 deg,812.6,355.0,384.5,17,0.5,"radius -2.1, width +2.3",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 362.9"
+"front wheel arch, outer edge",16 deg,814.3,347.5,408.6,17,0.5,"radius -0.5, width +1.4",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 361.5"
+"front wheel arch, outer edge",20 deg,816.0,338.8,432.3,17,0.5,"radius +1.1, width +0.7",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 360.6"
+"front wheel arch, outer edge",24 deg,817.0,328.6,455.3,17,0.5,"radius +1.2, width -0.4",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 359.7"
+"front wheel arch, outer edge",28 deg,818.0,317.2,477.7,17,0.5,"radius +1.3, width -1.8",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 359.3"
+"front wheel arch, outer edge",32 deg,818.7,304.4,499.2,17,0.5,"radius +0.9, width -2.5",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 358.9"
+"front wheel arch, outer edge",36 deg,819.5,290.1,519.7,17,0.5,"radius +0.5, width -1.6",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 358.5"
+"front wheel arch, outer edge",40 deg,820.0,274.5,539.3,17,0.5,"radius +0.3, width +0.7",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 358.3"
+"front wheel arch, outer edge",44 deg,820.3,257.8,558.0,17,0.5,"radius +0.4, width +4.2",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 358.4"
+"front wheel arch, outer edge",48 deg,820.1,238.8,574.2,17,0.5,"radius -0.6, width +6.8",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 356.9"
+"front wheel arch, outer edge",52 deg,819.0,219.1,589.5,17,0.5,"radius -1.0, width +5.6",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 356.0"
+"front wheel arch, outer edge",56 deg,815.4,203.4,610.5,17,0.5,"radius +0.7, width +3.5",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 363.7"
+"front wheel arch, outer edge",60 deg,820.5,178.3,617.9,17,0.5,"radius +0.2, width +5.9",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 356.7"
+"front wheel arch, outer edge",64 deg,820.1,155.7,628.2,17,0.5,"radius +2.2, width +3.9",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 355.2"
+"front wheel arch, outer edge",68 deg,819.8,132.6,637.2,17,0.5,"radius +4.0, width +2.3",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 354.0"
+"front wheel arch, outer edge",72 deg,819.7,109.0,644.4,17,0.5,"radius +4.2, width +1.0",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 352.7"
+"front wheel arch, outer edge",76 deg,819.0,85.0,650.0,17,0.5,"radius +4.5, width -0.1",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 351.5"
+"front wheel arch, outer edge",80 deg,819.1,60.8,654.0,17,0.5,"radius +3.8, width -1.5",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 350.3"
+"front wheel arch, outer edge",84 deg,823.4,36.5,656.6,17,0.5,"radius +3.0, width +1.6",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 349.5; width not reliable at the top of the arch"
+"front wheel arch, outer edge",88 deg,824.0,12.2,657.6,17,0.5,"radius +2.3, width +1.8",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 348.8; width not reliable at the top of the arch"
+"front wheel arch, outer edge",92 deg,825.1,-12.2,657.4,17,0.5,"radius +1.6, width +2.7",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 348.6; width not reliable at the top of the arch"
+"front wheel arch, outer edge",96 deg,818.5,-36.4,655.2,17,0.5,"radius +0.6, width -3.5",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 348.1"
+"front wheel arch, outer edge",100 deg,817.5,-60.4,651.6,17,0.5,"radius -0.1, width -3.7",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 347.9"
+"front wheel arch, outer edge",104 deg,816.7,-84.2,646.6,17,0.5,"radius -0.6, width -3.3",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 347.9"
+"front wheel arch, outer edge",108 deg,816.6,-107.5,639.9,17,0.5,"radius -0.5, width -1.4",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 348.0"
+"front wheel arch, outer edge",112 deg,816.6,-130.4,631.7,17,0.5,"radius -0.4, width +0.0",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 348.1"
+"front wheel arch, outer edge",116 deg,816.2,-152.8,622.3,17,0.5,"radius +0.6, width +0.8",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 348.6"
+"front wheel arch, outer edge",120 deg,811.5,-177.6,616.7,17,0.5,"radius +1.3, width -1.7",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 355.3"
+"front wheel arch, outer edge",124 deg,816.1,-193.5,595.9,17,0.5,"radius +0.1, width +6.2",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 346.1"
+"front wheel arch, outer edge",128 deg,816.3,-212.8,581.3,17,0.5,"radius +1.6, width +7.7",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 345.6"
+"front wheel arch, outer edge",132 deg,815.7,-230.7,565.2,17,0.5,"radius +1.3, width +7.8",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 344.8"
+"front wheel arch, outer edge",136 deg,815.3,-247.7,548.2,17,0.5,"radius +0.4, width +6.0",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 344.4"
+"front wheel arch, outer edge",140 deg,814.9,-263.4,530.0,17,0.5,"radius -0.2, width +5.9",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 343.8"
+"front wheel arch, outer edge",144 deg,814.3,-277.9,510.9,17,0.5,"radius -0.5, width +4.1",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 343.5"
+"front wheel arch, outer edge",148 deg,813.0,-290.3,490.4,17,0.5,"radius -1.2, width +2.0",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 342.3"
+"front wheel arch, outer edge",152 deg,811.6,-301.2,469.1,17,0.5,"radius -3.9, width -2.9",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 341.1"
+"front wheel arch, outer edge",156 deg,809.8,-310.8,447.4,17,0.5,"radius -3.8, width -4.3",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 340.2"
+"front wheel arch, outer edge",160 deg,808.0,-319.6,425.3,16,0.5,"radius -3.4, width -3.8",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 340.1"
+"front wheel arch, outer edge",164 deg,804.6,-327.0,402.8,17,0.5,"radius -3.4, width -3.7",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 340.1"
+"front wheel arch, outer edge",168 deg,800.8,-332.9,379.8,17,0.5,"radius -3.1, width -2.8",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 340.4"
+"front wheel arch, outer edge",172 deg,796.8,-338.2,356.5,17,0.5,"radius -1.9, width -1.1",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 341.6"
+"front wheel arch, outer edge",176 deg,792.1,-342.4,332.9,16,0.5,"radius -0.3, width +0.4",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 343.2"
+"rear wheel arch, outer edge",4 deg,835.7,2818.4,345.1,16,0.5,"radius +1.3, width +1.2",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 360.3"
+"rear wheel arch, outer edge",8 deg,840.7,2812.2,369.6,16,0.5,"radius +1.2, width +0.7",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 356.7"
+"rear wheel arch, outer edge",12 deg,845.0,2804.9,393.5,16,0.5,"radius +1.1, width +0.6",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 353.6"
+"rear wheel arch, outer edge",16 deg,849.3,2796.4,416.7,16,0.5,"radius +1.0, width +1.1",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 351.0"
+"rear wheel arch, outer edge",20 deg,851.7,2787.9,439.7,16,0.5,"radius +2.0, width +0.3",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 350.0"
+"rear wheel arch, outer edge",24 deg,854.3,2777.6,461.8,16,0.5,"radius +2.2, width +0.1",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 348.7"
+"rear wheel arch, outer edge",28 deg,856.4,2765.7,483.1,16,0.5,"radius +2.8, width +0.1",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 347.3"
+"rear wheel arch, outer edge",32 deg,858.7,2753.6,504.1,16,0.5,"radius +4.4, width +0.6",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 347.4"
+"rear wheel arch, outer edge",36 deg,861.2,2737.4,522.3,16,0.5,"radius +2.1, width +1.7",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 344.1"
+"rear wheel arch, outer edge",40 deg,862.7,2721.8,540.5,16,0.5,"radius +1.6, width +2.1",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 343.1"
+"rear wheel arch, outer edge",44 deg,863.6,2704.9,557.5,17,0.5,"radius +0.8, width +2.1",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 341.8"
+"rear wheel arch, outer edge",48 deg,865.1,2687.1,573.3,17,0.5,"radius -0.1, width +2.3",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 340.9"
+"rear wheel arch, outer edge",52 deg,865.9,2668.3,587.9,17,0.5,"radius -0.0, width +1.0",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 340.0"
+"rear wheel arch, outer edge",56 deg,868.6,2650.2,603.5,18,0.5,"radius -1.0, width -0.0",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 342.0"
+"rear wheel arch, outer edge",60 deg,869.0,2629.3,615.0,18,0.5,"radius -0.4, width -2.4",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 340.6"
+"rear wheel arch, outer edge",64 deg,869.4,2607.8,625.0,18,0.5,"radius -1.1, width -3.3",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 339.4"
+"rear wheel arch, outer edge",68 deg,869.8,2585.7,633.6,18,0.5,"radius -1.2, width -4.1",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 338.3"
+"rear wheel arch, outer edge",72 deg,870.1,2563.2,640.6,18,0.5,"radius -1.4, width -4.9",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 337.1"
+"rear wheel arch, outer edge",76 deg,870.4,2540.3,646.1,18,0.5,"radius -1.4, width -5.7",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 336.1"
+"rear wheel arch, outer edge",80 deg,871.3,2517.2,650.3,18,0.5,"radius -1.1, width -5.4",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 335.4"
+"rear wheel arch, outer edge",84 deg,877.6,2494.0,653.2,18,0.5,"radius +0.0, width +0.5",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 335.0; width not reliable at the top of the arch"
+"rear wheel arch, outer edge",88 deg,882.0,2470.7,654.3,18,0.5,"radius +1.0, width +4.8",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 334.5; width not reliable at the top of the arch"
+"rear wheel arch, outer edge",92 deg,877.8,2447.3,654.1,18,0.5,"radius +1.3, width +0.9",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 334.3; width not reliable at the top of the arch"
+"rear wheel arch, outer edge",96 deg,875.5,2424.1,652.5,18,0.5,"radius +1.3, width -1.0",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 334.3"
+"rear wheel arch, outer edge",100 deg,875.0,2400.9,649.6,18,0.5,"radius +1.2, width -1.3",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 334.7"
+"rear wheel arch, outer edge",104 deg,874.5,2377.9,645.4,18,0.5,"radius +0.8, width -1.7",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 335.3"
+"rear wheel arch, outer edge",108 deg,874.8,2355.1,639.7,18,0.5,"radius +0.7, width -1.6",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 336.2"
+"rear wheel arch, outer edge",112 deg,874.9,2332.5,633.2,18,0.5,"radius +1.3, width -1.5",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 337.8"
+"rear wheel arch, outer edge",116 deg,874.9,2310.5,624.6,18,0.5,"radius +0.8, width -1.3",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 338.8"
+"rear wheel arch, outer edge",120 deg,874.6,2288.8,614.8,18,0.5,"radius +1.4, width -1.0",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 340.4"
+"rear wheel arch, outer edge",124 deg,874.9,2268.0,603.2,18,0.5,"radius +1.1, width +0.1",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 341.6"
+"rear wheel arch, outer edge",128 deg,872.0,2249.6,588.1,17,0.5,"radius -1.3, width -2.0",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 340.2"
+"rear wheel arch, outer edge",132 deg,873.9,2228.3,576.3,18,0.5,"radius +2.3, width +0.8",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 344.8"
+"rear wheel arch, outer edge",136 deg,873.2,2210.0,560.5,18,0.5,"radius +2.7, width +1.0",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 346.2"
+"rear wheel arch, outer edge",140 deg,869.3,2195.0,541.6,17,0.5,"radius +0.2, width -2.0",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 344.7"
+"rear wheel arch, outer edge",144 deg,870.6,2176.7,525.1,18,0.5,"radius +3.4, width +0.4",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 348.9"
+"rear wheel arch, outer edge",148 deg,866.0,2164.3,504.1,17,0.5,"radius +1.0, width -2.4",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 347.5"
+"rear wheel arch, outer edge",152 deg,864.0,2150.8,483.9,17,0.5,"radius +1.5, width -1.8",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 349.0"
+"rear wheel arch, outer edge",156 deg,861.5,2138.6,462.7,17,0.5,"radius +1.7, width -1.0",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 350.7"
+"rear wheel arch, outer edge",160 deg,859.4,2127.2,440.8,17,0.5,"radius +2.1, width +0.7",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 353.1"
+"rear wheel arch, outer edge",164 deg,855.7,2117.9,417.8,17,0.5,"radius +1.3, width +1.1",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 354.8"
+"rear wheel arch, outer edge",168 deg,851.4,2110.3,394.1,17,0.5,"radius +0.5, width +1.2",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 356.5"
+"rear wheel arch, outer edge",172 deg,848.0,2102.9,370.0,17,0.5,"radius +0.6, width +3.6",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 359.6"
+"rear wheel arch, outer edge",176 deg,843.5,2098.3,345.2,17,0.5,"radius -0.4, width +3.9",listing photos of a 1999 yellow M Coupe (link only),"angle counted from straight back, upward; radius 361.6"
+gap between side panel and door,Z 312,778.2,827.4,312.0,21,0.5,"X +2.6, Y +2.4",listing photos of a 1999 yellow M Coupe (link only),middle of the gap; X is the paint surface beside it
+gap between side panel and door,Z 326,783.2,825.6,326.0,21,0.5,"X +4.1, Y +0.9",listing photos of a 1999 yellow M Coupe (link only),middle of the gap; X is the paint surface beside it
+gap between side panel and door,Z 340,788.3,823.9,340.0,21,0.5,"X +5.4, Y +0.1",listing photos of a 1999 yellow M Coupe (link only),middle of the gap; X is the paint surface beside it
+gap between side panel and door,Z 354,792.8,822.5,354.0,21,0.5,"X +6.1, Y -0.2",listing photos of a 1999 yellow M Coupe (link only),middle of the gap; X is the paint surface beside it
+gap between side panel and door,Z 368,797.4,821.1,368.0,21,0.5,"X +6.5, Y -0.4",listing photos of a 1999 yellow M Coupe (link only),middle of the gap; X is the paint surface beside it
+gap between side panel and door,Z 382,801.3,819.6,382.0,21,0.5,"X +6.0, Y -0.4",listing photos of a 1999 yellow M Coupe (link only),middle of the gap; X is the paint surface beside it
+gap between side panel and door,Z 396,805.2,818.6,396.0,21,0.5,"X +5.5, Y -0.4",listing photos of a 1999 yellow M Coupe (link only),middle of the gap; X is the paint surface beside it
+gap between side panel and door,Z 410,808.6,817.6,410.0,21,0.5,"X +4.9, Y -0.1",listing photos of a 1999 yellow M Coupe (link only),middle of the gap; X is the paint surface beside it
+gap between side panel and door,Z 424,811.8,816.4,424.0,21,0.5,"X +4.6, Y -0.1",listing photos of a 1999 yellow M Coupe (link only),middle of the gap; X is the paint surface beside it
+gap between side panel and door,Z 438,814.6,815.8,438.0,21,0.5,"X +4.3, Y +0.3",listing photos of a 1999 yellow M Coupe (link only),middle of the gap; X is the paint surface beside it
+gap between side panel and door,Z 452,817.3,814.8,452.0,21,0.5,"X +4.2, Y +0.1",listing photos of a 1999 yellow M Coupe (link only),middle of the gap; X is the paint surface beside it
+gap between side panel and door,Z 466,819.8,814.1,466.0,21,0.5,"X +4.0, Y -0.2",listing photos of a 1999 yellow M Coupe (link only),middle of the gap; X is the paint surface beside it
+gap between side panel and door,Z 480,822.0,813.3,480.0,21,0.5,"X +4.0, Y -0.2",listing photos of a 1999 yellow M Coupe (link only),middle of the gap; X is the paint surface beside it
+gap between side panel and door,Z 494,823.3,813.6,494.0,21,0.5,"X +3.5, Y +0.3",listing photos of a 1999 yellow M Coupe (link only),middle of the gap; X is the paint surface beside it
+gap between side panel and door,Z 508,824.9,813.0,508.0,21,0.5,"X +3.7, Y +0.2",listing photos of a 1999 yellow M Coupe (link only),middle of the gap; X is the paint surface beside it
+gap between side panel and door,Z 522,826.2,812.7,522.0,21,0.5,"X +4.0, Y -0.1",listing photos of a 1999 yellow M Coupe (link only),middle of the gap; X is the paint surface beside it
+gap between side panel and door,Z 536,826.9,812.4,536.0,21,0.5,"X +4.1, Y -0.1",listing photos of a 1999 yellow M Coupe (link only),middle of the gap; X is the paint surface beside it
+gap between side panel and door,Z 550,827.4,812.3,550.0,21,0.5,"X +4.4, Y -0.2",listing photos of a 1999 yellow M Coupe (link only),middle of the gap; X is the paint surface beside it
+gap between side panel and door,Z 564,827.6,812.2,564.0,21,0.5,"X +4.5, Y -0.5",listing photos of a 1999 yellow M Coupe (link only),middle of the gap; X is the paint surface beside it
+gap between side panel and door,Z 578,827.0,812.6,578.0,21,0.5,"X +4.2, Y -0.2",listing photos of a 1999 yellow M Coupe (link only),middle of the gap; X is the paint surface beside it
+gap between side panel and door,Z 592,825.7,813.1,592.0,21,0.5,"X +3.6, Y +0.1",listing photos of a 1999 yellow M Coupe (link only),middle of the gap; X is the paint surface beside it
+gap between side panel and door,Z 606,824.8,812.0,606.0,21,0.5,"X +4.1, Y -1.2",listing photos of a 1999 yellow M Coupe (link only),middle of the gap; X is the paint surface beside it
+gap between side panel and door,Z 620,822.9,813.3,620.0,21,0.5,"X +4.7, Y +0.1",listing photos of a 1999 yellow M Coupe (link only),middle of the gap; X is the paint surface beside it
+gap between side panel and door,Z 634,820.5,813.8,634.0,21,0.5,"X +5.3, Y -0.2",listing photos of a 1999 yellow M Coupe (link only),middle of the gap; X is the paint surface beside it
+gap between side panel and door,Z 648,817.3,814.6,648.0,21,0.5,"X +5.6, Y -0.4",listing photos of a 1999 yellow M Coupe (link only),middle of the gap; X is the paint surface beside it
+gap between side panel and door,Z 662,813.2,815.2,662.0,21,0.5,"X +5.4, Y -0.8",listing photos of a 1999 yellow M Coupe (link only),middle of the gap; X is the paint surface beside it
+gap between side panel and door,Z 676,808.2,816.4,676.0,21,0.5,"X +4.8, Y -0.6",listing photos of a 1999 yellow M Coupe (link only),middle of the gap; X is the paint surface beside it
+gap between side panel and door,Z 690,802.6,818.0,690.0,21,0.5,"X +4.4, Y -0.3",listing photos of a 1999 yellow M Coupe (link only),middle of the gap; X is the paint surface beside it
+gap between door and quarter panel,Z 312,,1851.2,312.0,21,0.5,Y -1.5,listing photos of a 1999 yellow M Coupe (link only),middle of the gap
+gap between door and quarter panel,Z 328,,1857.2,328.0,21,0.5,Y -1.3,listing photos of a 1999 yellow M Coupe (link only),middle of the gap
+gap between door and quarter panel,Z 344,,1863.7,344.0,21,0.5,Y -0.5,listing photos of a 1999 yellow M Coupe (link only),middle of the gap
+gap between door and quarter panel,Z 360,,1870.3,360.0,21,0.5,Y +0.3,listing photos of a 1999 yellow M Coupe (link only),middle of the gap
+gap between door and quarter panel,Z 376,,1875.8,376.0,21,0.5,Y -0.2,listing photos of a 1999 yellow M Coupe (link only),middle of the gap
+gap between door and quarter panel,Z 392,,1882.2,392.0,21,0.5,Y +0.5,listing photos of a 1999 yellow M Coupe (link only),middle of the gap
+gap between door and quarter panel,Z 408,,1887.8,408.0,21,0.5,Y +0.6,listing photos of a 1999 yellow M Coupe (link only),middle of the gap
+gap between door and quarter panel,Z 424,,1893.1,424.0,21,0.5,Y +0.6,listing photos of a 1999 yellow M Coupe (link only),middle of the gap
+gap between door and quarter panel,Z 440,,1898.4,440.0,21,0.5,Y +0.6,listing photos of a 1999 yellow M Coupe (link only),middle of the gap
+gap between door and quarter panel,Z 456,,1903.7,456.0,21,0.5,Y +1.0,listing photos of a 1999 yellow M Coupe (link only),middle of the gap
+gap between door and quarter panel,Z 472,,1908.3,472.0,21,0.5,Y +0.5,listing photos of a 1999 yellow M Coupe (link only),middle of the gap
+gap between door and quarter panel,Z 488,,1912.8,488.0,21,0.5,Y +0.3,listing photos of a 1999 yellow M Coupe (link only),middle of the gap
+gap between door and quarter panel,Z 504,,1917.4,504.0,21,0.5,Y +0.4,listing photos of a 1999 yellow M Coupe (link only),middle of the gap
+gap between door and quarter panel,Z 520,,1921.8,520.0,21,0.5,Y +0.6,listing photos of a 1999 yellow M Coupe (link only),middle of the gap
+gap between door and quarter panel,Z 536,,1926.3,536.0,21,0.5,Y +0.8,listing photos of a 1999 yellow M Coupe (link only),middle of the gap
+gap between door and quarter panel,Z 552,,1930.4,552.0,21,0.5,Y +0.9,listing photos of a 1999 yellow M Coupe (link only),middle of the gap
+gap between door and quarter panel,Z 568,,1934.5,568.0,21,0.5,Y +1.0,listing photos of a 1999 yellow M Coupe (link only),middle of the gap
+gap between door and quarter panel,Z 584,,1938.1,584.0,21,0.5,Y +0.9,listing photos of a 1999 yellow M Coupe (link only),middle of the gap
+gap between door and quarter panel,Z 600,,1941.7,600.0,21,0.5,Y +0.7,listing photos of a 1999 yellow M Coupe (link only),middle of the gap
+gap between door and quarter panel,Z 616,,1944.8,616.0,21,0.5,Y +0.3,listing photos of a 1999 yellow M Coupe (link only),middle of the gap
+gap between door and quarter panel,Z 632,,1948.2,632.0,21,0.5,Y +0.5,listing photos of a 1999 yellow M Coupe (link only),middle of the gap
+gap between door and quarter panel,Z 648,,1951.0,648.0,21,0.5,Y +0.3,listing photos of a 1999 yellow M Coupe (link only),middle of the gap
+gap between door and quarter panel,Z 664,,1953.6,664.0,21,0.5,Y +0.4,listing photos of a 1999 yellow M Coupe (link only),middle of the gap
+gap between door and quarter panel,Z 680,,1954.5,680.0,21,0.5,Y -0.8,listing photos of a 1999 yellow M Coupe (link only),middle of the gap
+gap between door and quarter panel,Z 696,,1956.3,696.0,21,0.5,Y +0.1,listing photos of a 1999 yellow M Coupe (link only),middle of the gap
+gap between door and quarter panel,Z 712,,1958.1,712.0,21,0.5,Y +1.4,listing photos of a 1999 yellow M Coupe (link only),middle of the gap
+gap between door and quarter panel,Z 728,,1958.5,728.0,21,0.5,Y +2.0,listing photos of a 1999 yellow M Coupe (link only),middle of the gap
+gap between door and quarter panel,Z 744,,1958.6,744.0,21,0.5,Y +2.6,listing photos of a 1999 yellow M Coupe (link only),middle of the gap
+gap between door and quarter panel,Z 760,,1957.4,760.0,21,0.5,Y +1.7,listing photos of a 1999 yellow M Coupe (link only),middle of the gap
+gap between door and quarter panel,Z 776,,1956.2,776.0,21,0.5,Y +0.4,listing photos of a 1999 yellow M Coupe (link only),middle of the gap
+"top edge of the side panel, under the gill",Y 208,819.9,208.4,604.5,1,1.0,up to 10,"listing photos of a 1999 yellow M Coupe (link only), hood open","seen from above, so X is the measured value"
+"top edge of the side panel, under the gill",Y 215,819.7,214.8,604.5,1,1.0,up to 10,"listing photos of a 1999 yellow M Coupe (link only), hood open","seen from above, so X is the measured value"
+"top edge of the side panel, under the gill",Y 229,818.8,229.2,604.5,1,1.0,up to 10,"listing photos of a 1999 yellow M Coupe (link only), hood open","seen from above, so X is the measured value"
+"top edge of the side panel, under the gill",Y 247,817.2,246.6,604.5,1,1.0,up to 10,"listing photos of a 1999 yellow M Coupe (link only), hood open","seen from above, so X is the measured value"
+"top edge of the side panel, under the gill",Y 261,815.6,260.9,604.5,1,1.0,up to 10,"listing photos of a 1999 yellow M Coupe (link only), hood open","seen from above, so X is the measured value"
+"top edge of the side panel, under the gill",Y 273,813.4,273.2,604.5,1,1.0,up to 10,"listing photos of a 1999 yellow M Coupe (link only), hood open","seen from above, so X is the measured value"
+"top edge of the side panel, under the gill",Y 288,809.3,287.8,604.5,1,1.0,up to 10,"listing photos of a 1999 yellow M Coupe (link only), hood open","seen from above, so X is the measured value"
+"top edge of the side panel, under the gill",Y 310,803.1,310.3,604.5,1,1.0,up to 10,"listing photos of a 1999 yellow M Coupe (link only), hood open","seen from above, so X is the measured value"
+"top edge of the side panel, under the gill",Y 328,799.1,327.6,604.5,1,1.0,up to 10,"listing photos of a 1999 yellow M Coupe (link only), hood open","seen from above, so X is the measured value"
+"top edge of the side panel, under the gill",Y 344,795.8,344.1,604.5,1,1.0,up to 10,"listing photos of a 1999 yellow M Coupe (link only), hood open","seen from above, so X is the measured value"
+"top edge of the side panel, under the gill",Y 362,793.6,361.7,604.5,1,1.0,up to 10,"listing photos of a 1999 yellow M Coupe (link only), hood open","seen from above, so X is the measured value"
+"top edge of the side panel, under the gill",Y 382,792.3,382.4,604.5,1,1.0,up to 10,"listing photos of a 1999 yellow M Coupe (link only), hood open","seen from above, so X is the measured value"
+"top edge of the side panel, under the gill",Y 398,792.3,398.5,604.5,1,1.0,up to 10,"listing photos of a 1999 yellow M Coupe (link only), hood open","seen from above, so X is the measured value"
+"top edge of the side panel, under the gill",Y 426,793.7,426.2,604.5,1,1.0,up to 10,"listing photos of a 1999 yellow M Coupe (link only), hood open","seen from above, so X is the measured value"
+"top edge of the side panel, under the gill",Y 452,795.9,452.0,604.5,1,1.0,up to 10,"listing photos of a 1999 yellow M Coupe (link only), hood open","seen from above, so X is the measured value"
+"top edge of the side panel, under the gill",Y 476,798.7,475.7,604.5,1,1.0,up to 10,"listing photos of a 1999 yellow M Coupe (link only), hood open","seen from above, so X is the measured value"
+"top edge of the side panel, under the gill",Y 503,801.0,502.5,604.5,1,1.0,up to 10,"listing photos of a 1999 yellow M Coupe (link only), hood open","seen from above, so X is the measured value"
+"top edge of the side panel, under the gill",Y 530,803.3,530.0,604.5,1,1.0,up to 10,"listing photos of a 1999 yellow M Coupe (link only), hood open","seen from above, so X is the measured value"
+"top edge of the side panel, under the gill",Y 559,805.4,559.0,604.5,1,1.0,up to 10,"listing photos of a 1999 yellow M Coupe (link only), hood open","seen from above, so X is the measured value"
+"top edge of the side panel, under the gill",Y 589,807.6,588.7,604.5,1,1.0,up to 10,"listing photos of a 1999 yellow M Coupe (link only), hood open","seen from above, so X is the measured value"
+"top edge of the side panel, under the gill",Y 618,810.0,618.1,604.5,1,1.0,up to 10,"listing photos of a 1999 yellow M Coupe (link only), hood open","seen from above, so X is the measured value"
+"top edge of the side panel, under the gill",Y 649,812.3,649.2,604.5,1,1.0,up to 10,"listing photos of a 1999 yellow M Coupe (link only), hood open","seen from above, so X is the measured value"
+"top edge of the side panel, under the gill",Y 680,814.9,680.0,604.5,1,1.0,up to 10,"listing photos of a 1999 yellow M Coupe (link only), hood open","seen from above, so X is the measured value"
+"top edge of the side panel, under the gill",Y 713,817.3,712.7,604.5,1,1.0,up to 10,"listing photos of a 1999 yellow M Coupe (link only), hood open","seen from above, so X is the measured value"
+"top edge of the side panel, under the gill",Y 745,820.0,745.0,604.5,1,1.0,up to 10,"listing photos of a 1999 yellow M Coupe (link only), hood open","seen from above, so X is the measured value"
+"top edge of the side panel, under the gill",Y 782,822.0,781.7,604.5,1,1.0,up to 10,"listing photos of a 1999 yellow M Coupe (link only), hood open","seen from above, so X is the measured value"
+"top edge of the side panel, under the gill",Y 817,824.6,817.0,604.5,1,1.0,up to 10,"listing photos of a 1999 yellow M Coupe (link only), hood open","seen from above, so X is the measured value"
+seam between hood and gill,Y 336,794.9,335.9,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 348,794.6,347.8,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 361,792.2,361.0,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 362,774.7,361.6,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 379,763.1,379.3,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 391,764.5,391.3,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 403,765.7,403.4,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 415,766.3,415.3,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 427,767.4,427.5,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 440,768.6,439.7,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 452,769.8,451.9,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 464,770.4,464.0,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 476,771.4,476.2,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 489,772.7,488.5,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 501,773.8,500.8,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 550,777.1,549.7,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 562,778.1,561.9,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 574,779.0,574.1,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 586,779.7,586.2,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 598,780.8,598.3,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 610,781.9,610.4,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 623,782.7,622.5,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 635,783.8,634.6,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 647,784.5,646.7,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 659,785.5,658.8,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 671,786.6,670.8,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 683,787.5,682.9,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 695,788.3,694.9,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 707,789.1,706.9,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 719,790.2,719.0,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 731,790.8,731.0,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 743,791.7,743.0,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 755,792.5,755.0,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 767,793.0,767.0,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 779,793.6,779.0,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 791,793.7,791.0,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between hood and gill,Y 803,794.0,803.0,708,1,1.0,up to 11,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between side panel and sill,Y 387,808.7,387.5,297,1,1.0,,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between side panel and sill,Y 407,804.4,407.2,297,1,1.0,,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between side panel and sill,Y 429,797.0,429.1,297,1,1.0,,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between side panel and sill,Y 472,781.7,472.1,297,1,1.0,,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between side panel and sill,Y 511,775.6,510.8,297,1,1.0,,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between side panel and sill,Y 550,771.7,549.7,297,1,1.0,,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between side panel and sill,Y 588,769.2,588.0,297,1,1.0,,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+seam between side panel and sill,Y 625,767.5,625.5,297,1,1.0,,photo of a silver US M Coupe with the S52 engine (reference),seen from above
+step between the hood center and the fender,Y -650,322.2,-650,577.4,24,1.5,,listing photos of a 1999 yellow M Coupe (link only),crest line; from Y -350 to 250 the surface drops about 8 mm within 5 mm just outboard of it
+step between the hood center and the fender,Y -600,344.3,-600,635.8,24,1.5,,listing photos of a 1999 yellow M Coupe (link only),crest line; from Y -350 to 250 the surface drops about 8 mm within 5 mm just outboard of it
+step between the hood center and the fender,Y -550,369.2,-550,673.0,24,1.5,,listing photos of a 1999 yellow M Coupe (link only),crest line; from Y -350 to 250 the surface drops about 8 mm within 5 mm just outboard of it
+step between the hood center and the fender,Y -500,395.2,-500,696.3,24,1.5,,listing photos of a 1999 yellow M Coupe (link only),crest line; from Y -350 to 250 the surface drops about 8 mm within 5 mm just outboard of it
+step between the hood center and the fender,Y -450,420.3,-450,712.8,24,1.5,,listing photos of a 1999 yellow M Coupe (link only),crest line; from Y -350 to 250 the surface drops about 8 mm within 5 mm just outboard of it
+step between the hood center and the fender,Y -400,443.6,-400,726.9,24,1.5,,listing photos of a 1999 yellow M Coupe (link only),crest line; from Y -350 to 250 the surface drops about 8 mm within 5 mm just outboard of it
+step between the hood center and the fender,Y -350,465.6,-350,739.4,24,1.5,,listing photos of a 1999 yellow M Coupe (link only),crest line; from Y -350 to 250 the surface drops about 8 mm within 5 mm just outboard of it
+step between the hood center and the fender,Y -300,486.6,-300,750.5,24,1.5,,listing photos of a 1999 yellow M Coupe (link only),crest line; from Y -350 to 250 the surface drops about 8 mm within 5 mm just outboard of it
+step between the hood center and the fender,Y -250,507.0,-250,760.3,24,1.5,,listing photos of a 1999 yellow M Coupe (link only),crest line; from Y -350 to 250 the surface drops about 8 mm within 5 mm just outboard of it
+step between the hood center and the fender,Y -200,526.5,-200,769.0,24,1.5,,listing photos of a 1999 yellow M Coupe (link only),crest line; from Y -350 to 250 the surface drops about 8 mm within 5 mm just outboard of it
+step between the hood center and the fender,Y -150,545.1,-150,776.6,24,1.5,,listing photos of a 1999 yellow M Coupe (link only),crest line; from Y -350 to 250 the surface drops about 8 mm within 5 mm just outboard of it
+step between the hood center and the fender,Y -100,562.5,-100,783.3,24,1.5,,listing photos of a 1999 yellow M Coupe (link only),crest line; from Y -350 to 250 the surface drops about 8 mm within 5 mm just outboard of it
+step between the hood center and the fender,Y -50,578.6,-50,789.0,24,1.5,,listing photos of a 1999 yellow M Coupe (link only),crest line; from Y -350 to 250 the surface drops about 8 mm within 5 mm just outboard of it
+step between the hood center and the fender,Y 0,593.3,0,794.0,24,1.5,,listing photos of a 1999 yellow M Coupe (link only),crest line; from Y -350 to 250 the surface drops about 8 mm within 5 mm just outboard of it
+step between the hood center and the fender,Y 50,606.4,50,798.2,24,1.5,,listing photos of a 1999 yellow M Coupe (link only),crest line; from Y -350 to 250 the surface drops about 8 mm within 5 mm just outboard of it
+step between the hood center and the fender,Y 100,618.0,100,801.7,24,1.5,,listing photos of a 1999 yellow M Coupe (link only),crest line; from Y -350 to 250 the surface drops about 8 mm within 5 mm just outboard of it
+step between the hood center and the fender,Y 150,628.3,150,804.6,24,1.5,,listing photos of a 1999 yellow M Coupe (link only),crest line; from Y -350 to 250 the surface drops about 8 mm within 5 mm just outboard of it
+step between the hood center and the fender,Y 200,637.4,200,806.9,24,1.5,,listing photos of a 1999 yellow M Coupe (link only),crest line; from Y -350 to 250 the surface drops about 8 mm within 5 mm just outboard of it
+step between the hood center and the fender,Y 250,645.5,250,808.7,24,1.5,,listing photos of a 1999 yellow M Coupe (link only),crest line; from Y -350 to 250 the surface drops about 8 mm within 5 mm just outboard of it
+step between the hood center and the fender,Y 300,652.8,300,810.0,24,1.5,,listing photos of a 1999 yellow M Coupe (link only),crest line; from Y -350 to 250 the surface drops about 8 mm within 5 mm just outboard of it
+step between the hood center and the fender,Y 350,659.5,350,811.0,24,1.5,,listing photos of a 1999 yellow M Coupe (link only),crest line; from Y -350 to 250 the surface drops about 8 mm within 5 mm just outboard of it
+step between the hood center and the fender,Y 400,665.6,400,811.6,24,1.5,,listing photos of a 1999 yellow M Coupe (link only),crest line; from Y -350 to 250 the surface drops about 8 mm within 5 mm just outboard of it
+step between the hood center and the fender,Y 450,671.5,450,811.8,24,1.5,,listing photos of a 1999 yellow M Coupe (link only),crest line; from Y -350 to 250 the surface drops about 8 mm within 5 mm just outboard of it
+step between the hood center and the fender,Y 500,677.1,500,811.9,24,1.5,,listing photos of a 1999 yellow M Coupe (link only),crest line; from Y -350 to 250 the surface drops about 8 mm within 5 mm just outboard of it
+step between the hood center and the fender,Y 550,682.7,550,811.7,24,1.5,,listing photos of a 1999 yellow M Coupe (link only),crest line; from Y -350 to 250 the surface drops about 8 mm within 5 mm just outboard of it
+step between the hood center and the fender,Y 600,688.1,600,811.4,24,1.5,,listing photos of a 1999 yellow M Coupe (link only),crest line; from Y -350 to 250 the surface drops about 8 mm within 5 mm just outboard of it
+step between the hood center and the fender,Y 650,693.1,650,811.1,24,1.5,,listing photos of a 1999 yellow M Coupe (link only),crest line; from Y -350 to 250 the surface drops about 8 mm within 5 mm just outboard of it
+step between the hood center and the fender,Y 700,697.3,700,810.7,24,1.5,,listing photos of a 1999 yellow M Coupe (link only),crest line; from Y -350 to 250 the surface drops about 8 mm within 5 mm just outboard of it
+step between the hood center and the fender,Y 750,700.6,750,810.3,24,1.5,,listing photos of a 1999 yellow M Coupe (link only),crest line; from Y -350 to 250 the surface drops about 8 mm within 5 mm just outboard of it
+step between the hood center and the fender,Y 800,702.7,800,810.0,24,1.5,,listing photos of a 1999 yellow M Coupe (link only),crest line; from Y -350 to 250 the surface drops about 8 mm within 5 mm just outboard of it

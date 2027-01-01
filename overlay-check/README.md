@@ -8,12 +8,15 @@ The pictures themselves are left out: they show other people's photos or private
 |---|---|
 | [dashboard.csv](views/dashboard.csv) | 56 |
 | [doors.csv](views/doors.csv) | 52 |
-| [engine-bay.csv](views/engine-bay.csv) | 115 |
+| [engine-bay.csv](views/engine-bay.csv) | 121 |
 | [interior.csv](views/interior.csv) | 62 |
-| [lights.csv](views/lights.csv) | 32 |
+| [lights.csv](views/lights.csv) | 35 |
+| [outside.csv](views/outside.csv) | 60 |
 | [tonneau.csv](views/tonneau.csv) | 25 |
-| [trim.csv](views/trim.csv) | 27 |
+| [trim.csv](views/trim.csv) | 39 |
 | [underbody.csv](views/underbody.csv) | 85 |
+
+[outside-edges.csv](measurements/outside-edges.csv) holds 254 measured points on the edges of the hood, doors, side panels and wheel arches.
 
 | Column | What goes in |
 |---|---|
