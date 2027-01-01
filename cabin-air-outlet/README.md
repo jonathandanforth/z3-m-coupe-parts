@@ -2,7 +2,7 @@
 
 Vent behind the rear bumper that lets cabin air out. It has light flaps.
 
-**Status:** not started. No model, not measured.
+**Status:** not started. No model. Outline estimated from a photo, not measured by hand.
 
 ## BMW part numbers
 
@@ -10,12 +10,17 @@ Vent behind the rear bumper that lets cabin air out. It has light flaps.
 |---|---|
 | 64228390234 | one version |
 
-- **Used per car:** 1
+- **Used per car:** 1 in BMW's list. Two were in the [photographed lot](../catalog/photographed-parts.md), so check the car.
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/carrier_rear.html)
 
 ## Dimensions
 
-No published sizes were found. To measure:
+| Size | Value | From |
+|---|---|---|
+| Overall width | about 130 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
+| Overall height | about 120 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
+
+Still to measure:
 
 - [ ] Overall length, width and depth
 - [ ] Slat or hole size and spacing

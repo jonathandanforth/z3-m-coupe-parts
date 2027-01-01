@@ -2,7 +2,7 @@
 
 Mounting base for the front license plate.
 
-**Status:** not started. No model, not measured.
+**Status:** not started. No model. Outline estimated from a photo, not measured by hand.
 
 ## BMW part numbers
 
@@ -15,7 +15,12 @@ Mounting base for the front license plate.
 
 ## Dimensions
 
-No published sizes were found. To measure:
+| Size | Value | From |
+|---|---|---|
+| Overall width | about 560 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
+| Overall height | about 165 mm | estimated from a photo, scaled from the floor tiles, about 10 percent either way |
+
+Still to measure:
 
 - [ ] Overall length, width and depth
 - [ ] Wall thickness, and the shape of the edge lip

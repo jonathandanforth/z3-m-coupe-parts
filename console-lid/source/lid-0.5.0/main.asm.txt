@@ -1,0 +1,12 @@
+partdown 2
+assembly "Z3 console lid" {
+  use console = part("console.part")
+  use rod = part("rod.part")
+  use lid = part("lid.part")
+  use rings = part("ring.part", copies: 2)
+  joint rod_held = fixed(console.rod_seat, rod.axis_mid, same_way: true)
+  joint open_lid = revolute(rod.axis_mid, lid.hinge, limit: 0..80 deg, at: 0 deg, same_way: true)
+  joint front_ring = fixed(lid.front_peg, rings[0].seat, same_way: true)
+  joint rear_ring = fixed(lid.rear_peg, rings[1].seat, same_way: true)
+  pose opened = [open_lid: 78 deg]
+}

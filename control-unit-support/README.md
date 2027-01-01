@@ -4,6 +4,8 @@ Slotted tray for control units, and the plug holder that goes with it.
 
 **Status:** not started. No model, not measured.
 
+**Seen in the car:** behind the glove box, holding the cruise control and wiper units (E12 and E16 in the [photographed interior list](../catalog/photographed-interior.md)).
+
 ## BMW part numbers
 
 | Number | Version |

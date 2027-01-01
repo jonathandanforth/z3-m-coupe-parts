@@ -1,4 +1,4 @@
-partdown 2
+partdown 3
 part "Console rim, simplified" {
   use lid = part("lid.part")
   material "ABS"
@@ -7,29 +7,29 @@ part "Console rim, simplified" {
   designation "Already in the car"
   // rough: a plain stand-in for the car's console, from the phone scan. Only the rim, slot, posts and bumpers matter.
   let ry = lid.rod_y
-  let rim_z = -0.5
+  let rim_z = -0.5 mm
   sketch rim_plan on xy(rim_z) {
-    outside = rect(227.6, lid.width - 0.2, center: [-0.2, 0], corner: 4)
-    opening = rect(217, 62, center: [1, -0.7], corner: 4)
-    latch_slot = rect(15, 4, center: [lid.latch_x, -36.7], corner: 0.5)
+    outside = rect(227.6 mm, lid.width - 0.2 mm, center: [-0.2 mm, 0], corner: 4 mm)
+    opening = rect(217 mm, 62 mm, center: [1 mm, -0.7 mm], corner: 4 mm)
+    latch_slot = rect(15 mm, 4 mm, center: [lid.latch_x, -36.7 mm], corner: 0.5 mm)
     outline = outside - opening - latch_slot
   }
-  rim = extrude(rim_plan, 2.6, down: true)
-  sketch box_plan on xy(rim_z - 1) {
-    outline = rect(222, 67, center: [1, -0.7], corner: 6) - rect(217, 62, center: [1, -0.7], corner: 4)
+  rim = extrude(rim_plan, 2.6 mm, down: true)
+  sketch box_plan on xy(rim_z - 1 mm) {
+    outline = rect(222 mm, 67 mm, center: [1 mm, -0.7 mm], corner: 6 mm) - rect(217 mm, 62 mm, center: [1 mm, -0.7 mm], corner: 4 mm)
   }
-  box = extrude(box_plan, 34, down: true)
-  sketch shoulder_plan on yz(-104) { outline = polygon([[31, -2], [42, -2], [42, 1.4], [40, 1.7], [32.5, 0.5], [31, -0.6]]) }
-  shoulder = extrude(shoulder_plan, 208)
-  let post = formula(is: path([27.8, -2], line([42, -2]), line([41.5, 14]), arc([39, 16.4], radius: 2.6, way: ccw), line([33, 15.8]), arc([27.8, 10], radius: 6, way: ccw)))
-  sketch front_post_plan on yz(-110.5) { outline = post() }
-  front_post = extrude(front_post_plan, lid.post_front + 110.5)
+  box = extrude(box_plan, 34 mm, down: true)
+  sketch shoulder_plan on yz(-104 mm) { outline = polygon([[31 mm, -2 mm], [42 mm, -2 mm], [42 mm, 1.4 mm], [40 mm, 1.7 mm], [32.5 mm, 0.5 mm], [31 mm, -0.6 mm]]) }
+  shoulder = extrude(shoulder_plan, 208 mm)
+  let post = formula(is: path([27.8 mm, -2 mm], line([42 mm, -2 mm]), line([41.5 mm, 14 mm]), arc([39 mm, 16.4 mm], radius: 2.6 mm, way: ccw), line([33 mm, 15.8 mm]), arc([27.8 mm, 10 mm], radius: 6 mm, way: ccw)))
+  sketch front_post_plan on yz(-110.5 mm) { outline = post() }
+  front_post = extrude(front_post_plan, lid.post_front + 110.5 mm)
   sketch rear_post_plan on yz(lid.post_rear) { outline = post() }
-  rear_post = extrude(rear_post_plan, 18.5)
-  sketch socket_plan on yz(-104) { outline = circle(d: lid.pin_d + 0.3, center: [ry, lid.rod_up]) }
-  sockets = cut(socket_plan, both: true, depth: 420)
-  sketch bumper_plan on xy(rim_z) { bumpers = repeat(circle(d: 6.5), at: [[-77.8, -36.5], [88, -36.5]]) }
-  bumpers = extrude(bumper_plan, 2.8)
+  rear_post = extrude(rear_post_plan, 18.5 mm)
+  sketch socket_plan on yz(-104 mm) { outline = circle(d: lid.pin_d + 0.3 mm, center: [ry, lid.rod_up]) }
+  sockets = cut(socket_plan, both: true, depth: 420 mm)
+  sketch bumper_plan on xy(rim_z) { bumpers = repeat(circle(d: 6.5 mm), at: [[-77.8 mm, -36.5 mm], [88 mm, -36.5 mm]]) }
+  bumpers = extrude(bumper_plan, 2.8 mm)
   color bumpers.sides + bumpers.top "#3a3c3f"
   frame rod_seat = place(origin: [0, ry, lid.rod_up], z: [-1, 0, 0], x: [0, 1, 0])
 }

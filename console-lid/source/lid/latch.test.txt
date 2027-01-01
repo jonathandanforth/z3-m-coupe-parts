@@ -1,14 +1,15 @@
 {
  "title": "Pressing the latch",
- "format": "2.127",
+ "format": "5.160",
  "target": 2,
  "body": "lid",
- "dependsOn": [],
  "partMaterial": "ASA",
- "partMade": {
-  "formedBy": "",
-  "others": "d9az51w2166136261:0wlaq,155qd,ddj9l",
-  "ranOn": "d9az51w2166136261z 1628505375 1418808409 [0,0,1] 3065139478 41"
+ "madeFor": {
+  "loads": "source=d12ugfli2166136261@3;axis=z;parts=0wlaq,2,2 155qd,1,1 ddj9l,1,1;0wlaq:contact=-113.9,112.5,-89.9,85.2,-88.1,87 -42.2,41.9,23.7,23.7,39.6,39.6 -7,29,4.4,4.4,18.9,18.9;155qd:contact=-113.9,112.5,-102.7,99.8 -42.2,41.9,31.3,37.7 -7,29,6.3,12.7;ddj9l:contact=-113.9,112.5,-113.9,112.5 -42.2,41.9,-42.1,41.9 -7,29,-7,16.4;ddj9l:material=ABS;0wlaq:all=1sjw5qt/1uqrioh;155qd:all=giat8y/1h1daup;ddj9l:all=ww5vro/tgk7ou;#=yjpoiu",
+  "touches": "0=1;0:ddj9l=1;1=1;1:ddj9l=1;2=1;2:ddj9l=1",
+  "strength": "formed=",
+  "answer": "source=d12ugfli2166136261@3;axis=z;solid=2722182160;strength=1418808409;up=[0,0,1];asked=3065139478;seconds=28",
+  "edges": "jm23c5=none"
  },
  "partBox": [
   [-113.9,-42.2,-7],
@@ -16,7 +17,7 @@
  ],
  "partUp": [0,0,1],
  "down": [0,0,-1],
- "seconds": 0,
+ "loadDuration": 0,
  "clamps": [
   {
    "name": "Lid edge, front",
@@ -37,8 +38,8 @@
    "faces": [
     "body flat [0,-1,0.04] from [-105.9,-42.2,0] to [106.5,-41.23,22.3] 0t7z-lpm3-92-@zhq0"
    ],
-   "spot": [-2.8,-41.85,7.99],
-   "newtons": [0,20,0]
+   "spot": ["-2.8 mm","-41.85 mm","7.99 mm"],
+   "force": [0,"20 N",0]
   }
  ]
 }

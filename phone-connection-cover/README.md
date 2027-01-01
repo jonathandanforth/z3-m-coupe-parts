@@ -1,8 +1,10 @@
-# Phone connection cover
+# Diagnostic socket cover
 
-Blank over the car phone connection.
+Cover over the diagnostic (OBD) socket in the side of the center console. BMW's list calls it "Cover f carb connection". CARB is the California agency behind the OBD rules. An earlier version of this page took it for a phone connection, which is why the folder has that name.
 
 **Status:** not started. No model, not measured.
+
+**Seen in the car:** marked OBD, on the passenger side of the console, over the diagnostic socket (C118 to C123 in the [photographed interior list](../catalog/photographed-interior.md)). Hooks and catches hold it, and a small strap keeps it on the car.
 
 ## BMW part numbers
 

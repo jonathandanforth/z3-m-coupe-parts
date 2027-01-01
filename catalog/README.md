@@ -2,7 +2,7 @@
 
 Non-metal parts of the 1999 BMW M Coupe (US, S52) that could reasonably be 3D printed.
 
-240 OEM parts and 3 alternatives, covering 568 BMW part numbers. Each part has its own folder with a brief: numbers, sizes to measure, install order and print notes. [parts.csv](parts.csv) has one row per BMW number, for sorting and filtering.
+242 OEM parts and 3 alternatives, covering 570 BMW part numbers. Each part has its own folder with a brief: numbers, sizes to measure, install order and print notes. [parts.csv](parts.csv) has one row per BMW number, for sorting and filtering.
 
 - **Good:** small or simple enough to print as it is.
 - **Possible:** probably longer than the 256 mm bed, or a visible surface that needs finishing.
@@ -10,6 +10,8 @@ Non-metal parts of the 1999 BMW M Coupe (US, S52) that could reasonably be 3D pr
 - Almost no sizes are published for these parts. Anything unmeasured is a checklist in the part's folder, never a guess.
 - Models other people have published are in [existing-models.md](existing-models.md). Look there before starting a part.
 - Parts left out, with the reason, are in [not-for-printing.md](not-for-printing.md).
+- Parts identified from photos of a loose lot, including roadster and non-printable ones, are in [photographed-parts.md](photographed-parts.md).
+- Every part seen in the interior with the console and glove box out, metal, wiring and safety parts included, is in [photographed-interior.md](photographed-interior.md). Its photos are in [photos-2026-12-31](photos-2026-12-31/README.md).
 - Trunk sizes, and how the car being measured differs from stock, are in [reference-car.md](reference-car.md).
 - The parts lists of all 317 BMW diagram pages for the car were read. [coverage.md](coverage.md) lists them with links.
 
@@ -138,7 +140,6 @@ This is the reverse of the removal order in the [BMW repair instructions](https:
 | [Kick panel](../kick-panel/) | 51438399853, 51438399854 +2 more | 1 per side | Possible | Not started |
 | [Heater control panel](../heater-control-panel/) | 64118398898, 64118398937 | 1 each | Good | Not started |
 | [Heater control knob and ring](../heater-control-knob/) | 64118398837, 64118380216 +1 more | to be confirmed | Good | Not started |
-| [Heater control lever](../heater-control-lever/) | none found | to be confirmed | Good | Draft 1, sizes estimated |
 | [Instrument panel surround](../instrument-panel-surround/) | 51458399919, 51458399607 | 1 | Possible | Not started |
 | [Panel turn lock and insert](../panel-turn-lock/) | 51161932255, 51711916199 +1 more | 2 of each | Good | Not started |
 | [Kick panel button](../kick-panel-button/) | 51458116321, 51438399616 | 2 | Good | Not started |
@@ -149,14 +150,15 @@ This is the reverse of the removal order in the [BMW repair instructions](https:
 | [Dash air duct set](../dash-air-ducts/) | 51458398109 | 1 | Possible | Not started |
 | [Evaporator cover](../evaporator-cover/) | 64111376851 | 1 | Possible | Not started |
 | [Heater blower housing](../blower-housing/) | 64111370934 | 1 | Possible | Not started |
+| [Heater control lever](../heater-control-lever/) | none found | to be confirmed | Good | Draft 1, sizes estimated |
 
 ### Center console
 
 | Part | BMW number | Per car | Suitability | Status |
 |---|---|---|---|---|
-| [Console lid](../console-lid/) | not confirmed | 1 | Good | Model v0.5.0, test frame fitted, not printed |
+| [Console lid](../console-lid/) | not confirmed | 1 | Good | Model v0.8.0 (satin), not printed; v0.5.0 printed and in use |
 | [Cup holder](../cup-holder/) | 51168398250, 51168413622 +1 more | 1 | Good | Not started |
-| [Phone connection cover](../phone-connection-cover/) | 51162497214, 51168412639 | 1 | Good | Not started |
+| [Diagnostic socket cover](../phone-connection-cover/) | 51162497214, 51168412639 | 1 | Good | Not started |
 | [Rear switch panel](../rear-switch-cover/) | 51168407211 | 1 | Good | Not started |
 | [Front console tray](../console-tray-front/) | 51168119624 | 1 | Good | Not started |
 | [Rear console tray](../console-tray-rear/) | 51168399088 | 1 | Good | Not started |
@@ -266,6 +268,8 @@ This is the reverse of the removal order in the [BMW repair instructions](https:
 | [Third brake light cover](../third-brake-light-cover/) | 63258355030 | 1 | Possible | Not started |
 | [Third brake light clip](../third-brake-light-clip/) | 63258407161 | 3 | Good | Not started |
 | [Rear wiper arm cover](../rear-wiper-arm-cover/) | 61628357518 | 1 | Good | Not started |
+| [Mud flaps, front](../mud-flaps-front/) | 82169405191 | 1 pair | Good | Not started |
+| [Mud flaps, rear](../mud-flaps-rear/) | 82169405192 | 1 pair | Good | Being modeled now |
 
 ### Engine bay and cooling air
 

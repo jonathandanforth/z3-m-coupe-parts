@@ -2,9 +2,87 @@
 
 3D-printable replacement parts for the BMW Z3 and M Coupe. Not affiliated with or endorsed by BMW.
 
-| Part | Revision | Status |
+![Console lid, four views](console-lid/images/overview.png)
+
+## Printed and in use
+
+| Part | Version | What has been proven |
 |---|---|---|
-| [Console lid](console-lid/) | 0.5.0 | Fit checked with a printed test frame. This revision has not been printed yet. |
+| [Console lid](console-lid/) | 0.5.0 | **Printed in ASA, fitted and in use in the car.** A printed frame first confirmed the length, hinge, rings and latch. It has faint lines about halfway up and a rough latch tip. |
+| [Antenna hole plug](antenna-plug/) | | **Printed and on the car,** in yellow PLA. The next one should be ASA. |
+| [Speaker adapter](speaker-adapter/) | | **Made, and it worked.** Which of the three files were printed is not recorded. |
+
+The console lid's newest version, [0.8.0](console-lid/), has the same size, hinge and latch as 0.5.0, a satin surface and a redrawn inside. **It has not been printed yet.** Two trial versions between them, with a fine grain and a leather texture, were also printed in ASA. The leather one came out well overall, but both had a line about 40 mm up, and 0.8.0 may have it too.
+
+## Drafts
+
+**None of these is ready to fit to a car.** Sizes come mostly from photos and phone scans. Most live on other branches until they are measured.
+
+| Design | What it is | Status |
+|---|---|---|
+| [Window switch brace](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/window-switch-brace) | repair for switches that push through the console | Setting tool and test piece printed, and the switch clicked in well. Brace 0.9.3 hits the console frame. 0.9.4 is drawn to clear it, not printed. **Don't print any brace yet.** |
+| [Shifter and switch trim, one piece](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/shifter-trim) | replacement trim with stronger switch mounts built in | Draft 0.2, not printed |
+| [Heater control lever](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/climate-lever/heater-control-lever) | lever with a steel pin instead of the plastic one that snaps | Not printed. Sizes from one photo, and some are known to be wrong |
+| [Door handle repair bracket](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/door-handle-bracket) | holds a broken inner door handle | Not printed. Sizes from one photo |
+| [Cargo cover holder](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/cargo-cover-holder) | the hooks near the hatch | Draft 1, not printed |
+| [Cargo cover roller case](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/cargo-cover-case) | the case behind the seats, with its end covers | Draft 5.3, known to be wrong in places. **Don't print it** |
+| [Rear mud flaps](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/mud-flaps-rear) | curved and flat versions | Not printed |
+| [Front mud flaps](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/mud-flaps-front) | one piece a side | Not printed |
+| [Ducktail spoiler](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/ducktail-spoiler) | plain, and with a rear wiper cutout | Not printed |
+| [Armrest with cupholder](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/armrest) | custom, replaces the cup holder and console lid | Concept, not printed |
+| [Shifter surround](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/shifter-surround) | trim around the shifter and window switches | Not printed |
+| [Trim parts](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/trim-parts) | 74 parts: trunk trim, clips, caps, covers and more | Not printed |
+| [Growl air box](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/growl-airbox/growl-airbox) | custom, louder | Not printed, paused |
+| [Stock air box copy](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/oem-airbox/oem-airbox) | copy of the original | Not printed, not a drop-in yet |
+| [Trim clip 51138399231](trim-clips/) | one of eleven clips | No record of a print |
+
+### The whole car, for reference
+
+These show where everything sits. They are not for printing parts that fit.
+
+| Model | Parts |
+|---|---|
+| [Whole stock car](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master) | 2,609 |
+| [Engine bay](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/engine-bay), inside of the engine included | 830 |
+| [Interior](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/interior) | 349 |
+| [Underbody and wheels](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/underbody) | 295 |
+| [Lights](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/lights) | 177 |
+| [Dashboard](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/dashboard) | 150 |
+| [Inside of the doors](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/door-inside) | 58 |
+
+## Files you can edit
+
+**Use the STEP files.** They open as solid parts in Fusion, FreeCAD, SolidWorks and Onshape, one file per part. Blender needs the STL files instead. Most are on the `dev/drafts` branch, not on `main`, so use these links or pick the branch from the list at the top left of the GitHub page.
+
+**Wheels** are in the underbody folder:
+
+- Front: [left](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/underbody/cad/step/wheel_front.step), [right](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/underbody/cad/step/wheel_front_right.step), [tire](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/underbody/cad/step/tyre_front.step)
+- Rear: [left](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/underbody/cad/step/wheel_rear.step), [right](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/underbody/cad/step/wheel_rear_right.step), [tire](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/underbody/cad/step/tyre_rear.step)
+- Bolts, bearings and valves: [same folder](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/underbody/cad/step)
+- [Finer STL files](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/underbody/cad/stl-fine) for Blender
+
+| STEP files | How many |
+|---|---|
+| [Engine bay](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/engine-bay/cad/step) | 563 |
+| [Interior](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/interior/cad/step) | 343 |
+| [Underbody, wheels and suspension](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/underbody/cad/step) | 295 |
+| [Lights](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/lights/cad) | 213 |
+| [Dashboard](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/dashboard/cad/step) | 145 |
+| [Trim parts](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/trim-parts/cad) | 92 |
+| [Inside of the doors](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/door-inside/cad/step) | 54 |
+| [Whole stock car](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/m-coupe-master/cad) | seven zip files |
+| [Console lid](console-lid/cad/) | 4, on `main` |
+
+Smaller parts keep theirs in their own `cad/` folder. Counts are from December 31, 2026.
+
+## Research
+
+- [Printing lessons](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/drafts/printing-lessons/LESSONS.md): what test prints in ASA taught, and how sure each lesson is
+- [Texture tiles](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/texture-tiles): 13 printed samples with their settings
+- [Texture library](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/texture-library): textures for curved parts, with a script. A sample plate is printed
+- [Overlay check](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/overlay-check): mismatches found by laying the model over photos and scans
+- [Interior parts list](catalog/photographed-interior.md): 276 parts seen with the console and glove box out, from the steel tube behind the dash to the screws, with [46 photos](catalog/photos-2026-12-31/README.md)
+- [Phone scans of the car](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/scans)
 
 ## Layout
 
@@ -18,6 +96,10 @@ Each part has its own folder:
 
 Parts that have not been started yet have the same folders, empty, and a README with the BMW numbers, the sizes to measure and the install order. See the [parts catalog](catalog/) for the full list.
 
+## Badges and names
+
+BMW's roundels, M badges and label texts are left out of the models. Blank badges mark their places. The owner's photos and scans show the real parts, so small maker's marks on them can be seen. BMW, M and Z3 are trademarks of BMW AG, used here only to say which car a part fits. Other people's photos are linked, not copied.
+
 ## Revisions
 
 Each part is versioned on its own, and releases are tagged like `console-lid-v0.4.0`.
@@ -27,6 +109,15 @@ Each part is versioned on its own, and releases are tagged like `console-lid-v0.
 - **Major:** changes what it fits. 1.0.0 is the first revision proven in a car.
 
 These are hobby designs. Check fit and strength yourself before relying on one.
+
+## Contributing
+
+Help is welcome, with or without Claude. A ruler photo or a "printed it, fits" report counts as much as a model.
+
+- [CONTRIBUTING.md](CONTRIBUTING.md): where help is most useful, how to get only the files you need, what must stay out, and how to send a pull request
+- [CLAUDE.md](CLAUDE.md): the short instructions that Claude Code reads on its own
+- Guides: [finding sizes](guide/measuring.md), [known sizes of the car](guide/reference-sizes.md), [modeling](guide/modeling.md), [printing](guide/printing.md)
+- [tools/](tools/): checks for printability, for matching a photo's camera, and for private details
 
 ## License
 
