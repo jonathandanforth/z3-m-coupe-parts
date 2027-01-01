@@ -1,7 +1,7 @@
 """Steering column covers, upper and lower, drawn round the column, lock and stalks in the car model."""
 from lib import *
 import trimesh,numpy as np,glob
-NB='/home/user/w/nb3/steering-and-pedals__'
+NB='project/w/nb3/steering-and-pedals__'
 _t=np.radians(18.4); U=np.array((0,np.cos(_t),np.sin(_t))); W=np.array((0,-np.sin(_t),np.cos(_t))); O=np.array((320,1152,749.5))-U*34
 # local axes: x = car X from the column centre, u along the column toward the driver, v up
 PL=cq.Location(cq.Plane(origin=tuple(O),xDir=(1,0,0),normal=tuple(W)))

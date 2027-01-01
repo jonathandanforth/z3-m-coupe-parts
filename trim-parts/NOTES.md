@@ -2,6 +2,22 @@
 
 Written while the parts were drawn, newest first. Folders and pictures named here that are not in this repository hold other people's photos and are not shared.
 
+**Draft 5.0, 2027-01-01:** 58 new rows for the cargo area and the tailgate, drawn from the owner's photos of 30 December 2026. They replace the older estimates (see "replaces" and the rows marked superseded in parts.csv).
+
+- **Tire repair kit** (22 parts): case, lid, screws, gauge, labels with print, strap, buckle, base plate. Front, lid and plate lie on the lines of four photos to 1 to 2 mm. Estimated: the bottom of the case and the cup below the plate, the far side.
+- **Side flap** (molded back, carpet, label, symbols, four locking buttons) and the **upright bracket** behind it. In the photos without the flap the bracket stands turned 22 degrees about its clips; in the car it is drawn square to the flap, with both clips on the flap's holes (within 2 mm). Estimated: the bracket's flange under the carpet, the plastic edge under the carpet wrap.
+- **Tie-down eyes** (three), **soundproofing** behind both side carpets (left is the mirror image, in no photo), **tool tray, jack tray and tools** (outlines 2 mm, depths estimated), **left corner well** with flap, strap and screw, **loading sill trim** with six caps, **tailgate hinge covers**, **license plate base** with lamps.
+- Place: cameras of ten photos solved together and tied to the sill and the tail panel, `../overlay-check/cameras/right-rear-corner-3.json`. About 3 mm, sizes about 1.5 %.
+- Photo 0941 was taken zoomed in (focal length about 1250 pixels, not 980). Older readings from it alone are wrong in depth.
+- Tow eye and tie-down parts are for show: never print or use a copy.
+- Small caps, rivets and buttons of draft 3 and 4 are replaced by `../loose-hardware/`, measured from the real parts.
+- Left out of the car: trim_spare_bulb_box (place unknown) and trim_tire_kit_holder_late (this car has the earlier kit).
+- `source/draft-5/`: shapes (kit, flap, flapsurf, flapbuild, cells, trays, more, sill, lib), `place.py` (where each set sits), `fit.py` (last step, seats), camera solve (joint8, run10, handcam), reading and overlay tools (kitfit3, kitread, plate, brfit, ov3, side), checks (col, nbcol).
+
+Nothing here has been printed or test fitted.
+
+## Older: draft 4 (2026-12-29)
+
 **Draft 4.9, 2026-12-30:** key, blade and battery cover back in the ignition lock's final place (interior files of 02:09 UTC, lock face at Y 1150, Z 676). Shapes unchanged.
 
 **Draft 4.8, 2026-12-30:** the upper column cover's front left corner is set back about 1.5 mm clear of the dashboard's opening and spring nut (driver_cover 7.1). The key's 4.8 place followed a trial move of the lock; use 4.9. The lower cover stays 4.7.

@@ -1,8 +1,12 @@
 # Trim parts
 
-74 parts: stock trunk trim, clips, caps, column covers, cabin air outlet, side gills, sill strip and more.
+98 current parts: cargo area and tailgate trim, tire repair kit, tool and jack trays with tools, clips, caps, column covers, cabin air outlet, side gills, sill strip and more.
 
-**Status:** draft 4.9, **not measured.** Do not print this to fit a car without checking the sizes first.
+**Status:** draft 5.0, **modeled from photos, not printed and not test fitted.** Do not print a part to fit a car without checking the sizes first.
+
+**For show only, never print or use a copy:** the tow eye (`tool_tow_eye`), the tie-down eyes (`tie_down_*`) and the other tools.
+
+New in 5.0: the cargo area and the tailgate, drawn from the owner's photos. Parts lie within about 1 to 3 mm of the photo lines; depths are often estimated. 24 older shapes are marked "superseded" in `parts.csv`, with the part to use instead. The side flap's molded back and its bracket follow with 5.1.
 
 Axes are the [car model](../m-coupe-master/)'s: millimeters, zero on the ground at the centerline under the front axle, +Y to the rear, +Z up, +X to the car's left. Every file is already in its place on the car.
 
@@ -17,4 +21,4 @@ Axes are the [car model](../m-coupe-master/)'s: millimeters, zero on the ground 
 
 Most sizes come from photos of loose parts and from the parts they mount to. `parts.csv` and `NOTES.md` say how sure each one is. Nothing has been test printed.
 
-BMW's badges, model lettering and label texts are left out. Blank badges and plates mark their places.
+BMW's badges, model lettering and label artwork are left out: the tire kit's labels are blank. Blank badges and plates mark their places.

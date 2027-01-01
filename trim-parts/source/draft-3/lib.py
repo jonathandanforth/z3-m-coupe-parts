@@ -2,7 +2,7 @@
 from OCP.BRepTools import BRepTools
 import cadquery as cq, math, trimesh, os
 V=cq.Vector
-OUT='/home/user/w/n3/out/'
+OUT='project/w/n3/out/'
 def ss(t): t=max(0,min(1,t)); return t*t*(3-2*t)
 def xz(pts,y0,y1):  # polygon in x,z swept along y
     return cq.Workplane('XZ',origin=(0,y1,0)).polyline(pts).close().extrude(y1-y0)
