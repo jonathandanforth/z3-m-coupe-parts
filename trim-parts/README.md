@@ -14,7 +14,7 @@ The side fender gills were solved again in 5.6 from two photos with a ruler and 
 
 ![Steering column covers](images/steering-column-covers.jpg)
 
-The steering column covers are redrawn in 5.5 from six photos, about 1 to 2 mm. The [interior](../interior/) has the same pair, with lock and stalks fitted inside.
+The steering column covers are redrawn in 5.5 from six photos, about 1 to 2 mm. The [interior](../interior/) has both covers too, the lower one as of 5.5. In the car the whole column sits about 25 mm higher than in these files, see [cabin height](../m-coupe-master/stage-2027-01-01-cabin-height/).
 
 Axes are the [car model](../m-coupe-master/)'s: millimeters, zero on the ground at the centerline under the front axle, +Y to the rear, +Z up, +X to the car's left. Every file is already in its place on the car.
 

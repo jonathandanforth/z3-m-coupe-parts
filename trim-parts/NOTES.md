@@ -13,6 +13,13 @@ Written while the parts were drawn, newest first. Folders and pictures named her
 - **Estimated:** wall 2.5 mm, underside of the chrome bar, the closed panel behind the bar's two ends, tabs of the blades, clip size.
 - Checked: every file closed, one solid each (black paint areas 3, clips 6), no faces crossing. Bar and body overlap by under 3 mm3 in total.
 
+**Lower steering column cover and key, draft 5.6, 2027-01-01 (morning):**
+
+- The lower cover has a round channel behind the lock hole, 24.6 mm across, so the lock's barrel passes. It is hidden in the car and no photo shows it. The upper cover is still 5.5.
+- The ignition key turned 3 degrees with the redrawn lock of interior draft 13.1. Its head clears the covers by 4.9 mm and the lock by 2.5 mm.
+- Checked against interior draft 13.1: lock, ring antenna, switches, all three stalks, tube and lock housing clear both covers. The front edge of the upper cover touches the knee panel by 44 mm3 (about 4 mm at X 240 to 250, Y 1088 to 1109). The cover's edge was measured, the knee panel's is estimated, so the cover stays.
+- **Height in the car:** photos and the owner's scan of 29 December show that the whole steering column with wheel, covers and key sits about 25 mm higher than in all these files. The master model adds 25 mm in Z when it loads them. The files keep the older place so that they still fit each other.
+
 **Draft 5.5, 2027-01-01 (morning):** both steering column covers redrawn again. The passenger side of 5.3 was wrong.
 
 ![Both covers, draft 5.5](images/steering-column-covers.jpg)
@@ -24,7 +31,6 @@ Written while the parts were drawn, newest first. Folders and pictures named her
 - Drawn as one smooth surface each (`col6.py`, `col6b.py`): closed, valid solids, wall 2.5 mm measured square to the outside, no overlap between the two. Size: upper 159 long, 167 wide, 119 high with its low side; lower 159 long, 166 wide, 81 high with its pins.
 - Estimated, in no photo: wall thickness, catches and pins, the front edge of the notch below the lock, the inside.
 - Ignition key, blade and battery cover (draft 5.5): shape unchanged, moved into the lock of interior draft 13.1. The head clears the covers by 4.5 mm and the lock's rim by 2.9 mm.
-- Checked against interior draft 13 with its moved lock and stalks: all three stalks and the lock cylinder clear the covers. Still cutting in: the steering lock housing under the front of the sunken panel (it stands about 5 mm too high there), the lock body and ring antenna at the front edge of the lock hole (about 4 mm), the ignition switch at the screw pocket, and the left end of the column switches (6 mm).
 
 **Draft 5.4, 2027-01-01 (night):** side fender gills redrawn as clean CAD, wheel pin and ignition key moved.
 

@@ -1,5 +1,5 @@
-"""Ignition key, placed in the lock of interior draft 13."""
-from key_lib import *
+"""Ignition key, placed in the lock of interior draft 13.1."""
+from lib import *
 import trimesh,numpy as np
 KEYO=(256,0,0)
 def keyframe(w): return w  # filled in below
@@ -7,9 +7,9 @@ KS="photo of the BMW key and parts diagram 00036281 item 14 (key with light, bat
 def headsolid(e=0,h=10.4):
     return (cq.Workplane('XY',origin=(0,0,-h/2)).moveTo(-9+e,-15).threePointArc((-15.5+e,-11),(-17+e,-3)).lineTo(-14.5+e,11).threePointArc((-11,17.5-e),(-4,19.5-e)).lineTo(4,19.5-e).threePointArc((11,17.5-e),(14.5-e,11)).lineTo(17-e,-3).threePointArc((15.5-e,-11),(9-e,-15)).close().extrude(h))
 def kp(w): return at(w,KC,KN,KX)
-# place in the lock of interior draft 13 (1 January 2027): middle of the cylinder's face, way out to the driver, direction of the key slot
-FC=np.array((250.2,1166.0,669.5)); AXV=np.array((-.649,.711,.270)); AXV/=np.linalg.norm(AXV); FC=FC-.9*AXV
-SL=-np.array((.477,.104,.873)); SL-=AXV*(SL@AXV); SL/=np.linalg.norm(SL)   # minus: battery cover side faces the driver
+# place in the lock of interior draft 13.1 (1 January 2027): middle of the cylinder's face, way out to the driver, direction of the key slot
+FC=np.array((250.2,1166.0,669.5)); AXV=np.array((-.649,.729,.220)); AXV/=np.linalg.norm(AXV); FC=FC-.9*AXV
+SL=-np.array((.448,.132,.884)); SL-=AXV*(SL@AXV); SL/=np.linalg.norm(SL)   # minus: battery cover side faces the driver
 KC=tuple(FC+AXV*17.5) # local +y is the way out of the lock, so the blade (-y) goes in
 KX=tuple(SL); KN=tuple(np.cross(SL,AXV))
 @part('trim_ignition_key','Ignition key','Cabin details','one','#17181a','plastic','detailed','f_key',KS,'in the ignition lock','key-battery-cover','','51218201225')
