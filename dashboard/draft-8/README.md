@@ -1,6 +1,6 @@
 # Dashboard, draft 8
 
-The dashboard drawn again, and for the first time what is behind and under it. 582 parts, modeled from photos and a phone scan of a car with its console and glove box out.
+The dashboard drawn again, and for the first time what is behind and under it. 586 parts, modeled from photos and a phone scan of a car with its console and glove box out.
 
 **Status:** in progress, **not printed and not test fitted.** Behind and under the dash, parts lie within about 2 mm of the photos that show them and about 5 mm against each other. The whole group can still shift by up to 3 cm, see below. Visible edges of the skin lie within about 2 to 5 mm of nine photos of a stock car; what is behind them is estimated. No ruler has been on this dash yet. Each `parts.csv` says how sure a part's place is.
 
@@ -8,7 +8,7 @@ The dashboard drawn again, and for the first time what is behind and under it. 5
 
 | Folder | What is in it | Parts |
 |---|---|---|
-| [skin](skin/) | the dash you see: pad, covers, vents, airbag lid, end panels, light switch, and what sits right behind them | 56 |
+| [skin](skin/) | the dash you see: pad, covers, vents, airbag lid, end panels, light switch, and what sits right behind them | 60 |
 | [gauge-cluster](gauge-cluster/) | the instrument cluster in its place | 23 |
 | [steel](steel/) | cross tube, tall supports, floor bracket, strut, body brackets, screws and welds | 72 |
 | [control-units](control-units/) | ABS and traction control, cruise control, wiper unit, body computer, airbag control unit (outside shape), with plugs | 41 |
@@ -21,7 +21,7 @@ The dashboard drawn again, and for the first time what is behind and under it. 5
 
 Each folder has `stl/`, `step/`, `parts.csv` and a README. The largest skin parts and most thin wires have STL only. Axes are the [car model](../../m-coupe-master/)'s.
 
-[all-parts.csv](all-parts.csv) lists the whole dashboard in one table: these parts and those of draft 7.2 that stay, 594 in all.
+[all-parts.csv](all-parts.csv) lists the whole dashboard in one table: these parts and those of draft 7.2 that stay, 598 in all.
 
 **Loading it into a car model:** parts replace those of [draft 7.2](../) with the same name (there with `dash_` in front for the skin). Take these out of draft 7.2, they were wrong or are drawn anew under other names: support_tube_old, support_bracket_left, support_bracket_right, support_bolts, relay_bracket, relay_carriers, relay_orange, relay_white, relay_violet, relay_blue, relay_grey, dash_cover_corner, dash_lower_closing, vent_wheels, vent_marks, vent_tabs, heater_control_drums, heater_control_label, center_gauge_bodies, center_gauge_bulb_holders and the eight `switch_*` parts of the console. Center gauges, panel, radio and console switches come from the [new center console](../../interior/draft-13/). Every other part of draft 7.2 stays: center and left ducts, seals, pedal trim.
 
