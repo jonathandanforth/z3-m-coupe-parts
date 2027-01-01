@@ -25,6 +25,7 @@ The console lid's newest version, [0.8.0](console-lid/), has the same size, hing
 | [Cargo flap knobs](trunk-locking-button/) | 0.1.0 | the single knob on plate 1 | a photo on a grid sheet |
 | [Cargo cover holders](roller-blind-support/) | 0.1.0 | one side | scans. The screw disc is a guess |
 | [Window switch brace](shifter-surround/) | 0.9.4 | the whole plate, **dry fit only, no glue** | calipers for the switch, photos for the room around it |
+| [Diagnostic socket cover](phone-connection-cover/) | 0.13.0 | the cover | a photo of its back, and a scan. Some heights are guesses |
 
 If you print one, please [open an issue](https://github.com/jonathandanforth/z3-m-coupe-parts/issues) and say what fit and what didn't.
 
