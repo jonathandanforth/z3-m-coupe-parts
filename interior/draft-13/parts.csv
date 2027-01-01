@@ -29,7 +29,7 @@ gauge_backs,"Gauge housings, white (clock, voltmeter, oil temperature)",#eeeeea,
 gauge_terminals,"Gauge terminals, studs and nuts",#b9b8b0,tinned brass,measured 1 mm,"IMG_1015, 1016"
 gauge_bulb_sockets,Gauge bulb sockets (3),#1a1a1c,plastic,"measured 1 mm on the oil gauge, same part drawn three times","IMG_1015, 1016"
 gauge_bulbs,Gauge bulbs (3),#e8e4d0,glass,estimated,not seen
-chime_housing,Warning chime: housing with the slotted grille,#3a3b3e,"PA66-GF50 (molded mark, last digit partly legible)","measured 1 mm, place 3 mm, walls estimated","IMG_0999, 1001, 1009, 1013, 1015, 1016"
+chime_housing,Warning chime: housing behind the grille,#3a3b3e,"PA66-GF50 (molded mark, last digit partly legible)","measured 1 mm, place 3 mm, walls estimated","IMG_0999, 1001, 1009, 1013, 1015, 1016"
 chime_back,Warning chime: green back,#1f9a78,plastic,"measured 1 mm, depth estimated","IMG_1001, 1009"
 chime_pins,Warning chime: contacts (9),#d8d0b0,steel,"six seen, three under the plug assumed","IMG_1001, 1009"
 lighter_socket,Cigarette lighter: socket,#c9c6bd,nickel-plated steel,measured 1 mm,"IMG_0989, 1015, 1016"
@@ -54,3 +54,22 @@ obd_socket,"Diagnostic socket, 16 pins",#1b1c1e,plastic,"standard shape, place 3
 obd_socket_pins,"Diagnostic socket, contacts",#c9a645,brass,which pins are filled is partly a guess,not seen
 obd_holder,Holder of the diagnostic socket,#c0c3c6,galvanized steel,"upper tab seen, rest estimated",IMG_0977
 obd_holder_screw,Screw of that holder,#d8d9dc,steel,estimated,IMG_0977
+console_grille,Grille in front of the warning chime (51 16 8 398 996),#2f3032,plastic,"face and slots measured 0.5 mm, collar and hooks estimated",IMG_1013
+console_insert,"Storage box, two cup holders and coin dish, one piece",#26272a,ABS,"measured 1 to 1.5 mm; cup depth, underside and driver's end estimated",five close-up photos solved together with the caliper sizes of lid and hinge rod
+cupholder_lid,Cup holder lid,#1d1e20,ABS,outline measured 1 to 1.5 mm; hinge plates inside estimated,five close-up photos solved together with the caliper sizes of lid and hinge rod
+console_lid,"Storage lid (the owner's printed replacement, version 0.7.9 outside shape, no badge; STL only)",#232426,printed ASA,caliper 0.5 mm,console lid design
+cupholder_hinge_rod,Hinge rod of the cup holder lid,#b9bdc2,steel,"place 1.5 mm, diameter estimated",photo of the open cup holder
+storage_hinge_rod,"Hinge rod of the storage lid, 3.11 mm",#b9bdc2,steel,caliper,owner's reading
+storage_hinge_sleeve,"Sleeve on that rod, 6.32 mm",#151515,plastic,caliper,owner's reading
+lid_rubber_rings,Rubber rings that hold both lids on their rods (4),#1b1b1c,rubber,"measured 1 mm on the storage lid, 2 mm on the cup lid",close-up photos of the hinges
+lid_bumpers,Rubber bumpers under the lids (3),#141414,rubber,measured 0.5 mm,close-up photos
+storage_loose_tray,Loose tray in the storage box,#3a3c40,ABS,"5 mm; the owner's has a broken piece, drawn whole",one photo of it out of the box
+storage_fleece,Fleece on the floor of the storage box,#1a1a1c,fleece,"edges seen, thickness estimated",photo from above
+coin_dish_plug,Rubber plug in the coin dish,#1a1a1b,rubber,"diameter 0.5 mm, underside estimated",photo from above
+console_rear_screw,"Screw under the plug, T27, with washer",#8f9296,steel,"drive named by the owner, rest estimated",not seen
+insert_screws,Screws of the storage box (2),#8f9296,steel,"place from the console, screw estimated",not seen
+hazard_switch_cap,Hazard warning switch: cap,#232427,plastic,measured 1 mm,photos from above and from the front
+hazard_switch_symbol,Hazard warning switch: printed triangle,#c0392b,print,measured 0.3 mm,same
+hazard_switch_body,Hazard warning switch: body,#1b1c1e,plastic,estimated,not seen
+hazard_switch_pins,Hazard warning switch: contacts,#c9a645,brass,estimated,not seen
+console_rear_box,Open box in the rear opening,#2a2b2e,ABS,"frame measured 1.5 mm, depth estimated",photo from above

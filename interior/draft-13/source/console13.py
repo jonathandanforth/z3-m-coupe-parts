@@ -170,14 +170,15 @@ CUT+=[R_(-28.6,-16.6,1470,1486.3,405,447,2.5),R_(-65.5,-56.5,1470,1480,452,455.5
 CUT+=[R_(-47.6,-37.2,1633.4,1649,405,440),R_(-59.6,-26.4,1646.8,1678.8,405,440),R_(-66.,-22.6,1787.8,1823.8,405,440,1.5),hole(-42.8,1828.4,3.3,405,445)]
 ADD+=[hole(-42.8,1828.4,5.6,412.5,419.5),hole(-28.3,1540,8.5,391,395.5)]
 # ---- screw behind the handbrake, crease line, rear opening
-CUT+=[hole(42.6,1842.5,5.9,471.9,490),hole(42.6,1842.5,3.2,455,490)]; ADD.append(hole(42.6,1842.5,8.2,464,471.2)-hole(42.6,1842.5,3.2,460,480))
+CUT+=[hole(43.7,1847.9,5.9,471.9,490),hole(43.7,1847.9,3.2,455,490)]; ADD.append(hole(43.7,1847.9,8.2,464,471.2)-hole(43.7,1847.9,3.2,460,480))
 # clearance for the trim's posts and edges
 CUT+=[bx(c[0]-d[0]/2-.3,c[0]+d[0]/2+.3,c[1]-d[1]/2-.3,c[1]+d[1]/2+.3,c[2]-d[2]/2-.3,c[2]+d[2]/2+.3) for c,d in(((66.2,1427,474.2),(11.4,1.8,3.4)),((82,1393,471.2),(3.2,14,3.2)),((69,1282,483),(2.2,15.6,4.8)),((-83,1393,472),(2.6,7.8,1.6)),((84,1393,472),(2.8,5,1)),((101,1187.5,491),(3.4,7,16.6)),((87,1243,483),(2.4,2.6,6)))]
 RP=Plane(origin=(3.5,1905,497.8),x_dir=(1,0,0),z_dir=(0,-math.sin(A_),math.cos(A_)))
 def rop(x0,x1,v0,v1,d0,d1,r): return Solid.extrude(Face(rwire(rect(x0,x1,v0,v1),r,lambda u,v:tuple(RP.from_local_coords(Vector(u,v,d0))))),Vector(*RP.z_dir)*(d1-d0))
-CUT+=[rop(-46,46,-30.5,31.,-25,25,6),rop(-33,33,27,34.,-25,25,.8),rop(15,29,-33,-27,-25,25,1),rop(-25,-10,-33,-27,-25,25,1),rop(-50.5,50.5,-35,35.5,-.5,20,9)]
-yc_=1872.; cz=dz(yc_); ca=[(-80.5,1852.,dz(1852.)),(-80.5,yc_-8.5,dz(yc_-8.5))]
-cw=Wire([Edge.make_line(Vector(-80.8,1850,dz(1850)),Vector(-80.8,1863.5,dz(1863.5))),Edge.make_spline([Vector(-80.8,1863.5,dz(1863.5)),Vector(-78.3,1869.5,dz(1869.5)),Vector(-72.3,yc_,cz)]),Edge.make_line(Vector(-72.3,yc_,cz),Vector(81.3,yc_,cz)),Edge.make_spline([Vector(81.3,yc_,cz),Vector(87.3,1869.5,dz(1869.5)),Vector(89.8,1863.5,dz(1863.5))]),Edge.make_line(Vector(89.8,1863.5,dz(1863.5)),Vector(89.8,1850,dz(1850)))])
+CUT+=[rop(-46,46,-30.5,31.,-25,25,6),rop(-33,33,27,34.,-25,25,.8),rop(15,29,-33,-27,-25,25,1),rop(-25,-10,-33,-27,-25,25,1),rop(-50.5,50.5,-35,35.5,-.5,20,11.4)]
+yr_=lambda x:1871.-(x-89.8)*2.7/170.6; yc_=1872.3; cz=dz(yc_); ca=[(-80.5,1852.,dz(1852.)),(-80.5,yc_-8.5,dz(yc_-8.5))]
+L_=lambda x,y:Vector(x,y,dz(y)); cl,cr=yr_(-80.8),yr_(89.8)
+cw=Wire([Edge.make_line(L_(-80.8,1850),L_(-80.8,cl-8.5)),Edge.make_spline([L_(-80.8,cl-8.5),L_(-78.3,cl-2.5),L_(-72.3,yr_(-72.3))]),Edge.make_line(L_(-72.3,yr_(-72.3)),L_(81.3,yr_(81.3))),Edge.make_spline([L_(81.3,yr_(81.3)),L_(87.3,cr-2.5),L_(89.8,cr-8.5)]),Edge.make_line(L_(89.8,cr-8.5),L_(89.8,1850))])
 q=sweep(Plane(origin=cw@0,z_dir=cw%0)*Circle(.8),path=cw); ADD.append(one(q))
 # ---- ribs between tray and walls, wall under the front edge of the deck with the notches for the trim's tabs
 for y in(1523,1548,1580,1630,1668,1710,1750):
@@ -202,7 +203,7 @@ def mark(txt,x,y,z,h,font=None,ang=0):
     t=Text(txt,font_size=h,align=(Align.CENTER,Align.CENTER)); p=Plane(origin=(x,y,z),x_dir=(0,-1,0),z_dir=(0,0,-1)); p=Plane(origin=(x,y,z),x_dir=(math.sin(math.radians(ang))*-1,-math.cos(math.radians(ang)),0),z_dir=(0,0,-1)); return [q for q in extrude(p*t,.35).solids()]
 def ringm(x,y,z,r,w=.5,h=.35): return one(hole(x,y,r,z-h,z+.2)-hole(x,y,r-w,z-1,z+1))
 MK=[]; ZF=418.5
-MK+=mark('ALLIBERT INDUSTRIE',-33,1733,ZF,5)+mark('24222',-44,1733,ZF,5)
+MK+=mark('24222',-44,1733,ZF,5)
 MK+=[ringm(-58,1716,ZF,6),ringm(-58,1748,ZF,6),ringm(-58,1716,ZF,3),ringm(-58,1748,ZF,3)]+[one(bx(-62.5,-53.5,1694,1706,ZF-.35,ZF+.2)-bx(-62,-54,1694.5,1705.5,ZF-1,ZF+1))]+mark('>ABS<',-58,1700,ZF,2.6)
 ADD+=MK
 if __name__=='__main__':
