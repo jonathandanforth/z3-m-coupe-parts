@@ -147,7 +147,6 @@ for s_,x,y in(('120',-14.2,2),('200',-7.4,7),('260',7.4,7),('300',14.2,2)): M+=[
 M+=[GF_[2]*q for q in txt('F',0,18.7,3.6,ZF)]
 oc_=ln_([(-1.9,-2.8),(1.7,-2.8),(4.1,-.4)],.55,ZF)+ln_([(-1.9,-2.8),(-1.9,-1),(1.1,-1),(3.6,-.2)],.55,ZF)+ln_([(-1.9,-1.2),(-4,-.4)],.55,ZF)+ln_([(-.9,-1),(-.9,4.2)],.7,ZF)+ln_([(-.9,3.4),(.6,3.4)],.4,ZF)+ln_([(-.9,2),(.6,2)],.4,ZF)+ln_([(4.6,-1.4),(4.6,-1.1)],.7,ZF)
 M+=[GF_[2]*q for q in _rd(lambda a,b:a+b,oc_).solids()]
-for g in(1,2): M+=[GF_[g]*q for q in txt('VDO',0,-18.85,4.1,ZF)]
 add('gauge_markings','Gauge markings',A,[TC*q for q in M],'#e8e8e4','print','detailed',PH)
 def hand(a,l,w0,w1,z,s=0,h=.8): return Rot(0,0,a)*(polyloft([[(-w0/2*u_,s*u_,z+q),(w0/2*u_,s*u_,z+q),(w1/2*u_,l*u_,z+q),(-w1/2*u_,l*u_,z+q)] for q in(0,h)]))
 N=[GF_[0]*one(disc(3.4*u_,ZC+.8,1.6)+hand(8,13.2,4.4,1.7,ZC+.8)),GF_[0]*one(disc(3.*u_,ZC+2.6,.8)+hand(149,20.5,3.2,1.1,ZC+2.6)),GF_[1]*Pos(0,PV*u_,0)*one(hand(55,23,2.7,1.3,ZF+2.6,4.6)),GF_[2]*Pos(0,PV*u_,0)*one(hand(55,23,2.7,1.3,ZF+2.6,4.6))]

@@ -4,7 +4,7 @@ dash_lower_edge_foam,Foam strip on the dash lip,N07,glued,photo places within ab
 dash_edge_clip_middle,"Spring nut on the dash lip, middle",S07,pushed on,photo places within about 2 mm,#b8b090,18 x 13 x 13,-487 954 674,yes,stl/dash_edge_clip_middle.stl,step/dash_edge_clip_middle.step,
 dash_edge_clip_left,"Spring nut on the dash lip, left",S07,pushed on,photo places within about 2 mm,#b8b090,17 x 15 x 13,-243 963 685,yes,stl/dash_edge_clip_left.stl,step/dash_edge_clip_left.step,
 dash_edge_clip_right,"Spring nut on the dash lip, right",S07,pushed on,photo places within about 2 mm,#b8b090,17 x 13 x 13,-632 983 665,yes,stl/dash_edge_clip_right.stl,step/dash_edge_clip_right.step,
-dash_underside,"Leather-look underside of the dash, passenger side",T04,part of the dash cover,photo places within about 2 mm,#232427,422 x 113 x 30,-431 1016 683,yes,stl/dash_underside.stl,step/dash_underside.step,the mesh has small clearances cut where it touches neighbors; the STEP file is the part before those cuts
+dash_underside,"Leather-look underside of the dash, passenger side",T04,part of the dash cover,photo places within about 2 mm,#232427,422 x 101 x 30,-431 1010 682,yes,stl/dash_underside.stl,step/dash_underside.step,the mesh has small clearances cut where it touches neighbors; the STEP file is the part before those cuts
 dash_corner_plate,Square clip under the corner screw,S20,pushed on,photo places within about 2 mm,#3a3b3e,19 x 10 x 16,-212 999 674,yes,stl/dash_corner_plate.stl,step/dash_corner_plate.step,
 dash_corner_screw_washer,Washer of the corner screw,S20,under the screw head,photo places within about 2 mm,#8c7a58,14 x 8 x 15,-212 1001 673,yes,stl/dash_corner_screw_washer.stl,step/dash_corner_screw_washer.step,
 door_post_wire_clip,Wire clip on the brown strip,N10,pushed on,estimated: hidden or seen in one photo,#e8e4d4,6 x 1 x 9,-651 935 639,yes,stl/door_post_wire_clip.stl,mesh only,
@@ -14,8 +14,8 @@ dash_small_cover,Small cover plug (51168104346),,snaps into the lower trim,estim
 glove_box,"Glove box lid with its tray and hinge eyes, closed",,see title,"scan and photos, about 5 mm",#28292b,346 x 148 x 93,-407 983 638,yes,stl/glove_box.stl,mesh only,
 glove_box_frame,Glove box frame: strip behind the lid and the plates that carry its hinge,,see title,"scan and photos, about 5 mm",#1c1d1f,395 x 45 x 63,-408 1021 654,yes,stl/glove_box_frame.stl,mesh only,
 glove_box_pins,Glove box hinge pin (51458397589),,see title,"scan and photos, about 5 mm",#d8d4c8,312 x 39 x 18,-412 969 619,yes,stl/glove_box_pins.stl,mesh only,
-glove_box_strap_left,"Stop strap of the glove box, left",,hooks into tray and frame,estimated: hidden or seen in one photo,#1a1a1a,1 x 55 x 47,-266 976 659,yes,stl/glove_box_strap_left.stl,step/glove_box_strap_left.step,
-glove_box_strap_right,"Stop strap of the glove box, right",,hooks into tray and frame,estimated: hidden or seen in one photo,#1a1a1a,1 x 55 x 47,-546 976 659,yes,stl/glove_box_strap_right.stl,step/glove_box_strap_right.step,
+glove_box_strap_left,"Stop strap of the glove box, left",,hooks into tray and frame,estimated: hidden or seen in one photo,#1a1a1a,1 x 55 x 47,-265 976 659,yes,stl/glove_box_strap_left.stl,step/glove_box_strap_left.step,
+glove_box_strap_right,"Stop strap of the glove box, right",,hooks into tray and frame,estimated: hidden or seen in one photo,#1a1a1a,1 x 55 x 47,-548 976 659,yes,stl/glove_box_strap_right.stl,step/glove_box_strap_right.step,
 glove_box_handle,Glove box handle,,see title,"scan and photos, about 5 mm",#191a1b,93 x 25 x 45,-410 1034 641,yes,stl/glove_box_handle.stl,step/glove_box_handle.step,
 glove_box_lock,Glove box lock,,see title,"scan and photos, about 5 mm",#2c2d30,23 x 13 x 22,-410 1036 648,yes,stl/glove_box_lock.stl,step/glove_box_lock.step,
 glove_box_cover,"Glove box cover (51168410477), over the back of the handle",,see title,"scan and photos, about 5 mm",#1f2023,106 x 25 x 50,-408 1025 642,yes,stl/glove_box_cover.stl,mesh only,
