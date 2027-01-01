@@ -36,6 +36,7 @@ Everything in this table is unmeasured or only partly measured, and almost none 
 | [Window switch brace](window-switch-brace/) | custom repairs for switches that push through. Brace 0.9.4 is ready for a dry fit, not for glue |
 | [Armrest with cupholder](armrest/) | custom, concept |
 | [Door handle repair bracket](door-handle-bracket/) | custom |
+| [Loose hardware](loose-hardware/) | 15 screws, clips, nuts and caps, for the car model |
 | [Cargo cover roller case](cargo-cover-case/) | the case behind the seats, with its end covers |
 | [Cargo cover holder](cargo-cover-holder/) | the hooks near the hatch |
 
