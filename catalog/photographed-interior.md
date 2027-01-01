@@ -371,7 +371,7 @@ None of this left the factory with the car. Leave it out of a stock rebuild.
 | A11 | Labelled blue radio leads (2) | P.CONT switches an amplifier or antenna on; the other is for a steering wheel remote | Loose or spliced |  | Confirmed | not measured | none |
 | A12 | Antenna and coax cables (2 or more) | Radio or microphone signals | Plug at the radio |  | Unidentified | not measured | none |
 | A13 | Small black module in a clip-on holder | Unknown. Yellow, orange and brown wires go in at the top | Sits in a black holder with one screw hole |  | Unidentified | not measured | none |
-| A14 | Black boxes and grey panel in the passenger footwell (2 or 3) | Unknown. May be console parts, a loudspeaker or the radio laid aside | Loose |  | Unidentified | not measured | none |
+| A14 | Black boxes and grey panel in the passenger footwell (2 or 3) | Unknown. The long black grained one may be the glove box, which is off the car, and the grey metal one the radio | Loose |  | Unidentified | not measured | none |
 | A15 | Ring terminal on a black lead | Earth connection | Screw through the ring |  | Likely | not measured | none |
 
 ## Still open
