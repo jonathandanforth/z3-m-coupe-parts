@@ -2,19 +2,19 @@
 
 Written while the parts were drawn, newest first. Folders and pictures named here that are not in this repository hold other people's photos and are not shared.
 
-372 parts in the master model's shared axes (mm, zero on the ground at the centerline under the front axle, +Y rearward, +Z up, +X the car's left). 305 are detailed (scans, photos of the car, BMW repair manual photos or existing designs), 67 approximate. Everything except the dashboard and the parts in ../trim-parts.
+434 parts in the master model's shared axes (mm, zero on the ground at the centerline under the front axle, +Y rearward, +Z up, +X the car's left). Everything in the cabin except the dashboard and the parts in ../trim-parts. The detail column in `parts.csv` says for every part what was measured, how well, and what is an estimate.
 
 
 - `parts.csv`: name, title, area, side, color, material, detailed or approximate, source, option, what it replaces. "left with a mirrored right" means one file, mirrored across X = 0.
 - `cad/stl/`, `cad/step/`: one closed mesh (under 20,000 triangles, except the parts from ../shifter-surround) and one solid per part, same names.
-- `print/`: STL drafts of eight console parts lying flat, and `obd_cover-11.1.stl` standing the way it prints. Not measured with calipers and not test printed.
-- `source/`: build123d scripts. console.py holds the scan readings.
+- Print files: only ../printable-releases has them. The older STL drafts are in `old/draft-12-replaced/print/`; the diagnostic socket cover stood upright for printing is `draft13/stl/obd_cover_upright.stl`.
+- `source/`: build123d scripts of the earlier drafts; those of the new console are in `draft13/source/`.
 
 ## How sure the sizes are
 
-- **Center console from the shifter back** (rim, storage box, hinge, bumpers, hazard switch, shifter surround, trays, handbrake, cupholder lid): measured in the LiDAR phone scan of the console. Good to about 1 to 3 mm in itself.
-- **Where the console sits in the car** (draft 12): from four matched photos, about 5 mm; its turn toward the driver 3.5 degrees, give or take 1.
-- **Gauge panel, dials, gauges, radio, handbrake recess**: from the scan of 27 December, about 2 to 4 mm. That scan read about 3.5 percent small against the printed console lid and the hazard switch, so it was enlarged by 1.035. Its bend of about 3 degrees toward the driver is real and is modeled since draft 12. **Seats**: cushion inner side about 3 mm where scanned, backs and place about 1 cm. **Steering wheel**: place about 1 cm.
+- **Center console** (draft 13): photographed and scanned on the bench and in the car. Outlines 1 to 2 mm, front walls and rear opening about 3 mm, screws and small parts 0.5 to 1 mm where a photo shows them. Wall thickness from the scan.
+- **Where the console sits in the car**: about 3 mm along the car and across it, its turn toward the driver 3.5 degrees, give or take 1.
+- **Seats**: cushion inner side about 3 mm where scanned, backs and place about 1 cm. **Steering wheel**: place about 1 cm.
 - **Belt pillars and padded side trim**: from two photos of the cargo area, about 2 cm. On the driver's side the belt guide is really set about 4 cm higher than modeled.
 - **Sun visors, fuel pump cover**: from photos of the loose parts, about 10%.
 - **Door trim** (draft 11): outlines from a fitted straight-on photo, 5 to 8 mm; depths about 1 cm. **Footwell side trim and woofer**: from photos of the BMW part, 1 to 1.5 cm.
@@ -23,9 +23,31 @@ Written while the parts were drawn, newest first. Folders and pictures named her
 - **Shift knob**: from five photos on the sizing sheet, outlines within 0.5 mm; collar height, socket diameter and depth, and notches as the owner measured them. The floor beside the crossbar and the lever's slot come from the scan of 27 December, about 1 to 2 mm.
 - **Steering wheel**: traced from a straight-on photo, scaled to its 375 mm rim, about 3 mm. **Stalks, ignition lock**: about 3 mm in size, 1 to 1.5 cm in place. **Pedals, foot rest, mats, net, knee panel, glove box, mirror, grab handle, rear speakers**: shape from photos, size from the parts beside them, 1 to 3 cm in place. **Column, pedal box, seat frames and rails** (draft 8): shape from BMW's repair manual pictures, size from the parts they meet, 1 to 2 cm.
 
+## New in draft 13: the center console redrawn from the console on the bench
+the owner took the console out on 31 December 2026. Nine photos (1009 to 1016, 0985) got their own solved cameras, the scan of the console upside down gave the wall thickness, the scan from above the place in the car. Every outline is drawn with true lines and arcs and laid back over the photos. The new parts, their sources and the corrections are described one by one in `draft13/README.md`; `draft13/parts.csv` and `draft13/wiring.csv` list them.
+
+**What was wrong before**: the shell with both sides is one molded piece (was three), about 100 deep at the handbrake (was 63). One long tray lies under the lid and the cup holder (was two boxes). The rear end rises behind the tray (was falling). Storage box, both cup holders and the coin dish are one piece. The hazard switch has no frame. Both lids turn on rubber rings, not on springs. `console_rear_cover` and `console_rear_switch_panel` were guesses and are gone.
+
+**New**: both knee bolsters with carrier, foam, leather, seams, steel brackets and screws; the strap across the front; back of the gauges with lamps and contacts; the warning chime; the diagnostic socket; cigarette lighter with its light ring; the handbrake with its two cables, nuts, base and axle; the lever's rubber boots; 14 plugs with 62 wires in their real colors; 38 screws and seven spring clips; the coin holder in the door pocket; the cargo side flap and the tie-down eyes.
+
+**Moved or cut to fit the new console** (`source` in draft13: `fit13.py`, `column13.py`):
+- `turn_signal_stalk`, `wiper_stalk`, `cruise_control_stalk`, their switches and carrier moved by (1.6, 18.9, 6.4) and the ignition lock with its housing by (2.4, 29, 9) into the new column covers of ../trim-parts. The wiper stalk's paddle agrees with photo 1007 within about 3.
+- `knee_panel` has the opening for the new gauge panel; `radio`, `radio_display` and `radio_knob` sit in that panel.
+- `tunnel_carpet`, `bulkhead_carpet_center`, `floor_carpet`, `floor_carpet_right`: cut where the console's walls stand. `footwell_net` and its frame 9 toward the right. `audio_wiring` runs beside the console.
+- The rear storage box and its panels (11 parts, `trim_...`) stand 21 further to the rear: the console's rear end is longer than drawn before.
+- `quarter_trim`: the lower rib is lower, so that the cargo cover clears it.
+
+**Gone to the dashboard's own folder** (../dashboard/draft-8): glove box with handle and lock, the lower dash end, the heater levers, the airbag, general and wiper control units.
+
+**Overlaps that are left** (mm3): cruise stalk in the lower column cover 120, ignition lock 239 and ignition switch 702 in the covers (the lock's exact place is not settled); coin holder in the door panel 2913 (the panel's pocket is about 9 too shallow); `trim_storage_box_cover` in the floor carpets 78 each side; net frame in the right floor carpet 160; storage insert and seat backrest 142; net wires and strap 69. The carpet is pressed by the console's lower edge on purpose.
+
+**Estimated or not seen**: the steel bracket on the driver's side, the depth of the cup holders, the length of the screws, how the insert is fastened under the carpet, the handbrake's teeth and pawl, the foam under the shifter trim.
+
+The parts of draft 12 that were replaced are in `old/draft-12-replaced/`.
+
 ## New in draft 12.1: the shift knob's socket is 48 deep
 Changed files: `shift_knob`, `shift_lever` (stl and step), nothing else. Outside shape and places are the same.
-- **The owner measured the inside of the knob: 48 deep.** Read as the distance from the opening up to the crossbar in the socket. The bar was 7 too deep before (55.3).
+- **the owner measured the inside of the knob: 48 deep.** Read as the distance from the opening up to the crossbar in the socket. The bar was 7 too deep before (55.3).
 - Why the bar and not the floor: the bare lever in the owner's scan of 27 December ends in a fork, tip 59 above the collar's lower edge, slot floor at about 50, slot about 4 wide and turned 11 degrees. A flat floor at 48 would leave the knob standing 11 proud, but the scan with the knob on shows the collar from 0 to 15 and the top at 78, as modeled. The photo from below agrees: with the bar at 48, bar 2.65 wide and turned 15 degrees, bore 13.8 across with the floor at 59 (12.5 with the floor at 48, too tight for the lever); lines fit within 0.1 (`source/overlay/knob_socket_fit.py`).
 - **Knob**: crossbar face at 48.0, bore 13.8, floor beside the bar at 59.8 (worked out, not measured), at least 8 of body left under the cap's pocket.
 - **Lever**: forked tip with a slot 3.6 wide and 11.5 deep (was 3.2 by 3.1); its groove is now shallow (11 across, Z 42 to 45 along the lever), as the scan shows. No overlap between knob and lever.
@@ -33,7 +55,7 @@ Changed files: `shift_knob`, `shift_lever` (stl and step), nothing else. Outside
 ## New in draft 12: every photo and the owner's scan laid over the model, the owner's own shift knob
 Each reference photo got its own solved camera, and the whole view of the model was drawn over it. Every mismatch is a row in `../overlay-check/views/interior.csv` (63 rows: photo, camera error, size, proportions, finish, what the size was worked out from, what the scans say, fixed or open). The cameras are in `source/overlay/`. The photos are not the owner's car; they stay out of this folder's public copy.
 
-**Shift knob (the owner: "this is my knob")**: redrawn from the owner's five photos on the sizing sheet, solved together (outlines within 0.4). Head 54 deep x 47 wide, 77 high with the collar; leather body with two seams 45 degrees either side of the front, satin collar 15 high (the owner), gloss black domed cap 30.6 x 34.4 with R at the upper left, amber ring, four black grips. The owner's 14 between the grips and 2.4 notches both agree with the photos (14.2, and 2.0 to 2.4). The owner's scan of the knob confirms the height but reads the head 3 to 4 slimmer, because dark leather scans badly; the photos were used. Estimated: depth of the notches. (Socket and lever tip: see draft 12.1.) The lever's tip was thinned to 13.96 for the 14 socket.
+**Shift knob (the owner: "this is my knob")**: redrawn from the owner's five photos on the sizing sheet, solved together (outlines within 0.4). Head 54 deep x 47 wide, 77 high with the collar; leather body with two seams 45 degrees either side of the front, satin collar 15 high (the owner), gloss black domed cap 30.6 x 34.4 with R at the upper left, amber ring, four black grips. the owner's 14 between the grips and 2.4 notches both agree with the photos (14.2, and 2.0 to 2.4). the owner's scan of the knob confirms the height but reads the head 3 to 4 slimmer, because dark leather scans badly; the photos were used. Estimated: depth of the notches. (Socket and lever tip: see draft 12.1.) The lever's tip was thinned to 13.96 for the 14 socket.
 
 **From the scan of the driver's footwell and open door, 29 December, the owner's own car** (alignment in `source/overlay/scan-2026-12-29-1907.json`, about 1 cm)
 - **Door card**: front edge Y 903 (was 893 in 11.5), with 16 of painted steel showing in front of it. The straight-on photo alone had made the whole card 1.5 percent too short: stretched about Y 1820 by 1.0147 (`source/doorstretch.py`, last step of the export), all seven clips land in the holes of ../door-inside 1.9 within 3 (924/554, 936/412, 1324/402, 1476/402, 1620/404, 1793/543, 1844/689), the inner handle frame (Y 1345 to 1448) agrees with the steel's opening, and the strip of steel agrees with a photo (17) and the owner's scan (19). Loudspeaker cover 205 long at Y 1026 to 1231, open mesh over its whole face; loudspeakers, wiring, seams, pull handle, studs, clip brackets and mesh went with it. The black corner in front of it is printed on the glass and belongs to the glass.
@@ -125,7 +147,7 @@ The car model showed the tunnel carpet stepping down in flat strips.
 Pictures (links only): [BMW's photo of the cover](https://www.bmwpartsdeal.com/parts/bmw-cover_for_carb_connection-51168412639.html), [drawing of the console](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/storing_partition.html), [in a 1999 M Coupe](https://bringatrailer.com/wp-content/uploads/2026/10/IMG_8945-scaled-b124adc91a812895bf0319b6e31e05fc.jpg)
 
 ## New in draft 11: door cards and footwell redrawn from photos
-The owner: "fix the door cards by analyzing photos and all other resources that we have. the speakers are in the footwell for instance, the pocket, the handles (use the normal handles, not my weird ones), etc. etc. really reexamine the whole footwell."
+the owner: "fix the door cards by analyzing photos and all other resources that we have. the speakers are in the footwell for instance, the pocket, the handles (use the normal handles, not my weird ones), etc. etc. really reexamine the whole footwell."
 
 How: a camera was fitted to a straight-on photo of the driver's door (known points: door skin, seam, hinges, BMW's photo of the loose panel), then every outline was read in that photo and laid on the door of the car model. Check: the handle bezel and the airbag tag land within 1 cm of their old measured places; the loudspeaker cover from the owner's loose part fits its place.
 
@@ -157,7 +179,7 @@ Pictures used (links only, nothing copied here):
 - BMW repair manual R51 0658, 0659, 1742
 
 ## New in draft 10.1: the storage box is 140 mm deep
-The owner: the shelf is "only maybe 5 inches roughly deep". Draft 10 had the back wall about 12 cm too far back, a wrong reading of BMW's photos; the scan does show the back wall, from both sides.
+the owner: the shelf is "only maybe 5 inches roughly deep". Draft 10 had the back wall about 12 cm too far back, a wrong reading of BMW's photos; the scan does show the back wall, from both sides.
 - Box depth 140 mm from the inside of the front lip (Y 2044) to the back wall (Y 2184 at the floor). The scan reads 138 at the floor and 147 at mid height.
 - `trim_storage_box_rear`: back wall and ceiling follow the scan; two 16 by 8 mm slots at X 54 either side, a recess between two raised pads and a step at the back, seen in the scan's picture (step height, 5 mm, estimated). `trim_storage_box_cover`: upright inner wall behind the lip. `trim_storage_box_mat`: shorter, lies lower.
 - `trim_partition_side_front`, `trim_partition_side_rear`, `trim_storage_box_caps`: 0.8 mm of room for the shelf hooks, as cut in the master.
@@ -320,9 +342,9 @@ Still without any scan or photo of this car: steering wheel detail, column, stal
 
 ## Choices
 
-- Option "armrest with cupholder" replaces console_lid, cupholder_base and cupholder_lid.
+- Option "armrest with cupholder" replaces console_lid and cupholder_lid. It was drawn for the older console and has not been refitted to draft 13.
 - Option "door handle repair" shows the printed bracket. It sits inside the hollow door pull, which is modeled solid, so they overlap on purpose. Which hand goes on which door is a guess.
-- The console lid is version 0.6.1. The STEP is made of flat facets; print from ../console-lid instead.
+- The console lid's shape is the printed one. Print from ../console-lid.
 - Armrest shapes are the outside only; the working design is in ../armrest.
 - Belts, buckles, airbag cover, pedals and steering parts are for looks only: never print them for use.
 - Known overlaps are listed in source/overlaps.txt. What is left: foam against foam, the lever inside its boot, the carpets brushing the floor pan (about 15 cubic cm along the tunnel, 13 on the passenger side), and a few edges under 5 cubic cm. Doors, roof and quarter panels couldn't be checked, because the body meshes there are open.

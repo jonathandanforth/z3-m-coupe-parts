@@ -77,7 +77,7 @@ console_rear_box|Open box in the rear opening|#2a2b2e|ABS|frame measured 1.5 mm,
 door_coin_box|Coin holder in the driver's door pocket (51 41 8 397 813)|#26272a|ABS|measured 1 mm|photos of the loose part
 door_coin_box_lid|Coin holder: lid|#26272a|ABS|measured 1 mm|photos of the loose part
 door_coin_box_spring|Coin holder: springs under the coins|#b9bcc0|spring steel|seen, 1 to 2 mm|photos of the loose part
-quarter_trim|Side trim panels in the cargo area, left rib lowered to clear the cargo cover|#232426|ABS|rib measured, panel 1 to 3 cm|cargo cover design, draft 12
+quarter_trim|Padded side trim along the side glass, front piece (left; the right one is its mirror image), rib lowered to clear the cargo cover|#2a2b2d|vinyl over foam|rib measured, panel 1 to 3 cm|cargo cover design, draft 12
 handbrake_lever|Handbrake lever, pressed steel (drawn with the brake on; it turns about the axle)|#2a2b2d|steel, black|measured 2 to 3 mm; the front part inside the grip is estimated|IMG_0985, 0986, 0987; scans 152141, 161525
 handbrake_pins|Handbrake: hollow axle, pawl pin and rivet|#b9bcc0|steel|measured 2 mm|IMG_0986, 0987
 handbrake_cable_plate|Handbrake: plate that pulls both cables|#3a3b3d|steel|measured 2 mm|IMG_0985, 0986

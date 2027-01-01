@@ -1,7 +1,7 @@
 from base import *
 import trimesh,copy
 A='Cabin lining'; EST='estimated from the body model; not measured'
-car=lambda n:trimesh.load(f'/tmp/w/car/{n}.stl')
+car=lambda n:trimesh.load(f'work/w/car/{n}.stl')
 def zsurf(m,X,Y,low=True):
     v=m.vertices; f=m.triangles; out=np.full((len(Y),len(X)),np.nan); tri=f; a,b,c=tri[:,0],tri[:,1],tri[:,2]
     for i,y in enumerate(Y):
