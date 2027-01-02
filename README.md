@@ -29,6 +29,7 @@ The console lid's newest version, [0.8.0](console-lid/), has the same size, hing
 | [Cargo flap knobs](trunk-locking-button/) | 0.1.0 | the single knob on plate 1 | a photo on a grid sheet |
 | [Cargo cover holders](roller-blind-support/) | 0.1.0 | one side | scans. The screw disc is a guess |
 | [Window switch brace](shifter-surround/) | 0.9.4 | the whole plate, **dry fit only, no glue** | calipers for the switch, photos for the room around it |
+| [Heater control lever](heater-control-lever/) | 0.2.1 | the heat lever with a steel pin, **test fit** | a scan and a photo for the outline. Bore, cable hole and thickness are guesses |
 | [Diagnostic socket cover](phone-connection-cover/) | 0.13.0 | the cover | a photo of its back, and a scan. Some heights are guesses |
 | [Console side grille](console-vent-cover/) | 0.13.0 | the grille, **test fit** | a photo. The clips behind it are guesses |
 | [Cup holder lid](cup-holder/) | 0.13.1 | the lid, **test fit**, after measuring the old lid and its hinge rod | five photos and two caliper sizes. Hinge plates and latch hook are guesses |
@@ -43,7 +44,7 @@ If you print one, please [open an issue](https://github.com/jonathandanforth/z3-
 |---|---|---|
 | [Window switch brace, older versions](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/window-switch-brace) | repair for switches that push through the console | Setting tool and test piece printed, and the switch clicked in well. Braces up to 0.9.3 hit the console frame, so **don't print them.** Use [0.9.4](shifter-surround/) |
 | [Shifter and switch trim, one piece](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/shifter-trim) | replacement trim with stronger switch mounts built in | Draft 0.2, not printed |
-| [Heater control levers](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/climate-lever/heater-control-lever) | the three levers behind the heater knobs, and a heat lever with a steel pin instead of the plastic one that snaps | Draft 2.1, not printed. Outlines scanned, thickness and cable ends estimated |
+| [Heater control levers](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/climate-lever/heater-control-lever) | copies of all three levers behind the heater knobs, with the molded pins that snap | Draft 2, not printed. Outlines scanned, thickness and cable ends estimated. The heat lever with a steel pin is [ready for a test fit](heater-control-lever/) |
 | [Door handle repair bracket](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/door-handle-bracket) | holds a broken inner door handle | Not printed. Sizes from one photo |
 | [Cargo cover roller case](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/cargo-cover-case) | the case behind the seats | Draft 5.3, known to be wrong in places. **Don't print it.** Its end covers are [ready for a test fit](roller-blind-end-cover/) |
 | [Rear mud flaps](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/mud-flaps-rear) | curved and flat versions | Not printed |

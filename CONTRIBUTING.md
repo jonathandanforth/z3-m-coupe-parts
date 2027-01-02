@@ -15,7 +15,7 @@ Parts with evidence that they break come first:
 | [Window switch trim](shifter-surround/) | switches push through the console | brace 0.9.4 is ready for a dry fit, [one-piece trim](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/shifter-trim) in progress |
 | [Inner door handle](door-handle-inner/) | the pull handle's mount breaks. [Several](https://zroadster.org/threads/48891/) [owners](https://zroadster.org/threads/60829/) report it | [bracket draft](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/door-handle-bracket) needs real sizes |
 | [Luggage cover end cover](roller-blind-end-cover/) and [support](roller-blind-support/) | cracks, and the screw disc breaks off | both are ready for a first test fit |
-| [Heater control lever](heater-control-lever/) | the plastic pin snaps off | [draft 2.1](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/climate-lever/heater-control-lever) with a steel pin, needs its bore, thickness and cable end measured |
+| [Heater control lever](heater-control-lever/) | the plastic pin snaps off | 0.2.1 with a steel pin is ready for a first test fit, and needs its bore, thickness and cable end measured |
 
 After those, any "Good" part in the [catalog](catalog/). Most have a draft model but no measurements, so a few caliper sizes with photos help more than a new drawing.
 
