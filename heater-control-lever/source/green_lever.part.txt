@@ -13,7 +13,7 @@ part "Floor and face vent lever, green" {
   param arm_low = 3.2 mm in 2.5..4 mm "Arm, face toward the panel"
   param arm_w = 11 mm in 10..12.5 mm "Arm width"
   param bore_d = 9 mm in 8.6..9.6 mm "Hub bore"
-  param barrel_d = 4.8 mm in 4..6 mm "Cable end hole"
+  param barrel_d = 5.9 mm in 5.5..6.3 mm "Cable end hole"
   // rough: no photo shows this pin. It is a guess, 33 mm from the pivot, where it would sit under the dial's disc.
   param pin_h = 6.5 mm in 3..7 mm "Pin height (guess)"
 
@@ -41,7 +41,7 @@ part "Floor and face vent lever, green" {
 
   sketch barrel_plan on xy(hub_high - 1 mm) { barrel = circle(d: barrel_d, center: cable_at) }
   barrel = cut(barrel_plan, depth: 12 mm)
-  sketch slit_plan on xy(arm_low + 3.1 mm) { slit = polygon([[-18.35 mm, 63.13 mm], [-20.94 mm, 74.84 mm], [-22.41 mm, 74.52 mm], [-19.81 mm, 62.8 mm]]) }
+  sketch slit_plan on xy(arm_low + 3.1 mm) { slit = polygon([[-18.05 mm, 63.19 mm], [-20.65 mm, 74.91 mm], [-22.7 mm, 74.45 mm], [-20.11 mm, 62.74 mm]]) }
   slit = cut(slit_plan, depth: 9 mm)
   sketch slot_plan on xy(arm_low + 3.2 mm) { fan = polygon([[-19.08 mm, 62.96 mm], [-27.19 mm, 71.81 mm], [-22.11 mm, 76.63 mm], [-15.47 mm, 74.41 mm]]) }
   slot = cut(slot_plan, depth: 1.5 mm)

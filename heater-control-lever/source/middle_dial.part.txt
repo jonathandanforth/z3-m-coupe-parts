@@ -7,10 +7,10 @@ part "Temperature dial" {
   // rough: here to show where the pale lever runs. Traced from a photo, give or take 1.5 mm. The stretch of groove under the lever is hidden, so it is a guess.
   param groove_w = 5.2 mm in 4.8..6.5 mm "Groove for the pale lever's pin"
   param rim = 16 mm in 14..16.3 mm "Rim height"
-  let track = [[-15.5 mm, 20.6 mm], [-19.1 mm, 17.3 mm], [-21.4 mm, 10.9 mm], [-21.6 mm, 3.4 mm], [-20.6 mm, -2.6 mm], [-16.5 mm, -10.2 mm], [-9.2 mm, -15 mm], [-0.4 mm, -16.1 mm], [6.8 mm, -13.3 mm], [11 mm, -6.9 mm], [10.8 mm, -0.6 mm], [7.8 mm, 3.2 mm]]
+  let track = [[-15.5 mm, 20.6 mm], [-18.3 mm, 16.6 mm], [-21.4 mm, 10.9 mm], [-21.6 mm, 3.4 mm], [-20.6 mm, -2.6 mm], [-16.5 mm, -10.2 mm], [-9.2 mm, -15 mm], [-0.4 mm, -16.1 mm], [6.8 mm, -13.3 mm], [11 mm, -6.9 mm], [10.8 mm, -0.6 mm], [7.8 mm, 3.2 mm]]
   // why: the floor must pass over the green lever's hub, which is 9.2 high.
   sketch floor_plan on xy(9.3 mm) {
-    under_groove = stroke(track[0], spline([[-19.1 mm, 17.3 mm], [-21.4 mm, 10.9 mm], [-21.6 mm, 3.4 mm], [-20.6 mm, -2.6 mm], [-16.5 mm, -10.2 mm], [-9.2 mm, -15 mm], [-0.4 mm, -16.1 mm], [6.8 mm, -13.3 mm], [11 mm, -6.9 mm], [10.8 mm, -0.6 mm], [7.8 mm, 3.2 mm]]), width: groove_w + 3.2 mm)
+    under_groove = stroke(track[0], spline([[-18.3 mm, 16.6 mm], [-21.4 mm, 10.9 mm], [-21.6 mm, 3.4 mm], [-20.6 mm, -2.6 mm], [-16.5 mm, -10.2 mm], [-9.2 mm, -15 mm], [-0.4 mm, -16.1 mm], [6.8 mm, -13.3 mm], [11 mm, -6.9 mm], [10.8 mm, -0.6 mm], [7.8 mm, 3.2 mm]]), width: groove_w + 3.2 mm)
     near_end = circle(d: groove_w + 3.2 mm, center: track[0])
     far_end = circle(d: groove_w + 3.2 mm, center: track[11])
     middle = polygon([[-14.9 mm, 21.9 mm], [-19.4 mm, 11.4 mm], [-19.4 mm, -2.6 mm], [-14.9 mm, -10.1 mm], [-8.4 mm, -14.6 mm], [-0.4 mm, -15.6 mm], [6.6 mm, -12.6 mm], [10 mm, -6.6 mm], [9.6 mm, -0.6 mm], [10.2 mm, 4.8 mm], [1.2 mm, 12.3 mm], [-13.2 mm, 23.3 mm]])
@@ -18,11 +18,11 @@ part "Temperature dial" {
   }
   floor = extrude(floor_plan, 1 mm)
   sketch wall_plan on xy(9.5 mm) {
-    band = stroke(track[0], spline([[-19.1 mm, 17.3 mm], [-21.4 mm, 10.9 mm], [-21.6 mm, 3.4 mm], [-20.6 mm, -2.6 mm], [-16.5 mm, -10.2 mm], [-9.2 mm, -15 mm], [-0.4 mm, -16.1 mm], [6.8 mm, -13.3 mm], [11 mm, -6.9 mm], [10.8 mm, -0.6 mm], [7.8 mm, 3.2 mm]]), width: groove_w + 3.2 mm)
+    band = stroke(track[0], spline([[-18.3 mm, 16.6 mm], [-21.4 mm, 10.9 mm], [-21.6 mm, 3.4 mm], [-20.6 mm, -2.6 mm], [-16.5 mm, -10.2 mm], [-9.2 mm, -15 mm], [-0.4 mm, -16.1 mm], [6.8 mm, -13.3 mm], [11 mm, -6.9 mm], [10.8 mm, -0.6 mm], [7.8 mm, 3.2 mm]]), width: groove_w + 3.2 mm)
     near_end = circle(d: groove_w + 3.2 mm, center: track[0])
     far_end = circle(d: groove_w + 3.2 mm, center: track[11])
     chord = stroke([[-13.6 mm, 23.4 mm], [1.2 mm, 12.3 mm], [10.2 mm, 4.8 mm]], width: 1.6 mm)
-    lane = stroke(track[0], spline([[-19.1 mm, 17.3 mm], [-21.4 mm, 10.9 mm], [-21.6 mm, 3.4 mm], [-20.6 mm, -2.6 mm], [-16.5 mm, -10.2 mm], [-9.2 mm, -15 mm], [-0.4 mm, -16.1 mm], [6.8 mm, -13.3 mm], [11 mm, -6.9 mm], [10.8 mm, -0.6 mm], [7.8 mm, 3.2 mm]]), width: groove_w)
+    lane = stroke(track[0], spline([[-18.3 mm, 16.6 mm], [-21.4 mm, 10.9 mm], [-21.6 mm, 3.4 mm], [-20.6 mm, -2.6 mm], [-16.5 mm, -10.2 mm], [-9.2 mm, -15 mm], [-0.4 mm, -16.1 mm], [6.8 mm, -13.3 mm], [11 mm, -6.9 mm], [10.8 mm, -0.6 mm], [7.8 mm, 3.2 mm]]), width: groove_w)
     near_room = circle(d: groove_w, center: track[0])
     far_room = circle(d: groove_w, center: track[11])
     outline = band + near_end + far_end + chord - lane - near_room - far_room

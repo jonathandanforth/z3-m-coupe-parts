@@ -9,8 +9,8 @@ assembly "Heater control levers" {
   use middle_dial = part("middle_dial.part")
   // rough: the green lever's range is a guess, since its pin and its track are hidden.
   joint green_swing = revolute(plate.pivot, green.pivot, limit: -3..20 deg, at: 0 deg, same_way: true)
-  // why: 70 and 137.7 degrees are the angles read from the scan. The ranges follow from how far each dial's groove moves the pin.
-  joint pale_swing = revolute(plate.pivot, pale.pivot, limit: 41..70 deg, at: 70 deg, same_way: true)
+  // why: 67.9 and 137.7 degrees are the angles read from the scan. The ranges follow from how far each dial's groove moves the pin.
+  joint pale_swing = revolute(plate.pivot, pale.pivot, limit: 41..68 deg, at: 67.9 deg, same_way: true)
   joint red_swing = revolute(plate.pivot, red.pivot, limit: 109..138 deg, at: 137.7 deg, same_way: true)
   joint left_turn = revolute(plate.left_shaft, left_dial.seat, limit: -180..180 deg, at: 0 deg, same_way: true)
   joint middle_turn = revolute(plate.middle_shaft, middle_dial.seat, limit: -300..10 deg, at: 0 deg, same_way: true)
