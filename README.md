@@ -28,7 +28,7 @@ The console lid's newest version, [0.8.0](console-lid/), has the same size, hing
 | [Door coverings](door-covering/) | 0.1.0 | the pair | photos on a grid sheet. The spring clips come from product photos |
 | [Cargo flap knobs](trunk-locking-button/) | 0.1.0 | the single knob on plate 1 | a photo on a grid sheet |
 | [Cargo cover holders](roller-blind-support/) | 0.1.0 | one side | scans. The screw disc is a guess |
-| [Heater control lever](heater-control-lever/) | 0.2.2 | the heat lever with a steel pin, **test fit**, print file to follow | five photos and a scan that agree. Bore and cable hole not yet checked with calipers |
+| [Heater control lever](heater-control-lever/) | 0.2.2 | the heat lever with a steel pin, **test fit** | five photos and a scan that agree. Bore and cable hole not yet checked with calipers |
 | [Diagnostic socket cover](phone-connection-cover/) | 0.13.0 | the cover | a photo of its back, and a scan. Some heights are guesses |
 | [Console side grille](console-vent-cover/) | 0.13.0 | the grille, **test fit** | a photo. The clips behind it are guesses |
 | [Cup holder lid](cup-holder/) | 0.13.1 | the lid, **test fit**, after measuring the old lid and its hinge rod | five photos and two caliper sizes. Hinge plates and latch hook are guesses |

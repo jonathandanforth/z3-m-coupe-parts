@@ -61,11 +61,11 @@ The pale lever with an M2 x 10 cap screw (ISO 4762) in place of the molded pin, 
 - **Suitability:** the pale lever is a good candidate once measured. The red one's shaft and clip are thin.
 - **Material:** ASA. PETG for test fits only, no PLA.
 
-The 0.2.1 print file was removed, because its cable hole and short arm were too small. The print file for 0.2.2 follows. It is a **test fit**.
+The 0.2.1 print file was removed, because its cable hole and short arm were too small. The print file for 0.2.2 holds the pale lever with the steel pin: 51 min, 7 g. It is a **test fit**.
 
-- **Settings:** black ASA, 0.16 mm layers, 4 walls, 40% gyroid, outer wall at 60 mm/s, tree supports on, 5 mm outer brim. Preheat the closed printer with the bed at 100 °C for an hour or more.
+- **Settings in the print file:** black ASA, 0.16 mm layers, 4 walls, 40% gyroid, outer wall at 60 mm/s, tree supports on, 5 mm outer brim. Preheat the closed printer with the bed at 100 °C for an hour or more.
 - **Direction:** lying flat, with the pivot upright, the same way as in the STL file. Because the pin is a steel screw, it doesn't matter that the layers lie flat under it.
-- `check_print.py` reports floating or overhanging spots, because every side of this lever has something that hangs over. It needs supports.
+- `check_print.py` reports floating or overhanging spots, because every side of this lever has something that hangs over. The print file has supports for them. In the sliced file, every spot that starts over air sits on a support.
 - **Strength:** not tested.
 - The red and green levers have no print file. The red one's shaft and clip are thin, and the green one's pin is a guess.
 
@@ -77,5 +77,5 @@ The steel pin lever is here. The other files stay on the `dev/climate-lever` bra
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| 0.2.2, heat lever with steel pin | [source](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/climate-lever/heater-control-lever/source/heat_lever_steel_pin.part.txt) | [STEP](cad/heat-lever.step), [STL](cad/heat-lever.stl) | to follow |
+| 0.2.2, heat lever with steel pin | [source](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/climate-lever/heater-control-lever/source/heat_lever_steel_pin.part.txt) | [STEP](cad/heat-lever.step), [STL](cad/heat-lever.stl) | [3MF](print/heater-control-lever-0.2.2-test-fit-asa.3mf) |
 | Draft 2.2, all three as the original | [source](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/climate-lever/heater-control-lever/source) | Pale: [STEP](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/climate-lever/heater-control-lever/cad/pale-lever-draft2.2.step), [STL](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/climate-lever/heater-control-lever/cad/pale-lever-draft2.2.stl). Red: [STEP](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/climate-lever/heater-control-lever/cad/red-lever-draft2.2.step), [STL](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/climate-lever/heater-control-lever/cad/red-lever-draft2.2.stl). Green: [STEP](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/climate-lever/heater-control-lever/cad/green-lever-draft2.2.step), [STL](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/climate-lever/heater-control-lever/cad/green-lever-draft2.2.stl). [All with the dials](https://github.com/jonathandanforth/z3-m-coupe-parts/blob/dev/climate-lever/heater-control-lever/cad/heater-levers-assembly-draft2.2.step) | none |

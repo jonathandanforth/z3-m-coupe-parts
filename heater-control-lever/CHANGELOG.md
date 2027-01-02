@@ -15,7 +15,7 @@ The pale lever was measured again from five photos at once. Not printed yet.
 | Pin center to the arm's outer edge | 3.9 mm | 2.6 mm |
 | Bore | 9 mm | 9 mm, confirmed within 0.2 mm |
 
-The nut pocket is 2.5 mm deep instead of 1.8, to suit the thicker arm. The 0.2.1 print file is removed.
+The nut pocket is 2.5 mm deep instead of 1.8, to suit the thicker arm. The 0.2.1 print file is replaced by one for 0.2.2.
 
 ## 0.2.1, January 1, 2027
 
