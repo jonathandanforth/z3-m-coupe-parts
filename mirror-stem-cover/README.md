@@ -6,9 +6,9 @@ Set of two covers over the mirror stem and its wiring.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51168194789 | chrome |
+| Number | With spaces | Version |
+|---|---|---|
+| 51168194789 | 51 16 8 194 789 | chrome |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/interior_mirror.html)

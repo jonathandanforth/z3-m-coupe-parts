@@ -6,12 +6,12 @@ Defroster outlet grille on top of the dash.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 64228399935 | left, black |
-| 64228399936 | right, black |
-| 64228399937 | left, beige |
-| 64228399938 | right, beige |
+| Number | With spaces | Version |
+|---|---|---|
+| 64228399935 | 64 22 8 399 935 | left, black |
+| 64228399936 | 64 22 8 399 936 | right, black |
+| 64228399937 | 64 22 8 399 937 | left, beige |
+| 64228399938 | 64 22 8 399 938 | right, beige |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/heater_and_air_conditioning/outflow_nozzles_covers.html)

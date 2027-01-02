@@ -6,10 +6,10 @@ M spacer behind the front bumper.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51112268675 | left |
-| 51112268676 | right |
+| Number | With spaces | Version |
+|---|---|---|
+| 51112268675 | 51 11 2 268 675 | left |
+| 51112268676 | 51 11 2 268 676 | right |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/m_trim_panel_front.html)

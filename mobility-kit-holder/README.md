@@ -6,10 +6,10 @@ Two holders for the tire sealant and compressor kit.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51478411058 | one version |
-| 51478411134 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51478411058 | 51 47 8 411 058 | one version |
+| 51478411134 | 51 47 8 411 134 | one version |
 
 - **Used per car:** 1 each
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/trunk_trim_panel.html)

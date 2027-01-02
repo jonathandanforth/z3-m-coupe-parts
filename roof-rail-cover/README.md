@@ -6,12 +6,12 @@ Long trim along the roof gutter.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51138399291 | left, metal roof |
-| 51138399292 | right, metal roof |
-| 51138411979 | left, glass roof |
-| 51138411980 | right, glass roof |
+| Number | With spaces | Version |
+|---|---|---|
+| 51138399291 | 51 13 8 399 291 | left, metal roof |
+| 51138399292 | 51 13 8 399 292 | right, metal roof |
+| 51138411979 | 51 13 8 411 979 | left, glass roof |
+| 51138411980 | 51 13 8 411 980 | right, glass roof |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/exterior_trim_grille.html)

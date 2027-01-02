@@ -6,10 +6,10 @@ Open tray that holds the plugs at each front wheel housing.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 61131393782 | left |
-| 61131393789 | right |
+| Number | With spaces | Version |
+|---|---|---|
+| 61131393782 | 61 13 1 393 782 | left |
+| 61131393789 | 61 13 1 393 789 | right |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_electrical_system/various_wiring_connectors.html)

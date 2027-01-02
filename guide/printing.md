@@ -34,6 +34,7 @@ ASA for anything in the car. PETG is fine for test fits. PLA softens near 60 °C
 
 Make a 3MF only when asked.
 
+- Put the BMW number in the file name, after the part and before the version: `door-coverings-51418407767-51418407768-0.1.0-asa.3mf`.
 - Give it a new version number, and replace the old name everywhere inside (title, object, plate). The printer's screen shows it.
 - **Open it in Bambu Studio before printing** and check the support grams, brim tabs on the first layer, layer height, walls and infill. Painted supports and brim tabs can vanish from a hand-written 3MF without any warning.
 - Hand-written brim tabs need the mesh centered in z, half the height in the plate item's transform, and the tab at z = -height/2 - 0.02.

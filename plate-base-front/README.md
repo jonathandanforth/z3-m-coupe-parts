@@ -6,9 +6,9 @@ Mounting base for the front license plate.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51118400068 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51118400068 | 51 11 8 400 068 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/m_trim_panel_front.html)

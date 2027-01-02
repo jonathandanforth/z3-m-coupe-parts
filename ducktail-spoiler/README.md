@@ -6,9 +6,9 @@ BMW accessory spoiler for the Z3 coupe and M Coupe. A center piece sits on the t
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 82110004278 | three-piece kit, no longer available from BMW |
+| Number | With spaces | Version |
+|---|---|---|
+| 82110004278 | 82 11 0 004 278 | three-piece kit, no longer available from BMW |
 
 - **Used per car:** 1 kit
 - **Number from:** [BMW accessory listing at ECS Tuning, not in the parts diagrams](https://www.ecstuning.com/b-genuine-bmw-parts/rear-spoiler-z3cpe-no-longer-available/82110004278/)

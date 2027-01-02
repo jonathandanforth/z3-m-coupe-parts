@@ -6,9 +6,9 @@ Clamp that holds the luggage cover cassette.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51478410040 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51478410040 | 51 47 8 410 040 | one version |
 
 - **Used per car:** 4
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/roller_screen_load_area_roller_net.html)

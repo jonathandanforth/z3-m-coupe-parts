@@ -6,9 +6,9 @@ Later holder for the M Mobility tire kit.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51477894325 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51477894325 | 51 47 7 894 325 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/inspection_kits_equipment_parts/modification_m_mobility_system_1_to_system_2.html)

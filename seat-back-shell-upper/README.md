@@ -6,9 +6,9 @@ Upper cap of the seat back shell, behind the head.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 52108400977 | from 03/1997 |
+| Number | With spaces | Version |
+|---|---|---|
+| 52108400977 | 52 10 8 400 977 | from 03/1997 |
 
 - **Used per car:** 2
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/seats/front_seat_backrest_frame.html)

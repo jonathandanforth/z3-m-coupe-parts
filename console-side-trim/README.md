@@ -8,14 +8,14 @@ Long trim along the lower side of the center console. The first two are leather 
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51162491375 | left, black |
-| 51162491376 | right, black |
-| 51168412373 | left, black, from 04/1999 |
-| 51168412374 | right, black, from 04/1999 |
-| 51168412375 | left, beige, from 04/1999 |
-| 51168412376 | right, beige, from 04/1999 |
+| Number | With spaces | Version |
+|---|---|---|
+| 51162491375 | 51 16 2 491 375 | left, black |
+| 51162491376 | 51 16 2 491 376 | right, black |
+| 51168412373 | 51 16 8 412 373 | left, black, from 04/1999 |
+| 51168412374 | 51 16 8 412 374 | right, black, from 04/1999 |
+| 51168412375 | 51 16 8 412 375 | left, beige, from 04/1999 |
+| 51168412376 | 51 16 8 412 376 | right, beige, from 04/1999 |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/storing_partition_cover.html)

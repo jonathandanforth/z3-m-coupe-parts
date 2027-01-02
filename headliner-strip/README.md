@@ -6,9 +6,9 @@ Plastic strip at the headliner, for the lifting roof.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51448407654 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51448407654 | 51 44 8 407 654 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/headlining_handle.html)

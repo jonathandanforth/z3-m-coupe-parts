@@ -6,12 +6,12 @@ Soft stops that the hood and tailgate close against. Four different shapes.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51248254063 | one version |
-| 51718407377 | one version |
-| 51451948136 | from 04/1997 |
-| 51238123298 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51248254063 | 51 24 8 254 063 | one version |
+| 51718407377 | 51 71 8 407 377 | one version |
+| 51451948136 | 51 45 1 948 136 | from 04/1997 |
+| 51238123298 | 51 23 8 123 298 | one version |
 
 - **Used per car:** 1 or 2 of each
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/bodywork/engine_mood_mounting_parts.html)

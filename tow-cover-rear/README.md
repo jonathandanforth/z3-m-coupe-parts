@@ -6,9 +6,9 @@ Cover over the tow eye hole in the rear bumper.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51128398771 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51128398771 | 51 12 8 398 771 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/m_trim_panel_rear.html)

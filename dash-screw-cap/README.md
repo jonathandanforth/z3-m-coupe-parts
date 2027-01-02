@@ -6,15 +6,15 @@ Cap over the dash screws, made in the interior colors.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51458399931 | black |
-| 51458399932 | beige |
-| 51452491581 | grey |
-| 51452491582 | Kyalami |
-| 51452491583 | Imola red |
-| 51452491584 | Estoril blue |
-| 51452491585 | Evergreen |
+| Number | With spaces | Version |
+|---|---|---|
+| 51458399931 | 51 45 8 399 931 | black |
+| 51458399932 | 51 45 8 399 932 | beige |
+| 51452491581 | 51 45 2 491 581 | grey |
+| 51452491582 | 51 45 2 491 582 | Kyalami |
+| 51452491583 | 51 45 2 491 583 | Imola red |
+| 51452491584 | 51 45 2 491 584 | Estoril blue |
+| 51452491585 | 51 45 2 491 585 | Evergreen |
 
 - **Used per car:** 3
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/trim_panel_dashboard.html)

@@ -6,10 +6,10 @@ Cover over a door panel fixing.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51411903734 | black |
-| 51418398921 | beige |
+| Number | With spaces | Version |
+|---|---|---|
+| 51411903734 | 51 41 1 903 734 | black |
+| 51418398921 | 51 41 8 398 921 | beige |
 
 - **Used per car:** to be confirmed
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/door_lining_single_parts.html)

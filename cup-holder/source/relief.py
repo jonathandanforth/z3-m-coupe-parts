@@ -8,4 +8,4 @@ c=.3; x0,x1,y0,y1=119.1-c,121.7+c,-39.3-c,-35.3+c
 k=cq.Workplane(P).center((x0+x1)/2,(y0+y1)/2).rect(x1-x0,y1-y0).extrude(7.1+c).union(cq.Workplane(P).center((x0+x1)/2,(y0+y1)/2).rect(x1-x0,y1-y0).extrude(-4)).val()
 N=A.cut(k); S=N.Solids(); print('lid',N.isValid(),len(S),round(A.Volume()-N.Volume(),2),'mm3 removed')
 print('overlap with insert',round(S[0].intersect(B).Volume(),3),'gap',round(S[0].distance(B),3))
-w=cq.Workplane(obj=S[0]); cq.exporters.export(w,'cup-holder-lid.step'); cq.exporters.export(w,'cup-holder-lid.stl',tolerance=.01,angularTolerance=.15)
+w=cq.Workplane(obj=S[0]); cq.exporters.export(w,'cup-holder-lid-51168398250-51168413622.step'); cq.exporters.export(w,'cup-holder-lid-51168398250-51168413622.stl',tolerance=.01,angularTolerance=.15)

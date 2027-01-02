@@ -6,9 +6,9 @@ Double speaker box behind the seats. Harman Kardon cars only.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 65108400253 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 65108400253 | 65 10 8 400 253 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/audio_navigation_electronic_systems/parts_for_harman_kardon_top_hifi_system.html)

@@ -6,9 +6,9 @@ Pull that opens the fuel door by hand if the actuator fails.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51258234140 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51258234140 | 51 25 8 234 140 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/bodywork/side_panel_tail_trim.html)

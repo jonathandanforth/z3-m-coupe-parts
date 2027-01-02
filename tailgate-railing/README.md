@@ -6,10 +6,10 @@ Trim strip listed by BMW as "trunk lid railing".
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51498400144 | black |
-| 51498401702 | beige |
+| Number | With spaces | Version |
+|---|---|---|
+| 51498400144 | 51 49 8 400 144 | black |
+| 51498401702 | 51 49 8 401 702 | beige |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/trim_panel_rear_trunk_trunk_lid.html)

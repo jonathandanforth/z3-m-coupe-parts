@@ -6,10 +6,10 @@ Surround or blank at the fog lamp switch.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51458397824 | plain |
-| 51458400290 | leather |
+| Number | With spaces | Version |
+|---|---|---|
+| 51458397824 | 51 45 8 397 824 | plain |
+| 51458400290 | 51 45 8 400 290 | leather |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/trim_panel_dashboard.html)

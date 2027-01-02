@@ -6,9 +6,9 @@ Push-in clip that joins the two column covers.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51131885399 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51131885399 | 51 13 1 885 399 | one version |
 
 - **Used per car:** 3
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/steering_drive_shaft/fixed_steering_column_tube.html)

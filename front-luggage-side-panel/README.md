@@ -6,13 +6,13 @@ Lower side panel of the trunk, ahead of the wheel housing.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51478400119 | left, black (from the regular Z3 coupe list) |
-| 51478401668 | right, black |
-| 51478401748 | right, beige |
-| 51478401928 | right, black, with CD changer or hi-fi |
-| 51478401798 | right, beige, with CD changer or hi-fi |
+| Number | With spaces | Version |
+|---|---|---|
+| 51478400119 | 51 47 8 400 119 | left, black (from the regular Z3 coupe list) |
+| 51478401668 | 51 47 8 401 668 | right, black |
+| 51478401748 | 51 47 8 401 748 | right, beige |
+| 51478401928 | 51 47 8 401 928 | right, black, with CD changer or hi-fi |
+| 51478401798 | 51 47 8 401 798 | right, beige, with CD changer or hi-fi |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/lateral_trim_panel.html)

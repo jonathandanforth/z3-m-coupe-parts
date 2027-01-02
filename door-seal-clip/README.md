@@ -6,9 +6,9 @@ Clip that holds the strip at the bottom of the door window.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51211977747 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51211977747 | 51 21 1 977 747 | one version |
 
 - **Used per car:** 10
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/bodywork/door_weatherstrip.html)

@@ -6,9 +6,9 @@ Cover over the positive battery terminal.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 61211385139 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 61211385139 | 61 21 1 385 139 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_electrical_system/battery.html)

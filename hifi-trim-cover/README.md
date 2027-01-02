@@ -6,10 +6,10 @@ Small cover in the trim behind the seats, for cars with the hi-fi option.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51478407258 | black |
-| 51478407542 | beige 2 |
+| Number | With spaces | Version |
+|---|---|---|
+| 51478407258 | 51 47 8 407 258 | black |
+| 51478407542 | 51 47 8 407 542 | beige 2 |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/stowage_box.html)

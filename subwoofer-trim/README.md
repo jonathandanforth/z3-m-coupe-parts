@@ -6,10 +6,10 @@ Trim over the subwoofer. Harman Kardon cars only.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51468400391 | black |
-| 51468400392 | beige 2 |
+| Number | With spaces | Version |
+|---|---|---|
+| 51468400391 | 51 46 8 400 391 | black |
+| 51468400392 | 51 46 8 400 392 | beige 2 |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/stowage_box.html)

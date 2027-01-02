@@ -6,10 +6,10 @@ Clamp behind the tow hook covers in both bumpers.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51127164686 | one version |
-| 51128144769 | until 05/2002, replaced by 51127164686 |
+| Number | With spaces | Version |
+|---|---|---|
+| 51127164686 | 51 12 7 164 686 | one version |
+| 51128144769 | 51 12 8 144 769 | until 05/2002, replaced by 51127164686 |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/m_trim_panel_front.html)

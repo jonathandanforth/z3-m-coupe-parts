@@ -6,10 +6,10 @@ Lid of the windshield washer tank.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 61667467951 | one version |
-| 61667264145 | until 06/2002, replaced by 61667467951 |
+| Number | With spaces | Version |
+|---|---|---|
+| 61667467951 | 61 66 7 467 951 | one version |
+| 61667264145 | 61 66 7 264 145 | until 06/2002, replaced by 61667467951 |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_electrical_system/single_parts_for_cleaning_system_container.html)

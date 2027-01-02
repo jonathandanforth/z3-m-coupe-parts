@@ -6,9 +6,9 @@ Blank cap for an unused switch opening in the center console.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51168400712 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51168400712 | 51 16 8 400 712 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/storing_partition.html)

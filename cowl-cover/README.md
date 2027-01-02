@@ -6,10 +6,10 @@ Plastic cover below the windshield.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51318397500 | until 9/1999 |
-| 51318413095 | from 9/1999 |
+| Number | With spaces | Version |
+|---|---|---|
+| 51318397500 | 51 31 8 397 500 | until 9/1999 |
+| 51318413095 | 51 31 8 413 095 | from 9/1999 |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/exterior_trim_grille.html)

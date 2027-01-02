@@ -10,10 +10,10 @@ Small slotted cover on the side of the center console.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51168398996 | black |
-| 51168398997 | beige |
+| Number | With spaces | Version |
+|---|---|---|
+| 51168398996 | 51 16 8 398 996 | black |
+| 51168398997 | 51 16 8 398 997 | beige |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/storing_partition.html)
@@ -53,4 +53,4 @@ One plate: 21 min, 3 g. No supports.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| 0.13.0 | drawn for the [interior model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/interior) | [STEP](cad/console-grille.step), [STL](cad/console-grille.stl) | [3MF](print/console-grille-0.13.0-test-fit-asa.3mf) |
+| 0.13.0 | drawn for the [interior model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/interior) | [STEP](cad/console-grille-51168398996.step), [STL](cad/console-grille-51168398996.stl) | [3MF](print/console-grille-51168398996-0.13.0-test-fit-asa.3mf) |

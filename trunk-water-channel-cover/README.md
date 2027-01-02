@@ -6,10 +6,10 @@ Cover over the water channel at the side of the tailgate opening.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51498407089 | left |
-| 51498407090 | right |
+| Number | With spaces | Version |
+|---|---|---|
+| 51498407089 | 51 49 8 407 089 | left |
+| 51498407090 | 51 49 8 407 090 | right |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/lateral_trim_panel.html)

@@ -6,10 +6,10 @@ Button on the power seat switch.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 61318410677 | from 07/1997 |
-| 61318407547 | until 07/1997 |
+| Number | With spaces | Version |
+|---|---|---|
+| 61318410677 | 61 31 8 410 677 | from 07/1997 |
+| 61318407547 | 61 31 8 407 547 | until 07/1997 |
 
 - **Used per car:** 2
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/seats/front_seat_backrest_frame.html)

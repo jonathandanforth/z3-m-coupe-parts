@@ -56,6 +56,10 @@ part-name/
 
 - **Status line:** near the top of the README. Say whether it is drawn, printed, fitted or in use, which version, and what is still a guess.
 - **Sizes:** each one labeled `measured`, `scanned`, `catalog` or `estimated`.
+- **Part numbers:** people find a part by its BMW number, so it has to be findable for good.
+  - The page's "BMW part numbers" table gives each number twice: `51498400143` and `51 49 8 400 143`. No number? Keep the section and say so.
+  - Every file in `cad/` and `print/` has the number in its name, after the part and before the version: `door-covering-left-51418407767.step`, `cargo-cover-end-covers-51478400135-51478400136-5.4.0-asa.3mf`. A left and a right part each get their own. If only the color differs, use the black one. If it isn't certain which number applies, name the candidates and say so on the page.
+  - `python3 tools/part_numbers.py --write` fills in the spaced numbers and rebuilds [catalog/part-numbers.md](catalog/part-numbers.md).
 - **Versions:** see [Revisions](README.md#revisions). Every changed print file gets a new number.
 
 **Update the READMEs in the same pull request.** When a part is added, changed, printed or tried in a car, change its own README, its status in `catalog/README.md` and `catalog/parts.csv`, and its row in the main [README](README.md). Nobody should have to ask for that.
@@ -76,10 +80,11 @@ This repository is public, and its history is permanent.
 ```
 pip install -r tools/requirements.txt
 python3 tools/check_print.py your-part/cad/part.stl
+python3 tools/part_numbers.py --write        # after adding or changing a BMW number
 python3 tools/check_contribution.py          # add origin/dev/drafts if that is your target
 ```
 
-The second one looks for private details, oversized files and a forgotten README. It can't judge pictures, so look at each one yourself.
+The last one looks for private details, oversized files, a forgotten README and missing part numbers. It can't judge pictures, so look at each one yourself.
 
 ## The pull request
 

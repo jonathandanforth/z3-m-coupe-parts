@@ -6,9 +6,9 @@ Partition of the electronics compartment under the hood.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51718401366 | from 6/1996 |
+| Number | With spaces | Version |
+|---|---|---|
+| 51718401366 | 51 71 8 401 366 | from 6/1996 |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/various_body_parts.html)

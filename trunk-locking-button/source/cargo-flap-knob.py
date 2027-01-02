@@ -23,5 +23,5 @@ def knob():
     return head.union(sh)
 if __name__=='__main__':
     k=knob(); o=sys.argv[1]; assert k.solids().size()==1 and k.val().isValid()
-    cq.exporters.export(k,o+'/cargo-flap-knob.step'); cq.exporters.export(k,o+'/cargo-flap-knob.stl',tolerance=.01,angularTolerance=.1)
+    cq.exporters.export(k,o+'/cargo-flap-knob-51468401895.step'); cq.exporters.export(k,o+'/cargo-flap-knob-51468401895.stl',tolerance=.01,angularTolerance=.1)
     print(k.val().BoundingBox().zlen,k.val().Volume())

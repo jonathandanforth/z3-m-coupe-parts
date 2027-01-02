@@ -6,10 +6,10 @@ Large hard shell on the back of the seat.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 52108400975 | black, from 03/1997 |
-| 52108400976 | beige, from 03/1997 |
+| Number | With spaces | Version |
+|---|---|---|
+| 52108400975 | 52 10 8 400 975 | black, from 03/1997 |
+| 52108400976 | 52 10 8 400 976 | beige, from 03/1997 |
 
 - **Used per car:** 2
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/seats/front_seat_backrest_frame.html)

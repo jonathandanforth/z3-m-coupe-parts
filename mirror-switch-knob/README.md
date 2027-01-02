@@ -6,9 +6,9 @@ Small knob on the outside mirror switch.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 61311372463 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 61311372463 | 61 31 1 372 463 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_electrical_system/various_switches.html)

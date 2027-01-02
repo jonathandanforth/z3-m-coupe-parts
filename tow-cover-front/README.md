@@ -6,9 +6,9 @@ Cover over the tow eye hole in the front bumper.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51118398767 | primed |
+| Number | With spaces | Version |
+|---|---|---|
+| 51118398767 | 51 11 8 398 767 | primed |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/m_trim_panel_front.html)

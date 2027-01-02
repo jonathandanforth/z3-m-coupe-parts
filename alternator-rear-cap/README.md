@@ -6,9 +6,9 @@ Cap on the back of the Valeo alternator, with the opening for its cooling air.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 12311405919 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 12311405919 | 12 31 1 405 919 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/engine_electrical_system/alternator_individual_parts.html)

@@ -6,10 +6,10 @@ The lid with the plus sign and the side cover of the jump start terminal under t
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 12421730712 | one version |
-| 12421433236 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 12421730712 | 12 42 1 730 712 | one version |
+| 12421433236 | 12 42 1 433 236 | one version |
 
 - **Used per car:** 1 of each
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/engine_electrical_system/battery_cable.html)

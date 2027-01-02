@@ -6,9 +6,9 @@ Cap over the top of the front strut, under the hood.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 31311139453 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 31311139453 | 31 31 1 139 453 | one version |
 
 - **Used per car:** 2
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/front_rear_axle/guide_support_spring_pad_attaching_parts.html)

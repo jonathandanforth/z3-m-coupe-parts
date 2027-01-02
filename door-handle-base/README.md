@@ -6,9 +6,9 @@ Thin frame between the outer handle and the door skin.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51211977669 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51211977669 | 51 21 1 977 669 | one version |
 
 - **Used per car:** 2
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/bodywork/front_door_control_door_lock.html)

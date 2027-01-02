@@ -6,10 +6,10 @@ Fresh air vent at each end of the dash.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 64228397715 | left |
-| 64228397716 | right |
+| Number | With spaces | Version |
+|---|---|---|
+| 64228397715 | 64 22 8 397 715 | left |
+| 64228397716 | 64 22 8 397 716 | right |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/heater_and_air_conditioning/outflow_nozzles_covers.html)

@@ -6,9 +6,9 @@ Cap over a locking wheel bolt.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 36131180374 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 36131180374 | 36 13 1 180 374 | one version |
 
 - **Used per car:** 4
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/wheels/wheel_bolt_lock_with_adaptor.html)

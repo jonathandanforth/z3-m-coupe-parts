@@ -6,10 +6,10 @@ Trim around the CD changer or amplifier.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51478407140 | one version |
-| 51478407190 | beige 2 |
+| Number | With spaces | Version |
+|---|---|---|
+| 51478407140 | 51 47 8 407 140 | one version |
+| 51478407190 | 51 47 8 407 190 | beige 2 |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/stowage_box.html)

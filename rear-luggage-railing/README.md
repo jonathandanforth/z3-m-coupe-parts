@@ -6,12 +6,12 @@ Upper side trim of the trunk, from the front railing back to the tailgate.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51478400113 | left, black |
-| 51478400114 | right, black |
-| 51478401695 | left, beige |
-| 51478401696 | right, beige |
+| Number | With spaces | Version |
+|---|---|---|
+| 51478400113 | 51 47 8 400 113 | left, black |
+| 51478400114 | 51 47 8 400 114 | right, black |
+| 51478401695 | 51 47 8 401 695 | left, beige |
+| 51478401696 | 51 47 8 401 696 | right, beige |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/lateral_trim_panel.html)
