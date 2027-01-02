@@ -6,9 +6,9 @@ Cover over the wiper arm nut.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 61611383432 | replaced by 61615A3F9D8 |
+| Number | With spaces | Version |
+|---|---|---|
+| 61611383432 | 61 61 1 383 432 | replaced by 61615A3F9D8 |
 
 - **Used per car:** 2
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_electrical_system/single_wiper_parts.html)

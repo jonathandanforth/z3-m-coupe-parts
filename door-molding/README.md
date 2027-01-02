@@ -6,14 +6,14 @@ Trim molding on the door panel.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51418398737 | left, black |
-| 51418398738 | right, black |
-| 51418398739 | left, beige, until 4/1999 |
-| 51418398740 | right, beige, until 4/1999 |
-| 51418413501 | left, beige, from 4/1999 |
-| 51418413502 | right, beige, from 4/1999 |
+| Number | With spaces | Version |
+|---|---|---|
+| 51418398737 | 51 41 8 398 737 | left, black |
+| 51418398738 | 51 41 8 398 738 | right, black |
+| 51418398739 | 51 41 8 398 739 | left, beige, until 4/1999 |
+| 51418398740 | 51 41 8 398 740 | right, beige, until 4/1999 |
+| 51418413501 | 51 41 8 413 501 | left, beige, from 4/1999 |
+| 51418413502 | 51 41 8 413 502 | right, beige, from 4/1999 |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/door_lining_single_parts.html)

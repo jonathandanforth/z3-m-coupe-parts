@@ -6,9 +6,9 @@ Button on top of the door that shows and sets the lock.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51211805643 | black |
+| Number | With spaces | Version |
+|---|---|---|
+| 51211805643 | 51 21 1 805 643 | black |
 
 - **Used per car:** 2
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/bodywork/door_lock_front.html)

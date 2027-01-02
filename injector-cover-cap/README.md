@@ -6,9 +6,9 @@ Round cap over the bolts of the injector cover.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 11121726089 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 11121726089 | 11 12 1 726 089 | one version |
 
 - **Used per car:** 2
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/fuel_system/fuel_injection_system_injection_valve.html)

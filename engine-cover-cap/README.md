@@ -6,9 +6,9 @@ Cap over the fixings of the M-Power engine cover.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 11121403345 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 11121403345 | 11 12 1 403 345 | one version |
 
 - **Used per car:** 2
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/engine/cylinder_head_cover.html)

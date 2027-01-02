@@ -6,9 +6,9 @@ Blank cover for an unused switch opening in the center console.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51162492136 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51162492136 | 51 16 2 492 136 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/storing_partition_cover.html)

@@ -6,9 +6,9 @@ Painted panel above the rear plate that holds the plate lamps.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51129071879 | painted |
+| Number | With spaces | Version |
+|---|---|---|
+| 51129071879 | 51 12 9 071 879 | painted |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/m_trim_panel_rear.html)

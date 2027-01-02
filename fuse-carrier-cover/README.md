@@ -6,12 +6,12 @@ Covers for the separate ten-way fuse carrier.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 61138380690 | one version |
-| 61138382460 | until 06/2002, replaced by 61138380690 |
-| 61138382459 | one version |
-| 61138382461 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 61138380690 | 61 13 8 380 690 | one version |
+| 61138382460 | 61 13 8 382 460 | until 06/2002, replaced by 61138380690 |
+| 61138382459 | 61 13 8 382 459 | one version |
+| 61138382461 | 61 13 8 382 461 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_electrical_system/single_components_for_fuse_housing.html)

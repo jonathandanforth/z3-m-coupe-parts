@@ -6,12 +6,12 @@ Latch pieces of the glove box.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51458397597 | catch |
-| 51161849472 | catch, upper |
-| 51161946513 | catch, lower |
-| 51168400296 | catch, 2 used |
+| Number | With spaces | Version |
+|---|---|---|
+| 51458397597 | 51 45 8 397 597 | catch |
+| 51161849472 | 51 16 1 849 472 | catch, upper |
+| 51161946513 | 51 16 1 946 513 | catch, lower |
+| 51168400296 | 51 16 8 400 296 | catch, 2 used |
 
 - **Used per car:** 1 set
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/glove_box.html)

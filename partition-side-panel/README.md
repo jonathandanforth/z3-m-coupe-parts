@@ -6,22 +6,22 @@ Panel beside the rear storage box.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51468400129 | left |
-| 51468400130 | right |
-| 51468400957 | left, dark gray |
-| 51468401293 | left, evergreen |
-| 51468401295 | left, Imola red |
-| 51468401297 | left, Kyalami |
-| 51468401343 | left, Estoril blue |
-| 51468401709 | left, beige 2 |
-| 51468400958 | right, dark gray |
-| 51468401294 | right, evergreen |
-| 51468401296 | right, Imola red |
-| 51468401298 | right, Kyalami |
-| 51468401344 | right, Estoril blue |
-| 51468401710 | right, beige 2 |
+| Number | With spaces | Version |
+|---|---|---|
+| 51468400129 | 51 46 8 400 129 | left |
+| 51468400130 | 51 46 8 400 130 | right |
+| 51468400957 | 51 46 8 400 957 | left, dark gray |
+| 51468401293 | 51 46 8 401 293 | left, evergreen |
+| 51468401295 | 51 46 8 401 295 | left, Imola red |
+| 51468401297 | 51 46 8 401 297 | left, Kyalami |
+| 51468401343 | 51 46 8 401 343 | left, Estoril blue |
+| 51468401709 | 51 46 8 401 709 | left, beige 2 |
+| 51468400958 | 51 46 8 400 958 | right, dark gray |
+| 51468401294 | 51 46 8 401 294 | right, evergreen |
+| 51468401296 | 51 46 8 401 296 | right, Imola red |
+| 51468401298 | 51 46 8 401 298 | right, Kyalami |
+| 51468401344 | 51 46 8 401 344 | right, Estoril blue |
+| 51468401710 | 51 46 8 401 710 | right, beige 2 |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/stowage_box.html)

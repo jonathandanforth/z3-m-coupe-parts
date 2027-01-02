@@ -6,10 +6,10 @@ Panel across the back of the trunk, below the tailgate opening.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51478411412 | black |
-| 51478411413 | beige |
+| Number | With spaces | Version |
+|---|---|---|
+| 51478411412 | 51 47 8 411 412 | black |
+| 51478411413 | 51 47 8 411 413 | beige |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/trunk_trim_panel.html)

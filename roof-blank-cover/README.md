@@ -6,9 +6,9 @@ Blank cover beside the hands-free housing in the roof lining.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51168398101 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51168398101 | 51 16 8 398 101 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/headlining_handle.html)

@@ -6,11 +6,11 @@ Two frames and a cover for the interior alarm sensor in the roof.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51448243666 | one version |
-| 51448243665 | one version |
-| 51448249973 | black |
+| Number | With spaces | Version |
+|---|---|---|
+| 51448243666 | 51 44 8 243 666 | one version |
+| 51448243665 | 51 44 8 243 665 | one version |
+| 51448249973 | 51 44 8 249 973 | black |
 
 - **Used per car:** 1 of each
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/headlining_handle.html)

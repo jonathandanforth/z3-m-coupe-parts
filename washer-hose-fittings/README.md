@@ -6,10 +6,10 @@ T-piece and elbow in the windshield washer hoses.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 61661378617 | one version |
-| 61668374371 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 61661378617 | 61 66 1 378 617 | one version |
+| 61668374371 | 61 66 8 374 371 | one version |
 
 - **Used per car:** 1 T-piece, 2 elbows
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_electrical_system/single_parts_for_windshield_cleaning.html)

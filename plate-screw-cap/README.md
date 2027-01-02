@@ -6,10 +6,10 @@ Cap over the license plate screws. The rear storage box uses 8 of the black one.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51181813017 | white |
-| 51181823474 | black |
+| Number | With spaces | Version |
+|---|---|---|
+| 51181813017 | 51 18 1 813 017 | white |
+| 51181823474 | 51 18 1 823 474 | black |
 
 - **Used per car:** to be confirmed
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/m_trim_panel_front.html)

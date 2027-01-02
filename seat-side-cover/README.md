@@ -6,14 +6,14 @@ Cover on the outer side of the seat base, with the seat switch in it.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 52108398245 | left, black, from 03/1997 |
-| 52108398246 | right, black, from 03/1997 |
-| 52108398247 | left, beige, from 03/1997 |
-| 52108398248 | right, beige, from 03/1997 |
-| 52108411961 | left, dark beige, from 12/1998 |
-| 52108411962 | right, dark beige, from 12/1998 |
+| Number | With spaces | Version |
+|---|---|---|
+| 52108398245 | 52 10 8 398 245 | left, black, from 03/1997 |
+| 52108398246 | 52 10 8 398 246 | right, black, from 03/1997 |
+| 52108398247 | 52 10 8 398 247 | left, beige, from 03/1997 |
+| 52108398248 | 52 10 8 398 248 | right, beige, from 03/1997 |
+| 52108411961 | 52 10 8 411 961 | left, dark beige, from 12/1998 |
+| 52108411962 | 52 10 8 411 962 | right, dark beige, from 12/1998 |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/seats/front_seat_backrest_frame.html)

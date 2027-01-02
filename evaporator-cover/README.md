@@ -8,9 +8,9 @@ Cover on the side of the heater housing, over the evaporator.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 64111376851 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 64111376851 | 64 11 1 376 851 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/heater_and_air_conditioning/housing_parts_air_conditioning.html)

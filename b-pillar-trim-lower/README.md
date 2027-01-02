@@ -6,12 +6,12 @@ Lower trim behind the door, listed by BMW as "column-centre lower".
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51438400117 | left, black |
-| 51438400118 | right, black |
-| 51438401397 | left, beige |
-| 51438401398 | right, beige |
+| Number | With spaces | Version |
+|---|---|---|
+| 51438400117 | 51 43 8 400 117 | left, black |
+| 51438400118 | 51 43 8 400 118 | right, black |
+| 51438401397 | 51 43 8 401 397 | left, beige |
+| 51438401398 | 51 43 8 401 398 | right, beige |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/lateral_trim_panel.html)

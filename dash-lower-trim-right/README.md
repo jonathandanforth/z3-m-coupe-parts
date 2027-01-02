@@ -6,9 +6,9 @@ Lower dash trim on the right.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51458397454 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51458397454 | 51 45 8 397 454 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/trim_panel_dashboard.html)

@@ -6,9 +6,9 @@ Clip that holds the high brake light.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 63258407161 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 63258407161 | 63 25 8 407 161 | one version |
 
 - **Used per car:** 3
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/lighting/third_stoplamp.html)

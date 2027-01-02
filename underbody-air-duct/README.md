@@ -6,10 +6,10 @@ Air duct shown with the underbody and wheel housing covers.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51718398827 | left |
-| 51718398828 | right |
+| Number | With spaces | Version |
+|---|---|---|
+| 51718398827 | 51 71 8 398 827 | left |
+| 51718398828 | 51 71 8 398 828 | right |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/covering_lower.html)

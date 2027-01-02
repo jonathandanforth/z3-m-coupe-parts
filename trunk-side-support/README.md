@@ -6,10 +6,10 @@ Hidden support behind the front trunk side panel.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51478400375 | left |
-| 51478400376 | right |
+| Number | With spaces | Version |
+|---|---|---|
+| 51478400375 | 51 47 8 400 375 | left |
+| 51478400376 | 51 47 8 400 376 | right |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/lateral_trim_panel.html)

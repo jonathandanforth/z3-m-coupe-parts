@@ -6,9 +6,9 @@ Spacer under the roller blind cassette.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 11742241414 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 11742241414 | 11 74 2 241 414 | one version |
 
 - **Used per car:** 4
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/roller_screen_load_area_roller_net.html)

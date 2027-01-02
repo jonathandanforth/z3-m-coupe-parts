@@ -6,11 +6,11 @@ Small cap used over screws on the tailgate, console and dash.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51161949793 | black |
-| 51168398920 | beige |
-| 51188401348 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51161949793 | 51 16 1 949 793 | black |
+| 51168398920 | 51 16 8 398 920 | beige |
+| 51188401348 | 51 18 8 401 348 | one version |
 
 - **Used per car:** 2 tailgate, 2 console, some in the dash
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/trim_panel_rear_trunk_trunk_lid.html)

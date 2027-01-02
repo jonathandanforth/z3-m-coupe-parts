@@ -6,22 +6,22 @@ Storage box between and behind the seats.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51468400131 | without Harman Kardon |
-| 51468401474 | with Harman Kardon |
-| 51468400908 | dark gray |
-| 51468400909 | evergreen |
-| 51468400916 | Imola red |
-| 51468400941 | Kyalami |
-| 51468400952 | Estoril blue |
-| 51468401475 | dark gray, with Harman Kardon |
-| 51468401476 | evergreen, with Harman Kardon |
-| 51468401477 | Imola red, with Harman Kardon |
-| 51468401478 | Kyalami, with Harman Kardon |
-| 51468401479 | Estoril blue, with Harman Kardon |
-| 51468401480 | beige 2, with Harman Kardon |
-| 51468401711 | beige 2 |
+| Number | With spaces | Version |
+|---|---|---|
+| 51468400131 | 51 46 8 400 131 | without Harman Kardon |
+| 51468401474 | 51 46 8 401 474 | with Harman Kardon |
+| 51468400908 | 51 46 8 400 908 | dark gray |
+| 51468400909 | 51 46 8 400 909 | evergreen |
+| 51468400916 | 51 46 8 400 916 | Imola red |
+| 51468400941 | 51 46 8 400 941 | Kyalami |
+| 51468400952 | 51 46 8 400 952 | Estoril blue |
+| 51468401475 | 51 46 8 401 475 | dark gray, with Harman Kardon |
+| 51468401476 | 51 46 8 401 476 | evergreen, with Harman Kardon |
+| 51468401477 | 51 46 8 401 477 | Imola red, with Harman Kardon |
+| 51468401478 | 51 46 8 401 478 | Kyalami, with Harman Kardon |
+| 51468401479 | 51 46 8 401 479 | Estoril blue, with Harman Kardon |
+| 51468401480 | 51 46 8 401 480 | beige 2, with Harman Kardon |
+| 51468401711 | 51 46 8 401 711 | beige 2 |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/stowage_box.html)

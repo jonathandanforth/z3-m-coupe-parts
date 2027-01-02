@@ -6,10 +6,10 @@ Button that holds the footwell side trim.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51458116321 | black |
-| 51438399616 | beige |
+| Number | With spaces | Version |
+|---|---|---|
+| 51458116321 | 51 45 8 116 321 | black |
+| 51438399616 | 51 43 8 399 616 | beige |
 
 - **Used per car:** 2
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/trim_panel_leg_room.html)

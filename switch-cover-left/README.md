@@ -6,9 +6,9 @@ Switch surround at the left of the dash.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51458398844 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51458398844 | 51 45 8 398 844 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/trim_panel_dashboard.html)

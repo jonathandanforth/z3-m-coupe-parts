@@ -6,10 +6,10 @@ Plastic support behind the corner of the rear bumper.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51128397521 | left |
-| 51128397522 | right |
+| Number | With spaces | Version |
+|---|---|---|
+| 51128397521 | 51 12 8 397 521 | left |
+| 51128397522 | 51 12 8 397 522 | right |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/m_trim_panel_rear.html)

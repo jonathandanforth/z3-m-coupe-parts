@@ -6,9 +6,9 @@ Hinged carrier for the fuel door, with its spring clip.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51178398168 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51178398168 | 51 17 8 398 168 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/bodywork/side_panel_tail_trim.html)

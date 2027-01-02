@@ -6,10 +6,10 @@ M side vent in the front fender: a painted body, a dark insert, a chrome strip w
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51132492949 | left |
-| 51132492950 | right |
+| Number | With spaces | Version |
+|---|---|---|
+| 51132492949 | 51 13 2 492 949 | left |
+| 51132492950 | 51 13 2 492 950 | right |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/exterior_trim_grille.html)

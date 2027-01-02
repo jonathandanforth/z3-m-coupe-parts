@@ -8,10 +8,10 @@ Slotted tray for control units, and the plug holder that goes with it.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 61131387775 | one version |
-| 61131387189 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 61131387775 | 61 13 1 387 775 | one version |
+| 61131387189 | 61 13 1 387 189 | one version |
 
 - **Used per car:** 1 of each
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_electrical_system/cable_covering_control_unit_support.html)

@@ -6,9 +6,9 @@ Small square block that locates the rear spoiler on the tailgate.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51718407091 | replaced by 51718407088 |
+| Number | With spaces | Version |
+|---|---|---|
+| 51718407091 | 51 71 8 407 091 | replaced by 51718407088 (51 71 8 407 088) |
 
 - **Used per car:** 3
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/bodywork/single_components_for_trunk_lid.html)

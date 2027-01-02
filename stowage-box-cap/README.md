@@ -6,15 +6,15 @@ Small cap in the rear storage box.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51468401861 | one version |
-| 51468401481 | dark gray |
-| 51468401482 | evergreen |
-| 51468401483 | Imola red |
-| 51468401484 | Kyalami |
-| 51468401485 | Estoril blue |
-| 51468401862 | beige 2 |
+| Number | With spaces | Version |
+|---|---|---|
+| 51468401861 | 51 46 8 401 861 | one version |
+| 51468401481 | 51 46 8 401 481 | dark gray |
+| 51468401482 | 51 46 8 401 482 | evergreen |
+| 51468401483 | 51 46 8 401 483 | Imola red |
+| 51468401484 | 51 46 8 401 484 | Kyalami |
+| 51468401485 | 51 46 8 401 485 | Estoril blue |
+| 51468401862 | 51 46 8 401 862 | beige 2 |
 
 - **Used per car:** 4
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/stowage_box.html)

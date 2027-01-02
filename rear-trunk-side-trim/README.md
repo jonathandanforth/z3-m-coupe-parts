@@ -6,12 +6,12 @@ Large lower side trim around the rear wheel housing.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51478399997 | left, black |
-| 51478401834 | right, black |
-| 51478400813 | left, beige |
-| 51478401464 | right, beige |
+| Number | With spaces | Version |
+|---|---|---|
+| 51478399997 | 51 47 8 399 997 | left, black |
+| 51478401834 | 51 47 8 401 834 | right, black |
+| 51478400813 | 51 47 8 400 813 | left, beige |
+| 51478401464 | 51 47 8 401 464 | right, beige |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/lateral_trim_panel.html)

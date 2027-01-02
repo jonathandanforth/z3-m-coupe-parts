@@ -33,6 +33,7 @@ The gray ones are drawn on a computer. The colored ones are scans of the real ca
 GitHub is a website for sharing project files. This project is a big set of folders, most of them named after one car part.
 
 - **To read about a part,** click its folder on the [front page](https://github.com/jonathandanforth/z3-m-coupe-parts). The description appears under the list of files. Many folders hold only a description so far.
+- **To look up a part number,** open the [part number list](catalog/part-numbers.md) and use your browser's Find in page. Type the number with or without spaces. The search box at the top of GitHub only looks inside files if you have an account.
 - **To see a shape,** open a file ending in `.stl`. GitHub shows most of them in 3D, right on the page.
 - **To save one file,** open it and click the download arrow above it, on the right.
 - **Skip "Download ZIP"** under the green Code button. It takes everything at once, and you almost never want that.

@@ -6,10 +6,10 @@ Covers over the grab handle screws.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51448407626 | cover, 2 used |
-| 51162699051 | cap, 2 used |
+| Number | With spaces | Version |
+|---|---|---|
+| 51448407626 | 51 44 8 407 626 | cover, 2 used |
+| 51162699051 | 51 16 2 699 051 | cap, 2 used |
 
 - **Used per car:** 2 each
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/headlining_handle.html)

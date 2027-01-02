@@ -6,10 +6,10 @@ Trim cap around the trunk tie-down loop.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51478149010 | black |
-| 51478400799 | beige |
+| Number | With spaces | Version |
+|---|---|---|
+| 51478149010 | 51 47 8 149 010 | black |
+| 51478400799 | 51 47 8 400 799 | beige |
 
 - **Used per car:** 3
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/lateral_trim_panel.html)

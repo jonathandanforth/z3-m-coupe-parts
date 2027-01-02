@@ -6,12 +6,12 @@ Kidney grille in the hood.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51138397503 | left, black, until 4/1999 |
-| 51138397504 | right, black, until 4/1999 |
-| 51138412949 | left, chrome, from 4/1999 |
-| 51138412950 | right, chrome, from 4/1999 |
+| Number | With spaces | Version |
+|---|---|---|
+| 51138397503 | 51 13 8 397 503 | left, black, until 4/1999 |
+| 51138397504 | 51 13 8 397 504 | right, black, until 4/1999 |
+| 51138412949 | 51 13 8 412 949 | left, chrome, from 4/1999 |
+| 51138412950 | 51 13 8 412 950 | right, chrome, from 4/1999 |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/exterior_trim_grille.html)

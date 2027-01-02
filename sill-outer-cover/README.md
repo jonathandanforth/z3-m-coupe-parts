@@ -6,12 +6,12 @@ M door sill cover.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51472493807 | left |
-| 51472493808 | right |
-| 51477893373 | left, from 12/1999 |
-| 51477893374 | right, from 12/1999 |
+| Number | With spaces | Version |
+|---|---|---|
+| 51472493807 | 51 47 2 493 807 | left |
+| 51472493808 | 51 47 2 493 808 | right |
+| 51477893373 | 51 47 7 893 373 | left, from 12/1999 |
+| 51477893374 | 51 47 7 893 374 | right, from 12/1999 |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/cover_entrance.html)

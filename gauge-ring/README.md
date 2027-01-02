@@ -6,10 +6,10 @@ Thin chrome rings. The first goes around a gauge, the second around the shifter.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51162491394 | one version |
-| 51162491402 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51162491394 | 51 16 2 491 394 | one version |
+| 51162491402 | 51 16 2 491 402 | one version |
 
 - **Used per car:** to be confirmed
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/storing_partition_cover.html)

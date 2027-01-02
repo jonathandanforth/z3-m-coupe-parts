@@ -6,9 +6,9 @@ Square holder for the small fan that cools the engine computer.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 12901433120 | until 07/2000, replaced by 12902239364 |
+| Number | With spaces | Version |
+|---|---|---|
+| 12901433120 | 12 90 1 433 120 | until 07/2000, replaced by 12902239364 (12 90 2 239 364) |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/engine_electrical_system/control_unit_box.html)

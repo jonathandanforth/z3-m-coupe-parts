@@ -14,7 +14,7 @@ Three arms behind the heater control knobs. A pin on each arm rides in a groove 
 
 ## BMW part numbers
 
-None found for the levers alone. One owner was told that they [came only with the whole control box](https://zroadster.org/threads/heater-cable.20910/). BMW's 64518398743, "set of small parts f heater adjust.lever", has not been checked. It may be something else.
+None found for the levers alone. One owner was told that they [came only with the whole control box](https://zroadster.org/threads/heater-cable.20910/). BMW's 64518398743 (64 51 8 398 743), "set of small parts f heater adjust.lever", has not been checked. It may be something else.
 
 ## Dimensions
 

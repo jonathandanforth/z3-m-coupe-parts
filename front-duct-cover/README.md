@@ -6,10 +6,10 @@ Covers in the front bumper duct set.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51712494708 | one version |
-| 51712494709 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51712494708 | 51 71 2 494 708 | one version |
+| 51712494709 | 51 71 2 494 709 | one version |
 
 - **Used per car:** 1 each
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/air_ducts.html)

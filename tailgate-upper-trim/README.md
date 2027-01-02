@@ -6,9 +6,9 @@ Top strip of the trim around the tailgate glass.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51498400143 | black |
+| Number | With spaces | Version |
+|---|---|---|
+| 51498400143 | 51 49 8 400 143 | black |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/trim_panel_rear_trunk_trunk_lid.html)

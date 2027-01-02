@@ -17,15 +17,15 @@ The window switches push through this trim when its thin edges crack. The brace 
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51162491396 | black |
-| 51168411423 | beige |
-| 51162491397 | gray |
-| 51162491398 | Kyalami |
-| 51162491399 | Imola red |
-| 51162491400 | Estoril blue |
-| 51162491401 | evergreen |
+| Number | With spaces | Version |
+|---|---|---|
+| 51162491396 | 51 16 2 491 396 | black |
+| 51168411423 | 51 16 8 411 423 | beige |
+| 51162491397 | 51 16 2 491 397 | gray |
+| 51162491398 | 51 16 2 491 398 | Kyalami |
+| 51162491399 | 51 16 2 491 399 | Imola red |
+| 51162491400 | 51 16 2 491 400 | Estoril blue |
+| 51162491401 | 51 16 2 491 401 | evergreen |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/storing_partition_cover.html)

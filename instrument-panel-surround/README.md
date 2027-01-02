@@ -6,10 +6,10 @@ Large curved surround around the instruments, driver side.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51458399919 | black |
-| 51458399607 | beige |
+| Number | With spaces | Version |
+|---|---|---|
+| 51458399919 | 51 45 8 399 919 | black |
+| 51458399607 | 51 45 8 399 607 | beige |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/trim_panel_dashboard.html)

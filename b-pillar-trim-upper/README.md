@@ -6,10 +6,10 @@ Upper trim behind the door, listed by BMW as "column-center, top". The seat belt
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51438400149 | left, black |
-| 51438400150 | right, black |
+| Number | With spaces | Version |
+|---|---|---|
+| 51438400149 | 51 43 8 400 149 | left, black |
+| 51438400150 | 51 43 8 400 150 | right, black |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/interior_body_trim_panel.html)

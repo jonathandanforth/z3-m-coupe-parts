@@ -6,11 +6,11 @@ Clips inside the door that guide the lock rods and wiring.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51228202809 | one version |
-| 61131379079 | one version |
-| 61311382372 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51228202809 | 51 22 8 202 809 | one version |
+| 61131379079 | 61 13 1 379 079 | one version |
+| 61311382372 | 61 31 1 382 372 | one version |
 
 - **Used per car:** 2 of each
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/bodywork/front_door_control_door_lock.html)

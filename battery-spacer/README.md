@@ -6,9 +6,9 @@ Hollow block that fills the space beside the battery.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51712268655 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51712268655 | 51 71 2 268 655 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/tools_and_battery_support.html)

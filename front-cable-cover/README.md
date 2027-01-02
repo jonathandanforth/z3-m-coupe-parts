@@ -6,10 +6,10 @@ Cover over the main wiring on each side at the front.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 61131387095 | left |
-| 61131387096 | right |
+| Number | With spaces | Version |
+|---|---|---|
+| 61131387095 | 61 13 1 387 095 | left |
+| 61131387096 | 61 13 1 387 096 | right |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_electrical_system/cable_covering_control_unit_support.html)

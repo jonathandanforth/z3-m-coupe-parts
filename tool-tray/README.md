@@ -6,9 +6,9 @@ Molded tray that holds the car's tools.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 71111096022 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 71111096022 | 71 11 1 096 022 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/inspection_kits_equipment_parts/tool_kit_lifting_jack.html)

@@ -6,9 +6,9 @@ Soft stop with a pin, pressed into the door.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51211970863 | black |
+| Number | With spaces | Version |
+|---|---|---|
+| 51211970863 | 51 21 1 970 863 | black |
 
 - **Used per car:** 4
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/bodywork/front_door_control_door_lock.html)

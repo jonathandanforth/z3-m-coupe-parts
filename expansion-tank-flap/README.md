@@ -6,9 +6,9 @@ Small clip-on piece at the neck of the coolant tank. It is not the pressure cap.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 17111723580 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 17111723580 | 17 11 1 723 580 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/cooling_exhaust_system/radiator_expansion_tank_frame.html)

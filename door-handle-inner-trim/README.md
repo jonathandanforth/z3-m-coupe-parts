@@ -6,10 +6,10 @@ Trim ring around the inner door handle.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51228219023 | left |
-| 51228219024 | right |
+| Number | With spaces | Version |
+|---|---|---|
+| 51228219023 | 51 22 8 219 023 | left |
+| 51228219024 | 51 22 8 219 024 | right |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/bodywork/front_door_control_door_lock.html)

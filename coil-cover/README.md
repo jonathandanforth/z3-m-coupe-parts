@@ -6,9 +6,9 @@ Plastic cover on top of the cylinder head, marked M-Power.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 11121404466 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 11121404466 | 11 12 1 404 466 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/engine/cylinder_head_cover.html)

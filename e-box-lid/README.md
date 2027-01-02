@@ -6,9 +6,9 @@ Lid of the engine computer box.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 12901406422 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 12901406422 | 12 90 1 406 422 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/engine_electrical_system/control_unit_box.html)

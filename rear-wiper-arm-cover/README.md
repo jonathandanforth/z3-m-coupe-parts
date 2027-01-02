@@ -6,9 +6,9 @@ Cover over the rear wiper arm nut.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 61628357518 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 61628357518 | 61 62 8 357 518 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_electrical_system/single_parts_for_rear_window_wiper.html)
