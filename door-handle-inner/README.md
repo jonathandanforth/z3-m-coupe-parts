@@ -6,12 +6,12 @@ Inner pull handle with its bowl.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51221960829 | left, black |
-| 51221960830 | right, black |
-| 51222261149 | left, chrome |
-| 51222261150 | right, chrome |
+| Number | With spaces | Version |
+|---|---|---|
+| 51221960829 | 51 22 1 960 829 | left, black |
+| 51221960830 | 51 22 1 960 830 | right, black |
+| 51222261149 | 51 22 2 261 149 | left, chrome |
+| 51222261150 | 51 22 2 261 150 | right, chrome |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/bodywork/front_door_control_door_lock.html)

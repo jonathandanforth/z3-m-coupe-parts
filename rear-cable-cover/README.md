@@ -6,9 +6,9 @@ Curved cover over the wiring at the rear.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 61138207948 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 61138207948 | 61 13 8 207 948 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_electrical_system/cable_covering.html)

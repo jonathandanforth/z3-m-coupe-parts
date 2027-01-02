@@ -8,9 +8,9 @@ Bracket for the diagnostic socket.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 61107832041 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 61107832041 | 61 10 7 832 041 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_electrical_system/diagnosis_plug.html)

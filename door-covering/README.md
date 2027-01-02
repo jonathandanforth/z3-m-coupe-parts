@@ -8,10 +8,10 @@ Flat, tapered snap-in cover in the door card, number 17 in the door diagram. It 
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51418407767 | left |
-| 51418407768 | right |
+| Number | With spaces | Version |
+|---|---|---|
+| 51418407767 | 51 41 8 407 767 | left |
+| 51418407768 | 51 41 8 407 768 | right |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/door_lining_single_parts.html)
@@ -62,6 +62,6 @@ Both sides are on one plate: 2 h 59 min, 27 g.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| 0.1.0, left and right | drawn for the [interior model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/interior) | [left](cad/door-covering-left.step), [right](cad/door-covering-right.step), STL beside them | [3MF](print/door-coverings-0.1.0-asa.3mf) |
+| 0.1.0, left and right | drawn for the [interior model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/interior) | [left](cad/door-covering-left-51418407767.step), [right](cad/door-covering-right-51418407768.step), STL beside them | [3MF](print/door-coverings-51418407767-51418407768-0.1.0-asa.3mf) |
 
 The right one is the left one mirrored, without the maker's marks.

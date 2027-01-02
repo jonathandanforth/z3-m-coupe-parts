@@ -6,9 +6,9 @@ Base that holds the jump start terminal.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 12421433232 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 12421433232 | 12 42 1 433 232 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/engine_electrical_system/battery_cable.html)

@@ -6,10 +6,10 @@ Cap over the screws in the trunk rear trim.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51478401899 | black |
-| 51478401898 | beige |
+| Number | With spaces | Version |
+|---|---|---|
+| 51478401899 | 51 47 8 401 899 | black |
+| 51478401898 | 51 47 8 401 898 | beige |
 
 - **Used per car:** 4
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/trunk_trim_panel.html)

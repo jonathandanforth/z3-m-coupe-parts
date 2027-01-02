@@ -6,9 +6,9 @@ Cover over the foot of the interior mirror.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51161954117 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51161954117 | 51 16 1 954 117 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/interior_mirror.html)

@@ -6,9 +6,9 @@ Push-in clip for the rear bumper.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51128399166 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51128399166 | 51 12 8 399 166 | one version |
 
 - **Used per car:** 4
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/m_trim_panel_rear.html)

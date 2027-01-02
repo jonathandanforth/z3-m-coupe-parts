@@ -6,9 +6,9 @@ BMW accessory mud flaps for the front wheels, sold as a pair. Not in the parts d
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 82169405191 | front pair, no longer available from BMW |
+| Number | With spaces | Version |
+|---|---|---|
+| 82169405191 | 82 16 9 405 191 | front pair, no longer available from BMW |
 
 - **Used per car:** 1 pair
 - **Number from:** [BMW accessory list for the Z3 coupe, not in the parts diagrams](https://www.sgappdev.com/mcoupe/zaccess.htm)

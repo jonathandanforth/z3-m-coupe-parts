@@ -6,10 +6,10 @@ Curved cover at the rear end of the center console.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51168399268 | black |
-| 51168399269 | beige |
+| Number | With spaces | Version |
+|---|---|---|
+| 51168399268 | 51 16 8 399 268 | black |
+| 51168399269 | 51 16 8 399 269 | beige |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/storing_partition.html)

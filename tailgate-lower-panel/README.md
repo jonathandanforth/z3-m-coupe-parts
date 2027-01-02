@@ -6,10 +6,10 @@ Main inner panel of the tailgate, below the glass.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51498400140 | black |
-| 51498407095 | beige |
+| Number | With spaces | Version |
+|---|---|---|
+| 51498400140 | 51 49 8 400 140 | black |
+| 51498407095 | 51 49 8 407 095 | beige |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/trim_panel_rear_trunk_trunk_lid.html)

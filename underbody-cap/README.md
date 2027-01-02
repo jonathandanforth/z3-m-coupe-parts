@@ -6,9 +6,9 @@ Round cap in the underbody covers.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51718398551 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51718398551 | 51 71 8 398 551 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/covering_lower.html)

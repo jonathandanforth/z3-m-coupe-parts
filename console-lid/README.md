@@ -5,6 +5,10 @@ Replacement for the side-hinged lid over the center console storage box, behind 
 ![Overview](images/overview.png)
 ![Underside](images/underside.png)
 
+## BMW part numbers
+
+None found for the lid alone. BMW's parts list has no separate entry for it. The storage box under it is probably the "front storing partition", 51168119624 (51 16 8 119 624), which is [in the catalog](../console-tray-front/).
+
 ## Versions
 
 - **0.8.0 (current):** the default surface is now satin, and the inside is redrawn. The long rib is straight, a hidden tapering fillet joins it to the top gradually, and the two long braces start in 7 mm curves. The size, hinge and latch are the same as 0.5.0. **Not printed yet**, and there is no print file so far. Files: [STEP](cad/console-lid.step), [STL](cad/console-lid.stl), [source](source/lid/).

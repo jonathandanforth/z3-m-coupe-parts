@@ -6,10 +6,10 @@ Plastic brackets that locate the radiator.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 17111723337 | lower |
-| 17111723341 | upper |
+| Number | With spaces | Version |
+|---|---|---|
+| 17111723337 | 17 11 1 723 337 | lower |
+| 17111723341 | 17 11 1 723 341 | upper |
 
 - **Used per car:** 2 lower, 2 upper
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/cooling_exhaust_system/radiator_expansion_tank_frame.html)

@@ -6,11 +6,11 @@ Channels that carry the engine and injector wiring. The third number is the inje
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 12521724637 | one version |
-| 12521740306 | one version |
-| 12521703521 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 12521724637 | 12 52 1 724 637 | one version |
+| 12521740306 | 12 52 1 740 306 | one version |
+| 12521703521 | 12 52 1 703 521 | one version |
 
 - **Used per car:** 1 of each
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/engine_electrical_system/plug_terminal_engine_wiring_harness.html)

@@ -6,9 +6,9 @@ Soft stop used at the fuel door and in the glove box.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51178153364 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51178153364 | 51 17 8 153 364 | one version |
 
 - **Used per car:** 4: 2 at the fuel door, 2 in the glove box
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/bodywork/side_panel_tail_trim.html)

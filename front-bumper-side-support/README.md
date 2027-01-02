@@ -6,10 +6,10 @@ Ribbed plastic support behind the corner of the front bumper.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51118401801 | left |
-| 51118401802 | right |
+| Number | With spaces | Version |
+|---|---|---|
+| 51118401801 | 51 11 8 401 801 | left |
+| 51118401802 | 51 11 8 401 802 | right |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/m_trim_panel_front.html)

@@ -6,10 +6,10 @@ Front air duct at each side of the radiator.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51718397357 | left |
-| 51718401824 | right |
+| Number | With spaces | Version |
+|---|---|---|
+| 51718397357 | 51 71 8 397 357 | left |
+| 51718401824 | 51 71 8 401 824 | right |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/underbonnet_screen.html)

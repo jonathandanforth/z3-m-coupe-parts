@@ -6,9 +6,9 @@ Coin tray in the door trim.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51418397813 | until 9/1999 |
+| Number | With spaces | Version |
+|---|---|---|
+| 51418397813 | 51 41 8 397 813 | until 9/1999 |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/door_lining_single_parts.html)

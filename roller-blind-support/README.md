@@ -8,12 +8,12 @@ Holder at the trunk side that carries the end of the luggage cover.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51478400115 | left, black |
-| 51478400116 | right, black |
-| 51478401697 | left, beige |
-| 51478401698 | right, beige |
+| Number | With spaces | Version |
+|---|---|---|
+| 51478400115 | 51 47 8 400 115 | left, black |
+| 51478400116 | 51 47 8 400 116 | right, black |
+| 51478401697 | 51 47 8 401 697 | left, beige |
+| 51478401698 | 51 47 8 401 698 | right, beige |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/lateral_trim_panel.html)
@@ -56,6 +56,6 @@ Order from: BMW repair instruction 51 47 155 ([M Coupe repair instructions](http
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| 0.1.0, right and left | [source](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/cargo-cover-holder) on `dev/drafts` | [right](cad/cargo-cover-holder-right.step), [left](cad/cargo-cover-holder-left.step), STL beside them | [3MF](print/cargo-cover-holders-0.1.0-asa.3mf) |
+| 0.1.0, right and left | [source](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/cargo-cover-holder) on `dev/drafts` | [right](cad/cargo-cover-holder-right-51478400116.step), [left](cad/cargo-cover-holder-left-51478400115.step), STL beside them | [3MF](print/cargo-cover-holders-51478400115-51478400116-0.1.0-asa.3mf) |
 
 The molded lettering is left out.

@@ -6,10 +6,10 @@ Short duct from the heater to the side of the dash.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 64228410705 | left |
-| 64228410706 | right |
+| Number | With spaces | Version |
+|---|---|---|
+| 64228410705 | 64 22 8 410 705 | left |
+| 64228410706 | 64 22 8 410 706 | right |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/heater_and_air_conditioning/air_channel.html)

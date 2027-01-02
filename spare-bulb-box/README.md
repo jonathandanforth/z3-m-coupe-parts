@@ -6,9 +6,9 @@ Small case for spare bulbs.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 63212318127 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 63212318127 | 63 21 2 318 127 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/lighting/spare_bulbs_box.html)

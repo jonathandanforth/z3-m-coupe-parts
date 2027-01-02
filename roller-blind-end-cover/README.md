@@ -8,12 +8,12 @@ End cover of the roller blind cassette.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51478400135 | left |
-| 51478400136 | right |
-| 51478401703 | left, beige 2 |
-| 51478401704 | right, beige 2 |
+| Number | With spaces | Version |
+|---|---|---|
+| 51478400135 | 51 47 8 400 135 | left |
+| 51478400136 | 51 47 8 400 136 | right |
+| 51478401703 | 51 47 8 401 703 | left, beige 2 |
+| 51478401704 | 51 47 8 401 704 | right, beige 2 |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/roller_screen_load_area_roller_net.html)
@@ -67,4 +67,4 @@ Order from: BMW repair instruction 51 47 (roller blind) ([M Coupe repair instruc
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| 5.4.0, right and left | [source of 5.3](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/cargo-cover-case) on `dev/drafts` | [right](cad/end-cover-right.step), [left](cad/end-cover-left.step), [fit test](cad/end-cover-fit-test.step), STL beside them | [3MF](print/cargo-cover-end-covers-5.4.0-asa.3mf) |
+| 5.4.0, right and left | [source of 5.3](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/cargo-cover-case) on `dev/drafts` | [right](cad/end-cover-right-51478400136.step), [left](cad/end-cover-left-51478400135.step), [fit test](cad/end-cover-fit-test-51478400135-51478400136.step), STL beside them | [3MF](print/cargo-cover-end-covers-51478400135-51478400136-5.4.0-asa.3mf) |

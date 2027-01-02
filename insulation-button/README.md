@@ -6,11 +6,11 @@ Buttons and a rivet that hold the sound and heat insulation.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51481923999 | one version |
-| 61131373669 | one version |
-| 51481915964 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51481923999 | 51 48 1 923 999 | one version |
+| 61131373669 | 61 13 1 373 669 | one version |
+| 51481915964 | 51 48 1 915 964 | one version |
 
 - **Used per car:** varies
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/sound_insulation.html)

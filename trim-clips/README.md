@@ -6,19 +6,19 @@ Every push-in trim clip met so far.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51411973500 | natural clip, general trim |
-| 51437194187 | clip, pillars and tailgate |
-| 51471840960 | clip, pillars, 13.2 mm long |
-| 51438398207 | clamp, pillars |
-| 51478399492 | sill strip clip |
-| 51478236385 | sill clip, 14.1 mm long |
-| 51478413209 | sill clip, 14.85 mm long, from 4/1999 |
-| 51138412636 | roof edge clip, from 7/1998 |
-| 51132495559 | fender grille clip |
-| 51138399231 | water channel clip |
-| 51167896796 | console clip |
+| Number | With spaces | Version |
+|---|---|---|
+| 51411973500 | 51 41 1 973 500 | natural clip, general trim |
+| 51437194187 | 51 43 7 194 187 | clip, pillars and tailgate |
+| 51471840960 | 51 47 1 840 960 | clip, pillars, 13.2 mm long |
+| 51438398207 | 51 43 8 398 207 | clamp, pillars |
+| 51478399492 | 51 47 8 399 492 | sill strip clip |
+| 51478236385 | 51 47 8 236 385 | sill clip, 14.1 mm long |
+| 51478413209 | 51 47 8 413 209 | sill clip, 14.85 mm long, from 4/1999 |
+| 51138412636 | 51 13 8 412 636 | roof edge clip, from 7/1998 |
+| 51132495559 | 51 13 2 495 559 | fender grille clip |
+| 51138399231 | 51 13 8 399 231 | water channel clip |
+| 51167896796 | 51 16 7 896 796 | console clip |
 
 - **Used per car:** varies
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/interior_body_trim_panel.html)

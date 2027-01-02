@@ -10,10 +10,10 @@ Push-in knob with a toothed shank that holds the side flaps in the trunk. The sl
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51468401895 | black |
-| 51468400411 | beige |
+| Number | With spaces | Version |
+|---|---|---|
+| 51468401895 | 51 46 8 401 895 | black |
+| 51468400411 | 51 46 8 400 411 | beige |
 
 - **Used per car:** 6
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/lateral_trim_panel.html)
@@ -62,7 +62,7 @@ Order from: worked out from the parts diagram, not from a BMW procedure. Confirm
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| 0.1.0 | [cargo-flap-knob.py](source/cargo-flap-knob.py) (CadQuery, every size at the top) | [STEP](cad/cargo-flap-knob.step), [STL](cad/cargo-flap-knob.stl) | [3MF](print/cargo-flap-knobs-0.1.0-asa.3mf) |
+| 0.1.0 | [cargo-flap-knob.py](source/cargo-flap-knob.py) (CadQuery, every size at the top) | [STEP](cad/cargo-flap-knob-51468401895.step), [STL](cad/cargo-flap-knob-51468401895.stl) | [3MF](print/cargo-flap-knobs-51468401895-0.1.0-asa.3mf) |
 
 ### Already published elsewhere
 

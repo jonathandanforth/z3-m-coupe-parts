@@ -6,9 +6,9 @@ Front storage tray, listed by BMW as "storing partition".
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51168119624 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51168119624 | 51 16 8 119 624 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/storing_partition.html)

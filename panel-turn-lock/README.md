@@ -6,11 +6,11 @@ Quarter-turn pin and its insert. They hold the panels under the dash.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51161932255 | one version |
-| 51711916199 | one version |
-| 64111376327 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51161932255 | 51 16 1 932 255 | one version |
+| 51711916199 | 51 71 1 916 199 | one version |
+| 64111376327 | 64 11 1 376 327 | one version |
 
 - **Used per car:** 2 of each
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/trim_panel_dashboard.html)

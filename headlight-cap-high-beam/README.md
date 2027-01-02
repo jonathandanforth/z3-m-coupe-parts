@@ -6,9 +6,9 @@ Cap over the back of the high beam bulb.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 63128361961 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 63128361961 | 63 12 8 361 961 | one version |
 
 - **Used per car:** 2
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/lighting/single_components_for_headlight.html)

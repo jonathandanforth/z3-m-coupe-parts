@@ -6,9 +6,9 @@ Speaker cover in the rear partition.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51468400235 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51468400235 | 51 46 8 400 235 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/stowage_box.html)

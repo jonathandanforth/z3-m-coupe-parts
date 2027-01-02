@@ -6,10 +6,10 @@ Outer covering at the fixed rear side window.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51368399227 | left |
-| 51368399228 | right |
+| Number | With spaces | Version |
+|---|---|---|
+| 51368399227 | 51 36 8 399 227 | left |
+| 51368399228 | 51 36 8 399 228 | right |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/side_window_fixed.html)

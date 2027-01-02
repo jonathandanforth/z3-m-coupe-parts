@@ -6,7 +6,7 @@ Printed M6 screw with a smooth round head. It closes the hole in the roof antenn
 
 ## BMW part numbers
 
-None. Custom part, used in place of 65218375160.
+None. Custom part, used in place of 65218375160 (65 21 8 375 160).
 
 ## Dimensions
 

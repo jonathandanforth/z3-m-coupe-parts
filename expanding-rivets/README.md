@@ -6,21 +6,21 @@ Push rivets and screw grommets met so far.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51471911992 | rivet, 8 mm |
-| 51111944537 | rivet, 15 mm long |
-| 51111908077 | rivet, 6 mm |
-| 51498166702 | rivet, tail trim |
-| 51718195811 | rivet, cowl |
-| 51118174185 | rivet, underhood duct |
-| 17111712963 | rivet, fan shroud |
-| 51131840154 | grommet, 12 x 6.3 |
-| 51718186501 | grommet, 9 mm |
-| 51128123279 | one version |
-| 51481938725 | one version |
-| 51111942789 | one version |
-| 51488353567 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51471911992 | 51 47 1 911 992 | rivet, 8 mm |
+| 51111944537 | 51 11 1 944 537 | rivet, 15 mm long |
+| 51111908077 | 51 11 1 908 077 | rivet, 6 mm |
+| 51498166702 | 51 49 8 166 702 | rivet, tail trim |
+| 51718195811 | 51 71 8 195 811 | rivet, cowl |
+| 51118174185 | 51 11 8 174 185 | rivet, underhood duct |
+| 17111712963 | 17 11 1 712 963 | rivet, fan shroud |
+| 51131840154 | 51 13 1 840 154 | grommet, 12 x 6.3 |
+| 51718186501 | 51 71 8 186 501 | grommet, 9 mm |
+| 51128123279 | 51 12 8 123 279 | one version |
+| 51481938725 | 51 48 1 938 725 | one version |
+| 51111942789 | 51 11 1 942 789 | one version |
+| 51488353567 | 51 48 8 353 567 | one version |
 
 - **Used per car:** varies
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/trunk_trim_panel.html)

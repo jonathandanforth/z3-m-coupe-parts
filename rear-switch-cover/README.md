@@ -6,9 +6,9 @@ Panel for three switches at the back of the console.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51168407211 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51168407211 | 51 16 8 407 211 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/storing_partition.html)

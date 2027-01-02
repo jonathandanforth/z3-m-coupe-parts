@@ -6,6 +6,8 @@
 
 [![Yellow M Coupe computer model. Click to open the 3D car](guide/images/start-car.jpg)](https://claude.ai/artifact/SVAQA4KYfgMKqn2wbD2Y2a)
 
+**Have a BMW part number?** Look it up in the [part number list](catalog/part-numbers.md), with or without spaces: `51498400143` or `51 49 8 400 143`.
+
 ## Printed and in use
 
 ![Console lid, four views](console-lid/images/overview.png)

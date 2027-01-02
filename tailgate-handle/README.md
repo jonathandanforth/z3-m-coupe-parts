@@ -6,9 +6,9 @@ Outer grip strip above the license plate, chrome finish.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51228400128 | chrome |
+| Number | With spaces | Version |
+|---|---|---|
+| 51228400128 | 51 22 8 400 128 | chrome |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/bodywork/single_components_for_trunk_lid.html)

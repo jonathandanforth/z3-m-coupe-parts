@@ -6,9 +6,9 @@ Round clip that holds the carpet.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51488245867 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51488245867 | 51 48 8 245 867 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/floor_covering.html)

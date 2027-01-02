@@ -6,10 +6,10 @@ Cover on the windshield pillar, listed by BMW as "covering apron".
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51438400147 | left, black |
-| 51438400148 | right, black |
+| Number | With spaces | Version |
+|---|---|---|
+| 51438400147 | 51 43 8 400 147 | left, black |
+| 51438400148 | 51 43 8 400 148 | right, black |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/interior_body_trim_panel.html)

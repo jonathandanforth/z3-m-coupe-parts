@@ -6,10 +6,10 @@ Cover where the headliner meets the rear pillar.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51448400153 | left, black |
-| 51448400154 | right, black |
+| Number | With spaces | Version |
+|---|---|---|
+| 51448400153 | 51 44 8 400 153 | left, black |
+| 51448400154 | 51 44 8 400 154 | right, black |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/headlining_handle.html)

@@ -6,9 +6,9 @@ Backing plate for the rear license plate.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51138411032 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51138411032 | 51 13 8 411 032 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/bodywork/single_components_for_trunk_lid.html)

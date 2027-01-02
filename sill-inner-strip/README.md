@@ -6,10 +6,10 @@ Long strip along the inside of the door sill.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51478399867 | black |
-| 51478399868 | beige |
+| Number | With spaces | Version |
+|---|---|---|
+| 51478399867 | 51 47 8 399 867 | black |
+| 51478399868 | 51 47 8 399 868 | beige |
 
 - **Used per car:** 2
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/cover_entrance.html)

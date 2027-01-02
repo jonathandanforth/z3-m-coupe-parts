@@ -6,10 +6,10 @@ Small primed cover, painted to match the body.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51138412853 | left |
-| 51138412854 | right |
+| Number | With spaces | Version |
+|---|---|---|
+| 51138412853 | 51 13 8 412 853 | left |
+| 51138412854 | 51 13 8 412 854 | right |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/exterior_trim_grille.html)

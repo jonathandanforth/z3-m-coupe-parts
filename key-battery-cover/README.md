@@ -6,9 +6,9 @@ Small round cover over the battery in the lighted key.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51218201225 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51218201225 | 51 21 8 201 225 | one version |
 
 - **Used per car:** 1 per key
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/bodywork/door_handle_front_lock_key.html)

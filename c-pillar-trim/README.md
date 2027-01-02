@@ -6,10 +6,10 @@ Rear pillar trim beside the tailgate opening, listed by BMW as "column rear".
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51438400151 | left, black |
-| 51138400152 | right, black |
+| Number | With spaces | Version |
+|---|---|---|
+| 51438400151 | 51 43 8 400 151 | left, black |
+| 51138400152 | 51 13 8 400 152 | right, black |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/interior_body_trim_panel.html)

@@ -27,6 +27,7 @@ You are helping with printable parts for the 1999 BMW M Coupe and Z3. This file 
 - **No scale in the photo? Use the part it bolts to.** A door triangle was once drawn at 205 x 56 mm when it is about 150 x 40, although the door it sits on was already modeled.
 - **Look at it from every side after every change,** next to the reference photo.
 - **Don't hand over a print file (3MF) unless asked.** Deliver source, STEP and STL.
+- **Write every BMW number both ways,** `51498400143` and `51 49 8 400 143`, and put it in the name of every CAD and print file. `tools/part_numbers.py --write` does the pages and the index; see [CONTRIBUTING.md](CONTRIBUTING.md#what-a-part-folder-holds).
 - **Every changed print file gets a new version number,** even if only a print setting changed.
 - **Nothing private and nothing that isn't ours:** see [what must stay out](CONTRIBUTING.md#what-must-stay-out).
 - **Never make a printed part that someone's safety depends on:** hinges, latches, strikers, seat belts, airbags, brakes, steering, suspension, tow eyes. They may be modeled for display if the README says so.

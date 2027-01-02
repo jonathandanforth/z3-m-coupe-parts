@@ -8,11 +8,11 @@ Drink holder in the center console, with a hinged lid.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51168398250 | until 9/1999 |
-| 51168413622 | from 9/1999, with coin box |
-| 51168413638 | from 9/1999, insert |
+| Number | With spaces | Version |
+|---|---|---|
+| 51168398250 | 51 16 8 398 250 | until 9/1999 |
+| 51168413622 | 51 16 8 413 622 | from 9/1999, with coin box |
+| 51168413638 | 51 16 8 413 638 | from 9/1999, insert |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/storing_partition.html)
@@ -29,7 +29,7 @@ Drink holder in the center console, with a hinged lid.
 | Latch hook | | `estimated` |
 | Wall | 2.2 mm | `estimated` |
 
-The lid was drawn from a 1999 M Coupe with a coin dish molded into the same piece. Which of the three numbers above that is has not been checked, so compare yours with the picture.
+The lid was drawn from a 1999 M Coupe with a coin dish molded into the same piece. Which of the three numbers above that is has not been checked, so compare yours with the picture. The file names carry the two numbers for a whole drink holder, because it could be either.
 
 The storage box, both cup holders and the coin dish are one molded piece, about 180 x 399 x 112 mm. It is longer than a 256 mm bed.
 
@@ -70,7 +70,7 @@ Two versions by build date. Check the date on the door jamb.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| Lid 0.13.1 | drawn for the [interior model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/interior), then [relieved](source/relief.py) | [STEP](cad/cup-holder-lid.step), [STL](cad/cup-holder-lid.stl) | [3MF](print/cup-holder-lid-0.13.1-test-fit-asa.3mf) |
+| Lid 0.13.1 | drawn for the [interior model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/interior), then [relieved](source/relief.py) | [STEP](cad/cup-holder-lid-51168398250-51168413622.step), [STL](cad/cup-holder-lid-51168398250-51168413622.stl) | [3MF](print/cup-holder-lid-51168398250-51168413622-0.13.1-test-fit-asa.3mf) |
 | Cup holder | drawn, cup depth is a guess | none yet | none yet |
 
 ### Already published elsewhere

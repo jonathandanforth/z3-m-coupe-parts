@@ -6,10 +6,10 @@ Frame in the dash that the radio slides into.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 65121375737 | one version |
-| 65128386127 | replaced by 65121375737 |
+| Number | With spaces | Version |
+|---|---|---|
+| 65121375737 | 65 12 1 375 737 | one version |
+| 65128386127 | 65 12 8 386 127 | replaced by 65121375737 |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/audio_navigation_electronic_systems/single_components_hifi_system.html)

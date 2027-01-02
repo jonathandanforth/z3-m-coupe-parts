@@ -6,9 +6,9 @@ BMW accessory mud flaps for the rear wheels, sold as a pair. Not in the parts di
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 82169405192 | rear pair, no longer available from BMW |
+| Number | With spaces | Version |
+|---|---|---|
+| 82169405192 | 82 16 9 405 192 | rear pair, no longer available from BMW |
 
 - **Used per car:** 1 pair
 - **Number from:** [retailer listing for the 1996 to 1998 Z3 roadster, not in the parts diagrams](https://www.bmwpartsdeal.com/parts/bmw-set_mud_flaps_rear-82169405192.html)

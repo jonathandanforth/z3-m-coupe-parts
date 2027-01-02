@@ -6,11 +6,11 @@ Knob and trim ring of the heater controls.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 64118398837 | button, black |
-| 64118380216 | button, silver |
-| 64118362900 | rosette |
+| Number | With spaces | Version |
+|---|---|---|
+| 64118398837 | 64 11 8 398 837 | button, black |
+| 64118380216 | 64 11 8 380 216 | button, silver |
+| 64118362900 | 64 11 8 362 900 | rosette |
 
 - **Used per car:** to be confirmed
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/heater_and_air_conditioning/heating_air_conditioner_actuation.html)

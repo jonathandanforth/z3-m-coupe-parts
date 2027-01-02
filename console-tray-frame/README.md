@@ -6,11 +6,11 @@ Frames and base that hold the console trays.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51168399321 | frame |
-| 51168398836 | frame |
-| 51162251915 | base |
+| Number | With spaces | Version |
+|---|---|---|
+| 51168399321 | 51 16 8 399 321 | frame |
+| 51168398836 | 51 16 8 398 836 | frame |
+| 51162251915 | 51 16 2 251 915 | base |
 
 - **Used per car:** 1 each
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/storing_partition.html)

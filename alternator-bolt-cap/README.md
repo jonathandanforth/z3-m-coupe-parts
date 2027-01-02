@@ -6,9 +6,9 @@ Small cap over a bolt in the belt drive.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 12311713143 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 12311713143 | 12 31 1 713 143 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/engine/belt_drive_water_pump_alternator.html)

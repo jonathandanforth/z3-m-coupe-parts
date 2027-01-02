@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check your changes for private details, oversized files and a forgotten README, before a pull request.
+"""Check your changes for private details, oversized files, a forgotten README and missing part numbers, before a pull request.
 
   check_contribution.py                 compares with origin/main
   check_contribution.py origin/dev/drafts
@@ -9,6 +9,8 @@ It can't judge pictures or shapes: look at every picture yourself for plates,
 VINs, faces, papers and logos. Exit code 1 if anything fails.
 """
 import os, re, subprocess, sys, zipfile
+
+import part_numbers
 
 PARTS = ("source", "cad", "print")
 NOT_PARTS = {"catalog", "guide", "tools", "scans", ".github"}
@@ -100,6 +102,9 @@ def main():
         add("FAIL", "README.md", "a part changed, so its row in the main README must change in the same pull request")
     if len(parts) > 1:
         add("WARN", ", ".join(sorted(parts)), "several parts in one pull request. One part each is easier to review")
+
+    for where, what in part_numbers.check(there):
+        add("FAIL", where, what + ". See tools/part_numbers.py")
 
     for level, where, what in sorted(out):
         print(f"{level}  {where}: {what}")

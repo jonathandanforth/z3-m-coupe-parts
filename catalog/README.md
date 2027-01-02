@@ -2,7 +2,7 @@
 
 Non-metal parts of the 1999 BMW M Coupe (US, S52) that could reasonably be 3D printed.
 
-242 OEM parts and 3 alternatives, covering 570 BMW part numbers. Each part has its own folder with a brief: numbers, sizes to measure, install order and print notes. [parts.csv](parts.csv) has one row per BMW number, for sorting and filtering.
+242 OEM parts and 3 alternatives, covering 570 BMW part numbers. Each part has its own folder with a brief: numbers, sizes to measure, install order and print notes. [parts.csv](parts.csv) has one row per BMW number, for sorting and filtering. To look up a number, with or without spaces, use the [part number list](part-numbers.md).
 
 - **Good:** small or simple enough to print as it is.
 - **Possible:** probably longer than the 256 mm bed, or a visible surface that needs finishing.

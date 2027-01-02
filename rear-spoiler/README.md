@@ -6,9 +6,9 @@ Primed spoiler on the tailgate.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51718401850 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51718401850 | 51 71 8 401 850 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/bodywork/single_components_for_trunk_lid.html)

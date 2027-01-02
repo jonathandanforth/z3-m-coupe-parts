@@ -6,11 +6,11 @@ Button that keeps a floor mat from sliding.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51471919171 | anthracite |
-| 51478183011 | beige |
-| 51478399682 | beige 2, until 04/1993, replaced by 51478183011 |
+| Number | With spaces | Version |
+|---|---|---|
+| 51471919171 | 51 47 1 919 171 | anthracite |
+| 51478183011 | 51 47 8 183 011 | beige |
+| 51478399682 | 51 47 8 399 682 | beige 2, until 04/1993, replaced by 51478183011 |
 
 - **Used per car:** 4
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/floor_mats_lock.html)

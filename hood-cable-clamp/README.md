@@ -6,9 +6,9 @@ Clip that holds the hood release cable.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51231928068 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51231928068 | 51 23 1 928 068 | one version |
 
 - **Used per car:** 2
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/bodywork/engine_mood_mounting_parts.html)

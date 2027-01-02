@@ -6,9 +6,9 @@ Insert that carries the shift boot.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 25112491560 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 25112491560 | 25 11 2 491 560 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/gearshift_clutch/gear_shift_knobs_shift_lever_coverings.html)

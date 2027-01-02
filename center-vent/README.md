@@ -6,14 +6,14 @@ Center fresh air vent with moving vanes.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 64228397713 | black |
-| 64222491576 | dark grey |
-| 64222491577 | Kyalami |
-| 64222491578 | red |
-| 64222491579 | Estoril blue |
-| 64222491580 | Evergreen |
+| Number | With spaces | Version |
+|---|---|---|
+| 64228397713 | 64 22 8 397 713 | black |
+| 64222491576 | 64 22 2 491 576 | dark grey |
+| 64222491577 | 64 22 2 491 577 | Kyalami |
+| 64222491578 | 64 22 2 491 578 | red |
+| 64222491579 | 64 22 2 491 579 | Estoril blue |
+| 64222491580 | 64 22 2 491 580 | Evergreen |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/heater_and_air_conditioning/outflow_nozzles_covers.html)

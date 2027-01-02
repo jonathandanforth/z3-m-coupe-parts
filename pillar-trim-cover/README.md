@@ -6,9 +6,9 @@ Slotted cover in the upper B-pillar trim, at the belt height adjuster.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51438401889 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51438401889 | 51 43 8 401 889 | one version |
 
 - **Used per car:** 2
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/interior_body_trim_panel.html)

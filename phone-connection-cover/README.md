@@ -10,10 +10,10 @@ Cover over the diagnostic (OBD) socket in the side of the center console. BMW's 
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51162497214 | black |
-| 51168412639 | beige |
+| Number | With spaces | Version |
+|---|---|---|
+| 51162497214 | 51 16 2 497 214 | black |
+| 51168412639 | 51 16 8 412 639 | beige |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/storing_partition.html)
@@ -59,4 +59,4 @@ One plate: 1 h 14 min, 20 g.
 
 | Version | Model | CAD | Print file |
 |---|---|---|---|
-| 0.13.0 | drawn for the [interior model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/interior) | [STEP](cad/diagnostic-socket-cover.step), [STL](cad/diagnostic-socket-cover.stl) | [3MF](print/diagnostic-socket-cover-0.13.0-asa.3mf) |
+| 0.13.0 | drawn for the [interior model](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/interior) | [STEP](cad/diagnostic-socket-cover-51162497214.step), [STL](cad/diagnostic-socket-cover-51162497214.stl) | [3MF](print/diagnostic-socket-cover-51162497214-0.13.0-asa.3mf) |

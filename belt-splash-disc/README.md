@@ -6,9 +6,9 @@ Thin disc behind the tensioner pulley that keeps dirt out.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 11281730532 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 11281730532 | 11 28 1 730 532 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/engine/belt_drive_water_pump_alternator.html)

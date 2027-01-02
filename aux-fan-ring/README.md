@@ -6,9 +6,9 @@ Large ring that holds the electric fan.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 64548391748 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 64548391748 | 64 54 8 391 748 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/heater_and_air_conditioning/additional_fan_and_mounting_parts.html)

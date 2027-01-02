@@ -1,5 +1,9 @@
 # Changes
 
+## Files renamed, January 1, 2027
+
+The BMW part number is now in every file name. The files themselves did not change, so the versions stay the same.
+
 ## Window switch brace 0.9.4 rejected, January 1, 2027
 
 Printed, not fitted. It needs the console out of the car, and the trim's underside is too wavy for glue. The print file is removed. The CAD files stay for reference.

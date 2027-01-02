@@ -6,12 +6,12 @@ Relay holder piece, fuse puller and the two locking strips.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 61138353449 | one version |
-| 61131379583 | one version |
-| 61131387128 | one version |
-| 61131387129 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 61138353449 | 61 13 8 353 449 | one version |
+| 61131379583 | 61 13 1 379 583 | one version |
+| 61131387128 | 61 13 1 387 128 | one version |
+| 61131387129 | 61 13 1 387 129 | one version |
 
 - **Used per car:** 1 of each
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_electrical_system/single_components_for_fuse_box.html)

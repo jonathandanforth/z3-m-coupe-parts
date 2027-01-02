@@ -6,12 +6,12 @@ Outer face of the door handle.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51218400195 | left, black |
-| 51218400196 | right, black |
-| 51218399239 | left, chrome |
-| 51218399240 | right, chrome |
+| Number | With spaces | Version |
+|---|---|---|
+| 51218400195 | 51 21 8 400 195 | left, black |
+| 51218400196 | 51 21 8 400 196 | right, black |
+| 51218399239 | 51 21 8 399 239 | left, chrome |
+| 51218399240 | 51 21 8 399 240 | right, chrome |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/bodywork/front_door_control_door_lock.html)

@@ -6,10 +6,10 @@ Speaker grille in the door.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51418397539 | left |
-| 51418397540 | right |
+| Number | With spaces | Version |
+|---|---|---|
+| 51418397539 | 51 41 8 397 539 | left |
+| 51418397540 | 51 41 8 397 540 | right |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/door_lining_single_parts.html)

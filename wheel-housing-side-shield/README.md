@@ -6,10 +6,10 @@ Small shield at the lower edge of the front wheel housing.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51718410029 | left |
-| 51718410030 | right |
+| Number | With spaces | Version |
+|---|---|---|
+| 51718410029 | 51 71 8 410 029 | left |
+| 51718410030 | 51 71 8 410 030 | right |
 
 - **Used per car:** 1 per side
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/wheel_arch_trim.html)

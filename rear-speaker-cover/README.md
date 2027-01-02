@@ -6,10 +6,10 @@ Speaker cover at the rear of the headliner.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51442267171 | black |
-| 51442253889 | black |
+| Number | With spaces | Version |
+|---|---|---|
+| 51442267171 | 51 44 2 267 171 | black |
+| 51442253889 | 51 44 2 253 889 | black |
 
 - **Used per car:** 2
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/headlining_handle.html)

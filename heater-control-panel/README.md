@@ -6,10 +6,10 @@ Faceplate and base plate for the heater controls.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 64118398898 | panel |
-| 64118398937 | base plate |
+| Number | With spaces | Version |
+|---|---|---|
+| 64118398898 | 64 11 8 398 898 | panel |
+| 64118398937 | 64 11 8 398 937 | base plate |
 
 - **Used per car:** 1 each
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/heater_and_air_conditioning/heating_air_conditioner_actuation.html)

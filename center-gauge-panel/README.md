@@ -6,15 +6,15 @@ Panel with the radio opening, the three small gauges and the heater controls.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51162491388 | black |
-| 51162491389 | gray |
-| 51162491390 | Kyalami |
-| 51162491391 | Imola red |
-| 51162491392 | Estoril blue |
-| 51162491393 | evergreen |
-| 51168411425 | beige 2 |
+| Number | With spaces | Version |
+|---|---|---|
+| 51162491388 | 51 16 2 491 388 | black |
+| 51162491389 | 51 16 2 491 389 | gray |
+| 51162491390 | 51 16 2 491 390 | Kyalami |
+| 51162491391 | 51 16 2 491 391 | Imola red |
+| 51162491392 | 51 16 2 491 392 | Estoril blue |
+| 51162491393 | 51 16 2 491 393 | evergreen |
+| 51168411425 | 51 16 8 411 425 | beige 2 |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/storing_partition_cover.html)

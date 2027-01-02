@@ -6,9 +6,9 @@ Long ribbed cover over the fuel rail.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 13541740160 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 13541740160 | 13 54 1 740 160 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/fuel_system/fuel_injection_system_injection_valve.html)

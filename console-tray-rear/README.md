@@ -6,9 +6,9 @@ Rear storage tray in the console.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51168399088 | one version |
+| Number | With spaces | Version |
+|---|---|---|
+| 51168399088 | 51 16 8 399 088 | one version |
 
 - **Used per car:** 1
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/storing_partition.html)

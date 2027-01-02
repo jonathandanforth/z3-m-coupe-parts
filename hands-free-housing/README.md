@@ -6,10 +6,10 @@ Roof housing and microphone cover for cars with the hands-free option.
 
 ## BMW part numbers
 
-| Number | Version |
-|---|---|
-| 51448401000 | black |
-| 51448160840 | black |
+| Number | With spaces | Version |
+|---|---|---|
+| 51448401000 | 51 44 8 401 000 | black |
+| 51448160840 | 51 44 8 160 840 | black |
 
 - **Used per car:** 1 of each
 - **Number from:** [1999 M Coupe parts diagram](https://www.bmwpartsdeal.com/parts-list/1999-bmw-z3_m-coupe_e36/vehicle_trim/headlining_handle.html)
