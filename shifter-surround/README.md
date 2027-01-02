@@ -2,28 +2,18 @@
 
 Lower console trim around the shifter, listed by BMW as "cover storage compartment, bottom".
 
-**Status:** the trim itself is not released. A repair for it is: window switch brace 0.9.4, **for a dry fit only, don't glue it in yet.** The brace is not printed yet.
+**Status:** the trim itself is not released. A glue-in repair, window switch brace 0.9.4, was printed on January 1, 2027 and then **rejected. Don't print it.** A repair that goes in with the console still in the car is being planned.
 
-## Window switch brace
+## Window switch brace 0.9.4, rejected
 
-The window switches push through this trim when its thin edges crack. The brace goes under the original trim from below, with the console out of the car, and holds the switch from behind.
+The window switches push through this trim when its thin edges crack. The brace was meant to sit under the trim and hold the switch from behind.
 
 ![Passenger brace 0.9.4, four views](images/window-switch-brace-0.9.4-passenger.png)
 
-- **Why dry fit only:** the room around it was measured in photos, to 1 to 2 mm, and the gaps are only about 1 mm. Versions up to 0.9.3 would have hit the console frame. Strength and glue have not been tested on this shape.
-- **What is proven:** the setting tool and a test piece of an earlier version were printed, and the switch clicked in well. The pocket for the switch is unchanged. The switch itself was `measured` with calipers.
-- **Which one:** take `plain` if the trim's edge is whole, or the one with a new front or rear wall where yours has broken away. The print file holds the set for the owner's car: passenger with a new rear wall, driver plain, and the setting tool that fits both sides.
-
-The dry fit should show:
-
-1. The brace goes straight up until the setting tool's plate lies flat on the trim.
-2. It touches neither the frame's ledge in front nor the frame's wall behind.
-3. The tab's hole lines up with the ledge screw. Note the gap there, it sets how many washers go in.
-4. With the steel bracket back on, its screw clears the brace and the switch.
-5. The switch clicks in, and its plug passes through the floor.
-6. The setting tool goes in by hand.
-
-Print file: ASA, 0.2 mm layers, no supports, braces solid with 6 walls. One plate, 2 h 7 min, 56 g.
+- **Why it was rejected:** it goes in from below, so the console has to come out of the car and a screw has to be undone. That is too much work for a repair. The underside of the trim is also wavy, so the glue would touch it in few places.
+- **How far it got:** one set was printed and looked right. It was not fitted or glued.
+- **What is worth keeping:** the pocket for the switch. The switch was `measured` with calipers and clicked well into a printed test piece.
+- **What the next one has to do:** go in through the shifter opening with the boot lifted, with no console screws undone and no glue on the trim. It should work whether the edges of the hole are whole or torn.
 
 ## BMW part numbers
 
@@ -76,7 +66,7 @@ Also made in other interior colors as 51162491397 to 51162491401.
 | Version | Model | CAD | Print file |
 |---|---|---|---|
 | OEM copy | [draft](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/shifter-trim), one piece with stronger switch mounts | on `dev/drafts` | none yet |
-| Window switch brace 0.9.4, dry fit only | [source](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/window-switch-brace) on `dev/drafts` | [eight braces and the setting tool](cad/) | [3MF](print/window-switch-brace-0.9.4-dry-fit-asa.3mf) |
+| Window switch brace 0.9.4, rejected | [source](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/window-switch-brace) on `dev/drafts` | [eight braces and the setting tool](cad/), kept for reference | removed |
 
 ### Already published elsewhere
 
