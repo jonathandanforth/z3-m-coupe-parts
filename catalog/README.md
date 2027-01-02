@@ -166,7 +166,7 @@ This is the reverse of the removal order in the [BMW repair instructions](https:
 | [Rear console tray](../console-tray-rear/) | 51168399088 | 1 | Good | Draft model, measured in photos |
 | [Console tray frame](../console-tray-frame/) | 51168399321, 51168398836 +1 more | 1 each | Good | Draft model, not measured |
 | [Console switch blank, small](../console-plug/) | 51168400712 | 1 | Good | Not started |
-| [Shifter surround](../shifter-surround/) | 51162491396, 51168411423 +5 more | 1 | Good | Repair brace 0.9.4 for a dry fit. Trim not released |
+| [Shifter surround](../shifter-surround/) | 51162491396, 51168411423 +5 more | 1 | Good | Trim not released. Glue-in brace 0.9.4 rejected, a new repair is planned |
 | [Shifter covering insert](../shifter-insert/) | 25112491560 | 1 | Good | Draft model, not measured |
 | [Console switch blank, large](../console-cover/) | 51162492136 | 1 | Good | Not started |
 | [Console side grille](../console-vent-cover/) | 51168398996, 51168398997 | 1 | Good | 0.13.0, ready for a first test fit |

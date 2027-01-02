@@ -12,7 +12,7 @@ Parts with evidence that they break come first:
 
 | Part | What happens | Where it stands |
 |---|---|---|
-| [Window switch trim](shifter-surround/) | switches push through the console | brace 0.9.4 is ready for a dry fit, [one-piece trim](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/shifter-trim) in progress |
+| [Window switch trim](shifter-surround/) | switches push through the console | the glue-in brace was rejected because the console had to come out. A repair that goes in with the console in place is being planned, [one-piece trim](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/shifter-trim) in progress |
 | [Inner door handle](door-handle-inner/) | the pull handle's mount breaks. [Several](https://zroadster.org/threads/48891/) [owners](https://zroadster.org/threads/60829/) report it | [bracket draft](https://github.com/jonathandanforth/z3-m-coupe-parts/tree/dev/drafts/door-handle-bracket) needs real sizes |
 | [Luggage cover end cover](roller-blind-end-cover/) and [support](roller-blind-support/) | cracks, and the screw disc breaks off | both are ready for a first test fit |
 | [Heater control lever](heater-control-lever/) | the plastic pin snaps off | 0.2.1 with a steel pin is ready for a first test fit, and needs its bore, thickness and cable end measured |
